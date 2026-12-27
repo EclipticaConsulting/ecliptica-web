@@ -14,3 +14,6 @@ Edita el JSON. El gráfico, los rótulos y el porcentaje sobre el máximo se rec
 
 ## Verlo en local
 Necesita un servidor, porque el gráfico lee el JSON: `npx serve .`
+
+## Al cambiar el CSS o el JS
+Sube el número de `?v=` en los cinco HTML. El dominio hace que los navegadores guarden esos archivos 4 horas; sin el cambio, quien ya visitó el sitio vería la versión anterior.

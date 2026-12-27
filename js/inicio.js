@@ -64,7 +64,7 @@
   fichas.forEach(async (ficha, i) => {
     if (!ficha.dataset.datos) return;
     try {
-      const r = await fetch(ficha.dataset.datos);
+      const r = await fetch(ficha.dataset.datos, { cache: 'no-cache' });
       if (!r.ok) throw new Error(`HTTP ${r.status}`);
       rellenar(ficha, paneles[i], await r.json());
     } catch (e) {
