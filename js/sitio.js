@@ -1,0 +1,28 @@
+// Común a todas las páginas: menú móvil y punto de la línea guía
+(() => {
+  const boton = document.querySelector('.hamburguesa'), menu = document.querySelector('.menu');
+  const abrir = si => {
+    menu.classList.toggle('abierto', si);
+    boton.setAttribute('aria-expanded', si);
+    boton.setAttribute('aria-label', si ? 'Cerrar menú' : 'Abrir menú');
+  };
+  boton.addEventListener('click', () => abrir(!menu.classList.contains('abierto')));
+  menu.addEventListener('click', e => { if (e.target.closest('a')) abrir(false); });
+  addEventListener('keydown', e => {
+    if (e.key === 'Escape' && menu.classList.contains('abierto')) { abrir(false); boton.focus(); }
+  });
+
+  const punto = document.querySelector('.guia');
+  let pendiente = false;
+  const mover = () => {
+    pendiente = false;
+    const total = document.documentElement.scrollHeight - innerHeight;
+    const avance = total > 0 ? Math.min(1, Math.max(0, scrollY / total)) : 0;
+    const recorrido = innerHeight - punto.offsetTop - punto.offsetHeight - 24;
+    punto.style.transform = `translateY(${avance * recorrido}px)`;
+  };
+  const pedir = () => { if (!pendiente) { pendiente = true; requestAnimationFrame(mover); } };
+  addEventListener('scroll', pedir, { passive: true });
+  addEventListener('resize', pedir);
+  mover();
+})();
