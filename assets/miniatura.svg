@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs><clipPath id="f"><rect x="-20" y="32" width="104" height="60" transform="rotate(-23.4 32 32)"/></clipPath></defs>
+  <style>@media (prefers-color-scheme: dark) { .e { fill: #f2f2f2 } }</style>
+  <ellipse cx="32" cy="32" rx="30" ry="14" fill="none" stroke="#2aebce" transform="rotate(-23.4 32 32)" stroke-width="4.199999999999999"/>
+  <path class="e" fill="#1a1751" d="M16 4h32v12h-20v32h20v12h-32zM33 26h14v12h-14z"/>
+  <g clip-path="url(#f)"><ellipse cx="32" cy="32" rx="30" ry="14" fill="none" stroke="#2aebce" transform="rotate(-23.4 32 32)" stroke-width="6"/></g>
+  <circle cx="52.4" cy="15.1" r="8" fill="#ffd21f"/>
+</svg>

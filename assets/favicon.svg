@@ -1,8 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="100 92 828 828">
-  <defs><clipPath id="f"><rect x="-800" y="506.65" width="2600" height="900" transform="rotate(-23.4 500 506.65)"/></clipPath></defs>
-  <style>@media (prefers-color-scheme: dark) { .e { fill: #f2f2f2 } }</style>
-  <path fill="#2aebce" fill-rule="evenodd" d="M111.4 674.8A423.4 130.05 -23.4 1 1 888.6 338.5A423.4 130.05 -23.4 1 1 111.4 674.8ZM118.4 666.0A413.5 114.6 -23.4 1 1 877.4 337.5A413.5 114.6 -23.4 1 1 118.4 666.0Z"/>
-  <path class="e" fill="#1a1751" d="M380 347H613V406H450V606H620V666H380ZM497 477H600V536H497Z"/>
-  <path clip-path="url(#f)" fill="#2aebce" fill-rule="evenodd" d="M111.4 674.8A423.4 130.05 -23.4 1 1 888.6 338.5A423.4 130.05 -23.4 1 1 111.4 674.8ZM118.4 666.0A413.5 114.6 -23.4 1 1 877.4 337.5A413.5 114.6 -23.4 1 1 118.4 666.0Z"/>
-  <circle cx="880" cy="340" r="40" fill="#ffd21f"/>
-</svg>
