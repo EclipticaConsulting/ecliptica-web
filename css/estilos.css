@@ -53,8 +53,8 @@ svg { display: block; }
 
 /* Cabecera */
 .cabecera { position: sticky; top: 0; z-index: 20; height: var(--cabecera); display: flex; align-items: center; justify-content: space-between; gap: 24px; padding: 0 var(--margen-der) 0 var(--margen); background: var(--azul); border-bottom: 1px solid var(--gris-linea); }
-.logo { display: inline-flex; padding: 8px 0; }
-.logo svg { width: auto; height: 32px; }
+.logo { display: inline-flex; }
+.logo img { display: block; width: auto; height: 56px; }
 .menu { display: flex; align-items: center; gap: clamp(18px, 2.4vw, 36px); }
 .menu a:not(.boton) { position: relative; padding: 10px 0; text-decoration: none; transition: color var(--suave); }
 .menu a:not(.boton)::after { content: ""; position: absolute; left: 0; right: 0; bottom: 4px; height: 2px; background: var(--turquesa); transform: scaleX(0); transform-origin: left; transition: transform var(--suave); }
