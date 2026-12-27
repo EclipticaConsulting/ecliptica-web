@@ -2,7 +2,7 @@
 
 Sitio de Eclíptica. HTML, CSS y JavaScript puros, sin compilación: Cloudflare Pages publica la raíz tal cual en cada push a `main`.
 
-- `index.html`: Inicio. `datos.html`, `como-trabajamos.html` y `nosotros.html`: páginas en preparación. `404.html`: error.
+- `index.html`: Inicio. `nosotros.html`: Nosotros. `datos.html` y `como-trabajamos.html`: páginas en preparación. `404.html`: error.
 - `css/estilos.css`: sistema de diseño (variables en `:root`) y estilos.
 - `js/sitio.js`: menú y línea guía. `js/inicio.js`: piezas del Inicio. `js/grafico-linea.js`: gráfico de línea.
 - `data/`: un JSON por pieza, con `titulo`, `unidad`, `fuente`, `url_fuente`, `fecha_consulta`, `serie` (`anio`, `valor`) y `conclusion`.
