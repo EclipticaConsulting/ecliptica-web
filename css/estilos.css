@@ -74,17 +74,20 @@ svg { display: block; }
 .guia { position: fixed; z-index: 10; left: var(--guia); top: calc(var(--cabecera) + 16px); width: 14px; height: 14px; margin-left: -6.5px; border-radius: 50%; background: var(--amarillo); border: 2px solid var(--azul); pointer-events: none; }
 
 /* Portada */
-.portada { min-height: calc(100svh - var(--cabecera)); display: flex; flex-direction: column; justify-content: center; gap: clamp(20px, 3.2vh, 32px); overflow: hidden; }
-.portada > :not(.orbita) { position: relative; }
+.portada { min-height: calc(100svh - var(--cabecera)); display: flex; flex-direction: column; justify-content: center; gap: clamp(20px, 3.2vh, 32px); }
 .portada h1 { font-size: clamp(2.35rem, 7.1vw, 6.5rem); line-height: 1; letter-spacing: -.035em; }
 .portada h1 span { display: block; }
 .portada h1 .punto { display: inline; }
 .bajada { max-width: 34em; font-size: clamp(1.0625rem, 1.5vw, 1.3rem); color: var(--gris-suave); }
 .acciones { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 8px; }
-.orbita { position: absolute; inset: 0; width: 100%; height: 100%; }
-.orbita ellipse { fill: none; stroke: var(--turquesa); stroke-width: 1.5; vector-effect: non-scaling-stroke; opacity: .6; }
-.orbita circle { fill: var(--amarillo); offset-path: path("M -760 0 A 760 320 0 1 1 760 0 A 760 320 0 1 1 -760 0"); offset-distance: 38%; animation: orbitar 60s linear infinite; }
-@keyframes orbitar { to { offset-distance: 138%; } }
+/* Órbita: va detrás de la portada y de la pieza destacada; js/orbita.js calcula la elipse y mueve el sol */
+.cielo { position: relative; }
+.orbita { position: absolute; top: 0; left: 0; pointer-events: none; }
+.cielo :is(h1, p, .indice) { text-shadow: 0 0 3px var(--azul), 0 0 3px var(--azul), 0 0 5px var(--azul), 0 0 5px var(--azul); }
+.cielo .chip { text-shadow: none; }
+.cielo .boton-contorno:not(:hover) { background: var(--azul); }
+.orbita ellipse { fill: none; stroke: var(--turquesa); stroke-width: 1.5; opacity: .6; }
+.orbita circle { fill: var(--amarillo); }
 
 /* Pieza destacada */
 .piezas { padding-top: 0; padding-bottom: 0; }
