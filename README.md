@@ -4,7 +4,7 @@ Sitio de Eclíptica. HTML, CSS y JavaScript puros, sin compilación: Cloudflare 
 
 - `index.html`: Inicio. `nosotros.html`: Nosotros. `datos.html` y `como-trabajamos.html`: páginas en preparación. `404.html`: error.
 - `css/estilos.css`: sistema de diseño (variables en `:root`) y estilos.
-- `js/sitio.js`: menú y línea guía. `js/inicio.js`: piezas del Inicio. `js/orbita.js`: elipse de fondo y sol del Inicio. `js/grafico-linea.js`: gráfico de línea.
+- `js/sitio.js`: menú y línea guía. `js/inicio.js`: piezas del Inicio. `js/cubos.js`: cubos de la portada, que arman el mapa de `js/mapa-america.js`. `js/grafico-linea.js`: gráfico de línea.
 - `data/`: un JSON por pieza, con `titulo`, `unidad`, `fuente`, `url_fuente`, `fecha_consulta`, `serie` (`anio`, `valor`) y `conclusion`.
 
 La cabecera y el pie se repiten en cada HTML: un cambio en el menú va en los cinco archivos.

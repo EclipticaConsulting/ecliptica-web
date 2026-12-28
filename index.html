@@ -15,7 +15,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;600&family=Space+Grotesk:wght@700&family=Space+Mono&display=swap">
-  <link rel="stylesheet" href="css/estilos.css?v=3">
+  <link rel="stylesheet" href="css/estilos.css?v=4">
 </head>
 <body>
   <a class="saltar" href="#contenido">Saltar al contenido</a>
@@ -33,9 +33,8 @@
   <div class="guia" aria-hidden="true"></div>
 
   <main id="contenido">
-    <div class="cielo">
-    <svg class="orbita" aria-hidden="true"><ellipse/><circle/></svg>
     <section class="seccion portada">
+      <canvas class="cubos" aria-hidden="true"></canvas>
       <p class="etiqueta">Soluciones digitales de punta a punta</p>
       <h1><span>Tú traes la pregunta.</span> <span>Nosotros construimos</span> <span>la respuesta<span class="punto">.</span></span></h1>
       <p class="bajada">Obtenemos datos, los procesamos, los analizamos y los visualizamos para que decidas con números.</p>
@@ -100,8 +99,6 @@
       </div>
     </section>
 
-    </div>
-
     <section class="seccion claro" id="como-trabajamos" aria-labelledby="titulo-metodo">
       <h2 id="titulo-metodo">Cada número tiene su fuente.</h2>
       <ol class="pasos">
@@ -133,9 +130,10 @@
       <li><a href="https://dataecliptica.com">dataecliptica.com</a></li>
     </ul>
   </footer>
-  <script src="js/sitio.js?v=3" defer></script>
-  <script src="js/orbita.js?v=3" defer></script>
-  <script src="js/grafico-linea.js?v=3" defer></script>
-  <script src="js/inicio.js?v=3" defer></script>
+  <script src="js/sitio.js?v=4" defer></script>
+  <script src="js/mapa-america.js?v=4" defer></script>
+  <script src="js/cubos.js?v=4" defer></script>
+  <script src="js/grafico-linea.js?v=4" defer></script>
+  <script src="js/inicio.js?v=4" defer></script>
 </body>
 </html>
