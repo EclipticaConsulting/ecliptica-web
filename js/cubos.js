@@ -1,5 +1,5 @@
 // Portada del Inicio: cubos sueltos que forman una figura distinta en cada armado (js/figuras.js, en orden y en bucle).
-// Con puntero: lo siguen, y su avance horizontal arma o desarma la figura.
+// Con puntero: lo siguen; en la mitad derecha se arma la figura y en la izquierda se desarma.
 // En móvil o pantalla táctil: ciclo automático de 3 s sueltos, 1 s de armado, 3 s armado y 1 s de desarmado.
 (() => {
   const portada = document.querySelector('.portada'), lienzo = portada.querySelector('.cubos'), ctx = lienzo.getContext('2d');
@@ -9,9 +9,9 @@
   const COLORES = [['#2aebce', .5], ['#f2f2f2', .36], ['#ffd21f', .14]]; // color y proporción de cubos
   const AZUL = [26, 23, 81];
   const SUELTO = 3, ARMAR = 1, ARMADO = 3, DESARMAR = 1; // segundos del ciclo automático
-  const DESDE = .35, HASTA = .8; // tramo del ancho en el que el puntero arma la figura
-  const GIROS = 24, LADO = 64;   // fotogramas de giro por color y tamaño de cada uno
-  const REPOSO = 7;              // fotograma de los cubos ya colocados en la figura
+  const MITAD = .5, HOLGURA = .015; // punto del ancho donde el puntero arma o desarma, con margen para que no dude justo en el borde
+  const GIROS = 180, POR_FILA = 30, LADO = 64; // posiciones de giro por color (cada medio grado), por fila de la hoja, y tamaño de cada una
+  const REPOSO = 52;             // fotograma de los cubos ya colocados en la figura
 
   let ancho, alto, escala = 1, celda, cubos = [], figuras = [], turno = 0, armada = false, zona, texto, ligero = false;
   let avance = 0, meta = 0, reloj = 0, tCiclo = 0;
@@ -26,13 +26,13 @@
   // Cada color se dibuja una sola vez, en todas sus posiciones de giro
   const hoja = document.createElement('canvas');
   function pintarHoja() {
-    hoja.width = GIROS * LADO; hoja.height = COLORES.length * LADO;
+    hoja.width = POR_FILA * LADO; hoja.height = COLORES.length * GIROS / POR_FILA * LADO;
     const c = hoja.getContext('2d'), s = LADO * .29, inclina = .55;
     COLORES.forEach(([hex], fila) => {
       const rgb = [1, 3, 5].map(i => parseInt(hex.slice(i, i + 2), 16));
       const tono = k => `rgb(${rgb.map((v, i) => Math.round(v * k + AZUL[i] * (1 - k))).join()})`;
       for (let f = 0; f < GIROS; f++) {
-        const cx = (f + .5) * LADO, cy = (fila + .5) * LADO, giro = f / GIROS * Math.PI / 2;
+        const cx = (f % POR_FILA + .5) * LADO, cy = (fila * GIROS / POR_FILA + Math.floor(f / POR_FILA) + .5) * LADO, giro = f / GIROS * Math.PI / 2;
         const punto = (a, y) => [cx + Math.SQRT2 * s * Math.cos(a), cy + Math.SQRT2 * s * Math.sin(a) * Math.sin(inclina) + y * s * Math.cos(inclina)];
         const cara = (ps, k) => { c.fillStyle = c.strokeStyle = tono(k); c.beginPath(); ps.forEach(p => c.lineTo(...p)); c.closePath(); c.fill(); c.stroke(); };
         const v = [0, 1, 2, 3].map(i => giro + Math.PI / 4 + i * Math.PI / 2);
@@ -59,7 +59,7 @@
       cubos.push({
         color, fijo: -1, u: azar(), v: azar(), fase: azar() * 6.283, ritmo: .35 + azar() * .5,
         talla: .55 + azar() ** 3 * 2, retraso: azar(), sigue: .08 + azar() * .3, inercia: 1.6 + azar() * 4,
-        giro: azar() * GIROS, vuelta: (azar() - .5) * 14, ladeo: (azar() - .5) * 1.6, dx: 0, dy: 0
+        giro: azar() * GIROS, vuelta: (azar() - .5) * 105, ladeo: (azar() - .5) * 1.6, dx: 0, dy: 0
       });
     }
     cubos.sort((a, b) => a.talla - b.talla);
@@ -145,12 +145,15 @@
         const fuera = Math.max(x - texto.der, texto.arr - y, y - texto.aba);
         alfa = .3 + .7 * limitar(fuera / 60);
       }
-      const vuelta = c.giro + reloj * c.vuelta;
-      const f = Math.floor((((REPOSO + (vuelta % GIROS - REPOSO) * libre) % GIROS) + GIROS) % GIROS);
+      // Giro continuo mientras flota; al armarse, va por el camino más corto a la posición de reposo
+      let falta = (REPOSO - c.giro) % GIROS;
+      if (falta > GIROS / 2) falta -= GIROS; else if (falta < -GIROS / 2) falta += GIROS;
+      c.giro = (c.giro + c.vuelta * libre * dt + falta * (1 - Math.exp(-dt * 9 * e)) + GIROS) % GIROS;
+      const f = Math.floor(c.giro) % GIROS, color = e > .5 && c.fijo >= 0 ? c.fijo : c.color;
       const a = c.ladeo * libre, co = Math.cos(a) * escala, se = Math.sin(a) * escala;
       ctx.globalAlpha = alfa;
       ctx.setTransform(co, se, -se, co, x * escala, y * escala);
-      ctx.drawImage(hoja, f * LADO, (e > .5 && c.fijo >= 0 ? c.fijo : c.color) * LADO, LADO, LADO, -lado / 2, -lado / 2, lado, lado);
+      ctx.drawImage(hoja, f % POR_FILA * LADO, (color * GIROS / POR_FILA + Math.floor(f / POR_FILA)) * LADO, LADO, LADO, -lado / 2, -lado / 2, lado, lado);
     }
   }
 
@@ -184,7 +187,7 @@
       avance = ciclo(tCiclo += Math.min(ms, 200) / 1000);
       poner(Math.floor(tCiclo / CICLO) % figuras.length);
     } else {
-      avance += (meta - avance) * (1 - Math.exp(-dt * 5));
+      avance += limitar(meta - avance, -dt / ARMAR, dt / ARMAR);
       // Tras un armado, al quedar sueltos otra vez, toca la figura siguiente
       if (avance > .6) armada = true;
       else if (armada && avance < .01) { armada = false; poner((turno + 1) % figuras.length); }
@@ -196,7 +199,7 @@
   function modo() {
     cancelAnimationFrame(cuadro);
     antes = 0;
-    if (quieto.matches) { avance = 1; reloj = 0; puntero.fuerza = 0; for (const c of cubos) c.dx = c.dy = 0; dibujar(0); }
+    if (quieto.matches) { avance = 1; reloj = 0; puntero.fuerza = 0; for (const c of cubos) { c.dx = c.dy = 0; c.giro = REPOSO; } dibujar(0); }
     else if (enPantalla) cuadro = requestAnimationFrame(animar);
   }
 
@@ -207,7 +210,7 @@
     puntero.dentro = e.clientY >= c.top && e.clientY <= c.bottom && !e.target.closest?.('.cabecera');
     if (!puntero.dentro) return;
     puntero.x = e.clientX - c.left; puntero.y = e.clientY - c.top;
-    meta = limitar((puntero.x / ancho - DESDE) / (HASTA - DESDE));
+    if (Math.abs(puntero.x / ancho - MITAD) > HOLGURA) meta = puntero.x / ancho > MITAD ? 1 : 0;
   }, { passive: true });
   document.documentElement.addEventListener('pointerleave', () => { puntero.dentro = false; });
 
