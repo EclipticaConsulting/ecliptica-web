@@ -1,5 +1,5 @@
-// Portada del Inicio: cubos sueltos que forman la silueta de América (js/mapa-america.js).
-// Con puntero: lo siguen, y su avance horizontal arma o desarma el mapa.
+// Portada del Inicio: cubos sueltos que forman una figura distinta en cada armado (js/figuras.js, en orden y en bucle).
+// Con puntero: lo siguen, y su avance horizontal arma o desarma la figura.
 // En móvil o pantalla táctil: ciclo automático de 3 s sueltos, 1 s de armado, 3 s armado y 1 s de desarmado.
 (() => {
   const portada = document.querySelector('.portada'), lienzo = portada.querySelector('.cubos'), ctx = lienzo.getContext('2d');
@@ -9,11 +9,11 @@
   const COLORES = [['#2aebce', .5], ['#f2f2f2', .36], ['#ffd21f', .14]]; // color y proporción de cubos
   const AZUL = [26, 23, 81];
   const SUELTO = 3, ARMAR = 1, ARMADO = 3, DESARMAR = 1; // segundos del ciclo automático
-  const DESDE = .35, HASTA = .8; // tramo del ancho en el que el puntero arma el mapa
+  const DESDE = .35, HASTA = .8; // tramo del ancho en el que el puntero arma la figura
   const GIROS = 24, LADO = 64;   // fotogramas de giro por color y tamaño de cada uno
-  const REPOSO = 7;              // fotograma de los cubos ya colocados en el mapa
+  const REPOSO = 7;              // fotograma de los cubos ya colocados en la figura
 
-  let ancho, alto, escala = 1, celda, cubos = [], texto, ligero = false;
+  let ancho, alto, escala = 1, celda, cubos = [], figuras = [], turno = 0, armada = false, zona, texto, ligero = false;
   let avance = 0, meta = 0, reloj = 0, tCiclo = 0;
   const puntero = { x: 0, y: 0, fuerza: 0, dentro: false };
 
@@ -47,21 +47,37 @@
 
   function crear() {
     semilla = 7;
-    const filas = MAPA_AMERICA[estrecho.matches || ligero ? 'gruesa' : 'fina'];
+    figuras = FIGURAS.map(f => {
+      const filas = (estrecho.matches || ligero) && f.gruesa || f.fina, celdas = [];
+      filas.forEach((fila, r) => [...fila].forEach((c, col) => { if (c !== '.') celdas.push({ col, r, color: 'tpa'.indexOf(c) }); }));
+      return { celdas, filas: filas.length, cols: filas[0].length };
+    });
     cubos = [];
-    filas.forEach((fila, r) => [...fila].forEach((c, col) => {
-      if (c !== '#') return;
+    for (let n = Math.max(...figuras.map(f => f.celdas.length)); n > 0; n--) {
       let t = azar(), color = 0;
       while (color < COLORES.length - 1 && t > COLORES[color][1]) t -= COLORES[color++][1];
       cubos.push({
-        col, r, color, u: azar(), v: azar(), fase: azar() * 6.283, ritmo: .35 + azar() * .5,
+        color, fijo: -1, u: azar(), v: azar(), fase: azar() * 6.283, ritmo: .35 + azar() * .5,
         talla: .55 + azar() ** 3 * 2, retraso: azar(), sigue: .08 + azar() * .3, inercia: 1.6 + azar() * 4,
         giro: azar() * GIROS, vuelta: (azar() - .5) * 14, ladeo: (azar() - .5) * 1.6, dx: 0, dy: 0
       });
-    }));
+    }
     cubos.sort((a, b) => a.talla - b.talla);
-    cubos.filas = filas.length; cubos.cols = filas[0].length;
   }
+
+  const ajuste = f => Math.max(2, Math.min((zona.x1 - zona.x0) / f.cols, (zona.y1 - zona.y0) / f.filas));
+
+  // Da a cada cubo su sitio en la figura de turno. Si sobran cubos, comparten celda y no se nota
+  function colocar() {
+    const f = figuras[turno], n = f.celdas.length;
+    celda = ajuste(f);
+    const mx = (zona.x0 + zona.x1 - celda * f.cols) / 2, my = (zona.y0 + zona.y1 - celda * f.filas) / 2;
+    cubos.forEach((c, i) => {
+      const s = f.celdas[Math.floor(i * n / cubos.length)];
+      c.mx = mx + (s.col + .5) * celda; c.my = my + (s.r + .5) * celda; c.fijo = s.color;
+    });
+  }
+  function poner(i) { if (i !== turno) { turno = i; colocar(); } }
 
   // Caja que ocupa el contenido, medida sobre el texto y no sobre su bloque
   function medirTexto() {
@@ -84,16 +100,14 @@
     escala = dpr;
     texto = medirTexto();
 
-    // Zona del mapa: a la derecha del texto; en pantallas estrechas, centrada debajo de los botones
-    const z = estrecho.matches
+    // Zona de la figura: a la derecha del texto; en pantallas estrechas, centrada debajo de los botones
+    const z = zona = estrecho.matches
       ? { x0: 24, x1: ancho - 24, y0: texto.aba + 28, y1: alto - 20 }
       : { x0: texto.der + 40, x1: ancho - 32, y0: 28, y1: alto - 28 };
-    celda = Math.max(2, Math.min((z.x1 - z.x0) / cubos.cols, (z.y1 - z.y0) / cubos.filas));
-    const mx = (z.x0 + z.x1 - celda * cubos.cols) / 2, my = (z.y0 + z.y1 - celda * cubos.filas) / 2;
-    const base = estrecho.matches ? celda * .9 : limitar(celda, 9, 13);
+    colocar();
+    const ref = ajuste(figuras[0]), base = estrecho.matches ? ref * .9 : limitar(ref, 9, 13); // tamaño de los sueltos, igual en todas las figuras
     for (const c of cubos) {
-      c.mx = mx + (c.col + .5) * celda; c.my = my + (c.r + .5) * celda;
-      if (estrecho.matches) { // nube centrada en la zona del mapa
+      if (estrecho.matches) { // nube centrada en la zona de la figura
         const a = c.u * 6.283, d = Math.sqrt(c.v);
         c.sx = (z.x0 + z.x1) / 2 + Math.cos(a) * d * (z.x1 - z.x0) * .47;
         c.sy = (z.y0 + z.y1) / 2 + Math.sin(a) * d * (z.y1 - z.y0) * .47;
@@ -136,12 +150,13 @@
       const a = c.ladeo * libre, co = Math.cos(a) * escala, se = Math.sin(a) * escala;
       ctx.globalAlpha = alfa;
       ctx.setTransform(co, se, -se, co, x * escala, y * escala);
-      ctx.drawImage(hoja, f * LADO, c.color * LADO, LADO, LADO, -lado / 2, -lado / 2, lado, lado);
+      ctx.drawImage(hoja, f * LADO, (e > .5 && c.fijo >= 0 ? c.fijo : c.color) * LADO, LADO, LADO, -lado / 2, -lado / 2, lado, lado);
     }
   }
 
+  const CICLO = SUELTO + ARMAR + ARMADO + DESARMAR;
   function ciclo(t) {
-    t %= SUELTO + ARMAR + ARMADO + DESARMAR;
+    t %= CICLO;
     if (t < SUELTO) return 0;
     if ((t -= SUELTO) < ARMAR) return t / ARMAR;
     if ((t -= ARMAR) < ARMADO) return 1;
@@ -165,9 +180,14 @@
     const dt = Math.min(ms, 50) / 1000;
     vigilar(ms);
     reloj += dt;
-    if (automatico.matches) avance = ciclo(tCiclo += Math.min(ms, 200) / 1000);
-    else {
+    if (automatico.matches) {
+      avance = ciclo(tCiclo += Math.min(ms, 200) / 1000);
+      poner(Math.floor(tCiclo / CICLO) % figuras.length);
+    } else {
       avance += (meta - avance) * (1 - Math.exp(-dt * 5));
+      // Tras un armado, al quedar sueltos otra vez, toca la figura siguiente
+      if (avance > .6) armada = true;
+      else if (armada && avance < .01) { armada = false; poner((turno + 1) % figuras.length); }
       puntero.fuerza += ((puntero.dentro ? 1 : 0) - puntero.fuerza) * (1 - Math.exp(-dt * 3));
     }
     dibujar(dt);
@@ -180,7 +200,7 @@
     else if (enPantalla) cuadro = requestAnimationFrame(animar);
   }
 
-  // Solo cuenta el puntero dentro de la portada: al bajar, el mapa se queda como estaba
+  // Solo cuenta el puntero dentro de la portada: al bajar, la figura se queda como estaba
   addEventListener('pointermove', e => {
     if (e.pointerType === 'touch' || automatico.matches) return;
     const c = portada.getBoundingClientRect();
@@ -193,8 +213,8 @@
 
   const rehacer = () => { medir(); if (quieto.matches) modo(); };
   estrecho.addEventListener('change', () => { crear(); rehacer(); });
-  automatico.addEventListener('change', () => { tCiclo = 0; meta = 0; puntero.dentro = false; puntero.fuerza = 0; });
-  quieto.addEventListener('change', () => { tCiclo = 0; modo(); });
+  automatico.addEventListener('change', () => { tCiclo = 0; meta = 0; armada = false; poner(0); puntero.dentro = false; puntero.fuerza = 0; });
+  quieto.addEventListener('change', () => { tCiclo = 0; armada = false; poner(0); modo(); });
   new IntersectionObserver(es => { enPantalla = es[es.length - 1].isIntersecting; modo(); }).observe(portada);
   new ResizeObserver(rehacer).observe(portada);
   document.fonts?.ready.then(rehacer);
