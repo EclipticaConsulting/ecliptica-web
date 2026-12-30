@@ -13,7 +13,9 @@ La cabecera y el pie se repiten en cada HTML: un cambio en el menú va en los se
 Edita el JSON. El gráfico, los rótulos y el porcentaje sobre el máximo se recalculan; el texto de `conclusion` se revisa a mano.
 
 ## Presupuesto 2027
-`data/presupuesto-2027/` guarda los datos de la ley en bolívares enteros; la página calcula todas las cifras desde ahí. La tasa está solo en `tasa.json` y el situado, con el monto de cada estado, en `situado.json`. Para activar el desglose de un órgano, agrega `organos/<codigo>.json` con el formato de `093.json`. `mapa-venezuela.geojson` sale de Natural Earth (dominio público), simplificado.
+`data/presupuesto-2027/` guarda los datos de la ley en bolívares enteros; la página calcula todas las cifras desde ahí. La tasa está solo en `tasa.json` y el situado de cada estado y municipio, en `situado-2027.json`. Para activar el desglose de un órgano, agrega `organos/<codigo>.json` con el formato de `093.json`. `mapa-venezuela.geojson` sale de Natural Earth (dominio público), simplificado.
+
+`municipios-venezuela.geojson` sale de [geoBoundaries](https://www.geoboundaries.org/) VEN ADM2 (Efraín Porto Tapiquén, 2015), con licencia [ODbL](https://opendatacommons.org/licenses/odbl/1-0/), que también cubre este archivo. Se simplificó al 2,5 % con mapshaper y `scripts/unir-municipios.mjs` lo cruzó por nombre con la ley; ahí está la lista de equivalencias. geoBoundaries no trae el estado de cada municipio: se tomó de la misma capa de Porto Tapiquén.
 
 `organos/<código>.json` tiene el desglose de cada órgano; la página lo carga al hacer clic y muestra "Desglose en revisión" si no suma el total. La vicepresidencia se toma de `organos.csv`. Los nombres en mayúsculas pasan a tipo oración en `js/nombres.js`; las siglas nuevas se añaden ahí.
 

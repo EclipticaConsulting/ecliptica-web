@@ -82,19 +82,24 @@
     const vista = seccion.querySelector('.vista'), caja = vista.querySelector('.mapa-inicio');
     const crear = (tipo, texto, padre) => { const e = document.createElement(tipo); e.textContent = texto; padre.append(e); return e; };
     try {
-      const [S, tasa, geo] = await Promise.all(['situado.json', 'tasa.json', 'mapa-venezuela.geojson'].map(async f => {
+      const [D, tasa, geo] = await Promise.all(['situado-2027.json', 'tasa.json', 'mapa-venezuela.geojson'].map(async f => {
         const r = await fetch('data/presupuesto-2027/' + f, { cache: 'no-cache' });
         if (!r.ok) throw new Error(`${f}: HTTP ${r.status}`);
         return r.json();
       }));
+      const S = leerSituado(D), escala = escalaSituado(S.estados.map(e => e.monto));
       const dolares = bs => `US$\u00a0${(bs / tasa.bs_por_usd / 1e6).toLocaleString('de-DE', { maximumFractionDigits: 0 })}\u00a0M`;
-      [['Estadal', S.estadal_bs], ['Municipal', S.municipal_bs]].forEach(([nombre, bs]) => {
+      [['Estadal', S.estadal], ['Municipal', S.municipal]].forEach(([nombre, bs]) => {
         const d = crear('div', '', vista.querySelector('.situado'));
         crear('dt', nombre, d);
         crear('dd', dolares(bs), d);
       });
 
-      caja.append(trazarMapa(geo, (c, p) => { c.dataset.nombre = p.reclamacion ? 'Guayana Esequiba, zona en reclamación' : p.nombre; }));
+      caja.append(trazarMapa(geo, (c, p) => {
+        const e = S.estados.find(x => x.nombre === (p.reclamacion ? 'Guayana Esequiba' : p.nombre));
+        c.dataset.nombre = p.reclamacion ? 'Guayana Esequiba, zona en reclamación' : p.nombre;
+        if (e) c.style.fill = escala.color(e.monto);
+      }));
       const globo = crear('div', '', vista), estado = crear('span', '', globo);
       globo.className = 'globo';
       globo.setAttribute('aria-hidden', 'true');
@@ -109,7 +114,7 @@
       vista.addEventListener('pointerleave', () => vista.classList.remove('marcada'));
     } catch (e) {
       console.error('No se pudo cargar el mapa del situado', e);
-      caja.innerHTML = '<p class="aviso">No se pudo cargar el mapa.</p>';
+      caja.innerHTML = `<p class="aviso">${e.enRevision ? 'Datos en revisión' : 'No se pudo cargar el mapa.'}</p>`;
     }
   })();
 })();

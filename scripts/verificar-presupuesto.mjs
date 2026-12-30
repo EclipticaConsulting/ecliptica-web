@@ -33,13 +33,16 @@ const valor = f => Number(f[col('total_bs')]), min = suma(organos.filter(f => f[
 const gasto = [min, suma(organos.map(valor)) - min, p498].map(v => Math.round(v / total * 1000));
 comprobar('Porcentajes del gasto suman 100 % (en décimas)', suma(gasto), 1000);
 
-const S = JSON.parse(leer('situado.json')), tasa = JSON.parse(leer('tasa.json'));
+const S = JSON.parse(leer('situado-2027.json')), tasa = JSON.parse(leer('tasa.json'));
 // La ley fija cuántos ministerios coordinan estas dos vicepresidencias (Título II, Tomo II, 084-1 y 087-1)
 const enVice = v => organos.filter(f => f[col('tipo')] === 'Ministerio' && f[col('vicepresidencia')] === v).length;
 comprobar('Ministerios de Socialismo Social y Territorial', enVice('Vicepresidencia Sectorial del Socialismo Social y Territorial'), 9);
 comprobar('Ministerios de Economía', enVice('Vicepresidencia Sectorial de Economía'), 8);
-comprobar('Situado = 20 % de los ingresos ordinarios', S.estadal_bs + S.municipal_bs, Math.floor(R.ordinarios.bs / 5));
-comprobar('Situado por estado = estadal', suma(S.estados.map(x => x.monto_bs)), S.estadal_bs);
+comprobar('Situado = 20 % de los ingresos ordinarios', S.total_situado_estadal_bs + S.total_situado_municipal_bs, Math.floor(R.ordinarios.bs / 5));
+comprobar('Situado por estado = estadal de la ley', suma(S.estados.map(x => x.situado_estadal_bs)), 2041594832926);
+comprobar('Situado por municipio = municipal de la ley', suma(S.estados.flatMap(x => x.municipios).map(m => m.situado_municipal_bs)), 510398708231);
+comprobar('Totales del archivo', `${S.total_situado_estadal_bs} / ${S.total_situado_municipal_bs}`, '2041594832926 / 510398708231');
+comprobar('Municipios en el mapa', JSON.parse(leer('municipios-venezuela.geojson')).features.flatMap(f => f.properties.codigos).sort().join(), S.estados.flatMap(x => x.municipios).map(m => m.codigo).sort().join());
 comprobar('Tasa igual a la de los datos', tasa.bs_por_usd, P.recursos_republica.tipo_de_cambio_referencia.bs_por_usd);
 // Desgloses: cada vista debe sumar el total del órgano
 const montos = l => suma(l.map(x => x.monto)), faltan = [];
