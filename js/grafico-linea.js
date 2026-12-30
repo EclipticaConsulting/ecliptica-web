@@ -121,3 +121,31 @@ function graficoLinea(caja, datos) {
   // La línea se dibuja al entrar en pantalla
   new IntersectionObserver((es, o) => { if (es.some(e => e.isIntersecting)) { caja.classList.add('dibujado'); o.disconnect(); } }, { threshold: .4 }).observe(caja);
 }
+
+// Rellena una pieza de línea a partir de su JSON: título, gráfico, cifra, conclusión, fuente y tabla. La usan el Inicio y js/estudio.js
+function fichaLinea(ficha, panel, d) {
+  ficha.querySelector('h1, h3').textContent = d.titulo;
+  ficha.querySelector('.unidad').textContent = d.unidad;
+  graficoLinea(ficha.querySelector('.grafico'), d);
+
+  const { iMax, iFin } = hitos(d.serie), max = d.serie[iMax], fin = d.serie[iFin];
+  panel.querySelector('.cifra').textContent = cifra(fin.valor / max.valor * 100) + '\u00a0%';
+  panel.querySelector('.cifra-nota').textContent = `del máximo de ${max.anio}, en ${fin.anio}`;
+  panel.querySelector('.conclusion').textContent = d.conclusion;
+  const enlace = document.createElement('a');
+  enlace.href = d.url_fuente;
+  enlace.textContent = 'Ver la serie original';
+  panel.querySelector('.fuente').replaceChildren(`Fuente (${ficha.dataset.procedencia}): ${d.fuente}. Consulta: ${d.fecha_consulta.split('-').reverse().join('/')}. `, enlace);
+
+  // Tabla equivalente para lectores de pantalla
+  const tabla = document.createElement('table');
+  tabla.createCaption().textContent = `${d.titulo}. ${d.unidad}`;
+  const cab = tabla.createTHead().insertRow();
+  ['Año', 'Valor'].forEach(t => { const th = document.createElement('th'); th.scope = 'col'; th.textContent = t; cab.append(th); });
+  const cuerpo = tabla.createTBody();
+  d.serie.forEach(s => { const f = cuerpo.insertRow(); f.insertCell().textContent = s.anio; f.insertCell().textContent = cifra(s.valor); });
+  const envoltorio = document.createElement('div');
+  envoltorio.className = 'oculto';
+  envoltorio.append(tabla);
+  ficha.append(envoltorio);
+}

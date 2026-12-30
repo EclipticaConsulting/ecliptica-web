@@ -4,11 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Datos | Eclíptica</title>
-  <meta name="description" content="Datos, de Eclíptica. Página en preparación.">
-  <meta name="robots" content="noindex">
+  <meta name="description" content="Todos los estudios de Eclíptica, por país y globales.">
   <meta name="theme-color" content="#1a1751">
   <meta property="og:title" content="Datos | Eclíptica">
-  <meta property="og:description" content="Datos, de Eclíptica. Página en preparación.">
+  <meta property="og:description" content="Todos los estudios de Eclíptica, por país y globales.">
   <meta property="og:type" content="website">
   <link rel="icon" href="assets/miniatura.png" type="image/png" sizes="96x96">
   <link rel="icon" href="assets/miniatura.svg" type="image/svg+xml">
@@ -16,7 +15,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;600&family=Space+Grotesk:wght@700&family=Space+Mono&display=swap">
-  <link rel="stylesheet" href="css/estilos.css?v=10">
+  <link rel="stylesheet" href="css/estilos.css?v=12">
 </head>
 <body>
   <a class="saltar" href="#contenido">Saltar al contenido</a>
@@ -34,11 +33,16 @@
   <div class="guia" aria-hidden="true"></div>
 
   <main id="contenido">
-    <section class="seccion preparacion">
-      <p class="etiqueta">Página en preparación</p>
+    <section class="seccion listado">
+      <nav class="migas" aria-label="Migas"><ol><li><a href="./">Inicio</a></li><li aria-current="page">Datos</li></ol></nav>
       <h1>Datos<span class="punto">.</span></h1>
-      <a class="boton boton-amarillo" href="/presupuesto-2027">Presupuesto 2027 de Venezuela</a>
-      <a class="boton boton-contorno" href="./">Volver al inicio</a>
+      <p class="bajada">Elige un país o mira los estudios globales.</p>
+      <ol class="estudios">
+        <li><a href="/venezuela"><p class="etiqueta">2 estudios</p><h2>Venezuela</h2><p>PIB desde 1960 y Presupuesto 2027.</p><span class="flecha" aria-hidden="true">→</span></a></li>
+        <li><a href="/argentina"><p class="etiqueta">Próximamente</p><h2>Argentina</h2><p>Inflación y elecciones.</p><span class="flecha" aria-hidden="true">→</span></a></li>
+        <li><a href="/espana"><p class="etiqueta">Próximamente</p><h2>España</h2><p>Elecciones.</p><span class="flecha" aria-hidden="true">→</span></a></li>
+        <li><a href="/global"><p class="etiqueta">Próximamente</p><h2>Estudios globales</h2><p>Evolución de la pobreza.</p><span class="flecha" aria-hidden="true">→</span></a></li>
+      </ol>
     </section>
   </main>
 

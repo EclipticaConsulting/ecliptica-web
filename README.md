@@ -2,12 +2,15 @@
 
 Sitio de Eclíptica. HTML, CSS y JavaScript puros, sin compilación: Cloudflare Pages publica la raíz tal cual en cada push a `main`.
 
-- `index.html`: Inicio. `nosotros.html`: Nosotros. `presupuesto-2027.html`: Presupuesto 2027 (con `css/presupuesto.css` y `js/presupuesto.js`). `datos.html` y `como-trabajamos.html`: páginas en preparación. `404.html`: error.
+- `index.html`: Inicio. `nosotros.html`: Nosotros. `presupuesto-2027.html`: Presupuesto 2027 (con `css/presupuesto.css` y `js/presupuesto.js`). `datos.html`: índice de estudios; `venezuela.html`, `argentina.html`, `espana.html` y `global.html`: la lista de cada país y la de estudios globales. `pib-venezuela.html`: estudio del PIB. `como-trabajamos.html`: página en preparación. `404.html`: error.
 - `css/estilos.css`: sistema de diseño (variables en `:root`) y estilos.
-- `js/sitio.js`: menú y línea guía. `js/inicio.js`: piezas del Inicio. `js/cubos.js`: cubos de la portada, que arman por turno las figuras de `js/figuras.js`. `js/grafico-linea.js`: gráfico de línea. `js/transicion.js`: efecto de sobreescritura de los textos que cambian. `js/mapa.js`: mapa de Venezuela, común al Inicio y al Presupuesto.
+- `js/sitio.js`: menú y línea guía. `js/inicio.js`: piezas del Inicio. `js/cubos.js`: cubos de la portada, que arman por turno las figuras de `js/figuras.js` y llevan a la página de cada país (Argentina, España y el globo salen de Natural Earth con `scripts/generar-figuras.mjs`). `js/grafico-linea.js`: gráfico de línea y su ficha, común al Inicio y a `js/estudio.js` (página de un estudio). `js/transicion.js`: efecto de sobreescritura de los textos que cambian. `js/mapa.js`: mapa de Venezuela, común al Inicio y al Presupuesto.
 - `data/`: un JSON por pieza, con `titulo`, `unidad`, `fuente`, `url_fuente`, `fecha_consulta`, `serie` (`anio`, `valor`) y `conclusion`.
 
-La cabecera y el pie se repiten en cada HTML: un cambio en el menú va en los seis archivos.
+La cabecera y el pie se repiten en cada HTML: un cambio en el menú va en todos.
+
+## Publicar un estudio
+Crea su página, cambia su fila en la lista del país (de `pendiente` a enlace) y revisa el recuento en `datos.html`. Al publicar el primero de un país, quita el `noindex` de su página.
 
 ## Cambiar los datos
 Edita el JSON. El gráfico, los rótulos y el porcentaje sobre el máximo se recalculan; el texto de `conclusion` se revisa a mano.
@@ -25,4 +28,4 @@ Después de tocar los datos: `node scripts/verificar-presupuesto.mjs`.
 Necesita un servidor que abra las rutas sin `.html`, como Cloudflare Pages: `npx serve .`
 
 ## Al cambiar el CSS o el JS
-Sube el número de `?v=` en los seis HTML. El dominio hace que los navegadores guarden esos archivos 4 horas; sin el cambio, quien ya visitó el sitio vería la versión anterior.
+Sube el número de `?v=` en todos los HTML que lo usan. El dominio hace que los navegadores guarden esos archivos 4 horas; sin el cambio, quien ya visitó el sitio vería la versión anterior.

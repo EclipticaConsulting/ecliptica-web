@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PIB de Venezuela, 1960–2025 | Eclíptica</title>
+  <meta name="description" content="El PIB de Venezuela desde 1960, en dólares constantes de 2015, con datos del Banco Mundial.">
+  <meta name="theme-color" content="#1a1751">
+  <meta property="og:title" content="PIB de Venezuela, 1960–2025 | Eclíptica">
+  <meta property="og:description" content="El PIB de Venezuela desde 1960, en dólares constantes de 2015, con datos del Banco Mundial.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/miniatura.png" type="image/png" sizes="96x96">
+  <link rel="icon" href="assets/miniatura.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;600&family=Space+Grotesk:wght@700&family=Space+Mono&display=swap">
+  <link rel="stylesheet" href="css/estilos.css?v=12">
+</head>
+<body>
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+  <header class="cabecera">
+    <a class="logo" href="./"><img src="assets/logo-ecliptica.svg" alt="Eclíptica" width="184" height="56"></a>
+    <button class="hamburguesa" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+    <nav class="menu" id="menu" aria-label="Principal">
+      <a href="./">Inicio</a>
+      <a href="datos.html" aria-current="page">Datos</a>
+      <a href="como-trabajamos.html">Cómo trabajamos</a>
+      <a href="nosotros.html">Nosotros</a>
+      <a class="boton boton-amarillo" href="https://ig.me/m/dataecliptica">Contacto</a>
+    </nav>
+  </header>
+  <div class="guia" aria-hidden="true"></div>
+
+  <main id="contenido">
+    <section class="seccion estudio" data-datos="data/pib-venezuela.json" data-procedencia="A">
+      <nav class="migas" aria-label="Migas"><ol><li><a href="./">Inicio</a></li><li><a href="datos.html">Datos</a></li><li><a href="/venezuela">Venezuela</a></li><li aria-current="page">PIB</li></ol></nav>
+      <h1>PIB de Venezuela</h1>
+      <p class="unidad"></p>
+      <div class="grafico"><noscript><p class="aviso">Activa JavaScript para ver el gráfico.</p></noscript></div>
+      <div class="info">
+        <div><p class="cifra"></p><p class="cifra-nota"></p></div>
+        <div><p class="conclusion"></p><p class="fuente"></p></div>
+      </div>
+      <a class="enlace" href="/venezuela">Ver todos los estudios de Venezuela →</a>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <a class="logo" href="./"><img src="assets/logo-ecliptica.svg" alt="Eclíptica" width="184" height="56"></a>
+    <nav aria-label="Pie">
+      <ul>
+        <li><a href="./">Inicio</a></li>
+        <li><a href="datos.html">Datos</a></li>
+        <li><a href="como-trabajamos.html">Cómo trabajamos</a></li>
+        <li><a href="nosotros.html">Nosotros</a></li>
+      </ul>
+    </nav>
+    <ul class="contactos">
+      <li><a href="https://www.instagram.com/dataecliptica/">@dataecliptica</a></li>
+      <li><a href="https://dataecliptica.com">dataecliptica.com</a></li>
+    </ul>
+  </footer>
+  <script src="js/sitio.js?v=6" defer></script>
+  <script src="js/grafico-linea.js?v=7" defer></script>
+  <script src="js/estudio.js?v=1" defer></script>
+</body>
+</html>

@@ -1,6 +1,7 @@
 // Portada del Inicio: cubos sueltos que forman una figura distinta en cada armado (js/figuras.js, en orden y en bucle).
-// Con puntero: lo siguen; pasados los dos quintos del ancho se arma la figura y antes se desarma.
-// En móvil o pantalla táctil: ciclo automático de 3 s sueltos, 1 s de armado, 3 s armado y 1 s de desarmado.
+// Con puntero: lo siguen; pasado el primer tercio del ancho se arma la figura y antes se desarma.
+// En móvil o pantalla táctil: ciclo automático (sueltos, armado, armada y desarmado) hasta que se elige una figura.
+// Debajo va el rótulo que lleva a la página de la figura y un selector para elegirla.
 (() => {
   const portada = document.querySelector('.portada'), lienzo = portada.querySelector('.cubos'), ctx = lienzo.getContext('2d');
   const contenido = [...portada.children].filter(e => e !== lienzo);
@@ -8,13 +9,16 @@
   const automatico = matchMedia('(max-width: 819px), (hover: none)'), estrecho = matchMedia('(max-width: 819px)');
   const COLORES = [['#2aebce', .5], ['#f2f2f2', .36], ['#ffd21f', .14]]; // color y proporción de cubos
   const AZUL = [26, 23, 81];
-  const SUELTO = 3, ARMAR = 1, ARMADO = 3, DESARMAR = 1; // segundos del ciclo automático
-  const UMBRAL = 2 / 5, HOLGURA = .015; // punto del ancho donde el puntero arma o desarma, con margen para que no dude justo en el borde
+  const SUELTO = 2, ARMAR = 1, ARMADO = 6, ARMADO_GLOBO = 14, DESARMAR = 1, CAMBIAR = .9; // segundos
+  const UMBRAL = 1 / 3, HOLGURA = .015; // punto del ancho donde el puntero arma o desarma, con margen para que no dude justo en el borde
   const GIROS = 180, POR_FILA = 30, LADO = 64; // posiciones de giro por color (cada medio grado), por fila de la hoja, y tamaño de cada una
   const REPOSO = 52;             // fotograma de los cubos ya colocados en la figura
 
+  const VUELTA = 28, LON0 = -80, LAT0 = 14 * Math.PI / 180; // globo: segundos por vuelta, meridiano del que parte (América) e inclinación hacia el norte
+
   let ancho, alto, escala = 1, celda, cubos = [], figuras = [], turno = 0, armada = false, zona, texto, ligero = false;
   let avance = 0, meta = 0, reloj = 0, tCiclo = 0;
+  let mezcla = 1, elegida = false, girado = 0, globo = null; // mezcla: paso de una figura a otra sin desarmar
   const puntero = { x: 0, y: 0, fuerza: 0, dentro: false };
 
   // Azar con semilla: la misma composición en cada visita
@@ -49,6 +53,14 @@
     semilla = 7;
     figuras = FIGURAS.map(f => {
       const filas = (estrecho.matches || ligero) && f.gruesa || f.fina, celdas = [];
+      if (f.globo) {
+        filas.forEach((fila, r) => [...fila].forEach((c, col) => {
+          if (c === '.') return;
+          const lat = Math.PI * (.5 - (r + .5) / filas.length);
+          celdas.push({ lon: 2 * Math.PI * (col + .5) / fila.length - Math.PI, y: Math.sin(lat), radio: Math.cos(lat), color: 'tpa'.indexOf(c) });
+        }));
+        return { globo: true, celdas, paso: Math.PI / filas.length, filas: 40, cols: 40 };
+      }
       filas.forEach((fila, r) => [...fila].forEach((c, col) => { if (c !== '.') celdas.push({ col, r, color: 'tpa'.indexOf(c) }); }));
       return { celdas, filas: filas.length, cols: filas[0].length };
     });
@@ -59,7 +71,7 @@
       cubos.push({
         color, fijo: -1, u: azar(), v: azar(), fase: azar() * 6.283, ritmo: .35 + azar() * .5,
         talla: .55 + azar() ** 3 * 2, retraso: azar(), sigue: .08 + azar() * .3, inercia: 1.6 + azar() * 4,
-        giro: azar() * GIROS, vuelta: (azar() - .5) * 105, ladeo: (azar() - .5) * 1.6, dx: 0, dy: 0
+        giro: azar() * GIROS, vuelta: (azar() - .5) * 105, ladeo: (azar() - .5) * 1.6, dx: 0, dy: 0, mx: 0, my: 0, ml: 0, ma: 1
       });
     }
     cubos.sort((a, b) => a.talla - b.talla);
@@ -71,13 +83,58 @@
   function colocar() {
     const f = figuras[turno], n = f.celdas.length;
     celda = ajuste(f);
+    globo = f.globo ? { x: (zona.x0 + zona.x1) / 2, y: (zona.y0 + zona.y1) / 2, r: Math.min(zona.x1 - zona.x0, zona.y1 - zona.y0) / 2 - 6 } : null;
     const mx = (zona.x0 + zona.x1 - celda * f.cols) / 2, my = (zona.y0 + zona.y1 - celda * f.filas) / 2;
     cubos.forEach((c, i) => {
-      const s = f.celdas[Math.floor(i * n / cubos.length)];
-      c.mx = mx + (s.col + .5) * celda; c.my = my + (s.r + .5) * celda; c.fijo = s.color;
+      const s = c.celda = f.celdas[Math.floor(i * n / cubos.length)];
+      c.fijo = s.color; c.ml = celda * .86; c.ma = 1;
+      if (!globo) { c.mx = mx + (s.col + .5) * celda; c.my = my + (s.r + .5) * celda; }
     });
+    if (globo) girar();
   }
-  function poner(i) { if (i !== turno) { turno = i; colocar(); } }
+  // Proyecta los cubos sobre la esfera: los de la cara oculta no se ven y los del borde se achican
+  function girar() {
+    const centro = (LON0 + 360 * girado / VUELTA) * Math.PI / 180, se = Math.sin(LAT0), co = Math.cos(LAT0), lado = globo.r * figuras[turno].paso * .92;
+    for (const c of cubos) {
+      const { lon, y, radio } = c.celda, x = radio * Math.sin(lon - centro), z = radio * Math.cos(lon - centro), frente = y * se + z * co;
+      c.mx = globo.x + globo.r * x; c.my = globo.y - globo.r * (y * co - z * se);
+      c.ml = lado * (.55 + .45 * Math.max(0, frente)); c.ma = limitar(frente * 6) * (.45 + .55 * frente);
+    }
+  }
+  function poner(i) {
+    if (i === turno) return;
+    if (avance > .01 && !quieto.matches) { mezcla = 0; for (const c of cubos) { c.ax = c.vx; c.ay = c.vy; c.al = c.vl; c.aa = c.va; c.previo = c.fijo; } }
+    turno = i; girado = 0;
+    colocar(); marcar();
+  }
+
+  // Rótulo, selector y zona de clic. Van fuera del texto que se mide
+  const crearNodo = (tipo, clase, padre) => { const e = document.createElement(tipo); e.className = clase; padre.append(e); return e; };
+  const mapa = crearNodo('a', 'zona-mapa', portada), pie = crearNodo('div', 'pie-mapa', portada);
+  const ver = crearNodo('a', 'ver-estudios', pie), escrito = crearNodo('span', '', ver), selector = crearNodo('div', 'selector', pie);
+  mapa.tabIndex = -1; mapa.setAttribute('aria-hidden', 'true'); escrito.setAttribute('aria-hidden', 'true');
+  selector.setAttribute('role', 'group'); selector.setAttribute('aria-label', 'Elegir mapa');
+  const botones = FIGURAS.map((f, i) => {
+    const b = crearNodo('button', '', selector);
+    b.type = 'button'; b.textContent = f.nombre;
+    b.addEventListener('click', () => { elegida = true; armada = false; meta = 1; poner(i); if (quieto.matches) modo(); });
+    return b;
+  });
+  let letras = 0;
+  function marcar() {
+    botones.forEach((b, i) => b.setAttribute('aria-pressed', i === turno));
+    ver.href = mapa.href = FIGURAS[turno].pagina;
+    ver.setAttribute('aria-label', FIGURAS[turno].ver);
+    letras = 0;
+  }
+  function rotular(dt) {
+    const frase = FIGURAS[turno].ver + ' →', lista = avance > .85 && mezcla > .5;
+    letras = quieto.matches ? frase.length : limitar(letras + (lista ? 26 : -90) * dt, 0, frase.length);
+    const t = frase.slice(0, Math.ceil(letras));
+    if (escrito.textContent !== t) escrito.textContent = t;
+    ver.classList.toggle('visible', letras > 0); ver.classList.toggle('escribiendo', letras > 0 && letras < frase.length);
+    mapa.classList.toggle('activa', avance > .6);
+  }
 
   // Caja que ocupa el contenido, medida sobre el texto y no sobre su bloque
   function medirTexto() {
@@ -102,8 +159,10 @@
 
     // Zona de la figura: a la derecha del texto; en pantallas estrechas, centrada debajo de los botones
     const z = zona = estrecho.matches
-      ? { x0: 24, x1: ancho - 24, y0: texto.aba + 28, y1: alto - 20 }
-      : { x0: texto.der + 40, x1: ancho - 32, y0: 28, y1: alto - 28 };
+      ? { x0: 24, x1: ancho - 24, y0: texto.aba + 24, y1: alto - pie.offsetHeight - 24 }
+      : { x0: texto.der + 40, x1: ancho - 32, y0: 28, y1: alto - pie.offsetHeight - 36 };
+    Object.assign(mapa.style, { left: z.x0 + 'px', top: z.y0 + 'px', width: z.x1 - z.x0 + 'px', height: z.y1 - z.y0 + 'px' });
+    Object.assign(pie.style, { left: z.x0 + 'px', width: z.x1 - z.x0 + 'px' });
     colocar();
     const ref = ajuste(figuras[0]), base = estrecho.matches ? ref * .9 : limitar(ref, 9, 13); // tamaño de los sueltos, igual en todas las figuras
     for (const c of cubos) {
@@ -121,23 +180,34 @@
   function dibujar(dt) {
     ctx.setTransform(1, 0, 0, 1, 0, 0);
     ctx.clearRect(0, 0, lienzo.width, lienzo.height);
+    const cambia = suave(mezcla), hecho = suave(limitar((avance - .5) * 2)) * cambia;
+    if (globo) {
+      girar();
+      ctx.setTransform(escala, 0, 0, escala, 0, 0);
+      ctx.globalAlpha = hecho;
+      ctx.beginPath(); ctx.arc(globo.x, globo.y, globo.r, 0, 6.2832);
+      ctx.fillStyle = 'rgb(42 235 206 / .07)'; ctx.fill();
+      ctx.strokeStyle = 'rgb(42 235 206 / .45)'; ctx.lineWidth = 1; ctx.stroke();
+    }
     const RETRASO = .45, proporcion = LADO / (LADO * .58); // del lado del cubo al del fotograma
     for (const c of cubos) {
       const e = suave(limitar((avance - c.retraso * RETRASO) / (1 - RETRASO))), libre = 1 - e;
       // Sueltos: van tras el puntero, cada uno con su inercia. Armados: solo se apartan un poco a su paso
+      const vx = c.vx = mezcla < 1 ? c.ax + (c.mx - c.ax) * cambia : c.mx, vy = c.vy = mezcla < 1 ? c.ay + (c.my - c.ay) * cambia : c.my;
+      const vl = c.vl = mezcla < 1 ? c.al + (c.ml - c.al) * cambia : c.ml, va = c.va = mezcla < 1 ? c.aa + (c.ma - c.aa) * cambia : c.ma;
       let ox = 0, oy = 0;
       if (puntero.fuerza > .001) {
         ox = (puntero.x - c.sx) * c.sigue * libre; oy = (puntero.y - c.sy) * c.sigue * libre;
-        const px = c.mx - puntero.x, py = c.my - puntero.y, d = Math.hypot(px, py) || 1, cerca = limitar(1 - d / 110) ** 2 * 16 * e;
+        const px = vx - puntero.x, py = vy - puntero.y, d = Math.hypot(px, py) || 1, cerca = limitar(1 - d / 110) ** 2 * 16 * e;
         ox += px / d * cerca; oy += py / d * cerca;
       }
       const k = 1 - Math.exp(-dt * (c.inercia + e * 4));
       c.dx += (ox * puntero.fuerza - c.dx) * k; c.dy += (oy * puntero.fuerza - c.dy) * k;
 
       const t = reloj * c.ritmo + c.fase, flota = 14 * libre;
-      const x = c.sx + (c.mx - c.sx) * e + Math.cos(t) * flota + c.dx;
-      const y = c.sy + (c.my - c.sy) * e + Math.sin(t * 1.3) * flota + c.dy + Math.sin(reloj * 1.4 + c.mx * .012) * 3 * e;
-      const lado = (c.tam + (celda * .86 - c.tam) * e) * proporcion;
+      const x = c.sx + (vx - c.sx) * e + Math.cos(t) * flota + c.dx;
+      const y = c.sy + (vy - c.sy) * e + Math.sin(t * 1.3) * flota + c.dy + (globo ? 0 : Math.sin(reloj * 1.4 + vx * .012) * 3 * e);
+      const lado = (c.tam + (vl - c.tam) * e) * proporcion;
 
       // Más tenues detrás del texto
       let alfa = 1;
@@ -145,25 +215,26 @@
         const fuera = Math.max(x - texto.der, texto.arr - y, y - texto.aba);
         alfa = .3 + .7 * limitar(fuera / 60);
       }
+      alfa *= 1 + (va - 1) * e;
       // Giro continuo mientras flota; al armarse, va por el camino más corto a la posición de reposo
       let falta = (REPOSO - c.giro) % GIROS;
       if (falta > GIROS / 2) falta -= GIROS; else if (falta < -GIROS / 2) falta += GIROS;
       c.giro = (c.giro + c.vuelta * libre * dt + falta * (1 - Math.exp(-dt * 9 * e)) + GIROS) % GIROS;
-      const f = Math.floor(c.giro) % GIROS, color = e > .5 && c.fijo >= 0 ? c.fijo : c.color;
+      const f = Math.floor(c.giro) % GIROS, color = e > .5 && c.fijo >= 0 ? (mezcla < .5 ? c.previo : c.fijo) : c.color;
       const a = c.ladeo * libre, co = Math.cos(a) * escala, se = Math.sin(a) * escala;
+      if (alfa < .01) continue;
       ctx.globalAlpha = alfa;
       ctx.setTransform(co, se, -se, co, x * escala, y * escala);
       ctx.drawImage(hoja, f % POR_FILA * LADO, (color * GIROS / POR_FILA + Math.floor(f / POR_FILA)) * LADO, LADO, LADO, -lado / 2, -lado / 2, lado, lado);
     }
   }
 
-  const CICLO = SUELTO + ARMAR + ARMADO + DESARMAR;
+  const duracion = () => figuras[turno].globo ? ARMADO_GLOBO : ARMADO;
   function ciclo(t) {
-    t %= CICLO;
     if (t < SUELTO) return 0;
     if ((t -= SUELTO) < ARMAR) return t / ARMAR;
-    if ((t -= ARMAR) < ARMADO) return 1;
-    return 1 - (t - ARMADO) / DESARMAR;
+    if ((t -= ARMAR) < duracion()) return 1;
+    return Math.max(0, 1 - (t - duracion()) / DESARMAR);
   }
 
   // Si el equipo va lento de forma sostenida: menos resolución y menos cubos
@@ -183,9 +254,11 @@
     const dt = Math.min(ms, 50) / 1000;
     vigilar(ms);
     reloj += dt;
-    if (automatico.matches) {
+    mezcla = Math.min(1, mezcla + dt / CAMBIAR);
+    if (globo && avance > .9) girado += dt;
+    if (automatico.matches && !elegida) {
       avance = ciclo(tCiclo += Math.min(ms, 200) / 1000);
-      poner(Math.floor(tCiclo / CICLO) % figuras.length);
+      if (tCiclo >= SUELTO + ARMAR + duracion() + DESARMAR) { tCiclo = 0; poner((turno + 1) % figuras.length); }
     } else {
       avance += limitar(meta - avance, -dt / ARMAR, dt / ARMAR);
       // Tras un armado, al quedar sueltos otra vez, toca la figura siguiente
@@ -193,13 +266,13 @@
       else if (armada && avance < .01) { armada = false; poner((turno + 1) % figuras.length); }
       puntero.fuerza += ((puntero.dentro ? 1 : 0) - puntero.fuerza) * (1 - Math.exp(-dt * 3));
     }
-    dibujar(dt);
+    dibujar(dt); rotular(dt);
     cuadro = requestAnimationFrame(animar);
   }
   function modo() {
     cancelAnimationFrame(cuadro);
     antes = 0;
-    if (quieto.matches) { avance = 1; reloj = 0; puntero.fuerza = 0; for (const c of cubos) { c.dx = c.dy = 0; c.giro = REPOSO; } dibujar(0); }
+    if (quieto.matches) { avance = 1; reloj = 0; puntero.fuerza = 0; for (const c of cubos) { c.dx = c.dy = 0; c.giro = REPOSO; } mezcla = 1; dibujar(0); rotular(0); }
     else if (enPantalla) cuadro = requestAnimationFrame(animar);
   }
 
@@ -216,8 +289,8 @@
 
   const rehacer = () => { medir(); if (quieto.matches) modo(); };
   estrecho.addEventListener('change', () => { crear(); rehacer(); });
-  automatico.addEventListener('change', () => { tCiclo = 0; meta = 0; armada = false; poner(0); puntero.dentro = false; puntero.fuerza = 0; });
-  quieto.addEventListener('change', () => { tCiclo = 0; armada = false; poner(0); modo(); });
+  automatico.addEventListener('change', () => { tCiclo = 0; meta = 0; armada = elegida = false; poner(0); puntero.dentro = false; puntero.fuerza = 0; });
+  quieto.addEventListener('change', () => { tCiclo = 0; meta = 0; elegida = false; armada = false; poner(0); modo(); });
   new IntersectionObserver(es => { enPantalla = es[es.length - 1].isIntersecting; modo(); }).observe(portada);
   new ResizeObserver(rehacer).observe(portada);
   document.fonts?.ready.then(rehacer);
@@ -225,5 +298,6 @@
   pintarHoja();
   crear();
   medir();
+  marcar();
   modo();
 })();
