@@ -1,0 +1,187 @@
+{
+ "codigo": "038",
+ "nombre": "Consejo Moral Republicano",
+ "tipo": "Otro órgano",
+ "poder": "Ciudadano",
+ "vicepresidencia": null,
+ "ejercicio": 2027,
+ "moneda": "VES",
+ "unidad": "bolívares",
+ "total": 27571985047,
+ "porcentaje_del_presupuesto_nacional": 0.0010614778228819942,
+ "fuentes_de_financiamiento": {
+  "ordinarios": 15946475538,
+  "endeudamiento": 0,
+  "deuda": 0,
+  "gestion_fiscal": 0,
+  "otras_fuentes": 11625509509
+ },
+ "fuente": {
+  "documento": "Distribución General del Presupuesto de Egresos para el Ejercicio Económico Financiero 2027",
+  "tomo": "Tomo I",
+  "paginas": [
+   1351,
+   1380
+  ],
+  "pagina_total": 1358
+ },
+ "verificacion": {
+  "suma_proyectos_y_acciones": 27571985047,
+  "diferencia_proyectos": 0,
+  "suma_partidas": 27571985047,
+  "diferencia_partidas": 0,
+  "cuadra": true
+ },
+ "partidas": [
+  {
+   "codigo": "401",
+   "nombre": "Gastos de personal",
+   "monto": 42338446,
+   "porcentaje": 0.0015355603134061136
+  },
+  {
+   "codigo": "402",
+   "nombre": "Materiales, suministros y mercancías",
+   "monto": 12947396264,
+   "porcentaje": 0.46958520548772587
+  },
+  {
+   "codigo": "403",
+   "nombre": "Servicios no personales",
+   "monto": 11932930337,
+   "porcentaje": 0.4327918471107098
+  },
+  {
+   "codigo": "404",
+   "nombre": "Activos reales",
+   "monto": 2640000000,
+   "porcentaje": 0.09574936282243661
+  },
+  {
+   "codigo": "407",
+   "nombre": "Transferencias y donaciones",
+   "monto": 9320000,
+   "porcentaje": 0.0003380242657216323
+  }
+ ],
+ "proyectos_y_acciones": [
+  {
+   "tipo": "Acción centralizada",
+   "codigo": "0380001000",
+   "numero_proyecto": null,
+   "nombre": "DIRECCIÓN Y COORDINACIÓN DE LOS GASTOS DE LOS TRABAJADORES Y TRABAJADORAS",
+   "ejecutor": null,
+   "monto": 42338446,
+   "porcentaje_del_organo": 0.0015355603134061136,
+   "fuentes": {
+    "ordinarios": 42338446,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 0
+   },
+   "partidas": {
+    "401": 42338446
+   },
+   "pagina_total": 1362,
+   "acciones_especificas": [
+    {
+     "codigo": "0380001001",
+     "nombre": "ASIGNACIÓN Y CONTROL DE LOS RECURSOS PARA GASTOS DE LOS TRABAJADORES Y TRABAJADORAS",
+     "monto": 42338446,
+     "pagina_total": 1366
+    }
+   ]
+  },
+  {
+   "tipo": "Acción centralizada",
+   "codigo": "0380002000",
+   "numero_proyecto": null,
+   "nombre": "GESTIÓN ADMINISTRATIVA",
+   "ejecutor": null,
+   "monto": 27520326601,
+   "porcentaje_del_organo": 0.9981264154208722,
+   "fuentes": {
+    "ordinarios": 15894817092,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 11625509509
+   },
+   "partidas": {
+    "402": 12947396264,
+    "403": 11932930337,
+    "404": 2640000000
+   },
+   "pagina_total": 1371,
+   "acciones_especificas": [
+    {
+     "codigo": "0380002001",
+     "nombre": "APOYO INSTITUCIONAL A LAS ACCIONES ESPECÍFICAS DE LOS PROYECTOS DEL ORGANISMO",
+     "monto": 27520326601,
+     "pagina_total": 1377
+    }
+   ]
+  },
+  {
+   "tipo": "Acción centralizada",
+   "codigo": "0380003000",
+   "numero_proyecto": null,
+   "nombre": "PREVISIÓN Y PROTECCIÓN SOCIAL",
+   "ejecutor": null,
+   "monto": 9320000,
+   "porcentaje_del_organo": 0.0003380242657216323,
+   "fuentes": {
+    "ordinarios": 9320000,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 0
+   },
+   "partidas": {
+    "407": 9320000
+   },
+   "pagina_total": 1378,
+   "acciones_especificas": [
+    {
+     "codigo": "0380003001",
+     "nombre": "ASIGNACIÓN Y CONTROL DE LOS RECURSOS PARA GASTOS DE LOS PENSIONADOS, PENSIONADAS, JUBILADOS Y",
+     "monto": 9320000,
+     "pagina_total": 1380
+    }
+   ]
+  }
+ ],
+ "transferencias": {
+  "partida_407_total": 9320000,
+  "con_receptor_nombrado": 0,
+  "con_receptor_en_otras_partidas": 0,
+  "sin_receptor_nombrado": 9320000,
+  "sin_receptor_detalle": [
+   {
+    "proyecto_o_accion": "0380003000",
+    "partida": "407.01.01.02",
+    "denominacion": "Jubilaciones del personal empleado, obrero y militar",
+    "monto": 50000,
+    "pagina": 1378
+   },
+   {
+    "proyecto_o_accion": "0380003000",
+    "partida": "407.01.01.13",
+    "denominacion": "Aguinaldos al personal jubilado",
+    "monto": 270000,
+    "pagina": 1378
+   },
+   {
+    "proyecto_o_accion": "0380003000",
+    "partida": "407.01.01.16",
+    "denominacion": "Otras subvenciones socio - económicas del personal jubilado",
+    "monto": 9000000,
+    "pagina": 1378
+   }
+  ],
+  "n_receptores": 0,
+  "n_por_tipo": {}
+ },
+ "receptores": []
+}

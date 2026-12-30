@@ -1,0 +1,1431 @@
+{
+ "codigo": "010",
+ "nombre": "Ministerio del Poder Popular para la Educación",
+ "tipo": "Ministerio",
+ "poder": "Ejecutivo",
+ "vicepresidencia": "Vicepresidencia Sectorial de Ciencia, Tecnología, Educación y Salud",
+ "ejercicio": 2027,
+ "moneda": "VES",
+ "unidad": "bolívares",
+ "total": 2101579842566,
+ "porcentaje_del_presupuesto_nacional": 0.08090750056976272,
+ "fuentes_de_financiamiento": {
+  "ordinarios": 1600122940120,
+  "endeudamiento": 0,
+  "deuda": 0,
+  "gestion_fiscal": 0,
+  "otras_fuentes": 501456902446
+ },
+ "fuente": {
+  "documento": "Distribución General del Presupuesto de Egresos para el Ejercicio Económico Financiero 2027",
+  "tomo": "Tomo I",
+  "paginas": [
+   513,
+   627
+  ],
+  "pagina_total": 524
+ },
+ "verificacion": {
+  "suma_proyectos_y_acciones": 2101579842566,
+  "diferencia_proyectos": 0,
+  "suma_partidas": 2101579842566,
+  "diferencia_partidas": 0,
+  "cuadra": true
+ },
+ "partidas": [
+  {
+   "codigo": "401",
+   "nombre": "Gastos de personal",
+   "monto": 1135054722477,
+   "porcentaje": 0.5400959313975499
+  },
+  {
+   "codigo": "402",
+   "nombre": "Materiales, suministros y mercancías",
+   "monto": 153742284550,
+   "porcentaje": 0.07315557631266714
+  },
+  {
+   "codigo": "403",
+   "nombre": "Servicios no personales",
+   "monto": 332516437170,
+   "porcentaje": 0.15822212910264785
+  },
+  {
+   "codigo": "404",
+   "nombre": "Activos reales",
+   "monto": 116837217891,
+   "porcentaje": 0.055594946013730016
+  },
+  {
+   "codigo": "407",
+   "nombre": "Transferencias y donaciones",
+   "monto": 363429180478,
+   "porcentaje": 0.17293141717340513
+  }
+ ],
+ "proyectos_y_acciones": [
+  {
+   "tipo": "Proyecto",
+   "codigo": "0100036000",
+   "numero_proyecto": "1786",
+   "nombre": "REIMPULSO DE LOS PROGRAMAS INTEGRALES DE FORMACIÓN Y EDUCACIÓN DE LA MISIÓN RIBAS.",
+   "ejecutor": "OFICINA DE GESTION ADMINISTRATIVA",
+   "monto": 570554380,
+   "porcentaje_del_organo": 0.00027148831961737934,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 570554380
+   },
+   "partidas": {
+    "402": 385326244,
+    "403": 171519276,
+    "404": 13708860
+   },
+   "pagina_total": 527,
+   "acciones_especificas": [
+    {
+     "codigo": "0100036001",
+     "nombre": "REALIZAR ACTIVIDADES DE CAPTACIÓN, ORGANIZACIÓN Y REIMPULSO DE LOS VENCEDORES Y VENCEDORAS MEDIANTE EL DESARROLLO E INSTRUMENTACIÓN DE LOS",
+     "monto": 334591996,
+     "pagina_total": 531
+    },
+    {
+     "codigo": "0100036002",
+     "nombre": "DESARROLLAR PROYECTOS SOCIOPRODUCTIVOS EN TODAS LAS ENTIDADES FEDERALES EJECUTADOS POR LOS PARTICIPANTES (VENCEDORES Y VENCEDORES) DE LOS",
+     "monto": 727464,
+     "pagina_total": 533
+    },
+    {
+     "codigo": "0100036003",
+     "nombre": "DESARROLLAR PROCESOS DE CONTROL Y SEGUIMIENTO QUE PERMITAN MONITOREAR Y CONOCER LA SITUACIÓN DE CADA UNIDAD SOCIOPRODUCTIVA A NIVEL NACIONAL.",
+     "monto": 29831484,
+     "pagina_total": 534
+    },
+    {
+     "codigo": "0100036004",
+     "nombre": "CAPACITAR Y FORMAR VENCEDORES (AS) INTEGRALES Y TECNICOS EN LAS ÁREAS RELACIONADAS CON LA RAMA DE LA CONSTRUCCIÓN, COMO ELECTRICIDAD, HERRERÍA,",
+     "monto": 205403436,
+     "pagina_total": 535
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "0100037000",
+   "numero_proyecto": "1788",
+   "nombre": "SISTEMA NACIONAL DE OLIMPIADAS DEL CONOCIMIENTO PARA EL FORTALECIMIENTO DE LA ENSEÑANZA DE LAS CIENCIAS.",
+   "ejecutor": "OFICINA DE GESTION ADMINISTRATIVA",
+   "monto": 30561872,
+   "porcentaje_del_organo": 1.454233209749689e-05,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 30561872
+   },
+   "partidas": {
+    "402": 11313214,
+    "403": 15715751,
+    "404": 3532907
+   },
+   "pagina_total": 537,
+   "acciones_especificas": [
+    {
+     "codigo": "0100037001",
+     "nombre": "DISEÑAR, INSTITUCIONALIZAR Y PONER EN FUNCIONAMIENTO LA ESTRUCTURA ORGANIZATIVA, NORMATIVA Y TECNOLÓGICA DEL SISTEMA NACIONAL DE OLIMPIADAS DEL",
+     "monto": 8719699,
+     "pagina_total": 540
+    },
+    {
+     "codigo": "0100037002",
+     "nombre": "DISEÑAR, PRODUCIR Y SISTEMATIZAR RECURSOS DIDÁCTICOS, GUÍAS PEDAGÓGICAS Y MÓDULOS FORMATIVOS QUE APOYEN LA FORMACIÓN DOCENTE Y LA INVESTIGACIÓN",
+     "monto": 10784653,
+     "pagina_total": 541
+    },
+    {
+     "codigo": "0100037003",
+     "nombre": "DESARROLLAR E IMPLEMENTAR PROGRAMAS DE FORMACIÓN CONTINUA Y PERMANENTE DIRIGIDOS A TRABAJADORES Y TRABAJADORAS DE LA EDUCACIÓN, ESTUDIANTES,",
+     "monto": 11057520,
+     "pagina_total": 542
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "0100038000",
+   "numero_proyecto": "1789",
+   "nombre": "SEGUIMIENTO AL PROGRAMA DE ALIMENTACIÓN ESCOLAR PAE.",
+   "ejecutor": "OFICINA DE GESTION ADMINISTRATIVA",
+   "monto": 28488648689,
+   "porcentaje_del_organo": 0.01355582505693229,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 28488648689
+   },
+   "partidas": {
+    "402": 12797788647,
+    "403": 4376445853,
+    "404": 1493198149,
+    "407": 9821216040
+   },
+   "pagina_total": 543,
+   "acciones_especificas": [
+    {
+     "codigo": "0100038001",
+     "nombre": "ADQUIRIR Y DISTRIBUIR ALIMENTOS PARA EL PROGRAMA DE ALIMENTACIÓN ESCOLAR (PAE).",
+     "monto": 14845434833,
+     "pagina_total": 545
+    },
+    {
+     "codigo": "0100038002",
+     "nombre": "REPARAR Y REALIZAR MANTENIMIENTOS MENORES (PREVENTIVO Y CORRECTIVO) AL MOBILIARIO Y EQUIPAMIENTOS DE ALOJAMIENTOS DE LAS COCINAS DE LOS PLANTELES",
+     "monto": 518493404,
+     "pagina_total": 546
+    },
+    {
+     "codigo": "0100038003",
+     "nombre": "DOTAR DE EQUIPOS ELECTRODOMÉSTICOS INDUSTRIALES A LAS COCINAS DE LOS PLANTELES EDUCATIVOS DEL SUBSISTEMA DE EDUCACIÓN BASICA.",
+     "monto": 10244518064,
+     "pagina_total": 547
+    },
+    {
+     "codigo": "0100038004",
+     "nombre": "DOTAR DE UTENSILIOS LIVIANOS A LAS COCINAS DE LOS PLANTELES EDUCATIVOS DEL SUBSISTEMA DE EDUCACIÓN BÁSICA.",
+     "monto": 1148092536,
+     "pagina_total": 548
+    },
+    {
+     "codigo": "0100038005",
+     "nombre": "EJECUTAR OBRAS DE ACONDICIONAMIENTO EN LOS ESPACIOS (COCINAS-COMEDORES) EN LOS PLANTELES EDUCATIVOS DEL SUBSISTEMA DE EDUCACIÓN BÁSICA, PARA LA",
+     "monto": 1732109852,
+     "pagina_total": 549
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "0100039000",
+   "numero_proyecto": "1845",
+   "nombre": "FORTALECIMIENTO DEL SISTEMA DE RECURSOS PARA EL APRENDIZAJE EN LOS CENTROS EDUCATIVOS COMO ESPACIO DE FORMACIÓN EN EL SUBSISTEMA DE EDUCACIÓN BÁSICA.",
+   "ejecutor": "OFICINA DE GESTION ADMINISTRATIVA",
+   "monto": 75603801227,
+   "porcentaje_del_organo": 0.03597474609134469,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 75603801227
+   },
+   "partidas": {
+    "402": 76671649,
+    "403": 75525097244,
+    "404": 2032334
+   },
+   "pagina_total": 551,
+   "acciones_especificas": [
+    {
+     "codigo": "0100039001",
+     "nombre": "GENERAR TEXTOS ESCOLARES DE LA COLECCIÓN BICENTENARIO, TEXTOS COMPLEMENTARIOS Y MULTIMODALES, EN EL SISTEMA EDUCATIVO VENEZOLANO, A TRAVÉS DE",
+     "monto": 8680706854,
+     "pagina_total": 554
+    },
+    {
+     "codigo": "0100039002",
+     "nombre": "PRODUCIR LA REVISTA TRICOLOR IMPRESA, DIGITAL, INTERACTIVA Y ARTESANAL, EN EL USO PERMANENTE DEL NUEVO ECOSISTEMA DE RECURSOS PARA EL APRENDIZAJE",
+     "monto": 51641322667,
+     "pagina_total": 555
+    },
+    {
+     "codigo": "0100039003",
+     "nombre": "PRODUCIR EL CALENDARIO ESCOLAR IMPRESO Y DIGITAL, EN SISTEMA BRAILLE Y LENGUA DE SEÑAS VENEZOLANAS, PARA SER DISTRIBUIDO EN LAS INSTITUCIONES",
+     "monto": 2132121526,
+     "pagina_total": 556
+    },
+    {
+     "codigo": "0100039004",
+     "nombre": "DESARROLLAR EL PLAN ESTRATÉGICO DE LECTURA Y ESCRITURA A TRAVÉS DE DIVERSAS ACTIVIDADES, LA REACTIVACIÓN DE LA BIBLIOTECA DIGITAL, CON LA DIFUSIÓN DE",
+     "monto": 4925540626,
+     "pagina_total": 558
+    },
+    {
+     "codigo": "0100039005",
+     "nombre": "REALIZAR LAS RUTAS PEDAGÓGICAS MEDIANTE DIVERSAS ACTIVIDADES, CON LA PARTICIPACIÓN DE LA ESCUELA, FAMILIA, COMUNIDAD Y LAS UNIDADES DE PRODUCCIÓN DE",
+     "monto": 8224109554,
+     "pagina_total": 560
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "0100040000",
+   "numero_proyecto": "1868",
+   "nombre": "OBSERVATORIO DE INVESTIGACIÓN CURRICULAR LUIS ANTONIO BIGOTT DESDE LA COMUNALIZACIÓN",
+   "ejecutor": "OFICINA DE GESTION ADMINISTRATIVA",
+   "monto": 11090162,
+   "porcentaje_del_organo": 5.277059560325372e-06,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 11090162
+   },
+   "partidas": {
+    "402": 1489946,
+    "403": 9600216
+   },
+   "pagina_total": 561,
+   "acciones_especificas": [
+    {
+     "codigo": "0100040001",
+     "nombre": "REALIZAR JORNADAS PARA CONFORMAR Y FORMAR A LOS COLECTIVOS TÉCNICOS PEDAGÓGICOS Y DE DOCENTES ENLACES A NIVEL ZONAL PARA LA ACTUALIZACIÓN,",
+     "monto": 5112997,
+     "pagina_total": 563
+    },
+    {
+     "codigo": "0100040002",
+     "nombre": "REALIZAR MESAS DE TRABAJO A NIVEL NACIONAL PARA LA VALORACIÓN DE LA GESTIÓN EDUCATIVA CON EL FÍN DE CARACTERIZAR EL CURRÍCULO DESDE LOS ENFOQUES",
+     "monto": 1776347,
+     "pagina_total": 564
+    },
+    {
+     "codigo": "0100040003",
+     "nombre": "REALIZAR ENCUENTROS CON LOS COLECTIVOS CURRICULARES PARA LA CONSTRUCCIÓN DE INDICADORES CURRICULARES QUE RESPONDAN A LAS ORIENTACIONES",
+     "monto": 2100409,
+     "pagina_total": 565
+    },
+    {
+     "codigo": "0100040004",
+     "nombre": "REALIZAR JORNADAS DE ACOMPAÑAMIENTO A TODOS LOS NIVELES Y MODALIDADES A NIVEL NACIONAL APOYADOS CON LOS COLECTIVOS CURRICULARES Y LOS CENTROS",
+     "monto": 2100409,
+     "pagina_total": 566
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "0100041000",
+   "numero_proyecto": "1977",
+   "nombre": "TRANSFORMACIÓN E INNOVACIÓN TECNOLÓGICA EDUCATIVA DE LOS CENTROS TECNOLÓGICOS CT PARA LA EDUCACIÓN BÁSICA.",
+   "ejecutor": "OFICINA DE GESTION ADMINISTRATIVA",
+   "monto": 586715231,
+   "porcentaje_del_organo": 0.00027917817782436893,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 586715231
+   },
+   "partidas": {
+    "402": 1120659,
+    "403": 80977760,
+    "404": 504616812
+   },
+   "pagina_total": 567,
+   "acciones_especificas": [
+    {
+     "codigo": "0100041001",
+     "nombre": "DISEÑO, ADAPTACIÓN Y REALIZACIÓN DE ACTIVIDADES FORMATIVAS EN TECNOLOGÍAS EDUCATIVAS EMERGENTES PARA EL DESARROLLO DE COMPETENCIAS DIGITALES EN",
+     "monto": 2365964,
+     "pagina_total": 569
+    },
+    {
+     "codigo": "0100041002",
+     "nombre": "PRODUCCIÓN Y DIFUSIÓN DE CONOCIMIENTO TECNOLÓGICO EDUCATIVO, A TRAVÉS DE MEDIOS DIGITALES (REDES SOCIALES, PODCAST, REVISTA DIGITAL).",
+     "monto": 584644,
+     "pagina_total": 570
+    },
+    {
+     "codigo": "0100041003",
+     "nombre": "OPTIMIZACIÓN Y EXPANSIÓN DE LA INFRAESTRUCTURA TECNOLÓGICA DE LOS CENTROS TECNOLOGICOS (CT), GARANTIZANDO ESPACIOS MODERNOS Y BIEN EQUIPADOS",
+     "monto": 566474848,
+     "pagina_total": 571
+    },
+    {
+     "codigo": "0100041004",
+     "nombre": "MODERNIZACIÓN Y ACTUALIZACIÓN DEL CENTRO DE DATOS FUNDABIT PARA GARANTIZAR EL SOPORTE ROBUSTO Y EFICIENTE DE LAS NUEVAS TECNOLOGÍAS.",
+     "monto": 17289775,
+     "pagina_total": 572
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "0100042000",
+   "numero_proyecto": "2012",
+   "nombre": "DESARROLLO DE LA EDUCACIÓN TÉCNICA PROFESIONAL EN EL NIVEL DE EDUCACIÓN MEDIA.",
+   "ejecutor": "OFICINA DE GESTION ADMINISTRATIVA",
+   "monto": 1064619572,
+   "porcentaje_del_organo": 0.000506580597337722,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 1064619572
+   },
+   "partidas": {
+    "402": 912206979,
+    "403": 148247832,
+    "404": 4164761
+   },
+   "pagina_total": 575,
+   "acciones_especificas": [
+    {
+     "codigo": "0100042001",
+     "nombre": "FORTALECIMIENTO DE LOS PROCESOS DE APRENDIZAJE PARA LOS ESTUDIANTES DE EDUCACIÓN TÉCNICA PROFESIONAL, EN EL MARCO DE LA PEDAGOGÍA PRODUCTIVA.",
+     "monto": 4639011,
+     "pagina_total": 578
+    },
+    {
+     "codigo": "0100042002",
+     "nombre": "DOTAR LAS INSTITUCIONES DE EDUCACIÓN TÉCNICA A NIVEL NACIONAL DE MATERIALES, SUMINISTROS Y MAQUINARIAS NECESARIAS, ACTIVANDO AULAS Y MÓDULOS DE",
+     "monto": 1058426085,
+     "pagina_total": 580
+    },
+    {
+     "codigo": "0100042003",
+     "nombre": "FORTALECIMIENTO DE LA EDUCACIÓN TÉCNICA PROFESIONAL, A TRAVÉS DEL SEGUIMIENTO, CONTROL Y EVALUACIÓN DE LAS POLÍTICAS EDUCATIVAS ENMARCADAS DEL",
+     "monto": 1256912,
+     "pagina_total": 581
+    },
+    {
+     "codigo": "0100042004",
+     "nombre": "EJECUTAR EL PLAN DE CAPTACIÓN DE DOCENTES EN LAS DISTINTAS ESPECIALIDADES Y MENCIONES QUE SE ADMINISTRAN EN EDUCACIÓN TÉCNICA PROFESIONAL, EN EL",
+     "monto": 297564,
+     "pagina_total": 582
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "0100043000",
+   "numero_proyecto": "2098",
+   "nombre": "VENEZUELA AFRO FORTALECIMIENTO DE LA POLÍTICA NACIONAL PARA EL II DECENIO INTERNACIONAL AFRODESCENDIENTE Y LAS REPARACIONES HISTÓRICAS A 25 AÑOS DE DURBAN.",
+   "ejecutor": "OFICINA DE GESTION ADMINISTRATIVA",
+   "monto": 63445767,
+   "porcentaje_del_organo": 3.018955821470651e-05,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 63445767
+   },
+   "partidas": {
+    "402": 25136110,
+    "403": 29741753,
+    "404": 8567904
+   },
+   "pagina_total": 584,
+   "acciones_especificas": [
+    {
+     "codigo": "0100043001",
+     "nombre": "ACTIVIDADES SUSTANTIVAS DE IMPACTO TERRITORIAL EN LAS COMUNIDADES AFROVENEZOLANAS.",
+     "monto": 61895767,
+     "pagina_total": 587
+    },
+    {
+     "codigo": "0100043002",
+     "nombre": "GESTIÓN INSTITUCIONAL Y ARTICULACIÓN INTERINSTITUCIONAL PARA EL FORTALECIMIENTO AFROVENEZOLANO.",
+     "monto": 1550000,
+     "pagina_total": 588
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "0100044000",
+   "numero_proyecto": "2220",
+   "nombre": "SALUD Y BIENESTAR CON IPASME.",
+   "ejecutor": "OFICINA DE GESTION ADMINISTRATIVA",
+   "monto": 2350031957,
+   "porcentaje_del_organo": 0.0011182215918718764,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 2350031957
+   },
+   "partidas": {
+    "402": 1871235346,
+    "403": 333367417,
+    "404": 145429194
+   },
+   "pagina_total": 589,
+   "acciones_especificas": [
+    {
+     "codigo": "0100044001",
+     "nombre": "ATENCIÓN MÉDICA INTEGRAL, DIAGNÓSTICO CLÍNICO Y CAPTACIÓN DE PACIENTES ELEGIBLES PARA INTERVENCIONES.",
+     "monto": 1925768600,
+     "pagina_total": 591
+    },
+    {
+     "codigo": "0100044002",
+     "nombre": "EJECUTAR INTERVENCIONES QUIRÚRGICAS DE BAJA, MEDIANA Y ALTA COMPLEJIDAD A LOS PACIENTES ELEGIBLES.",
+     "monto": 424263357,
+     "pagina_total": 592
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "0109999000",
+   "numero_proyecto": null,
+   "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DE LOS ENTES DESCENTRALIZADOS",
+   "ejecutor": "OFICINA DE GESTION ADMINISTRATIVA",
+   "monto": 165723432914,
+   "porcentaje_del_organo": 0.07885659614609454,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 165723432914
+   },
+   "partidas": {
+    "407": 165723432914
+   },
+   "pagina_total": 593,
+   "acciones_especificas": [
+    {
+     "codigo": "0109999001",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE FUNDACIÓN DE EDIFICACIONES Y DOTACIONES EDUCATIVAS (FEDE)",
+     "monto": 165723432914,
+     "pagina_total": 595
+    }
+   ]
+  },
+  {
+   "tipo": "Acción centralizada",
+   "codigo": "0100001000",
+   "numero_proyecto": null,
+   "nombre": "DIRECCIÓN Y COORDINACIÓN DE LOS GASTOS DE LOS TRABAJADORES Y TRABAJADORAS",
+   "ejecutor": null,
+   "monto": 1145691292051,
+   "porcentaje_del_organo": 0.5451571569377668,
+   "fuentes": {
+    "ordinarios": 1145691292051,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 0
+   },
+   "partidas": {
+    "401": 1135054722477,
+    "403": 10636569574
+   },
+   "pagina_total": 599,
+   "acciones_especificas": [
+    {
+     "codigo": "0100001001",
+     "nombre": "ASIGNACIÓN Y CONTROL DE LOS RECURSOS PARA GASTOS DE LOS TRABAJADORES Y TRABAJADORAS",
+     "monto": 1145691292051,
+     "pagina_total": 605
+    }
+   ]
+  },
+  {
+   "tipo": "Acción centralizada",
+   "codigo": "0100002000",
+   "numero_proyecto": null,
+   "nombre": "GESTIÓN ADMINISTRATIVA",
+   "ejecutor": null,
+   "monto": 671336133840,
+   "porcentaje_del_organo": 0.31944355396000934,
+   "fuentes": {
+    "ordinarios": 444372133165,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 226964000675
+   },
+   "partidas": {
+    "402": 137659995756,
+    "403": 241189154494,
+    "404": 114661966970,
+    "407": 177825016620
+   },
+   "pagina_total": 612,
+   "acciones_especificas": [
+    {
+     "codigo": "0100002001",
+     "nombre": "APOYO INSTITUCIONAL A LAS ACCIONES ESPECÍFICAS DE LOS PROYECTOS DEL ORGANISMO",
+     "monto": 496449353080,
+     "pagina_total": 622
+    },
+    {
+     "codigo": "0100002002",
+     "nombre": "APOYO INSTITUCIONAL AL SECTOR PRIVADO Y AL SECTOR EXTERNO",
+     "monto": 32495541908,
+     "pagina_total": 623
+    },
+    {
+     "codigo": "0100002003",
+     "nombre": "APOYO INSTITUCIONAL AL SECTOR PÚBLICO",
+     "monto": 142391238852,
+     "pagina_total": 624
+    }
+   ]
+  },
+  {
+   "tipo": "Acción centralizada",
+   "codigo": "0100003000",
+   "numero_proyecto": null,
+   "nombre": "PREVISIÓN Y PROTECCIÓN SOCIAL",
+   "ejecutor": null,
+   "monto": 10059514904,
+   "porcentaje_del_organo": 0.004786644171328495,
+   "fuentes": {
+    "ordinarios": 10059514904,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 0
+   },
+   "partidas": {
+    "407": 10059514904
+   },
+   "pagina_total": 625,
+   "acciones_especificas": [
+    {
+     "codigo": "0100003001",
+     "nombre": "ASIGNACIÓN Y CONTROL DE LOS RECURSOS PARA GASTOS DE LOS PENSIONADOS, PENSIONADAS, JUBILADOS Y",
+     "monto": 10059514904,
+     "pagina_total": 627
+    }
+   ]
+  }
+ ],
+ "transferencias": {
+  "partida_407_total": 363429180478,
+  "con_receptor_nombrado": 338430093992,
+  "con_receptor_en_otras_partidas": 0,
+  "sin_receptor_nombrado": 24999086486,
+  "sin_receptor_detalle": [
+   {
+    "proyecto_o_accion": "0100038000",
+    "partida": "407.01.02.01",
+    "denominacion": "Donaciones corrientes a personas",
+    "monto": 9821216040,
+    "pagina": 543
+   },
+   {
+    "proyecto_o_accion": "0100002000",
+    "partida": "407.01.01.03",
+    "denominacion": "Becas escolares",
+    "monto": 2938235860,
+    "pagina": 611
+   },
+   {
+    "proyecto_o_accion": "0100002000",
+    "partida": "407.01.02.01",
+    "denominacion": "Donaciones corrientes a personas",
+    "monto": 2180119682,
+    "pagina": 612
+   },
+   {
+    "proyecto_o_accion": "0100003000",
+    "partida": "407.01.01.01",
+    "denominacion": "Pensiones del personal empleado, obrero y militar",
+    "monto": 277939500,
+    "pagina": 625
+   },
+   {
+    "proyecto_o_accion": "0100003000",
+    "partida": "407.01.01.02",
+    "denominacion": "Jubilaciones del personal empleado, obrero y militar",
+    "monto": 2387930976,
+    "pagina": 625
+   },
+   {
+    "proyecto_o_accion": "0100003000",
+    "partida": "407.01.01.09",
+    "denominacion": "Aguinaldos al personal pensionado",
+    "monto": 516267372,
+    "pagina": 625
+   },
+   {
+    "proyecto_o_accion": "0100003000",
+    "partida": "407.01.01.12",
+    "denominacion": "Otras subvenciones socio - económicas del personal pensionado",
+    "monto": 418608358,
+    "pagina": 625
+   },
+   {
+    "proyecto_o_accion": "0100003000",
+    "partida": "407.01.01.13",
+    "denominacion": "Aguinaldos al personal jubilado",
+    "monto": 4909463852,
+    "pagina": 625
+   },
+   {
+    "proyecto_o_accion": "0100003000",
+    "partida": "407.01.01.16",
+    "denominacion": "Otras subvenciones socio - económicas del personal jubilado",
+    "monto": 1549304846,
+    "pagina": 625
+   }
+  ],
+  "n_receptores": 49,
+  "n_por_tipo": {
+   "Ente descentralizado": 22,
+   "Sector privado": 19,
+   "Organismo internacional": 8
+  }
+ },
+ "receptores": [
+  {
+   "codigo": "A0323",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fundación de Edificaciones y Dotaciones Educativas (FEDE)",
+   "monto": 191465772397,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0109999000",
+     "partida": "407.03.03.02",
+     "monto": 165723432914,
+     "pagina": 594
+    },
+    {
+     "proyecto_o_accion": "0100002000",
+     "partida": "407.01.03.02",
+     "monto": 25742339483,
+     "pagina": 614
+    }
+   ],
+   "porcentaje_del_organo": 0.0911056380152671
+  },
+  {
+   "codigo": "A0056",
+   "tipo": "Ente descentralizado",
+   "nombre": "Instituto de Previsión y Asistencia Social para el Personal del Ministerio de Educación (IPASME)",
+   "monto": 42179692340,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0100002000",
+     "partida": "407.01.03.04",
+     "monto": 42179692340,
+     "pagina": 614
+    }
+   ],
+   "porcentaje_del_organo": 0.020070468647291163
+  },
+  {
+   "codigo": "S1040",
+   "tipo": "Sector privado",
+   "nombre": "Convenio ME - AVEC",
+   "monto": 28590284114,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0100002000",
+     "partida": "407.01.01.70",
+     "monto": 28590284114,
+     "pagina": 613
+    }
+   ],
+   "porcentaje_del_organo": 0.013604186495761044
+  },
+  {
+   "codigo": "A0418",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fundación Misión Ribas",
+   "monto": 18394567812,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0100002000",
+     "partida": "407.01.03.02",
+     "monto": 18394567812,
+     "pagina": 614
+    }
+   ],
+   "porcentaje_del_organo": 0.008752733272098997
+  },
+  {
+   "codigo": "A0571",
+   "tipo": "Ente descentralizado",
+   "nombre": "Corporación Nacional de Alimentación Escolar CNAE, S.A.",
+   "monto": 13597855015,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0100002000",
+     "partida": "407.01.03.07",
+     "monto": 13597855015,
+     "pagina": 614
+    }
+   ],
+   "porcentaje_del_organo": 0.006470301408295393
+  },
+  {
+   "codigo": "A0425",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fundación Samuel Robinson",
+   "monto": 13280446308,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0100002000",
+     "partida": "407.01.03.02",
+     "monto": 13280446308,
+     "pagina": 614
+    }
+   ],
+   "porcentaje_del_organo": 0.006319268028277602
+  },
+  {
+   "codigo": "A0791",
+   "tipo": "Ente descentralizado",
+   "nombre": "Universidad Nacional Experimental del Magisterio \"Samuel Robinson\" (UNEM)",
+   "monto": 10077786714,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0100002000",
+     "partida": "407.01.03.02",
+     "monto": 10077786714,
+     "pagina": 614
+    }
+   ],
+   "porcentaje_del_organo": 0.004795338492443457
+  },
+  {
+   "codigo": "A0410",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fundación Bolivariana de Informática y Telemática (FUNDABIT)",
+   "monto": 6800757266,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0100002000",
+     "partida": "407.01.03.02",
+     "monto": 6800757266,
+     "pagina": 614
+    }
+   ],
+   "porcentaje_del_organo": 0.003236021362717473
+  },
+  {
+   "codigo": "A0342",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fundación Casa Nacional de las Letras Andrés Bello",
+   "monto": 3358230733,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0100002000",
+     "partida": "407.01.03.02",
+     "monto": 3358230733,
+     "pagina": 614
+    }
+   ],
+   "porcentaje_del_organo": 0.001597955340540213
+  },
+  {
+   "codigo": "A1382",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fundación Aristóbulo Iztúriz",
+   "monto": 3305725289,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0100002000",
+     "partida": "407.01.03.02",
+     "monto": 3305725289,
+     "pagina": 614
+    }
+   ],
+   "porcentaje_del_organo": 0.0015729715436191827
+  },
+  {
+   "codigo": "A0387",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fundación Centro Nacional para el Mejoramiento de la Enseñanza de la Ciencia (CENAMEC)",
+   "monto": 1704682200,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0100002000",
+     "partida": "407.01.03.02",
+     "monto": 1704682200,
+     "pagina": 614
+    }
+   ],
+   "porcentaje_del_organo": 0.0008111432006878247
+  },
+  {
+   "codigo": "A0799",
+   "tipo": "Ente descentralizado",
+   "nombre": "Instituto Nacional de Idiomas Indígenas",
+   "monto": 1522289745,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0100002000",
+     "partida": "407.01.03.02",
+     "monto": 1522289745,
+     "pagina": 614
+    }
+   ],
+   "porcentaje_del_organo": 0.0007243549420141493
+  },
+  {
+   "codigo": "S2350",
+   "tipo": "Sector privado",
+   "nombre": "Asociación de Promoción de la Educación Popular",
+   "monto": 794402940,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0100002000",
+     "partida": "407.01.01.70",
+     "monto": 794402940,
+     "pagina": 613
+    }
+   ],
+   "porcentaje_del_organo": 0.00037800274056209304
+  },
+  {
+   "codigo": "S1525",
+   "tipo": "Sector privado",
+   "nombre": "Asociación Civil del Ministerio de Educación, Cultura y Deportes (ASOCIMECD)",
+   "monto": 621600000,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0100002000",
+     "partida": "407.01.01.70",
+     "monto": 621600000,
+     "pagina": 613
+    }
+   ],
+   "porcentaje_del_organo": 0.00029577748482828754
+  },
+  {
+   "codigo": "A0477",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fundación Colombeia",
+   "monto": 390017284,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0100002000",
+     "partida": "407.01.03.02",
+     "monto": 390017284,
+     "pagina": 614
+    }
+   ],
+   "porcentaje_del_organo": 0.00018558290106351338
+  },
+  {
+   "codigo": "A0129",
+   "tipo": "Ente descentralizado",
+   "nombre": "Servicio Nacional Autónomo de Atención Integral a la Infancia y a la Familia (SENIFA)",
+   "monto": 291438888,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0100002000",
+     "partida": "407.01.03.02",
+     "monto": 291438888,
+     "pagina": 613
+    }
+   ],
+   "porcentaje_del_organo": 0.00013867609600031047
+  },
+  {
+   "codigo": "A0409",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fundación Medios Audiovisuales al Servicio de la Educación (EDUMEDIA)",
+   "monto": 291438888,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0100002000",
+     "partida": "407.01.03.02",
+     "monto": 291438888,
+     "pagina": 614
+    }
+   ],
+   "porcentaje_del_organo": 0.00013867609600031047
+  },
+  {
+   "codigo": "A0138",
+   "tipo": "Ente descentralizado",
+   "nombre": "Academia Nacional de la Historia",
+   "monto": 257070865,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0100002000",
+     "partida": "407.01.03.02",
+     "monto": 257070865,
+     "pagina": 614
+    }
+   ],
+   "porcentaje_del_organo": 0.00012232267353978806
+  },
+  {
+   "codigo": "A0140",
+   "tipo": "Ente descentralizado",
+   "nombre": "Academia Nacional de Medicina",
+   "monto": 236004074,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0100002000",
+     "partida": "407.01.03.02",
+     "monto": 236004074,
+     "pagina": 614
+    }
+   ],
+   "porcentaje_del_organo": 0.0001122984096154264
+  },
+  {
+   "codigo": "A0136",
+   "tipo": "Ente descentralizado",
+   "nombre": "Academia de Ciencias Físicas, Matemáticas y Naturales",
+   "monto": 229457919,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0100002000",
+     "partida": "407.01.03.02",
+     "monto": 229457919,
+     "pagina": 614
+    }
+   ],
+   "porcentaje_del_organo": 0.00010918353628660382
+  },
+  {
+   "codigo": "A0911",
+   "tipo": "Ente descentralizado",
+   "nombre": "Academia Nacional de la Ingeniería y el Hábitat",
+   "monto": 179744852,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0100002000",
+     "partida": "407.01.03.02",
+     "monto": 179744852,
+     "pagina": 614
+    }
+   ],
+   "porcentaje_del_organo": 8.552844310713125e-05
+  },
+  {
+   "codigo": "A0137",
+   "tipo": "Ente descentralizado",
+   "nombre": "Academia de Ciencias Políticas y Sociales",
+   "monto": 179150329,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0100002000",
+     "partida": "407.01.03.02",
+     "monto": 179150329,
+     "pagina": 614
+    }
+   ],
+   "porcentaje_del_organo": 8.524554973902867e-05
+  },
+  {
+   "codigo": "A0135",
+   "tipo": "Ente descentralizado",
+   "nombre": "Academia Nacional de Ciencias Económicas",
+   "monto": 169271998,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0100002000",
+     "partida": "407.01.03.02",
+     "monto": 169271998,
+     "pagina": 614
+    }
+   ],
+   "porcentaje_del_organo": 8.054511875852464e-05
+  },
+  {
+   "codigo": "A0139",
+   "tipo": "Ente descentralizado",
+   "nombre": "Academia Venezolana de la Lengua",
+   "monto": 132573416,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0100002000",
+     "partida": "407.01.03.02",
+     "monto": 132573416,
+     "pagina": 614
+    }
+   ],
+   "porcentaje_del_organo": 6.308274057203065e-05
+  },
+  {
+   "codigo": "S0942",
+   "tipo": "Sector privado",
+   "nombre": "Sociedad Orquesta Sinfónica de Venezuela.",
+   "monto": 97438699,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0100002000",
+     "partida": "407.01.01.72",
+     "monto": 97438699,
+     "pagina": 613
+    }
+   ],
+   "porcentaje_del_organo": 4.636450018526477e-05
+  },
+  {
+   "codigo": "A0491",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fundación Escuela Metropolitana de Formación Ciudadana \"Simón Rodríguez\" (FEMFOC)",
+   "monto": 70697434,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0100002000",
+     "partida": "407.01.03.02",
+     "monto": 70697434,
+     "pagina": 614
+    }
+   ],
+   "porcentaje_del_organo": 3.364013708547918e-05
+  },
+  {
+   "codigo": "I0155",
+   "tipo": "Organismo internacional",
+   "nombre": "Asociación de Televisión Educativa Iberoamericana (A.T.E.I.)",
+   "monto": 46330320,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0100002000",
+     "partida": "407.02.01.04",
+     "monto": 46330320,
+     "pagina": 615
+    }
+   ],
+   "porcentaje_del_organo": 2.204547220220352e-05
+  },
+  {
+   "codigo": "S0747",
+   "tipo": "Sector privado",
+   "nombre": "Hogares Crea de Venezuela",
+   "monto": 34246793,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0100002000",
+     "partida": "407.01.01.73",
+     "monto": 34246793,
+     "pagina": 613
+    }
+   ],
+   "porcentaje_del_organo": 1.6295737285995825e-05
+  },
+  {
+   "codigo": "I0076",
+   "tipo": "Organismo internacional",
+   "nombre": "Organización de Estados Iberoamericanos para la Educación, la Ciencia y la Cultura O.E.I., en España.",
+   "monto": 24904844,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0100002000",
+     "partida": "407.02.01.04",
+     "monto": 24904844,
+     "pagina": 615
+    }
+   ],
+   "porcentaje_del_organo": 1.1850534295947343e-05
+  },
+  {
+   "codigo": "I0080",
+   "tipo": "Organismo internacional",
+   "nombre": "Organización de las Naciones Unidas para la Educación, la Ciencia y la Cultura (UNESCO)",
+   "monto": 24904844,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0100002000",
+     "partida": "407.02.01.04",
+     "monto": 24904844,
+     "pagina": 615
+    }
+   ],
+   "porcentaje_del_organo": 1.1850534295947343e-05
+  },
+  {
+   "codigo": "S1671",
+   "tipo": "Sector privado",
+   "nombre": "Instituto Docente Complejo Educativo y Cultural de Barlovento Fundación \"Víctor Sosa\", Municipio Guaicaipuro del Estado Miranda",
+   "monto": 20487794,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0100002000",
+     "partida": "407.01.01.70",
+     "monto": 20487794,
+     "pagina": 613
+    }
+   ],
+   "porcentaje_del_organo": 9.748758331724712e-06
+  },
+  {
+   "codigo": "I0205",
+   "tipo": "Organismo internacional",
+   "nombre": "Asociación de Estados Iberoamericanos para el Desarrollo de las Bibliotecas Nacionales de Iberoamerica (ABINIA)",
+   "monto": 10460018,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0100002000",
+     "partida": "407.02.01.04",
+     "monto": 10460018,
+     "pagina": 615
+    }
+   ],
+   "porcentaje_del_organo": 4.9772165625782085e-06
+  },
+  {
+   "codigo": "S2354",
+   "tipo": "Sector privado",
+   "nombre": "Asociación Civil Escuela Latinoamericana de Mimo y Teatro Corporal, Sede Venezuela",
+   "monto": 9165444,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0100002000",
+     "partida": "407.01.01.72",
+     "monto": 9165444,
+     "pagina": 613
+    }
+   ],
+   "porcentaje_del_organo": 4.3612161738328815e-06
+  },
+  {
+   "codigo": "I0228",
+   "tipo": "Organismo internacional",
+   "nombre": "Laboratorio Latinoamericano de Evaluación de Calidad de la Educación",
+   "monto": 8499034,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0100002000",
+     "partida": "407.02.01.04",
+     "monto": 8499034,
+     "pagina": 615
+    }
+   ],
+   "porcentaje_del_organo": 4.044116634475708e-06
+  },
+  {
+   "codigo": "S1523",
+   "tipo": "Sector privado",
+   "nombre": "Fundación Palacio de las Academias",
+   "monto": 8449480,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0100002000",
+     "partida": "407.01.01.72",
+     "monto": 8449480,
+     "pagina": 613
+    }
+   ],
+   "porcentaje_del_organo": 4.020537230545236e-06
+  },
+  {
+   "codigo": "I0043",
+   "tipo": "Organismo internacional",
+   "nombre": "Fondo Especial Multilateral del Consejo Interamericano para el Desarrollo Integral de la Ciencia y la Cultura (F.E.M.C.I.D.I.C.C.)",
+   "monto": 2490466,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0100002000",
+     "partida": "407.02.01.04",
+     "monto": 2490466,
+     "pagina": 614
+    }
+   ],
+   "porcentaje_del_organo": 1.1850446742766506e-06
+  },
+  {
+   "codigo": "S2355",
+   "tipo": "Sector privado",
+   "nombre": "Colegio Presbiteriano El Buen Pastor",
+   "monto": 2004738,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0100002000",
+     "partida": "407.01.01.70",
+     "monto": 2004738,
+     "pagina": 613
+    }
+   ],
+   "porcentaje_del_organo": 9.539195035065822e-07
+  },
+  {
+   "codigo": "S2352",
+   "tipo": "Sector privado",
+   "nombre": "Asociación Civil Carmen Adela Vientre Sonoro",
+   "monto": 1965984,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0100002000",
+     "partida": "407.01.01.72",
+     "monto": 1965984,
+     "pagina": 613
+    }
+   ],
+   "porcentaje_del_organo": 9.354790906252511e-07
+  },
+  {
+   "codigo": "S1661",
+   "tipo": "Sector privado",
+   "nombre": "Centro de Desarrollo Humano El Candil, Municipio Zea del Estado Mérida",
+   "monto": 1958866,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0100002000",
+     "partida": "407.01.01.70",
+     "monto": 1958866,
+     "pagina": 613
+    }
+   ],
+   "porcentaje_del_organo": 9.320921148578641e-07
+  },
+  {
+   "codigo": "S1664",
+   "tipo": "Sector privado",
+   "nombre": "SAPRENDEH (Centro de Desarrollo Humano \"El Velero\", Municipio Zea del Estado Mérida)",
+   "monto": 1951868,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0100002000",
+     "partida": "407.01.01.70",
+     "monto": 1951868,
+     "pagina": 613
+    }
+   ],
+   "porcentaje_del_organo": 9.287622389910231e-07
+  },
+  {
+   "codigo": "S1665",
+   "tipo": "Sector privado",
+   "nombre": "SAPRENDEH (Centro de Desarrollo Humano \"El Alva\", Municipio Tovar del Estado Mérida)",
+   "monto": 1951868,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0100002000",
+     "partida": "407.01.01.70",
+     "monto": 1951868,
+     "pagina": 613
+    }
+   ],
+   "porcentaje_del_organo": 9.287622389910231e-07
+  },
+  {
+   "codigo": "S0148",
+   "tipo": "Sector privado",
+   "nombre": "Banco del Libro",
+   "monto": 1924308,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0100002000",
+     "partida": "407.01.01.72",
+     "monto": 1924308,
+     "pagina": 613
+    }
+   ],
+   "porcentaje_del_organo": 9.156482951656247e-07
+  },
+  {
+   "codigo": "S1571",
+   "tipo": "Sector privado",
+   "nombre": "Fundación Luis Beltrán Prieto Figueroa",
+   "monto": 1924308,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0100002000",
+     "partida": "407.01.01.72",
+     "monto": 1924308,
+     "pagina": 613
+    }
+   ],
+   "porcentaje_del_organo": 9.156482951656247e-07
+  },
+  {
+   "codigo": "S2245",
+   "tipo": "Sector privado",
+   "nombre": "Fundación Grupo Madera",
+   "monto": 1924308,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0100002000",
+     "partida": "407.01.01.72",
+     "monto": 1924308,
+     "pagina": 613
+    }
+   ],
+   "porcentaje_del_organo": 9.156482951656247e-07
+  },
+  {
+   "codigo": "S0672",
+   "tipo": "Sector privado",
+   "nombre": "Fundación Peter Alexander para Niños Autistas del Zulia (FUPANAZ)",
+   "monto": 1874602,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0100002000",
+     "partida": "407.01.01.70",
+     "monto": 1874602,
+     "pagina": 613
+    }
+   ],
+   "porcentaje_del_organo": 8.919965646944619e-07
+  },
+  {
+   "codigo": "S1654",
+   "tipo": "Sector privado",
+   "nombre": "Hogar de Niños Impedidos Don Orione, Municipio Iribarren del Estado Lara",
+   "monto": 1874602,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0100002000",
+     "partida": "407.01.01.70",
+     "monto": 1874602,
+     "pagina": 613
+    }
+   ],
+   "porcentaje_del_organo": 8.919965646944619e-07
+  },
+  {
+   "codigo": "S1656",
+   "tipo": "Sector privado",
+   "nombre": "Pequeño Cottolengo Don Orione, Municipio Iribarren del Estado Lara",
+   "monto": 1874602,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0100002000",
+     "partida": "407.01.01.70",
+     "monto": 1874602,
+     "pagina": 613
+    }
+   ],
+   "porcentaje_del_organo": 8.919965646944619e-07
+  },
+  {
+   "codigo": "I0111",
+   "tipo": "Organismo internacional",
+   "nombre": "Cooperación Técnica con el Área del Caribe. Programas Educativos, Culturales, Centro Interamericano de Idiomas",
+   "monto": 506554,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0100002000",
+     "partida": "407.02.01.04",
+     "monto": 506554,
+     "pagina": 615
+    }
+   ],
+   "porcentaje_del_organo": 2.4103485850982683e-07
+  },
+  {
+   "codigo": "I0063",
+   "tipo": "Organismo internacional",
+   "nombre": "Instituto Panamericano de Geografía e Historia (I.P.G.H.)",
+   "monto": 20828,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0100002000",
+     "partida": "407.02.01.04",
+     "monto": 20828,
+     "pagina": 614
+    }
+   ],
+   "porcentaje_del_organo": 9.910639404767653e-09
+  }
+ ]
+}

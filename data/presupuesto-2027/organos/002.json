@@ -1,0 +1,371 @@
+{
+ "codigo": "002",
+ "nombre": "Contraloría General de la República",
+ "tipo": "Otro órgano",
+ "poder": "Ciudadano",
+ "vicepresidencia": null,
+ "ejercicio": 2027,
+ "moneda": "VES",
+ "unidad": "bolívares",
+ "total": 31297710989,
+ "porcentaje_del_presupuesto_nacional": 0.0012049123799089075,
+ "fuentes_de_financiamiento": {
+  "ordinarios": 19546268045,
+  "endeudamiento": 0,
+  "deuda": 0,
+  "gestion_fiscal": 0,
+  "otras_fuentes": 11751442944
+ },
+ "fuente": {
+  "documento": "Distribución General del Presupuesto de Egresos para el Ejercicio Económico Financiero 2027",
+  "tomo": "Tomo I",
+  "paginas": [
+   61,
+   95
+  ],
+  "pagina_total": 68
+ },
+ "verificacion": {
+  "suma_proyectos_y_acciones": 31297710989,
+  "diferencia_proyectos": 0,
+  "suma_partidas": 31297710989,
+  "diferencia_partidas": 0,
+  "cuadra": true
+ },
+ "partidas": [
+  {
+   "codigo": "401",
+   "nombre": "Gastos de personal",
+   "monto": 1011756870,
+   "porcentaje": 0.03232686474597441
+  },
+  {
+   "codigo": "402",
+   "nombre": "Materiales, suministros y mercancías",
+   "monto": 10462461410,
+   "porcentaje": 0.33428838977001135
+  },
+  {
+   "codigo": "403",
+   "nombre": "Servicios no personales",
+   "monto": 10209586445,
+   "porcentaje": 0.3262087265291796
+  },
+  {
+   "codigo": "404",
+   "nombre": "Activos reales",
+   "monto": 1046467564,
+   "porcentaje": 0.03343591371163837
+  },
+  {
+   "codigo": "407",
+   "nombre": "Transferencias y donaciones",
+   "monto": 8567438700,
+   "porcentaje": 0.27374010524319625
+  }
+ ],
+ "proyectos_y_acciones": [
+  {
+   "tipo": "Proyecto",
+   "codigo": "0020023000",
+   "numero_proyecto": "1799",
+   "nombre": "FASE II ADECUACIÓN Y MEJORA INTEGRAL DE LA INFRAESTRUCTURA FÍSICA DE LA CONTRALORÍA GENERAL DE LA REPÚBLICA",
+   "ejecutor": "DIRECCIÓN GENERAL DE ADMINISTRACIÓN",
+   "monto": 1100352191,
+   "porcentaje_del_organo": 0.035157593198644255,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 1100352191
+   },
+   "partidas": {
+    "402": 492579474,
+    "403": 601772717,
+    "404": 6000000
+   },
+   "pagina_total": 69,
+   "acciones_especificas": [
+    {
+     "codigo": "0020023001",
+     "nombre": "REMODELACIÓN INTEGRAL DE LOS BAÑOS INTERNOS DEL EDIFICIO SEDE",
+     "monto": 770246534,
+     "pagina_total": 70
+    },
+    {
+     "codigo": "0020023002",
+     "nombre": "SUSTITUCIÓN DEL MONTANTE (TUBERIA DE DISTRIBUCIÓN VERTICAL DE AGUA)",
+     "monto": 330105657,
+     "pagina_total": 71
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "0020024000",
+   "numero_proyecto": "1878",
+   "nombre": "FORTALECIMIENTO INTEGRAL DE LA ATENCIÓN PRIMARIA DE SALUD, A TRAVÉS DE LA ADQUISICIÓN Y",
+   "ejecutor": "DIRECCIÓN GENERAL DE TALENTO HUMANO",
+   "monto": 187500000,
+   "porcentaje_del_organo": 0.0059908534546152395,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 187500000
+   },
+   "partidas": {
+    "402": 12000000,
+    "403": 3000000,
+    "404": 172500000
+   },
+   "pagina_total": 72,
+   "acciones_especificas": [
+    {
+     "codigo": "0020024001",
+     "nombre": "ADQUISICIÓN DE LA UNIDAD DE SOPORTE VITAL AVANZADO (AMBULANCIA TIPO UCI)",
+     "monto": 127500000,
+     "pagina_total": 73
+    },
+    {
+     "codigo": "0020024002",
+     "nombre": "EQUIPAMIENTO MÉDICO DE LA AMBULANCIA",
+     "monto": 60000000,
+     "pagina_total": 74
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "0020025000",
+   "numero_proyecto": "1885",
+   "nombre": "FASE II MODERNIZACIÓN Y FORTALECIMIENTO DE LA INFRAESTRUCTURA Y PLATAFORMA TECNOLÓGICA DE LA CONTRALORÍA GENERAL DE LA REPÚBLICA",
+   "ejecutor": "DIRECCIÓN GENERAL DE ADMINISTRACIÓN",
+   "monto": 321963047,
+   "porcentaje_del_organo": 0.01028711163935146,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 321963047
+   },
+   "partidas": {
+    "402": 103443481,
+    "403": 178408697,
+    "404": 40110869
+   },
+   "pagina_total": 75,
+   "acciones_especificas": [
+    {
+     "codigo": "0020025001",
+     "nombre": "ADQUISICIÓN DE EQUIPOS DE INFRAESTRUCTURA DE RED PERIMETRAL, CONMUTACIÓN, RESPALDO ELÉCTRICO Y COMUNICACIONES AVANZADAS",
+     "monto": 64392609,
+     "pagina_total": 76
+    },
+    {
+     "codigo": "0020025002",
+     "nombre": "ADQUISICIÓN DE EQUIPOS (ESTACIONES DE TRABAJO Y PORTÁTILES)",
+     "monto": 257570438,
+     "pagina_total": 77
+    }
+   ]
+  },
+  {
+   "tipo": "Acción centralizada",
+   "codigo": "0020001000",
+   "numero_proyecto": null,
+   "nombre": "DIRECCIÓN Y COORDINACIÓN DE LOS GASTOS DE LOS TRABAJADORES Y TRABAJADORAS",
+   "ejecutor": null,
+   "monto": 1013756870,
+   "porcentaje_del_organo": 0.03239076718282364,
+   "fuentes": {
+    "ordinarios": 1013756870,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 0
+   },
+   "partidas": {
+    "401": 1011756870,
+    "403": 2000000
+   },
+   "pagina_total": 80,
+   "acciones_especificas": [
+    {
+     "codigo": "0020001001",
+     "nombre": "ASIGNACIÓN Y CONTROL DE LOS RECURSOS PARA GASTOS DE LOS TRABAJADORES Y TRABAJADORAS",
+     "monto": 1013756870,
+     "pagina_total": 83
+    }
+   ]
+  },
+  {
+   "tipo": "Acción centralizada",
+   "codigo": "0020002000",
+   "numero_proyecto": null,
+   "nombre": "GESTIÓN ADMINISTRATIVA",
+   "ejecutor": null,
+   "monto": 27938982544,
+   "porcentaje_del_organo": 0.8926845338248388,
+   "fuentes": {
+    "ordinarios": 17797354838,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 10141627706
+   },
+   "partidas": {
+    "402": 9854438455,
+    "403": 9424405031,
+    "404": 827856695,
+    "407": 7832282363
+   },
+   "pagina_total": 87,
+   "acciones_especificas": [
+    {
+     "codigo": "0020002001",
+     "nombre": "APOYO INSTITUCIONAL A LAS ACCIONES ESPECÍFICAS DE LOS PROYECTOS DEL ORGANISMO",
+     "monto": 20106700181,
+     "pagina_total": 92
+    },
+    {
+     "codigo": "0020002003",
+     "nombre": "APOYO INSTITUCIONAL AL SECTOR PÚBLICO",
+     "monto": 7832282363,
+     "pagina_total": 93
+    }
+   ]
+  },
+  {
+   "tipo": "Acción centralizada",
+   "codigo": "0020003000",
+   "numero_proyecto": null,
+   "nombre": "PREVISIÓN Y PROTECCIÓN SOCIAL",
+   "ejecutor": null,
+   "monto": 735156337,
+   "porcentaje_del_organo": 0.023489140699726588,
+   "fuentes": {
+    "ordinarios": 735156337,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 0
+   },
+   "partidas": {
+    "407": 735156337
+   },
+   "pagina_total": 94,
+   "acciones_especificas": [
+    {
+     "codigo": "0020003001",
+     "nombre": "ASIGNACIÓN Y CONTROL DE LOS RECURSOS PARA GASTOS DE LOS PENSIONADOS, PENSIONADAS, JUBILADOS Y JUBILADAS",
+     "monto": 735156337,
+     "pagina_total": 95
+    }
+   ]
+  }
+ ],
+ "transferencias": {
+  "partida_407_total": 8567438700,
+  "con_receptor_nombrado": 7832282363,
+  "con_receptor_en_otras_partidas": 0,
+  "sin_receptor_nombrado": 735156337,
+  "sin_receptor_detalle": [
+   {
+    "proyecto_o_accion": "0020003000",
+    "partida": "407.01.01.01",
+    "denominacion": "Pensiones del personal empleado, obrero y militar",
+    "monto": 862935,
+    "pagina": 94
+   },
+   {
+    "proyecto_o_accion": "0020003000",
+    "partida": "407.01.01.02",
+    "denominacion": "Jubilaciones del personal empleado, obrero y militar",
+    "monto": 8640772,
+    "pagina": 94
+   },
+   {
+    "proyecto_o_accion": "0020003000",
+    "partida": "407.01.01.09",
+    "denominacion": "Aguinaldos al personal pensionado",
+    "monto": 781851,
+    "pagina": 94
+   },
+   {
+    "proyecto_o_accion": "0020003000",
+    "partida": "407.01.01.10",
+    "denominacion": "Aportes a caja de ahorro del personal pensionado",
+    "monto": 23399,
+    "pagina": 94
+   },
+   {
+    "proyecto_o_accion": "0020003000",
+    "partida": "407.01.01.12",
+    "denominacion": "Otras subvenciones socio - económicas del personal pensionado",
+    "monto": 120081341,
+    "pagina": 94
+   },
+   {
+    "proyecto_o_accion": "0020003000",
+    "partida": "407.01.01.13",
+    "denominacion": "Aguinaldos al personal jubilado",
+    "monto": 7983587,
+    "pagina": 94
+   },
+   {
+    "proyecto_o_accion": "0020003000",
+    "partida": "407.01.01.14",
+    "denominacion": "Aportes a caja de ahorro del personal jubilado",
+    "monto": 1034321,
+    "pagina": 94
+   },
+   {
+    "proyecto_o_accion": "0020003000",
+    "partida": "407.01.01.16",
+    "denominacion": "Otras subvenciones socio - económicas del personal jubilado",
+    "monto": 595748131,
+    "pagina": 94
+   }
+  ],
+  "n_receptores": 2,
+  "n_por_tipo": {
+   "Ente descentralizado": 2
+  }
+ },
+ "receptores": [
+  {
+   "codigo": "A0416",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fundación para los Servicios de Salud y Previsión Social de la Contraloría General de la República (SERSACON)",
+   "monto": 4021634845,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0020002000",
+     "partida": "407.01.03.02",
+     "monto": 4021634845,
+     "pagina": 88
+    }
+   ],
+   "porcentaje_del_organo": 0.12849613335663612
+  },
+  {
+   "codigo": "A0398",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fundación Instituto de Altos Estudios de Control Fiscal y Auditoría de Estado Gumersindo Torres (COFAE)",
+   "monto": 3810647518,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0020002000",
+     "partida": "407.01.03.02",
+     "monto": 3810647518,
+     "pagina": 88
+    }
+   ],
+   "porcentaje_del_organo": 0.12175483118683354
+  }
+ ]
+}

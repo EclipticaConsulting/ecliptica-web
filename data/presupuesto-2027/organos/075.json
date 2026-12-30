@@ -1,0 +1,568 @@
+{
+ "codigo": "075",
+ "nombre": "Ministerio del Poder Popular para el Ecosocialismo",
+ "tipo": "Ministerio",
+ "poder": "Ejecutivo",
+ "vicepresidencia": null,
+ "ejercicio": 2027,
+ "moneda": "VES",
+ "unidad": "bolívares",
+ "total": 446858648619,
+ "porcentaje_del_presupuesto_nacional": 0.01720335132430721,
+ "fuentes_de_financiamiento": {
+  "ordinarios": 55414292159,
+  "endeudamiento": 351515435700,
+  "deuda": 0,
+  "gestion_fiscal": 0,
+  "otras_fuentes": 39928920760
+ },
+ "fuente": {
+  "documento": "Distribución General del Presupuesto de Egresos para el Ejercicio Económico Financiero 2027",
+  "tomo": "Tomo II",
+  "paginas": [
+   321,
+   370
+  ],
+  "pagina_total": 330
+ },
+ "verificacion": {
+  "suma_proyectos_y_acciones": 446858648619,
+  "diferencia_proyectos": 0,
+  "suma_partidas": 446858648619,
+  "diferencia_partidas": 0,
+  "cuadra": true
+ },
+ "partidas": [
+  {
+   "codigo": "401",
+   "nombre": "Gastos de personal",
+   "monto": 6600324692,
+   "porcentaje": 0.014770497812670869
+  },
+  {
+   "codigo": "402",
+   "nombre": "Materiales, suministros y mercancías",
+   "monto": 101953180789,
+   "porcentaje": 0.22815532630750798
+  },
+  {
+   "codigo": "403",
+   "nombre": "Servicios no personales",
+   "monto": 70659644172,
+   "porcentaje": 0.15812526934495058
+  },
+  {
+   "codigo": "404",
+   "nombre": "Activos reales",
+   "monto": 186141603780,
+   "porcentaje": 0.4165558938050403
+  },
+  {
+   "codigo": "407",
+   "nombre": "Transferencias y donaciones",
+   "monto": 81501895186,
+   "porcentaje": 0.18238853704158703
+  },
+  {
+   "codigo": "411",
+   "nombre": "Disminución de pasivos",
+   "monto": 2000000,
+   "porcentaje": 4.475688243208284e-06
+  }
+ ],
+ "proyectos_y_acciones": [
+  {
+   "tipo": "Proyecto",
+   "codigo": "0750022000",
+   "numero_proyecto": "2200",
+   "nombre": "FORTALECIMIENTO DE UN SISTEMA INTEGRAL DE RECOLECCIÓN Y PROCESAMIENTO DE DESECHOS SÓLIDOS CON VISIÓN ECOSOCIALISTA",
+   "ejecutor": "OFICINA DE GESTIÓN ADMINISTRATIVA",
+   "monto": 351515435700,
+   "porcentaje_del_organo": 0.7866367514343637,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 351515435700,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 0
+   },
+   "partidas": {
+    "402": 85242493140,
+    "403": 65909144184,
+    "404": 184545603780,
+    "407": 15818194596
+   },
+   "pagina_total": 332,
+   "acciones_especificas": [
+    {
+     "codigo": "0750022001",
+     "nombre": "SANEAMIENTO Y OPERACIÓN CONTROLADA DE SITIOS DE DISPOSICIÓN FINAL.",
+     "monto": 158181946092,
+     "pagina_total": 335
+    },
+    {
+     "codigo": "0750022002",
+     "nombre": "DOTACIÓN Y EQUIPAMIENTO DE SITIOS DE DISPOSICIÓN FINAL",
+     "monto": 105454630692,
+     "pagina_total": 336
+    },
+    {
+     "codigo": "0750022003",
+     "nombre": "ESTUDIOS DE EVALUACIÓN DE LINEA BASE",
+     "monto": 87878858916,
+     "pagina_total": 337
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "0759999000",
+   "numero_proyecto": null,
+   "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DE LOS ENTES DESCENTRALIZADOS",
+   "ejecutor": "OFICINA DE GESTIÓN ADMINISTRATIVA",
+   "monto": 21478317822,
+   "porcentaje_del_organo": 0.04806512727990818,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 21478317822
+   },
+   "partidas": {
+    "407": 21478317822
+   },
+   "pagina_total": 338,
+   "acciones_especificas": [
+    {
+     "codigo": "0759999001",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE INSTITUTO NACIONAL DE PARQUES (INPARQUES)",
+     "monto": 7514460000,
+     "pagina_total": 340
+    },
+    {
+     "codigo": "0759999002",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE SERVICIOS AMBIENTALES PARA EL ECOSOCIALISMO (SAEC)",
+     "monto": 7432585395,
+     "pagina_total": 341
+    },
+    {
+     "codigo": "0759999003",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE FUNDACIÓN DE EDUCACIÓN AMBIENTAL",
+     "monto": 250252200,
+     "pagina_total": 342
+    },
+    {
+     "codigo": "0759999004",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE FUNDACIÓN NACIONAL DE PARQUES ZOOLÓGICOS, ZOOCRIADEROS Y ACUARIOS",
+     "monto": 118645740,
+     "pagina_total": 343
+    },
+    {
+     "codigo": "0759999005",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE FUNDACIÓN MISIÓN ARBOL",
+     "monto": 216575009,
+     "pagina_total": 344
+    },
+    {
+     "codigo": "0759999006",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE EMPRESA NACIONAL FORESTAL, S.A.",
+     "monto": 1175151240,
+     "pagina_total": 345
+    },
+    {
+     "codigo": "0759999007",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE COMPAÑÍA NACIONAL DE REFORESTACIÓN (CONARE)",
+     "monto": 4770648238,
+     "pagina_total": 346
+    }
+   ]
+  },
+  {
+   "tipo": "Acción centralizada",
+   "codigo": "0750001000",
+   "numero_proyecto": null,
+   "nombre": "DIRECCIÓN Y COORDINACIÓN DE LOS GASTOS DE LOS TRABAJADORES Y TRABAJADORAS",
+   "ejecutor": null,
+   "monto": 6600524692,
+   "porcentaje_del_organo": 0.01477094538149519,
+   "fuentes": {
+    "ordinarios": 6600524692,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 0
+   },
+   "partidas": {
+    "401": 6600324692,
+    "403": 200000
+   },
+   "pagina_total": 350,
+   "acciones_especificas": [
+    {
+     "codigo": "0750001001",
+     "nombre": "ASIGNACIÓN Y CONTROL DE LOS RECURSOS PARA GASTOS DE LOS TRABAJADORES Y TRABAJADORAS",
+     "monto": 6600524692,
+     "pagina_total": 355
+    }
+   ]
+  },
+  {
+   "tipo": "Acción centralizada",
+   "codigo": "0750002000",
+   "numero_proyecto": null,
+   "nombre": "GESTIÓN ADMINISTRATIVA",
+   "ejecutor": null,
+   "monto": 66936711659,
+   "porcentaje_del_organo": 0.1497939267056046,
+   "fuentes": {
+    "ordinarios": 48486108721,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 18450602938
+   },
+   "partidas": {
+    "402": 16710687649,
+    "403": 4750299988,
+    "404": 1596000000,
+    "407": 43877724022,
+    "411": 2000000
+   },
+   "pagina_total": 359,
+   "acciones_especificas": [
+    {
+     "codigo": "0750002001",
+     "nombre": "APOYO INSTITUCIONAL A LAS ACCIONES ESPECÍFICAS DE LOS PROYECTOS DEL ORGANISMO",
+     "monto": 23058987637,
+     "pagina_total": 365
+    },
+    {
+     "codigo": "0750002002",
+     "nombre": "APOYO INSTITUCIONAL AL SECTOR PRIVADO Y AL SECTOR EXTERNO",
+     "monto": 70000000,
+     "pagina_total": 366
+    },
+    {
+     "codigo": "0750002003",
+     "nombre": "APOYO INSTITUCIONAL AL SECTOR PÚBLICO",
+     "monto": 43807724022,
+     "pagina_total": 367
+    }
+   ]
+  },
+  {
+   "tipo": "Acción centralizada",
+   "codigo": "0750003000",
+   "numero_proyecto": null,
+   "nombre": "PREVISIÓN Y PROTECCIÓN SOCIAL",
+   "ejecutor": null,
+   "monto": 327658746,
+   "porcentaje_del_organo": 0.0007332491986282847,
+   "fuentes": {
+    "ordinarios": 327658746,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 0
+   },
+   "partidas": {
+    "407": 327658746
+   },
+   "pagina_total": 368,
+   "acciones_especificas": [
+    {
+     "codigo": "0750003001",
+     "nombre": "ASIGNACIÓN Y CONTROL DE LOS RECURSOS PARA GASTOS DE LOS PENSIONADOS, PENSIONADAS, JUBILADOS Y",
+     "monto": 327658746,
+     "pagina_total": 370
+    }
+   ]
+  }
+ ],
+ "transferencias": {
+  "partida_407_total": 81501895186,
+  "con_receptor_nombrado": 65356041844,
+  "con_receptor_en_otras_partidas": 0,
+  "sin_receptor_nombrado": 16145853342,
+  "sin_receptor_detalle": [
+   {
+    "proyecto_o_accion": "0750022000",
+    "partida": "407.12.02.02",
+    "denominacion": "Donaciones de capital de Organismos del Sector Público a Consejos",
+    "monto": 15818194596,
+    "pagina": 332
+   },
+   {
+    "proyecto_o_accion": "0750003000",
+    "partida": "407.01.01.01",
+    "denominacion": "Pensiones del personal empleado, obrero y militar",
+    "monto": 18383886,
+    "pagina": 368
+   },
+   {
+    "proyecto_o_accion": "0750003000",
+    "partida": "407.01.01.02",
+    "denominacion": "Jubilaciones del personal empleado, obrero y militar",
+    "monto": 107586416,
+    "pagina": 368
+   },
+   {
+    "proyecto_o_accion": "0750003000",
+    "partida": "407.01.01.09",
+    "denominacion": "Aguinaldos al personal pensionado",
+    "monto": 20633818,
+    "pagina": 368
+   },
+   {
+    "proyecto_o_accion": "0750003000",
+    "partida": "407.01.01.10",
+    "denominacion": "Aportes a caja de ahorro del personal pensionado",
+    "monto": 1097592,
+    "pagina": 368
+   },
+   {
+    "proyecto_o_accion": "0750003000",
+    "partida": "407.01.01.11",
+    "denominacion": "Aportes a los servicios de salud, accidentes personales y gastos funerarios al",
+    "monto": 37091067,
+    "pagina": 368
+   },
+   {
+    "proyecto_o_accion": "0750003000",
+    "partida": "407.01.01.13",
+    "denominacion": "Aguinaldos al personal jubilado",
+    "monto": 32326747,
+    "pagina": 368
+   },
+   {
+    "proyecto_o_accion": "0750003000",
+    "partida": "407.01.01.14",
+    "denominacion": "Aportes a caja de ahorro del personal jubilado",
+    "monto": 3050115,
+    "pagina": 368
+   },
+   {
+    "proyecto_o_accion": "0750003000",
+    "partida": "407.01.01.15",
+    "denominacion": "Aportes a los servicios de salud, accidentes personales y gastos funerarios del",
+    "monto": 107489105,
+    "pagina": 368
+   }
+  ],
+  "n_receptores": 11,
+  "n_por_tipo": {
+   "Ente descentralizado": 10,
+   "Organismo internacional": 1
+  }
+ },
+ "receptores": [
+  {
+   "codigo": "A0052",
+   "tipo": "Ente descentralizado",
+   "nombre": "Instituto Nacional de Parques (INPARQUES)",
+   "monto": 34243410379,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0759999000",
+     "partida": "407.01.03.02",
+     "monto": 7514460000,
+     "pagina": 339
+    },
+    {
+     "proyecto_o_accion": "0750002000",
+     "partida": "407.01.03.02",
+     "monto": 26728950379,
+     "pagina": 360
+    }
+   ],
+   "porcentaje_del_organo": 0.07663141462032341
+  },
+  {
+   "codigo": "A0069",
+   "tipo": "Ente descentralizado",
+   "nombre": "Servicios Ambientales para el Ecosocialismo (SAEC)",
+   "monto": 21088940501,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0759999000",
+     "partida": "407.01.03.02",
+     "monto": 7432585395,
+     "pagina": 339
+    },
+    {
+     "proyecto_o_accion": "0750002000",
+     "partida": "407.01.03.02",
+     "monto": 13656355106,
+     "pagina": 360
+    }
+   ],
+   "porcentaje_del_organo": 0.04719376153102236
+  },
+  {
+   "codigo": "A0639",
+   "tipo": "Ente descentralizado",
+   "nombre": "Compañía Nacional de Reforestación (CONARE)",
+   "monto": 5292070514,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0759999000",
+     "partida": "407.01.03.07",
+     "monto": 4770648238,
+     "pagina": 339
+    },
+    {
+     "proyecto_o_accion": "0750002000",
+     "partida": "407.01.03.07",
+     "monto": 521422276,
+     "pagina": 360
+    }
+   ],
+   "porcentaje_del_organo": 0.01184282889086951
+  },
+  {
+   "codigo": "A0587",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fundación Misión Arbol",
+   "monto": 1681172143,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0759999000",
+     "partida": "407.01.03.02",
+     "monto": 216575009,
+     "pagina": 339
+    },
+    {
+     "proyecto_o_accion": "0750002000",
+     "partida": "407.01.03.02",
+     "monto": 1464597134,
+     "pagina": 360
+    }
+   ],
+   "porcentaje_del_organo": 0.003762201197617188
+  },
+  {
+   "codigo": "A0232",
+   "tipo": "Ente descentralizado",
+   "nombre": "Empresa Nacional Forestal, S.A.",
+   "monto": 1390609668,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0759999000",
+     "partida": "407.01.03.07",
+     "monto": 1175151240,
+     "pagina": 339
+    },
+    {
+     "proyecto_o_accion": "0750002000",
+     "partida": "407.01.03.07",
+     "monto": 215458428,
+     "pagina": 360
+    }
+   ],
+   "porcentaje_del_organo": 0.0031119676709796874
+  },
+  {
+   "codigo": "A0324",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fundación de Educación Ambiental",
+   "monto": 695511076,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0759999000",
+     "partida": "407.01.03.02",
+     "monto": 250252200,
+     "pagina": 339
+    },
+    {
+     "proyecto_o_accion": "0750002000",
+     "partida": "407.01.03.02",
+     "monto": 445258876,
+     "pagina": 360
+    }
+   ],
+   "porcentaje_del_organo": 0.0015564453729371716
+  },
+  {
+   "codigo": "A0064",
+   "tipo": "Ente descentralizado",
+   "nombre": "Instituto para el Control y la Conservación del Lago de Maracaibo y su Cuenca Hidrográfica (ICLAM)",
+   "monto": 573654216,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0750002000",
+     "partida": "407.01.03.02",
+     "monto": 573654216,
+     "pagina": 360
+    }
+   ],
+   "porcentaje_del_organo": 0.0012837487151090327
+  },
+  {
+   "codigo": "A0354",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fundación Nacional de Parques Zoológicos, Zoocriaderos y Acuarios",
+   "monto": 235685226,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0759999000",
+     "partida": "407.01.03.02",
+     "monto": 118645740,
+     "pagina": 339
+    },
+    {
+     "proyecto_o_accion": "0750002000",
+     "partida": "407.01.03.02",
+     "monto": 117039486,
+     "pagina": 360
+    }
+   ],
+   "porcentaje_del_organo": 0.0005274267975530437
+  },
+  {
+   "codigo": "I0079",
+   "tipo": "Organismo internacional",
+   "nombre": "Organización de las Naciones Unidas para la Agricultura y la Alimentación (FAO)",
+   "monto": 70000000,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0750002000",
+     "partida": "407.02.01.04",
+     "monto": 70000000,
+     "pagina": 360
+    }
+   ],
+   "porcentaje_del_organo": 0.00015664908851228994
+  },
+  {
+   "codigo": "A0779",
+   "tipo": "Ente descentralizado",
+   "nombre": "Universidad Popular del Ambiente \"Fruto Vivas\"",
+   "monto": 50000000,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0750002000",
+     "partida": "407.01.03.02",
+     "monto": 50000000,
+     "pagina": 360
+    }
+   ],
+   "porcentaje_del_organo": 0.0001118922060802071
+  },
+  {
+   "codigo": "A0103",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fundación Instituto Forestal Latinoamericano",
+   "monto": 34988121,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0750002000",
+     "partida": "407.01.03.02",
+     "monto": 34988121,
+     "pagina": 360
+    }
+   ],
+   "porcentaje_del_organo": 7.829796090582443e-05
+  }
+ ]
+}

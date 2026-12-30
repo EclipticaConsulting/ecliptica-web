@@ -1,0 +1,8014 @@
+{
+ "codigo": "026",
+ "nombre": "Ministerio del Poder Popular para Relaciones Interiores, Justicia y Paz",
+ "tipo": "Ministerio",
+ "poder": "Ejecutivo",
+ "vicepresidencia": "Vicepresidencia Sectorial de Política, Seguridad Ciudadana y Paz",
+ "ejercicio": 2027,
+ "moneda": "VES",
+ "unidad": "bolívares",
+ "total": 3211695165429,
+ "porcentaje_del_presupuesto_nacional": 0.12364518500024127,
+ "fuentes_de_financiamiento": {
+  "ordinarios": 2908780801554,
+  "endeudamiento": 12103922600,
+  "deuda": 0,
+  "gestion_fiscal": 0,
+  "otras_fuentes": 290810441275
+ },
+ "fuente": {
+  "documento": "Distribución General del Presupuesto de Egresos para el Ejercicio Económico Financiero 2027",
+  "tomo": "Tomo I",
+  "paginas": [
+   883,
+   1019
+  ],
+  "pagina_total": 896
+ },
+ "verificacion": {
+  "suma_proyectos_y_acciones": 3211695165429,
+  "diferencia_proyectos": 0,
+  "suma_partidas": 3211695165429,
+  "diferencia_partidas": 0,
+  "cuadra": true
+ },
+ "partidas": [
+  {
+   "codigo": "401",
+   "nombre": "Gastos de personal",
+   "monto": 80646023374,
+   "porcentaje": 0.025110111396025894
+  },
+  {
+   "codigo": "402",
+   "nombre": "Materiales, suministros y mercancías",
+   "monto": 25206868980,
+   "porcentaje": 0.007848462472817843
+  },
+  {
+   "codigo": "403",
+   "nombre": "Servicios no personales",
+   "monto": 49423282141,
+   "porcentaje": 0.015388534588524162
+  },
+  {
+   "codigo": "404",
+   "nombre": "Activos reales",
+   "monto": 18161270850,
+   "porcentaje": 0.0056547305751460135
+  },
+  {
+   "codigo": "406",
+   "nombre": "Gastos de defensa y seguridad del estado",
+   "monto": 266668252750,
+   "porcentaje": 0.08303037461974694
+  },
+  {
+   "codigo": "407",
+   "nombre": "Transferencias y donaciones",
+   "monto": 2771589467334,
+   "porcentaje": 0.8629677863477392
+  }
+ ],
+ "proyectos_y_acciones": [
+  {
+   "tipo": "Proyecto",
+   "codigo": "0260034000",
+   "numero_proyecto": "1406",
+   "nombre": "GARANTIZAR EL FUNCIONAMIENTO INSTITUCIONAL DEL MPPRIJP Y SUS ENTES",
+   "ejecutor": "OFICINA DE GESTIÓN ADMINISTRATIVA",
+   "monto": 5992829047,
+   "porcentaje_del_organo": 0.0018659395547583084,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 5992829047
+   },
+   "partidas": {
+    "402": 2167875660,
+    "403": 2664760572,
+    "404": 1160192815
+   },
+   "pagina_total": 897,
+   "acciones_especificas": [
+    {
+     "codigo": "0260034001",
+     "nombre": "ACONDICIONAR ESPACIOS FÍSICOS INSTITUCIONALES.",
+     "monto": 2996414524,
+     "pagina_total": 899
+    },
+    {
+     "codigo": "0260034002",
+     "nombre": "DOTAR A LAS DEPENDENCIAS DEL MPPRIJP Y SUS ENTES ADSCRITOS.",
+     "monto": 1797848714,
+     "pagina_total": 900
+    },
+    {
+     "codigo": "0260034003",
+     "nombre": "EJECUTAR MANTENIMIENTO PREVENTIVO Y CORRECTIVO DE BIENES INSTITUCIONALES.",
+     "monto": 1198565809,
+     "pagina_total": 901
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "0260035000",
+   "numero_proyecto": "1618",
+   "nombre": "NEUTRALIZAR LAS AMENAZAS QUE ATENTEN CONTRA LA SEGURIDAD DEL ESTADO",
+   "ejecutor": "SERVICIO BOLIVARIANO DE INTELIGENCIA NACIONAL (SEBIN)",
+   "monto": 244736862153,
+   "porcentaje_del_organo": 0.07620177182049263,
+   "fuentes": {
+    "ordinarios": 130487786713,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 114249075440
+   },
+   "partidas": {
+    "406": 244736862153
+   },
+   "pagina_total": 902,
+   "acciones_especificas": [
+    {
+     "codigo": "0260035001",
+     "nombre": "DESARROLLAR OPERACIONES ESTRATÉGICAS CON HERRAMIENTAS TECNOLÓGICAS DE VANGUARDIA",
+     "monto": 224227955285,
+     "pagina_total": 904
+    },
+    {
+     "codigo": "0260035002",
+     "nombre": "BRINDAR ATENCIÓN MÉDICA Y SERVICIO FUNERARIO A LOS FUNCIONARIOS Y SUS FAMILIARES.",
+     "monto": 20508906868,
+     "pagina_total": 905
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "0260037000",
+   "numero_proyecto": "1714",
+   "nombre": "OPTIMIZAR LAS CAPACIDADES DE INVESTIGACIÓN CIENTÍFICA Y RESPUESTA TÁCTICO",
+   "ejecutor": "CUERPO DE INVESTIGACIONES CIENTÍFICAS, PENALES Y CRIMINALÍSTICAS (CICPC)",
+   "monto": 5717904998,
+   "porcentaje_del_organo": 0.0017803386384698295,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 5717904998
+   },
+   "partidas": {
+    "402": 523000,
+    "403": 1107336232,
+    "404": 4610045766
+   },
+   "pagina_total": 906,
+   "acciones_especificas": [
+    {
+     "codigo": "0260037001",
+     "nombre": "POTENCIAR Y ACTUALIZAR LA PLATAFORMA TECNOLÓGICA DE LA INSTITUCIÓN.",
+     "monto": 3430904998,
+     "pagina_total": 908
+    },
+    {
+     "codigo": "0260037002",
+     "nombre": "DOTAR DE REACTIVOS, INSUMOS, MATERIALES Y EQUIPOS TÉCNICOS-CIENTÍFICOS.",
+     "monto": 2287000000,
+     "pagina_total": 909
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "0260038000",
+   "numero_proyecto": "1747",
+   "nombre": "FORTALECER LOS EQUIPOS TÁCTICOS DE BÚSQUEDA Y RECASTE URBANO A NIVEL",
+   "ejecutor": "DIRECCIÓN NACIONAL DE PROTECCIÓN CIVIL Y ADMINISTRACIÓN DE DESASTRES",
+   "monto": 157234173,
+   "porcentaje_del_organo": 4.8956754891461675e-05,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 157234173
+   },
+   "partidas": {
+    "402": 80234173,
+    "403": 39800000,
+    "404": 37200000
+   },
+   "pagina_total": 912,
+   "acciones_especificas": [
+    {
+     "codigo": "0260038001",
+     "nombre": "DOTAR DE MATERIALES, INSUMOS, EQUIPOS ESPECIALIZADOS Y VEHÍCULOS",
+     "monto": 100000000,
+     "pagina_total": 916
+    },
+    {
+     "codigo": "0260038002",
+     "nombre": "FORMAR Y CAPACITAR A LOS FUNCIONARIOS EN MATERIA DE BÚSQUEDA Y RESCATE URBANO.",
+     "monto": 21234173,
+     "pagina_total": 918
+    },
+    {
+     "codigo": "0260038003",
+     "nombre": "ACONDICIONAR LAS SEDES A NIVEL NACIONAL.",
+     "monto": 36000000,
+     "pagina_total": 919
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "0260039000",
+   "numero_proyecto": "1754",
+   "nombre": "GARANTIZAR LA OPERATIVIDAD DE LA DIRECCIÓN NACIONAL DE CENTROS DE COMANDO,",
+   "ejecutor": "DIRECCION NACIONAL DE CENTROS DE COMANDO, CONTROL Y TELECOMUNICACIONES",
+   "monto": 2194164545,
+   "porcentaje_del_organo": 0.0006831795771336586,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 2194164545
+   },
+   "partidas": {
+    "402": 857194443,
+    "403": 595635071,
+    "404": 741335031
+   },
+   "pagina_total": 923,
+   "acciones_especificas": [
+    {
+     "codigo": "0260039001",
+     "nombre": "ADQUIRIR EQUIPOS TECNOLÓGICOS Y DE TELECOMUNICACIÓN.",
+     "monto": 675321579,
+     "pagina_total": 927
+    },
+    {
+     "codigo": "0260039002",
+     "nombre": "REALIZAR MANTENIMIENTO A LAS SEDES A NIVEL NACIONAL.",
+     "monto": 412009434,
+     "pagina_total": 932
+    },
+    {
+     "codigo": "0260039003",
+     "nombre": "DOTAR DE VEHÌCULOS EL PARQUE AUTOMOTOR.",
+     "monto": 534662498,
+     "pagina_total": 934
+    },
+    {
+     "codigo": "0260039004",
+     "nombre": "OPTIMIZAR LA INFRAESTRUCTURA DE LOS CENTROS DE COMANDO A NIVEL NACIONAL.",
+     "monto": 572171034,
+     "pagina_total": 937
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "0260040000",
+   "numero_proyecto": "2196",
+   "nombre": "CONSOLIDAR EL CUERPO DE POLICÍA NACIONAL BOLIVARIANA",
+   "ejecutor": "CUERPO DE POLICÍA NACIONAL BOLIVARIANA",
+   "monto": 13862588467,
+   "porcentaje_del_organo": 0.004316284003606025,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 13862588467
+   },
+   "partidas": {
+    "402": 1756325342,
+    "403": 11800335125,
+    "404": 305928000
+   },
+   "pagina_total": 939,
+   "acciones_especificas": [
+    {
+     "codigo": "0260040001",
+     "nombre": "REMODELAR Y ADECUAR LOS ESPACIOS FÍSICOS",
+     "monto": 8850251343,
+     "pagina_total": 941
+    },
+    {
+     "codigo": "0260040002",
+     "nombre": "DOTAR INTEGRALMENTE LAS SEDES POLICIALES",
+     "monto": 5012337124,
+     "pagina_total": 943
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "0260041000",
+   "numero_proyecto": "1477",
+   "nombre": "POTENCIAR EL CENTRO DE FORMACIÓN Y CAPACITACIÓN CONTRA LA DELINCUENCIA",
+   "ejecutor": "OFICINA NACIONAL CONTRA LA DELINCUENCIA ORGANIZADA",
+   "monto": 157234173,
+   "porcentaje_del_organo": 4.8956754891461675e-05,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 157234173
+   },
+   "partidas": {
+    "402": 35546694,
+    "403": 21687479,
+    "404": 100000000
+   },
+   "pagina_total": 944,
+   "acciones_especificas": [
+    {
+     "codigo": "0260041001",
+     "nombre": "ACONDICIONAR EL CENTRO ESPECIALIZADO DE FORMACIÓN Y CAPACITACIÓN.",
+     "monto": 116000000,
+     "pagina_total": 946
+    },
+    {
+     "codigo": "0260041002",
+     "nombre": "EQUIPAR DE MATERIALES, MOBILIARIOS Y EQUIPOS TECNOLÓGICOS.",
+     "monto": 41234173,
+     "pagina_total": 947
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "0269997000",
+   "numero_proyecto": null,
+   "nombre": "TRANSFERENCIAS PARA FINANCIAR LOS PROGRAMAS Y PROYECTOS DE ENTIDADES",
+   "ejecutor": "OFICINA DE GESTIÓN ADMINISTRATIVA",
+   "monto": 10516946133,
+   "porcentaje_del_organo": 0.0032745779382194902,
+   "fuentes": {
+    "ordinarios": 10516946133,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 0
+   },
+   "partidas": {
+    "407": 10516946133
+   },
+   "pagina_total": 948,
+   "acciones_especificas": [
+    {
+     "codigo": "0269997001",
+     "nombre": "TRANSFERENCIAS PARA FINANCIAR LOS PROGRAMAS Y PROYECTOS DE ENTIDADES FEDERALES",
+     "monto": 7295867587,
+     "pagina_total": 959
+    },
+    {
+     "codigo": "0269997002",
+     "nombre": "TRANSFERENCIAS PARA FINANCIAR LOS PROGRAMAS Y PROYECTOS DE MUNICIPIOS",
+     "monto": 3221078546,
+     "pagina_total": 960
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "0269999000",
+   "numero_proyecto": null,
+   "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DE LOS ENTES",
+   "ejecutor": "OFICINA DE GESTIÓN ADMINISTRATIVA",
+   "monto": 94393139544,
+   "porcentaje_del_organo": 0.029390441708184813,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 12103922600,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 82289216944
+   },
+   "partidas": {
+    "407": 94393139544
+   },
+   "pagina_total": 961,
+   "acciones_especificas": [
+    {
+     "codigo": "0269999001",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE INSTITUTO AUTÓNOMO DE PREVISIÓN SOCIAL DEL CUERPO DE INVESTIGACIONES CIENTÍFICAS,",
+     "monto": 288446728,
+     "pagina_total": 963
+    },
+    {
+     "codigo": "0269999002",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE CUERPO NACIONAL CONTRA LA CORRUPCIÓN",
+     "monto": 651398718,
+     "pagina_total": 964
+    },
+    {
+     "codigo": "0269999003",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE FUNDACIÓN GRAN MISION CUADRANTES DE PAZ (FUNDACUPAZ)",
+     "monto": 4551287610,
+     "pagina_total": 965
+    },
+    {
+     "codigo": "0269999004",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE FUNDACIÓN FONDO ADMINISTRATIVO DE SALUD PARA EL MINISTERIO DEL PODER POPULAR PARA",
+     "monto": 9400392396,
+     "pagina_total": 966
+    },
+    {
+     "codigo": "0269999005",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE FUNDACIÓN FONDO INTERGUBERNAMENTAL DEL SERVICIO DE LA POLICÍA (FISPOL)",
+     "monto": 2402158223,
+     "pagina_total": 967
+    },
+    {
+     "codigo": "0269999006",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE FUNDACIÓN VENEZOLANA PARA LA PREVENCIÓN Y TRATAMIENTO DEL CONSUMO DE DROGAS",
+     "monto": 20379215037,
+     "pagina_total": 968
+    },
+    {
+     "codigo": "0269999007",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE UNIVERSIDAD NACIONAL EXPERIMENTAL DE LA SEGURIDAD (UNES)",
+     "monto": 30725217450,
+     "pagina_total": 969
+    },
+    {
+     "codigo": "0269999008",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE SERVICIO ADMINISTRATIVO DE IDENTIFICACIÓN, MIGRACIÓN Y EXTRANJERÍA (SAIME)",
+     "monto": 12556271851,
+     "pagina_total": 970
+    },
+    {
+     "codigo": "0269999009",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE FONDO NACIONAL DE BOMBEROS Y BOMBERAS Y ADMINISTRACIÓN DE EMERGENCIAS DE",
+     "monto": 592006322,
+     "pagina_total": 971
+    },
+    {
+     "codigo": "0269999010",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE INSTITUTO NACIONAL CONTRA LA DISCRIMINACIÓN RACIAL",
+     "monto": 67386074,
+     "pagina_total": 972
+    },
+    {
+     "codigo": "0269999011",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE SERVICIO NACIONAL PARA EL DESARME",
+     "monto": 675436535,
+     "pagina_total": 973
+    },
+    {
+     "codigo": "0269999012",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE INSTITUTO NACIONAL DE METEOROLOGÍA E HIDROLOGÍA (INAMEH)",
+     "monto": 12103922600,
+     "pagina_total": 974
+    }
+   ]
+  },
+  {
+   "tipo": "Acción centralizada",
+   "codigo": "0260001000",
+   "numero_proyecto": null,
+   "nombre": "DIRECCIÓN Y COORDINACIÓN DE LOS GASTOS DE LOS TRABAJADORES Y",
+   "ejecutor": null,
+   "monto": 81942530009,
+   "porcentaje_del_organo": 0.025513794363499185,
+   "fuentes": {
+    "ordinarios": 81942530009,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 0
+   },
+   "partidas": {
+    "401": 80646023374,
+    "403": 1296506635
+   },
+   "pagina_total": 979,
+   "acciones_especificas": [
+    {
+     "codigo": "0260001001",
+     "nombre": "ASIGNACIÓN Y CONTROL DE LOS RECURSOS PARA GASTOS DE LOS TRABAJADORES Y TRABAJADORAS",
+     "monto": 81942530009,
+     "pagina_total": 986
+    }
+   ]
+  },
+  {
+   "tipo": "Acción centralizada",
+   "codigo": "0260002000",
+   "numero_proyecto": null,
+   "nombre": "GESTIÓN ADMINISTRATIVA",
+   "ejecutor": null,
+   "monto": 198110307949,
+   "porcentaje_del_organo": 0.0616840321838382,
+   "fuentes": {
+    "ordinarios": 131920114461,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 66190193488
+   },
+   "partidas": {
+    "402": 20309169668,
+    "403": 31897221027,
+    "404": 11206569238,
+    "406": 21931390597,
+    "407": 112765957419
+   },
+   "pagina_total": 992,
+   "acciones_especificas": [
+    {
+     "codigo": "0260002001",
+     "nombre": "APOYO INSTITUCIONAL A LAS ACCIONES ESPECÍFICAS DE LOS PROYECTOS DEL ORGANISMO",
+     "monto": 85344350530,
+     "pagina_total": 1000
+    },
+    {
+     "codigo": "0260002003",
+     "nombre": "APOYO INSTITUCIONAL AL SECTOR PÚBLICO",
+     "monto": 112765957419,
+     "pagina_total": 1001
+    }
+   ]
+  },
+  {
+   "tipo": "Acción centralizada",
+   "codigo": "0260003000",
+   "numero_proyecto": null,
+   "nombre": "PREVISIÓN Y PROTECCIÓN SOCIAL",
+   "ejecutor": null,
+   "monto": 1784405475,
+   "porcentaje_del_organo": 0.0005555961519036783,
+   "fuentes": {
+    "ordinarios": 1784405475,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 0
+   },
+   "partidas": {
+    "407": 1784405475
+   },
+   "pagina_total": 1002,
+   "acciones_especificas": [
+    {
+     "codigo": "0260003001",
+     "nombre": "ASIGNACIÓN Y CONTROL DE LOS RECURSOS PARA GASTOS DE LOS PENSIONADOS, PENSIONADAS, JUBILADOS Y",
+     "monto": 1784405475,
+     "pagina_total": 1004
+    }
+   ]
+  },
+  {
+   "tipo": "Acción centralizada",
+   "codigo": "0260004000",
+   "numero_proyecto": null,
+   "nombre": "ASIGNACIONES PREDETERMINADAS",
+   "ejecutor": null,
+   "monto": 2552129018763,
+   "porcentaje_del_organo": 0.7946361305501113,
+   "fuentes": {
+    "ordinarios": 2552129018763,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 0
+   },
+   "partidas": {
+    "407": 2552129018763
+   },
+   "pagina_total": 1005,
+   "acciones_especificas": [
+    {
+     "codigo": "0260004001",
+     "nombre": "ASIGNACIÓN Y CONTROL DE LOS APORTES CONSTITUCIONALES Y LEGALES",
+     "monto": 2552129018763,
+     "pagina_total": 1019
+    }
+   ]
+  }
+ ],
+ "transferencias": {
+  "partida_407_total": 2771589467334,
+  "con_receptor_nombrado": 2769805061859,
+  "con_receptor_en_otras_partidas": 0,
+  "sin_receptor_nombrado": 1784405475,
+  "sin_receptor_detalle": [
+   {
+    "proyecto_o_accion": "0260003000",
+    "partida": "407.01.01.01",
+    "denominacion": "Pensiones del personal empleado, obrero y militar",
+    "monto": 18562019,
+    "pagina": 1002
+   },
+   {
+    "proyecto_o_accion": "0260003000",
+    "partida": "407.01.01.02",
+    "denominacion": "Jubilaciones del personal empleado, obrero y militar",
+    "monto": 72167567,
+    "pagina": 1002
+   },
+   {
+    "proyecto_o_accion": "0260003000",
+    "partida": "407.01.01.09",
+    "denominacion": "Aguinaldos al personal pensionado",
+    "monto": 502472062,
+    "pagina": 1002
+   },
+   {
+    "proyecto_o_accion": "0260003000",
+    "partida": "407.01.01.10",
+    "denominacion": "Aportes a caja de ahorro del personal pensionado",
+    "monto": 2249248,
+    "pagina": 1002
+   },
+   {
+    "proyecto_o_accion": "0260003000",
+    "partida": "407.01.01.11",
+    "denominacion": "Aportes a los servicios de salud, accidentes personales y gastos funerarios al",
+    "monto": 61310602,
+    "pagina": 1002
+   },
+   {
+    "proyecto_o_accion": "0260003000",
+    "partida": "407.01.01.12",
+    "denominacion": "Otras subvenciones socio - económicas del personal pensionado",
+    "monto": 10000002,
+    "pagina": 1002
+   },
+   {
+    "proyecto_o_accion": "0260003000",
+    "partida": "407.01.01.13",
+    "denominacion": "Aguinaldos al personal jubilado",
+    "monto": 832169902,
+    "pagina": 1002
+   },
+   {
+    "proyecto_o_accion": "0260003000",
+    "partida": "407.01.01.14",
+    "denominacion": "Aportes a caja de ahorro del personal jubilado",
+    "monto": 8904941,
+    "pagina": 1002
+   },
+   {
+    "proyecto_o_accion": "0260003000",
+    "partida": "407.01.01.15",
+    "denominacion": "Aportes a los servicios de salud, accidentes personales y gastos funerarios del",
+    "monto": 270588172,
+    "pagina": 1002
+   },
+   {
+    "proyecto_o_accion": "0260003000",
+    "partida": "407.01.01.16",
+    "denominacion": "Otras subvenciones socio - económicas del personal jubilado",
+    "monto": 5980960,
+    "pagina": 1002
+   }
+  ],
+  "n_receptores": 379,
+  "n_por_tipo": {
+   "Ente descentralizado": 18,
+   "Estado, municipio o entidad": 361
+  }
+ },
+ "receptores": [
+  {
+   "codigo": "E7200",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Estado Zulia",
+   "monto": 216595259465,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.10",
+     "monto": 684275739,
+     "pagina": 949
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.01",
+     "monto": 215910983726,
+     "pagina": 1006
+    }
+   ],
+   "porcentaje_del_organo": 0.06743954463563433
+  },
+  {
+   "codigo": "E6400",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Estado Miranda",
+   "monto": 167015155990,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.10",
+     "monto": 588704875,
+     "pagina": 949
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.01",
+     "monto": 166426451115,
+     "pagina": 1006
+    }
+   ],
+   "porcentaje_del_organo": 0.05200218183461725
+  },
+  {
+   "codigo": "E5700",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Estado Carabobo",
+   "monto": 134746130637,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.10",
+     "monto": 546343987,
+     "pagina": 949
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.01",
+     "monto": 134199786650,
+     "pagina": 1006
+    }
+   ],
+   "porcentaje_del_organo": 0.04195483185559467
+  },
+  {
+   "codigo": "E6200",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Estado Lara",
+   "monto": 113712128358,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.10",
+     "monto": 433129774,
+     "pagina": 949
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.01",
+     "monto": 113278998584,
+     "pagina": 1006
+    }
+   ],
+   "porcentaje_del_organo": 0.03540564172528216
+  },
+  {
+   "codigo": "E5000",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Distrito Capital",
+   "monto": 110058929614,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.10",
+     "monto": 356540598,
+     "pagina": 949
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.01",
+     "monto": 109566911410,
+     "pagina": 1006
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.07.01.00",
+     "monto": 135477606,
+     "pagina": 1018
+    }
+   ],
+   "porcentaje_del_organo": 0.03426817426469518
+  },
+  {
+   "codigo": "E5600",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Estado Bolívar",
+   "monto": 108962944068,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.10",
+     "monto": 271566181,
+     "pagina": 949
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.01",
+     "monto": 108691377887,
+     "pagina": 1006
+    }
+   ],
+   "porcentaje_del_organo": 0.033926925955142864
+  },
+  {
+   "codigo": "E5400",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Estado Aragua",
+   "monto": 105086974576,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.10",
+     "monto": 340560067,
+     "pagina": 949
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.01",
+     "monto": 104746414509,
+     "pagina": 1006
+    }
+   ],
+   "porcentaje_del_organo": 0.03272009613713233
+  },
+  {
+   "codigo": "E5200",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Estado Anzoátegui",
+   "monto": 103113653457,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.10",
+     "monto": 304444954,
+     "pagina": 949
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.01",
+     "monto": 102809208503,
+     "pagina": 1006
+    }
+   ],
+   "porcentaje_del_organo": 0.03210567882248771
+  },
+  {
+   "codigo": "E6900",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Estado Táchira",
+   "monto": 79005899281,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.10",
+     "monto": 162122571,
+     "pagina": 949
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.01",
+     "monto": 78843776710,
+     "pagina": 1006
+    }
+   ],
+   "porcentaje_del_organo": 0.02459943899141712
+  },
+  {
+   "codigo": "E6800",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Estado Sucre",
+   "monto": 73938354267,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.10",
+     "monto": 391397417,
+     "pagina": 949
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.01",
+     "monto": 73546956850,
+     "pagina": 1006
+    }
+   ],
+   "porcentaje_del_organo": 0.023021597772690153
+  },
+  {
+   "codigo": "E6000",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Estado Falcón",
+   "monto": 73045060226,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.10",
+     "monto": 285872945,
+     "pagina": 949
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.01",
+     "monto": 72759187281,
+     "pagina": 1006
+    }
+   ],
+   "porcentaje_del_organo": 0.022743459906240215
+  },
+  {
+   "codigo": "E6700",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Estado Portuguesa",
+   "monto": 72455781661,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.10",
+     "monto": 435682698,
+     "pagina": 949
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.01",
+     "monto": 72020098963,
+     "pagina": 1006
+    }
+   ],
+   "porcentaje_del_organo": 0.022559980922511297
+  },
+  {
+   "codigo": "E6300",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Estado Mérida",
+   "monto": 72247469025,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.10",
+     "monto": 283138850,
+     "pagina": 949
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.01",
+     "monto": 71964330175,
+     "pagina": 1006
+    }
+   ],
+   "porcentaje_del_organo": 0.02249512027252113
+  },
+  {
+   "codigo": "E6500",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Estado Monagas",
+   "monto": 69502820328,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.10",
+     "monto": 257147696,
+     "pagina": 949
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.01",
+     "monto": 69245672632,
+     "pagina": 1006
+    }
+   ],
+   "porcentaje_del_organo": 0.021640540819731317
+  },
+  {
+   "codigo": "E6100",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Estado Guárico",
+   "monto": 68369631982,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.10",
+     "monto": 192962372,
+     "pagina": 949
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.01",
+     "monto": 68176669610,
+     "pagina": 1006
+    }
+   ],
+   "porcentaje_del_organo": 0.021287708969997335
+  },
+  {
+   "codigo": "E5500",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Estado Barinas",
+   "monto": 67837365299,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.10",
+     "monto": 181649880,
+     "pagina": 949
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.01",
+     "monto": 67655715419,
+     "pagina": 1006
+    }
+   ],
+   "porcentaje_del_organo": 0.02112198132288768
+  },
+  {
+   "codigo": "E7000",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Estado Trujillo",
+   "monto": 63792759977,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.10",
+     "monto": 186417475,
+     "pagina": 949
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.01",
+     "monto": 63606342502,
+     "pagina": 1006
+    }
+   ],
+   "porcentaje_del_organo": 0.01986264470665569
+  },
+  {
+   "codigo": "E7100",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Estado Yaracuy",
+   "monto": 58593523730,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.10",
+     "monto": 297852160,
+     "pagina": 949
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.01",
+     "monto": 58295671570,
+     "pagina": 1006
+    }
+   ],
+   "porcentaje_del_organo": 0.018243799835272786
+  },
+  {
+   "codigo": "A1358",
+   "tipo": "Ente descentralizado",
+   "nombre": "Universidad Nacional Experimental de la Seguridad (UNES)",
+   "monto": 56589873331,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269999000",
+     "partida": "407.01.03.02",
+     "monto": 30725217450,
+     "pagina": 962
+    },
+    {
+     "proyecto_o_accion": "0260002000",
+     "partida": "407.01.03.02",
+     "monto": 25864655881,
+     "pagina": 993
+    }
+   ],
+   "porcentaje_del_organo": 0.01761993913374436
+  },
+  {
+   "codigo": "E6600",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Estado Nueva Esparta",
+   "monto": 54672237785,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.10",
+     "monto": 136038635,
+     "pagina": 949
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.01",
+     "monto": 54536199150,
+     "pagina": 1006
+    }
+   ],
+   "porcentaje_del_organo": 0.01702286019342598
+  },
+  {
+   "codigo": "E5300",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Estado Apure",
+   "monto": 53668285502,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.10",
+     "monto": 222473484,
+     "pagina": 949
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.01",
+     "monto": 53445812018,
+     "pagina": 1006
+    }
+   ],
+   "porcentaje_del_organo": 0.016710267549576517
+  },
+  {
+   "codigo": "E5800",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Estado Cojedes",
+   "monto": 41639415419,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.10",
+     "monto": 197986909,
+     "pagina": 949
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.01",
+     "monto": 41441428510,
+     "pagina": 1006
+    }
+   ],
+   "porcentaje_del_organo": 0.012964933866454927
+  },
+  {
+   "codigo": "E7300",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Estado La Guaira",
+   "monto": 41229106398,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.10",
+     "monto": 202724033,
+     "pagina": 949
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.01",
+     "monto": 41026382365,
+     "pagina": 1006
+    }
+   ],
+   "porcentaje_del_organo": 0.01283717920735259
+  },
+  {
+   "codigo": "A0229",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fundación Venezolana para la Prevención y Tratamiento del Consumo de Drogas (FUNDAPRET)",
+   "monto": 39729395504,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269999000",
+     "partida": "407.01.03.02",
+     "monto": 20379215037,
+     "pagina": 962
+    },
+    {
+     "proyecto_o_accion": "0260002000",
+     "partida": "407.01.03.02",
+     "monto": 19350180467,
+     "pagina": 993
+    }
+   ],
+   "porcentaje_del_organo": 0.012370226144638846
+  },
+  {
+   "codigo": "E5900",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Estado Delta Amacuro",
+   "monto": 34563810199,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.10",
+     "monto": 86919164,
+     "pagina": 949
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.01",
+     "monto": 34476891035,
+     "pagina": 1006
+    }
+   ],
+   "porcentaje_del_organo": 0.010761858899639114
+  },
+  {
+   "codigo": "E5100",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Estado Amazonas",
+   "monto": 34271566736,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.10",
+     "monto": 69915123,
+     "pagina": 949
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.01",
+     "monto": 34201651613,
+     "pagina": 1006
+    }
+   ],
+   "porcentaje_del_organo": 0.010670865375052553
+  },
+  {
+   "codigo": "A1605",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fundación Fondo Administrativo de Salud para el Ministerio del Poder Popular para Relaciones Interiores y Justicia, de sus Órganos y Entes Adscritos (FASMIJ)",
+   "monto": 33235657449,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269999000",
+     "partida": "407.01.03.02",
+     "monto": 9400392396,
+     "pagina": 962
+    },
+    {
+     "proyecto_o_accion": "0260002000",
+     "partida": "407.01.03.02",
+     "monto": 23835265053,
+     "pagina": 993
+    }
+   ],
+   "porcentaje_del_organo": 0.010348322532833083
+  },
+  {
+   "codigo": "E9900",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Estado Guayana Esequiba",
+   "monto": 30721914139,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.01",
+     "monto": 30721914139,
+     "pagina": 1006
+    }
+   ],
+   "porcentaje_del_organo": 0.009565638255365478
+  },
+  {
+   "codigo": "E5001",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Libertador",
+   "monto": 27571755409,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 157100755,
+     "pagina": 950
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 27414654654,
+     "pagina": 1007
+    }
+   ],
+   "porcentaje_del_organo": 0.008584798366228857
+  },
+  {
+   "codigo": "A1342",
+   "tipo": "Ente descentralizado",
+   "nombre": "Servicio Administrativo de Identificación, Migración y Extranjería (SAIME)",
+   "monto": 20152642748,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269999000",
+     "partida": "407.01.03.02",
+     "monto": 12556271851,
+     "pagina": 962
+    },
+    {
+     "proyecto_o_accion": "0260002000",
+     "partida": "407.01.03.02",
+     "monto": 7596370897,
+     "pagina": 993
+    }
+   ],
+   "porcentaje_del_organo": 0.0062747682173965365
+  },
+  {
+   "codigo": "A0267",
+   "tipo": "Ente descentralizado",
+   "nombre": "Corporación de Servicios de Vigilancia y Seguridad, S.A. (CORPOSERVICA)",
+   "monto": 18256627783,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0260002000",
+     "partida": "407.01.03.07",
+     "monto": 18256627783,
+     "pagina": 993
+    }
+   ],
+   "porcentaje_del_organo": 0.005684421105563231
+  },
+  {
+   "codigo": "A1314",
+   "tipo": "Ente descentralizado",
+   "nombre": "Instituto Nacional de Meteorología e Hidrología (INAMEH)",
+   "monto": 13799468203,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269999000",
+     "partida": "407.03.03.02",
+     "monto": 12103922600,
+     "pagina": 962
+    },
+    {
+     "proyecto_o_accion": "0260002000",
+     "partida": "407.01.03.02",
+     "monto": 1695545603,
+     "pagina": 993
+    }
+   ],
+   "porcentaje_del_organo": 0.004296630748627336
+  },
+  {
+   "codigo": "E7210",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Maracaibo",
+   "monto": 12334955069,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 77915923,
+     "pagina": 958
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 12257039146,
+     "pagina": 1017
+    }
+   ],
+   "porcentaje_del_organo": 0.0038406369327247053
+  },
+  {
+   "codigo": "E7301",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Vargas",
+   "monto": 10344579448,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 65057056,
+     "pagina": 958
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 10279522392,
+     "pagina": 1018
+    }
+   ],
+   "porcentaje_del_organo": 0.0032209094933261604
+  },
+  {
+   "codigo": "E6203",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Iribarren",
+   "monto": 9644298529,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 66723230,
+     "pagina": 953
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 9577575299,
+     "pagina": 1011
+    }
+   ],
+   "porcentaje_del_organo": 0.003002868588778963
+  },
+  {
+   "codigo": "A0270",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fundación Gran Mision Cuadrantes de Paz (FUNDACUPAZ)",
+   "monto": 8624321769,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269999000",
+     "partida": "407.01.03.02",
+     "monto": 4551287610,
+     "pagina": 962
+    },
+    {
+     "proyecto_o_accion": "0260002000",
+     "partida": "407.01.03.02",
+     "monto": 4073034159,
+     "pagina": 993
+    }
+   ],
+   "porcentaje_del_organo": 0.002685286530874113
+  },
+  {
+   "codigo": "E5601",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Caroní",
+   "monto": 8027334246,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 45378303,
+     "pagina": 951
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 7981955943,
+     "pagina": 1009
+    }
+   ],
+   "porcentaje_del_organo": 0.0024994072701565854
+  },
+  {
+   "codigo": "E5710",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Valencia",
+   "monto": 7545969594,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 73002318,
+     "pagina": 952
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 7472967276,
+     "pagina": 1009
+    }
+   ],
+   "porcentaje_del_organo": 0.0023495285839159187
+  },
+  {
+   "codigo": "E6507",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Maturín",
+   "monto": 6350786705,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 51219263,
+     "pagina": 955
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 6299567442,
+     "pagina": 1013
+    }
+   ],
+   "porcentaje_del_organo": 0.0019773939860048013
+  },
+  {
+   "codigo": "E6419",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Sucre",
+   "monto": 5483124564,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 40169482,
+     "pagina": 954
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 5442955082,
+     "pagina": 1013
+    }
+   ],
+   "porcentaje_del_organo": 0.0017072369205586157
+  },
+  {
+   "codigo": "E5504",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Barinas",
+   "monto": 4579042438,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 41313644,
+     "pagina": 951
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 4537728794,
+     "pagina": 1008
+    }
+   ],
+   "porcentaje_del_organo": 0.0014257400538162089
+  },
+  {
+   "codigo": "E7220",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio San Francisco",
+   "monto": 4561017160,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 70993609,
+     "pagina": 958
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 4490023551,
+     "pagina": 1018
+    }
+   ],
+   "porcentaje_del_organo": 0.0014201276662540185
+  },
+  {
+   "codigo": "E6814",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Sucre",
+   "monto": 4539327127,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 64194165,
+     "pagina": 956
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 4475132962,
+     "pagina": 1015
+    }
+   ],
+   "porcentaje_del_organo": 0.0014133742130516495
+  },
+  {
+   "codigo": "E5605",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Alcaldia del Municipio Angostura del Orinoco",
+   "monto": 4379151097,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 48586484,
+     "pagina": 951
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 4330564613,
+     "pagina": 1009
+    }
+   ],
+   "porcentaje_del_organo": 0.0013635014755253268
+  },
+  {
+   "codigo": "E5203",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Simón Bolívar",
+   "monto": 4313922796,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 72788121,
+     "pagina": 950
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 4241134675,
+     "pagina": 1007
+    }
+   ],
+   "porcentaje_del_organo": 0.0013431918578187263
+  },
+  {
+   "codigo": "A0589",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fundación Movimiento por la Paz y la Vida",
+   "monto": 4265033461,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0260002000",
+     "partida": "407.01.03.02",
+     "monto": 4265033461,
+     "pagina": 993
+    }
+   ],
+   "porcentaje_del_organo": 0.0013279695741081645
+  },
+  {
+   "codigo": "E5404",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Girardot",
+   "monto": 4040858367,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 11250742,
+     "pagina": 951
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 4029607625,
+     "pagina": 1008
+    }
+   ],
+   "porcentaje_del_organo": 0.0012581699566310632
+  },
+  {
+   "codigo": "E5901",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Tucupita",
+   "monto": 3743004692,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 3849564,
+     "pagina": 952
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 3739155128,
+     "pagina": 1010
+    }
+   ],
+   "porcentaje_del_organo": 0.0011654296249189735
+  },
+  {
+   "codigo": "E5101",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Atures",
+   "monto": 3726098770,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 5042495,
+     "pagina": 950
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 3721056275,
+     "pagina": 1007
+    }
+   ],
+   "porcentaje_del_organo": 0.0011601657623388703
+  },
+  {
+   "codigo": "E6208",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Torres",
+   "monto": 3488211257,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 59445685,
+     "pagina": 954
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 3428765572,
+     "pagina": 1012
+    }
+   ],
+   "porcentaje_del_organo": 0.001086096617931691
+  },
+  {
+   "codigo": "E5307",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio San Fernando",
+   "monto": 3392578897,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 1423586,
+     "pagina": 951
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 3391155311,
+     "pagina": 1008
+    }
+   ],
+   "porcentaje_del_organo": 0.0010563203299983294
+  },
+  {
+   "codigo": "E6403",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Baruta",
+   "monto": 3327222262,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 20181820,
+     "pagina": 954
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 3307040442,
+     "pagina": 1012
+    }
+   ],
+   "porcentaje_del_organo": 0.0010359707539540318
+  },
+  {
+   "codigo": "E7203",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Cabimas",
+   "monto": 3166460803,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 61025471,
+     "pagina": 957
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 3105435332,
+     "pagina": 1017
+    }
+   ],
+   "porcentaje_del_organo": 0.0009859157360524414
+  },
+  {
+   "codigo": "E6409",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Guaicaipuro",
+   "monto": 3003385872,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 16406800,
+     "pagina": 954
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 2986979072,
+     "pagina": 1013
+    }
+   ],
+   "porcentaje_del_organo": 0.0009351403907596021
+  },
+  {
+   "codigo": "E6312",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Libertador",
+   "monto": 2968908854,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 6461568,
+     "pagina": 954
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 2962447286,
+     "pagina": 1012
+    }
+   ],
+   "porcentaje_del_organo": 0.0009244055556572195
+  },
+  {
+   "codigo": "E5218",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Juán Antonio Sotillo",
+   "monto": 2937396075,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 67555412,
+     "pagina": 950
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 2869840663,
+     "pagina": 1007
+    }
+   ],
+   "porcentaje_del_organo": 0.0009145936720951658
+  },
+  {
+   "codigo": "E7209",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Mara",
+   "monto": 2868299924,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 111122808,
+     "pagina": 958
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 2757177116,
+     "pagina": 1017
+    }
+   ],
+   "porcentaje_del_organo": 0.0008930797526722524
+  },
+  {
+   "codigo": "E6206",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Palavecino",
+   "monto": 2867985321,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 7800900,
+     "pagina": 953
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 2860184421,
+     "pagina": 1011
+    }
+   ],
+   "porcentaje_del_organo": 0.0008929817972363236
+  },
+  {
+   "codigo": "E6005",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Carirubana",
+   "monto": 2816495693,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 17570894,
+     "pagina": 952
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 2798924799,
+     "pagina": 1010
+    }
+   ],
+   "porcentaje_del_organo": 0.0008769498809591378
+  },
+  {
+   "codigo": "A0798",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fundación Fondo Intergubernamental del Servicio de la Policía (FISPOL)",
+   "monto": 2781205246,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269999000",
+     "partida": "407.01.03.02",
+     "monto": 2402158223,
+     "pagina": 962
+    },
+    {
+     "proyecto_o_accion": "0260002000",
+     "partida": "407.01.03.02",
+     "monto": 379047023,
+     "pagina": 993
+    }
+   ],
+   "porcentaje_del_organo": 0.000865961774933426
+  },
+  {
+   "codigo": "E6704",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Guanare",
+   "monto": 2696542884,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 2696542884,
+     "pagina": 1014
+    }
+   ],
+   "porcentaje_del_organo": 0.0008396011280976634
+  },
+  {
+   "codigo": "E7208",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Lagunillas",
+   "monto": 2652743415,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 40503892,
+     "pagina": 958
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 2612239523,
+     "pagina": 1017
+    }
+   ],
+   "porcentaje_del_organo": 0.0008259636355138522
+  },
+  {
+   "codigo": "E5708",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Puerto Cabello",
+   "monto": 2623294632,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 21198660,
+     "pagina": 952
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 2602095972,
+     "pagina": 1009
+    }
+   ],
+   "porcentaje_del_organo": 0.000816794401983538
+  },
+  {
+   "codigo": "E6205",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Morán",
+   "monto": 2592170648,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 14115106,
+     "pagina": 953
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 2578055542,
+     "pagina": 1011
+    }
+   ],
+   "porcentaje_del_organo": 0.0008071035744308419
+  },
+  {
+   "codigo": "E6919",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio San Cristóbal",
+   "monto": 2585059518,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 25432799,
+     "pagina": 956
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 2559626719,
+     "pagina": 1015
+    }
+   ],
+   "porcentaje_del_organo": 0.0008048894383955964
+  },
+  {
+   "codigo": "E5711",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Libertador",
+   "monto": 2583103672,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 15511995,
+     "pagina": 952
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 2567591677,
+     "pagina": 1009
+    }
+   ],
+   "porcentaje_del_organo": 0.0008042804621698783
+  },
+  {
+   "codigo": "E7213",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Machiques de Perijá",
+   "monto": 2568905894,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 10369399,
+     "pagina": 958
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 2558536495,
+     "pagina": 1017
+    }
+   ],
+   "porcentaje_del_organo": 0.0007998598128651665
+  },
+  {
+   "codigo": "E6015",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Miranda",
+   "monto": 2560026158,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 36076070,
+     "pagina": 953
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 2523950088,
+     "pagina": 1010
+    }
+   ],
+   "porcentaje_del_organo": 0.0007970950000349881
+  },
+  {
+   "codigo": "E6417",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Plaza",
+   "monto": 2539317312,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 19091071,
+     "pagina": 954
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 2520226241,
+     "pagina": 1013
+    }
+   ],
+   "porcentaje_del_organo": 0.0007906470512312187
+  },
+  {
+   "codigo": "E5702",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Carlos Arvelo",
+   "monto": 2519932007,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 24154965,
+     "pagina": 952
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 2495777042,
+     "pagina": 1009
+    }
+   ],
+   "porcentaje_del_organo": 0.0007846112028703078
+  },
+  {
+   "codigo": "E5704",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Guacara",
+   "monto": 2490575708,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 18548773,
+     "pagina": 952
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 2472026935,
+     "pagina": 1009
+    }
+   ],
+   "porcentaje_del_organo": 0.000775470765348094
+  },
+  {
+   "codigo": "E5408",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Santiago Mariño",
+   "monto": 2484857499,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 6907182,
+     "pagina": 951
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 2477950317,
+     "pagina": 1008
+    }
+   ],
+   "porcentaje_del_organo": 0.0007736903320549373
+  },
+  {
+   "codigo": "E6421",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Zamora",
+   "monto": 2457084061,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 19119559,
+     "pagina": 954
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 2437964502,
+     "pagina": 1013
+    }
+   ],
+   "porcentaje_del_organo": 0.0007650427373831404
+  },
+  {
+   "codigo": "E6708",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Páez",
+   "monto": 2455767370,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 3607047,
+     "pagina": 955
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 2452160323,
+     "pagina": 1014
+    }
+   ],
+   "porcentaje_del_organo": 0.0007646327697703442
+  },
+  {
+   "codigo": "E5713",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Naguanagua",
+   "monto": 2434860259,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 12180595,
+     "pagina": 952
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 2422679664,
+     "pagina": 1009
+    }
+   ],
+   "porcentaje_del_organo": 0.0007581230887691563
+  },
+  {
+   "codigo": "E5304",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Páez",
+   "monto": 2416839301,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 44010390,
+     "pagina": 950
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 2372828911,
+     "pagina": 1008
+    }
+   ],
+   "porcentaje_del_organo": 0.0007525120462910347
+  },
+  {
+   "codigo": "E5806",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Ezequiel Zamora",
+   "monto": 2378636985,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 7527027,
+     "pagina": 952
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 2371109958,
+     "pagina": 1010
+    }
+   ],
+   "porcentaje_del_organo": 0.0007406172947557043
+  },
+  {
+   "codigo": "E6204",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Jiménez",
+   "monto": 2371535601,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 48144132,
+     "pagina": 953
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 2323391469,
+     "pagina": 1011
+    }
+   ],
+   "porcentaje_del_organo": 0.0007384061932550264
+  },
+  {
+   "codigo": "E6107",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Francisco de Miranda",
+   "monto": 2362308607,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 42212799,
+     "pagina": 953
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 2320095808,
+     "pagina": 1011
+    }
+   ],
+   "porcentaje_del_organo": 0.0007355332574610817
+  },
+  {
+   "codigo": "E6702",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Araure",
+   "monto": 2326005797,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 1410631,
+     "pagina": 955
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 2324595166,
+     "pagina": 1014
+    }
+   ],
+   "porcentaje_del_organo": 0.0007242299400134089
+  },
+  {
+   "codigo": "E7205",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Colón",
+   "monto": 2289979792,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 34474755,
+     "pagina": 957
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 2255505037,
+     "pagina": 1017
+    }
+   ],
+   "porcentaje_del_organo": 0.0007130128091387893
+  },
+  {
+   "codigo": "E5712",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Los Guayos",
+   "monto": 2245791728,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 20447437,
+     "pagina": 952
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 2225344291,
+     "pagina": 1009
+    }
+   ],
+   "porcentaje_del_organo": 0.0006992543228180312
+  },
+  {
+   "codigo": "E5217",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Simón Rodríguez",
+   "monto": 2215368732,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 22053165,
+     "pagina": 950
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 2193315567,
+     "pagina": 1007
+    }
+   ],
+   "porcentaje_del_organo": 0.000689781756328074
+  },
+  {
+   "codigo": "E7206",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Jesús Enrique Lossada",
+   "monto": 2201039028,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 2407579,
+     "pagina": 957
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 2198631449,
+     "pagina": 1017
+    }
+   ],
+   "porcentaje_del_organo": 0.0006853200302731712
+  },
+  {
+   "codigo": "E5802",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Falcón",
+   "monto": 2197631778,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 9505414,
+     "pagina": 952
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 2188126364,
+     "pagina": 1010
+    }
+   ],
+   "porcentaje_del_organo": 0.0006842591419184245
+  },
+  {
+   "codigo": "E5606",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Piar",
+   "monto": 2185115393,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 15662247,
+     "pagina": 951
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 2169453146,
+     "pagina": 1009
+    }
+   ],
+   "porcentaje_del_organo": 0.000680362014589926
+  },
+  {
+   "codigo": "E6209",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Urdaneta",
+   "monto": 2176458210,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 2176458210,
+     "pagina": 1012
+    }
+   ],
+   "porcentaje_del_organo": 0.0006776664963187069
+  },
+  {
+   "codigo": "E6412",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Lander",
+   "monto": 2168172618,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 8340645,
+     "pagina": 954
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 2159831973,
+     "pagina": 1013
+    }
+   ],
+   "porcentaje_del_organo": 0.0006750866773840873
+  },
+  {
+   "codigo": "E5602",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Cedeño",
+   "monto": 2162543603,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 2162543603,
+     "pagina": 1009
+    }
+   ],
+   "porcentaje_del_organo": 0.000673334015717877
+  },
+  {
+   "codigo": "E6104",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Leonardo Infante",
+   "monto": 2102405587,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 8504108,
+     "pagina": 953
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 2093901479,
+     "pagina": 1011
+    }
+   ],
+   "porcentaje_del_organo": 0.0006546093195987274
+  },
+  {
+   "codigo": "E6420",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Urdaneta",
+   "monto": 2087735019,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 9103592,
+     "pagina": 954
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 2078631427,
+     "pagina": 1013
+    }
+   ],
+   "porcentaje_del_organo": 0.0006500414614290246
+  },
+  {
+   "codigo": "E6111",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Juan Germán Roscio Nieves",
+   "monto": 2060264036,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 2594940,
+     "pagina": 953
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 2057669096,
+     "pagina": 1011
+    }
+   ],
+   "porcentaje_del_organo": 0.0006414880397669377
+  },
+  {
+   "codigo": "E6411",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Independencia",
+   "monto": 2054767946,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 20933357,
+     "pagina": 954
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 2033834589,
+     "pagina": 1013
+    }
+   ],
+   "porcentaje_del_organo": 0.0006397767659016094
+  },
+  {
+   "codigo": "E6401",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Acevedo",
+   "monto": 2041637902,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 13635239,
+     "pagina": 954
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 2028002663,
+     "pagina": 1012
+    }
+   ],
+   "porcentaje_del_organo": 0.0006356885684470897
+  },
+  {
+   "codigo": "A0054",
+   "tipo": "Ente descentralizado",
+   "nombre": "Instituto Autónomo de Previsión Social del Cuerpo de Investigaciones Científicas, Penales y Criminalísticas",
+   "monto": 2026086973,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269999000",
+     "partida": "407.01.03.05",
+     "monto": 288446728,
+     "pagina": 962
+    },
+    {
+     "proyecto_o_accion": "0260002000",
+     "partida": "407.01.03.05",
+     "monto": 1737640245,
+     "pagina": 993
+    }
+   ],
+   "porcentaje_del_organo": 0.0006308465992691329
+  },
+  {
+   "codigo": "E6608",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Mariño",
+   "monto": 2025651609,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 12177421,
+     "pagina": 955
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 2013474188,
+     "pagina": 1014
+    }
+   ],
+   "porcentaje_del_organo": 0.0006307110434403337
+  },
+  {
+   "codigo": "E7214",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Rosario de Perijá",
+   "monto": 2020121443,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 12695001,
+     "pagina": 958
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 2007426442,
+     "pagina": 1017
+    }
+   ],
+   "porcentaje_del_organo": 0.0006289891596016907
+  },
+  {
+   "codigo": "E7211",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Miranda",
+   "monto": 2018724713,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 15231124,
+     "pagina": 958
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 2003493589,
+     "pagina": 1017
+    }
+   ],
+   "porcentaje_del_organo": 0.0006285542708815425
+  },
+  {
+   "codigo": "E6805",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Bermúdez",
+   "monto": 1992760051,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 28941272,
+     "pagina": 955
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 1963818779,
+     "pagina": 1014
+    }
+   ],
+   "porcentaje_del_organo": 0.0006204698604183435
+  },
+  {
+   "codigo": "E5714",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio San Diego",
+   "monto": 1984625241,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 24428060,
+     "pagina": 952
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 1960197181,
+     "pagina": 1010
+    }
+   ],
+   "porcentaje_del_organo": 0.0006179369892767843
+  },
+  {
+   "codigo": "E7202",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Baralt",
+   "monto": 1975408456,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 17667299,
+     "pagina": 957
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 1957741157,
+     "pagina": 1017
+    }
+   ],
+   "porcentaje_del_organo": 0.0006150672321780377
+  },
+  {
+   "codigo": "E5415",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Zamora",
+   "monto": 1940381351,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 9519557,
+     "pagina": 951
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 1930861794,
+     "pagina": 1008
+    }
+   ],
+   "porcentaje_del_organo": 0.000604161120858061
+  },
+  {
+   "codigo": "E5902",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Antonio Díaz",
+   "monto": 1926101979,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 1926101979,
+     "pagina": 1010
+    }
+   ],
+   "porcentaje_del_organo": 0.0005997150662780047
+  },
+  {
+   "codigo": "E5703",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Diego Ibarra",
+   "monto": 1923074139,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 21209490,
+     "pagina": 952
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 1901864649,
+     "pagina": 1009
+    }
+   ],
+   "porcentaje_del_organo": 0.0005987723117997491
+  },
+  {
+   "codigo": "E7014",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Valera",
+   "monto": 1918716746,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 2834902,
+     "pagina": 957
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 1915881844,
+     "pagina": 1016
+    }
+   ],
+   "porcentaje_del_organo": 0.000597415584969973
+  },
+  {
+   "codigo": "E5406",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio José Felix Ribas",
+   "monto": 1918056354,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 5526160,
+     "pagina": 951
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 1912530194,
+     "pagina": 1008
+    }
+   ],
+   "porcentaje_del_organo": 0.0005972099639611336
+  },
+  {
+   "codigo": "E6202",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Crespo",
+   "monto": 1910132603,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 2131025,
+     "pagina": 953
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 1908001578,
+     "pagina": 1011
+    }
+   ],
+   "porcentaje_del_organo": 0.0005947428085830977
+  },
+  {
+   "codigo": "E7207",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio La Cañada de Urdaneta",
+   "monto": 1890225335,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 7402675,
+     "pagina": 957
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 1882822660,
+     "pagina": 1017
+    }
+   ],
+   "porcentaje_del_organo": 0.0005885444407509685
+  },
+  {
+   "codigo": "A0554",
+   "tipo": "Ente descentralizado",
+   "nombre": "Servicio Nacional para el Desarme",
+   "monto": 1888050621,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269999000",
+     "partida": "407.01.03.02",
+     "monto": 675436535,
+     "pagina": 962
+    },
+    {
+     "proyecto_o_accion": "0260002000",
+     "partida": "407.01.03.02",
+     "monto": 1212614086,
+     "pagina": 993
+    }
+   ],
+   "porcentaje_del_organo": 0.000587867317335456
+  },
+  {
+   "codigo": "E6201",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Andrés Eloy Blanco",
+   "monto": 1884739634,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 1884739634,
+     "pagina": 1011
+    }
+   ],
+   "porcentaje_del_organo": 0.0005868364016260077
+  },
+  {
+   "codigo": "A0579",
+   "tipo": "Ente descentralizado",
+   "nombre": "Cuerpo Nacional Contra la Corrupción",
+   "monto": 1882288162,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269999000",
+     "partida": "407.01.03.02",
+     "monto": 651398718,
+     "pagina": 962
+    },
+    {
+     "proyecto_o_accion": "0260002000",
+     "partida": "407.01.03.02",
+     "monto": 1230889444,
+     "pagina": 993
+    }
+   ],
+   "porcentaje_del_organo": 0.0005860731062714585
+  },
+  {
+   "codigo": "E6406",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Cristóbal Rojas",
+   "monto": 1878704349,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 13238841,
+     "pagina": 954
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 1865465508,
+     "pagina": 1013
+    }
+   ],
+   "porcentaje_del_organo": 0.0005849572428985655
+  },
+  {
+   "codigo": "E5301",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Achaguas",
+   "monto": 1872964948,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 705676,
+     "pagina": 950
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 1872259272,
+     "pagina": 1007
+    }
+   ],
+   "porcentaje_del_organo": 0.0005831702112207837
+  },
+  {
+   "codigo": "E5903",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Casacoima",
+   "monto": 1860701401,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 10320698,
+     "pagina": 952
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 1850380703,
+     "pagina": 1010
+    }
+   ],
+   "porcentaje_del_organo": 0.0005793518080510166
+  },
+  {
+   "codigo": "E5607",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Bolivariano Angostura",
+   "monto": 1847093336,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 1847093336,
+     "pagina": 1009
+    }
+   ],
+   "porcentaje_del_organo": 0.0005751147729966072
+  },
+  {
+   "codigo": "E6301",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Alberto Adriani",
+   "monto": 1841774670,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 1841774670,
+     "pagina": 1012
+    }
+   ],
+   "porcentaje_del_organo": 0.0005734587422321527
+  },
+  {
+   "codigo": "E6415",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Paz Castillo",
+   "monto": 1838340087,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 13372508,
+     "pagina": 954
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 1824967579,
+     "pagina": 1013
+    }
+   ],
+   "porcentaje_del_organo": 0.000572389343418414
+  },
+  {
+   "codigo": "E5705",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Juan José Mora",
+   "monto": 1822137683,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 35045060,
+     "pagina": 952
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 1787092623,
+     "pagina": 1009
+    }
+   ],
+   "porcentaje_del_organo": 0.0005673445296470437
+  },
+  {
+   "codigo": "E6207",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Simón Planas",
+   "monto": 1819582706,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 30663568,
+     "pagina": 953
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 1788919138,
+     "pagina": 1012
+    }
+   ],
+   "porcentaje_del_organo": 0.000566549006763209
+  },
+  {
+   "codigo": "E7106",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio San Felipe",
+   "monto": 1818094240,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 1818094240,
+     "pagina": 1017
+    }
+   ],
+   "porcentaje_del_organo": 0.0005660855549337757
+  },
+  {
+   "codigo": "E7105",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Peña",
+   "monto": 1787894453,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 1787894453,
+     "pagina": 1017
+    }
+   ],
+   "porcentaje_del_organo": 0.0005566824872562845
+  },
+  {
+   "codigo": "E7204",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Catatumbo",
+   "monto": 1787694692,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 33475057,
+     "pagina": 957
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 1754219635,
+     "pagina": 1017
+    }
+   ],
+   "porcentaje_del_organo": 0.000556620289261235
+  },
+  {
+   "codigo": "E7212",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Indígena Bolivariano Guajira",
+   "monto": 1783957175,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 13651084,
+     "pagina": 958
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 1770306091,
+     "pagina": 1017
+    }
+   ],
+   "porcentaje_del_organo": 0.0005554565682953629
+  },
+  {
+   "codigo": "E5609",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Sifontes",
+   "monto": 1748705566,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 4069589,
+     "pagina": 951
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 1744635977,
+     "pagina": 1009
+    }
+   ],
+   "porcentaje_del_organo": 0.0005444805549490616
+  },
+  {
+   "codigo": "E7219",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Jesús Maria Semprún",
+   "monto": 1720941711,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 8892403,
+     "pagina": 958
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 1712049308,
+     "pagina": 1018
+    }
+   ],
+   "porcentaje_del_organo": 0.0005358359440598175
+  },
+  {
+   "codigo": "E5201",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Anaco",
+   "monto": 1718812148,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 35669755,
+     "pagina": 950
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 1683142393,
+     "pagina": 1007
+    }
+   ],
+   "porcentaje_del_organo": 0.0005351728789523557
+  },
+  {
+   "codigo": "E5302",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Biruaca",
+   "monto": 1710584447,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 5677035,
+     "pagina": 950
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 1704907412,
+     "pagina": 1008
+    }
+   ],
+   "porcentaje_del_organo": 0.0005326110850783405
+  },
+  {
+   "codigo": "E5417",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Francisco Linares Alcántara",
+   "monto": 1672682960,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 6069074,
+     "pagina": 951
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 1666613886,
+     "pagina": 1008
+    }
+   ],
+   "porcentaje_del_organo": 0.0005208100002780222
+  },
+  {
+   "codigo": "E5401",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Sucre",
+   "monto": 1653687787,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 9740880,
+     "pagina": 951
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 1643946907,
+     "pagina": 1008
+    }
+   ],
+   "porcentaje_del_organo": 0.0005148956242175337
+  },
+  {
+   "codigo": "E5701",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Bejuma",
+   "monto": 1645398555,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 13828018,
+     "pagina": 951
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 1631570537,
+     "pagina": 1009
+    }
+   ],
+   "porcentaje_del_organo": 0.0005123146719250415
+  },
+  {
+   "codigo": "E7216",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Sucre",
+   "monto": 1644891206,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 4595920,
+     "pagina": 958
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 1640295286,
+     "pagina": 1017
+    }
+   ],
+   "porcentaje_del_organo": 0.0005121567026988642
+  },
+  {
+   "codigo": "E6603",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Díaz",
+   "monto": 1631421130,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 356228,
+     "pagina": 955
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 1631064902,
+     "pagina": 1014
+    }
+   ],
+   "porcentaje_del_organo": 0.0005079626321827725
+  },
+  {
+   "codigo": "E7217",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Valmore Rodríguez",
+   "monto": 1628764269,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 11173846,
+     "pagina": 958
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 1617590423,
+     "pagina": 1017
+    }
+   ],
+   "porcentaje_del_organo": 0.0005071353864875401
+  },
+  {
+   "codigo": "E5709",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio San Joaquín",
+   "monto": 1625539819,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 20079101,
+     "pagina": 952
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 1605460718,
+     "pagina": 1009
+    }
+   ],
+   "porcentaje_del_organo": 0.0005061314151160636
+  },
+  {
+   "codigo": "E7215",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Santa Rita",
+   "monto": 1620469679,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 3793515,
+     "pagina": 958
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 1616676164,
+     "pagina": 1017
+    }
+   ],
+   "porcentaje_del_organo": 0.0005045527659171685
+  },
+  {
+   "codigo": "E5604",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Gran Sabana",
+   "monto": 1609184968,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 1609184968,
+     "pagina": 1009
+    }
+   ],
+   "porcentaje_del_organo": 0.0005010391351338146
+  },
+  {
+   "codigo": "E5407",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Libertador",
+   "monto": 1599866282,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 2831497,
+     "pagina": 951
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 1597034785,
+     "pagina": 1008
+    }
+   ],
+   "porcentaje_del_organo": 0.0004981376499305154
+  },
+  {
+   "codigo": "E5610",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Sucre",
+   "monto": 1578275249,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 1578275249,
+     "pagina": 1009
+    }
+   ],
+   "porcentaje_del_organo": 0.0004914150215713835
+  },
+  {
+   "codigo": "E6306",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Campo Elías",
+   "monto": 1570448931,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 7323378,
+     "pagina": 954
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 1563125553,
+     "pagina": 1012
+    }
+   ],
+   "porcentaje_del_organo": 0.0004889782031322478
+  },
+  {
+   "codigo": "E6604",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio García",
+   "monto": 1553479237,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 1063433,
+     "pagina": 955
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 1552415804,
+     "pagina": 1014
+    }
+   ],
+   "porcentaje_del_organo": 0.0004836944843713071
+  },
+  {
+   "codigo": "E7001",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Boconó",
+   "monto": 1552773691,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 34653347,
+     "pagina": 957
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 1518120344,
+     "pagina": 1016
+    }
+   ],
+   "porcentaje_del_organo": 0.00048347480412033104
+  },
+  {
+   "codigo": "A1355",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fondo Nacional Antidrogas",
+   "monto": 1544880879,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0260002000",
+     "partida": "407.01.03.02",
+     "monto": 1544880879,
+     "pagina": 993
+    }
+   ],
+   "porcentaje_del_organo": 0.0004810172819728499
+  },
+  {
+   "codigo": "E7221",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Simón Bolívar",
+   "monto": 1534408171,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 6344494,
+     "pagina": 958
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 1528063677,
+     "pagina": 1018
+    }
+   ],
+   "porcentaje_del_organo": 0.0004777564781105378
+  },
+  {
+   "codigo": "E6410",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio El Hatillo",
+   "monto": 1530000891,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 8568676,
+     "pagina": 954
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 1521432215,
+     "pagina": 1013
+    }
+   ],
+   "porcentaje_del_organo": 0.0004763842183620285
+  },
+  {
+   "codigo": "E5502",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Antonio José de Sucre",
+   "monto": 1515721929,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 6444331,
+     "pagina": 951
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 1509277598,
+     "pagina": 1008
+    }
+   ],
+   "porcentaje_del_organo": 0.000471938291440414
+  },
+  {
+   "codigo": "E6404",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Brión",
+   "monto": 1507800735,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 17712748,
+     "pagina": 954
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 1490087987,
+     "pagina": 1012
+    }
+   ],
+   "porcentaje_del_organo": 0.00046947193221514737
+  },
+  {
+   "codigo": "E5509",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Pedraza",
+   "monto": 1506669619,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 10381692,
+     "pagina": 951
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 1496287927,
+     "pagina": 1009
+    }
+   ],
+   "porcentaje_del_organo": 0.0004691197456153183
+  },
+  {
+   "codigo": "E5305",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Pedro Camejo",
+   "monto": 1502138392,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 2123835,
+     "pagina": 950
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 1500014557,
+     "pagina": 1008
+    }
+   ],
+   "porcentaje_del_organo": 0.0004677088934744381
+  },
+  {
+   "codigo": "E5409",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Mario Briceño Iragorry",
+   "monto": 1497538487,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 1497538487,
+     "pagina": 1008
+    }
+   ],
+   "porcentaje_del_organo": 0.0004662766576104888
+  },
+  {
+   "codigo": "E6108",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio José Tadeo Monagas",
+   "monto": 1460903074,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 23510222,
+     "pagina": 953
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 1437392852,
+     "pagina": 1011
+    }
+   ],
+   "porcentaje_del_organo": 0.00045486978020993496
+  },
+  {
+   "codigo": "E7218",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Francisco Javier Pulgar",
+   "monto": 1460660127,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 4432557,
+     "pagina": 958
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 1456227570,
+     "pagina": 1018
+    }
+   ],
+   "porcentaje_del_organo": 0.00045479413573326887
+  },
+  {
+   "codigo": "E6408",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Chacao",
+   "monto": 1445114288,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 26034274,
+     "pagina": 954
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 1419080014,
+     "pagina": 1013
+    }
+   ],
+   "porcentaje_del_organo": 0.00044995375138816133
+  },
+  {
+   "codigo": "E6414",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Páez",
+   "monto": 1444495979,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 6265117,
+     "pagina": 954
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 1438230862,
+     "pagina": 1013
+    }
+   ],
+   "porcentaje_del_organo": 0.00044976123342859424
+  },
+  {
+   "codigo": "E6904",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Cárdenas",
+   "monto": 1435251562,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 1521112,
+     "pagina": 956
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 1433730450,
+     "pagina": 1015
+    }
+   ],
+   "porcentaje_del_organo": 0.0004468828727736019
+  },
+  {
+   "codigo": "E6413",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Los Salias",
+   "monto": 1429666607,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 7368823,
+     "pagina": 954
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 1422297784,
+     "pagina": 1013
+    }
+   ],
+   "porcentaje_del_organo": 0.0004451439297194425
+  },
+  {
+   "codigo": "E5208",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Pedro Maria Freites",
+   "monto": 1415639618,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 35677368,
+     "pagina": 950
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 1379962250,
+     "pagina": 1007
+    }
+   ],
+   "porcentaje_del_organo": 0.0004407764576283836
+  },
+  {
+   "codigo": "E7104",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Nirgua",
+   "monto": 1398108140,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 2823340,
+     "pagina": 957
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 1395284800,
+     "pagina": 1017
+    }
+   ],
+   "porcentaje_del_organo": 0.0004353178206479159
+  },
+  {
+   "codigo": "E5706",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Miranda",
+   "monto": 1386854966,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 2916824,
+     "pagina": 952
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 1383938142,
+     "pagina": 1009
+    }
+   ],
+   "porcentaje_del_organo": 0.0004318140092896244
+  },
+  {
+   "codigo": "E5608",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Roscio",
+   "monto": 1385051303,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 8067913,
+     "pagina": 951
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 1376983390,
+     "pagina": 1009
+    }
+   ],
+   "porcentaje_del_organo": 0.00043125241707520296
+  },
+  {
+   "codigo": "E7102",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Bruzual",
+   "monto": 1360069712,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 1360069712,
+     "pagina": 1017
+    }
+   ],
+   "porcentaje_del_organo": 0.0004234740976167113
+  },
+  {
+   "codigo": "E5306",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Rómulo Gallegos",
+   "monto": 1356782923,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 4244781,
+     "pagina": 950
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 1352538142,
+     "pagina": 1008
+    }
+   ],
+   "porcentaje_del_organo": 0.000422450716246219
+  },
+  {
+   "codigo": "E5707",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Montalbán",
+   "monto": 1345641962,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 3326778,
+     "pagina": 952
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 1342315184,
+     "pagina": 1009
+    }
+   ],
+   "porcentaje_del_organo": 0.0004189818437579697
+  },
+  {
+   "codigo": "E5603",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio El Callao",
+   "monto": 1345531293,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 6491685,
+     "pagina": 951
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 1339039608,
+     "pagina": 1009
+    }
+   ],
+   "porcentaje_del_organo": 0.0004189473856309372
+  },
+  {
+   "codigo": "E5303",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Muñoz",
+   "monto": 1328237013,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 1328237013,
+     "pagina": 1008
+    }
+   ],
+   "porcentaje_del_organo": 0.00041356260310669357
+  },
+  {
+   "codigo": "E6813",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Ribero",
+   "monto": 1319586444,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 29178036,
+     "pagina": 956
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 1290408408,
+     "pagina": 1015
+    }
+   ],
+   "porcentaje_del_organo": 0.0004108691441840923
+  },
+  {
+   "codigo": "E6416",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Pedro Gual",
+   "monto": 1318268796,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 7860882,
+     "pagina": 954
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 1310407914,
+     "pagina": 1013
+    }
+   ],
+   "porcentaje_del_organo": 0.00041045887859781147
+  },
+  {
+   "codigo": "E6606",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Maneiro",
+   "monto": 1310484393,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 5959501,
+     "pagina": 955
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 1304524892,
+     "pagina": 1014
+    }
+   ],
+   "porcentaje_del_organo": 0.0004080351108991232
+  },
+  {
+   "codigo": "E6714",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Turén",
+   "monto": 1308229990,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 1308229990,
+     "pagina": 1014
+    }
+   ],
+   "porcentaje_del_organo": 0.0004073331753529772
+  },
+  {
+   "codigo": "E6405",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Carrizal",
+   "monto": 1298728700,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 8602163,
+     "pagina": 954
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 1290126537,
+     "pagina": 1013
+    }
+   ],
+   "porcentaje_del_organo": 0.00040437483419337
+  },
+  {
+   "codigo": "E5507",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Ezequiel Zamora",
+   "monto": 1294087850,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 7902557,
+     "pagina": 951
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 1286185293,
+     "pagina": 1009
+    }
+   ],
+   "porcentaje_del_organo": 0.0004029298496101647
+  },
+  {
+   "codigo": "E5611",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Padre Pedro Chien",
+   "monto": 1285309462,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 1285309462,
+     "pagina": 1009
+    }
+   ],
+   "porcentaje_del_organo": 0.0004001965927013237
+  },
+  {
+   "codigo": "E7201",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Almirante Padilla",
+   "monto": 1281231709,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 3522608,
+     "pagina": 957
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 1277709101,
+     "pagina": 1017
+    }
+   ],
+   "porcentaje_del_organo": 0.00039892693515602073
+  },
+  {
+   "codigo": "E6418",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Simón Bolívar",
+   "monto": 1266868580,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 6567026,
+     "pagina": 954
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 1260301554,
+     "pagina": 1013
+    }
+   ],
+   "porcentaje_del_organo": 0.00039445480182449973
+  },
+  {
+   "codigo": "E6114",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Pedro Zaraza",
+   "monto": 1255870412,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 10074480,
+     "pagina": 953
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 1245795932,
+     "pagina": 1011
+    }
+   ],
+   "porcentaje_del_organo": 0.00039103038965787026
+  },
+  {
+   "codigo": "E6505",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Ezequiel Zamora",
+   "monto": 1251385177,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 705335,
+     "pagina": 955
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 1250679842,
+     "pagina": 1013
+    }
+   ],
+   "porcentaje_del_organo": 0.00038963385768052715
+  },
+  {
+   "codigo": "E5505",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Bolívar",
+   "monto": 1235567428,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 10314718,
+     "pagina": 951
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 1225252710,
+     "pagina": 1008
+    }
+   ],
+   "porcentaje_del_organo": 0.00038470881087961534
+  },
+  {
+   "codigo": "E7111",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Independencia",
+   "monto": 1232697172,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 1232697172,
+     "pagina": 1017
+    }
+   ],
+   "porcentaje_del_organo": 0.00038381512207910407
+  },
+  {
+   "codigo": "E5414",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Urdaneta",
+   "monto": 1228205976,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 1228205976,
+     "pagina": 1008
+    }
+   ],
+   "porcentaje_del_organo": 0.0003824167340725636
+  },
+  {
+   "codigo": "E6610",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Tubores",
+   "monto": 1207957694,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 1207957694,
+     "pagina": 1014
+    }
+   ],
+   "porcentaje_del_organo": 0.0003761121874213264
+  },
+  {
+   "codigo": "E6812",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Montes",
+   "monto": 1207080200,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 15860790,
+     "pagina": 956
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 1191219410,
+     "pagina": 1015
+    }
+   ],
+   "porcentaje_del_organo": 0.00037583896908807815
+  },
+  {
+   "codigo": "E5904",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Pedernales",
+   "monto": 1195292157,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 1195292157,
+     "pagina": 1010
+    }
+   ],
+   "porcentaje_del_organo": 0.0003721686198199136
+  },
+  {
+   "codigo": "E6605",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Gómez",
+   "monto": 1195277297,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 353505,
+     "pagina": 955
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 1194923792,
+     "pagina": 1014
+    }
+   ],
+   "porcentaje_del_organo": 0.0003721639929798075
+  },
+  {
+   "codigo": "E5209",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio San José de Guanipa",
+   "monto": 1193747104,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 27598509,
+     "pagina": 950
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 1166148595,
+     "pagina": 1007
+    }
+   ],
+   "porcentaje_del_organo": 0.0003716875489459928
+  },
+  {
+   "codigo": "E6707",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Ospino",
+   "monto": 1178960318,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 1178960318,
+     "pagina": 1014
+    }
+   ],
+   "porcentaje_del_organo": 0.00036708350490122595
+  },
+  {
+   "codigo": "E6407",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Buroz",
+   "monto": 1166094032,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 7587844,
+     "pagina": 954
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 1158506188,
+     "pagina": 1013
+    }
+   ],
+   "porcentaje_del_organo": 0.0003630774316790553
+  },
+  {
+   "codigo": "E6705",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Guanarito",
+   "monto": 1158431246,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 1158431246,
+     "pagina": 1014
+    }
+   ],
+   "porcentaje_del_organo": 0.0003606915308991547
+  },
+  {
+   "codigo": "E6609",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Península de Macanao",
+   "monto": 1131305908,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 1417374,
+     "pagina": 955
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 1129888534,
+     "pagina": 1014
+    }
+   ],
+   "porcentaje_del_organo": 0.0003522457299738428
+  },
+  {
+   "codigo": "E6804",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Benítez",
+   "monto": 1126051671,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 30072037,
+     "pagina": 955
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 1095979634,
+     "pagina": 1014
+    }
+   ],
+   "porcentaje_del_organo": 0.0003506097599550947
+  },
+  {
+   "codigo": "E6508",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Piar",
+   "monto": 1118835903,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 20394733,
+     "pagina": 955
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 1098441170,
+     "pagina": 1013
+    }
+   ],
+   "porcentaje_del_organo": 0.00034836304361735785
+  },
+  {
+   "codigo": "E6506",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Libertador",
+   "monto": 1112341514,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 1407862,
+     "pagina": 955
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 1110933652,
+     "pagina": 1013
+    }
+   ],
+   "porcentaje_del_organo": 0.00034634093732598055
+  },
+  {
+   "codigo": "E5807",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Tinaco",
+   "monto": 1110329794,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 1110329794,
+     "pagina": 1010
+    }
+   ],
+   "porcentaje_del_organo": 0.00034571456405691864
+  },
+  {
+   "codigo": "E5416",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio José Rafael Revenga",
+   "monto": 1106454311,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 1106454311,
+     "pagina": 1008
+    }
+   ],
+   "porcentaje_del_organo": 0.00034450788571405594
+  },
+  {
+   "codigo": "E6803",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Arismendi",
+   "monto": 1104452855,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 1104452855,
+     "pagina": 1014
+    }
+   ],
+   "porcentaje_del_organo": 0.00034388470826510507
+  },
+  {
+   "codigo": "E6607",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Marcano",
+   "monto": 1104416216,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 706857,
+     "pagina": 955
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 1103709359,
+     "pagina": 1014
+    }
+   ],
+   "porcentaje_del_organo": 0.00034387330027084884
+  },
+  {
+   "codigo": "E5503",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Arismendi",
+   "monto": 1104260855,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 1104260855,
+     "pagina": 1008
+    }
+   ],
+   "porcentaje_del_organo": 0.00034382492675094807
+  },
+  {
+   "codigo": "E6402",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Andrés Bello",
+   "monto": 1100292010,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 8586545,
+     "pagina": 954
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 1091705465,
+     "pagina": 1012
+    }
+   ],
+   "porcentaje_del_organo": 0.0003425891790241024
+  },
+  {
+   "codigo": "E5510",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Rojas",
+   "monto": 1098411373,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 1098411373,
+     "pagina": 1009
+    }
+   ],
+   "porcentaje_del_organo": 0.000342003620027021
+  },
+  {
+   "codigo": "E5501",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Alberto Arvelo Torrealba",
+   "monto": 1094471793,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 1094471793,
+     "pagina": 1008
+    }
+   ],
+   "porcentaje_del_organo": 0.0003407769843106535
+  },
+  {
+   "codigo": "E7012",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Trujillo",
+   "monto": 1083159037,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 4605729,
+     "pagina": 957
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 1078553308,
+     "pagina": 1016
+    }
+   ],
+   "porcentaje_del_organo": 0.00033725462137852605
+  },
+  {
+   "codigo": "E6703",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Esteller",
+   "monto": 1083157274,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 1083157274,
+     "pagina": 1014
+    }
+   ],
+   "porcentaje_del_organo": 0.0003372540724472268
+  },
+  {
+   "codigo": "E5213",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Francisco de Miranda",
+   "monto": 1081668343,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 24137932,
+     "pagina": 950
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 1057530411,
+     "pagina": 1007
+    }
+   ],
+   "porcentaje_del_organo": 0.0003367904758344389
+  },
+  {
+   "codigo": "E6911",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Junín",
+   "monto": 1074514828,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 7800683,
+     "pagina": 956
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 1066714145,
+     "pagina": 1015
+    }
+   ],
+   "porcentaje_del_organo": 0.00033456314271858127
+  },
+  {
+   "codigo": "E5508",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Obispos",
+   "monto": 1073976551,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 7807583,
+     "pagina": 951
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 1066168968,
+     "pagina": 1009
+    }
+   ],
+   "porcentaje_del_organo": 0.0003343955436868319
+  },
+  {
+   "codigo": "E6320",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Sucre",
+   "monto": 1061575249,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 352326,
+     "pagina": 954
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 1061222923,
+     "pagina": 1012
+    }
+   ],
+   "porcentaje_del_organo": 0.00033053424883746735
+  },
+  {
+   "codigo": "E7010",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio San Rafael de Carvajal",
+   "monto": 1057886000,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 1765147,
+     "pagina": 957
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 1056120853,
+     "pagina": 1016
+    }
+   ],
+   "porcentaje_del_organo": 0.00032938555669516465
+  },
+  {
+   "codigo": "E6815",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Valdez",
+   "monto": 1054886568,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 21548361,
+     "pagina": 956
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 1033338207,
+     "pagina": 1015
+    }
+   ],
+   "porcentaje_del_organo": 0.00032845164739010783
+  },
+  {
+   "codigo": "E5211",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Independencia",
+   "monto": 1044160476,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 1411582,
+     "pagina": 950
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 1042748894,
+     "pagina": 1007
+    }
+   ],
+   "porcentaje_del_organo": 0.0003251119493653835
+  },
+  {
+   "codigo": "E6713",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Sucre",
+   "monto": 1036173516,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 1036173516,
+     "pagina": 1014
+    }
+   ],
+   "porcentaje_del_organo": 0.0003226251131033458
+  },
+  {
+   "codigo": "E6504",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Cedeño",
+   "monto": 1019284286,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 4361467,
+     "pagina": 955
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 1014922819,
+     "pagina": 1013
+    }
+   ],
+   "porcentaje_del_organo": 0.00031736644777862963
+  },
+  {
+   "codigo": "E5102",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Alto Orinoco",
+   "monto": 1017607388,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 1017607388,
+     "pagina": 1007
+    }
+   ],
+   "porcentaje_del_organo": 0.00031684432537484414
+  },
+  {
+   "codigo": "E5412",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Autónomo las Tejerías",
+   "monto": 1016520257,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 704616,
+     "pagina": 951
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 1015815641,
+     "pagina": 1008
+    }
+   ],
+   "porcentaje_del_organo": 0.0003165058340349119
+  },
+  {
+   "codigo": "E7110",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Cocorote",
+   "monto": 1013688538,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 1013688538,
+     "pagina": 1017
+    }
+   ],
+   "porcentaje_del_organo": 0.0003156241441938333
+  },
+  {
+   "codigo": "E6602",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Arismendi",
+   "monto": 1009914324,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 4639563,
+     "pagina": 955
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 1005274761,
+     "pagina": 1014
+    }
+   ],
+   "porcentaje_del_organo": 0.0003144489971747058
+  },
+  {
+   "codigo": "E6601",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Antolín del Campo",
+   "monto": 1008354206,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 5676955,
+     "pagina": 955
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 1002677251,
+     "pagina": 1014
+    }
+   ],
+   "porcentaje_del_organo": 0.00031396323563145814
+  },
+  {
+   "codigo": "E6808",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Cruz Salmerón Acosta",
+   "monto": 1005728173,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 35247769,
+     "pagina": 956
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 970480404,
+     "pagina": 1015
+    }
+   ],
+   "porcentaje_del_organo": 0.0003131455886055925
+  },
+  {
+   "codigo": "E6105",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Alcaldía del Municipio Juan José Rondón Delgadillo",
+   "monto": 1003454470,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 365836,
+     "pagina": 953
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 1003088634,
+     "pagina": 1011
+    }
+   ],
+   "porcentaje_del_organo": 0.0003124376437718255
+  },
+  {
+   "codigo": "E6502",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Bolívar",
+   "monto": 998165045,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 352593,
+     "pagina": 955
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 997812452,
+     "pagina": 1013
+    }
+   ],
+   "porcentaje_del_organo": 0.0003107907175451599
+  },
+  {
+   "codigo": "E5511",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Sosa",
+   "monto": 988892383,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 3184104,
+     "pagina": 951
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 985708279,
+     "pagina": 1009
+    }
+   ],
+   "porcentaje_del_organo": 0.0003079035624689834
+  },
+  {
+   "codigo": "E5214",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio José Gregorio Monagas",
+   "monto": 985481201,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 985481201,
+     "pagina": 1007
+    }
+   ],
+   "porcentaje_del_organo": 0.00030684144983864466
+  },
+  {
+   "codigo": "E6110",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio José Felix Ribas",
+   "monto": 984879997,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 368996,
+     "pagina": 953
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 984511001,
+     "pagina": 1011
+    }
+   ],
+   "porcentaje_del_organo": 0.00030665425772699237
+  },
+  {
+   "codigo": "E5402",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Bolívar",
+   "monto": 978410221,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 978410221,
+     "pagina": 1008
+    }
+   ],
+   "porcentaje_del_organo": 0.00030463981498982313
+  },
+  {
+   "codigo": "E7101",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Bolívar",
+   "monto": 975389082,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 1414800,
+     "pagina": 957
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 973974282,
+     "pagina": 1016
+    }
+   ],
+   "porcentaje_del_organo": 0.00030369914694868406
+  },
+  {
+   "codigo": "E6503",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Caripe",
+   "monto": 974417234,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 974417234,
+     "pagina": 1013
+    }
+   ],
+   "porcentaje_del_organo": 0.0003033965503602964
+  },
+  {
+   "codigo": "E5410",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio San Casimiro",
+   "monto": 972427642,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 2829164,
+     "pagina": 951
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 969598478,
+     "pagina": 1008
+    }
+   ],
+   "porcentaje_del_organo": 0.0003027770669107411
+  },
+  {
+   "codigo": "E5207",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Diego Bautista Urbaneja",
+   "monto": 972367380,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 40276547,
+     "pagina": 950
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 932090833,
+     "pagina": 1007
+    }
+   ],
+   "porcentaje_del_organo": 0.0003027583036107092
+  },
+  {
+   "codigo": "E5804",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Pao de San Juan Bautista",
+   "monto": 970092762,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 705101,
+     "pagina": 952
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 969387661,
+     "pagina": 1010
+    }
+   ],
+   "porcentaje_del_organo": 0.00030205007388066374
+  },
+  {
+   "codigo": "E7008",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Pampan",
+   "monto": 966010400,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 4957304,
+     "pagina": 957
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 961053096,
+     "pagina": 1016
+    }
+   ],
+   "porcentaje_del_organo": 0.00030077898126765895
+  },
+  {
+   "codigo": "E5403",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Camatagua",
+   "monto": 965286580,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 2821488,
+     "pagina": 951
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 962465092,
+     "pagina": 1008
+    }
+   ],
+   "porcentaje_del_organo": 0.0003005536111865282
+  },
+  {
+   "codigo": "A0538",
+   "tipo": "Ente descentralizado",
+   "nombre": "Instituto Nacional contra la Discriminación Racial",
+   "monto": 958432521,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269999000",
+     "partida": "407.01.03.02",
+     "monto": 67386074,
+     "pagina": 962
+    },
+    {
+     "proyecto_o_accion": "0260002000",
+     "partida": "407.01.03.02",
+     "monto": 891046447,
+     "pagina": 993
+    }
+   ],
+   "porcentaje_del_organo": 0.000298419517305584
+  },
+  {
+   "codigo": "E5411",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio San Sebastián",
+   "monto": 954892622,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 954892622,
+     "pagina": 1008
+    }
+   ],
+   "porcentaje_del_organo": 0.00029731732708588205
+  },
+  {
+   "codigo": "E5215",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Fernando de Peñalver",
+   "monto": 954720660,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 27077909,
+     "pagina": 950
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 927642751,
+     "pagina": 1007
+    }
+   ],
+   "porcentaje_del_organo": 0.0002972637846445411
+  },
+  {
+   "codigo": "E5506",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Cruz Paredes",
+   "monto": 936167941,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 1414704,
+     "pagina": 951
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 934753237,
+     "pagina": 1008
+    }
+   ],
+   "porcentaje_del_organo": 0.00029148717196980677
+  },
+  {
+   "codigo": "E5405",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio José Angel Lamas",
+   "monto": 935039516,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 705634,
+     "pagina": 951
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 934333882,
+     "pagina": 1008
+    }
+   ],
+   "porcentaje_del_organo": 0.00029113582324526204
+  },
+  {
+   "codigo": "E5202",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Aragua",
+   "monto": 922741849,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 4269676,
+     "pagina": 950
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 918472173,
+     "pagina": 1007
+    }
+   ],
+   "porcentaje_del_organo": 0.0002873067964022499
+  },
+  {
+   "codigo": "E6801",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Andrés Eloy Blanco",
+   "monto": 922034043,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 29221946,
+     "pagina": 955
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 892812097,
+     "pagina": 1014
+    }
+   ],
+   "porcentaje_del_organo": 0.0002870864124730343
+  },
+  {
+   "codigo": "E7114",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Veroes",
+   "monto": 909781948,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 909781948,
+     "pagina": 1017
+    }
+   ],
+   "porcentaje_del_organo": 0.0002832715750214969
+  },
+  {
+   "codigo": "E6509",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Punceres",
+   "monto": 900046583,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 6006254,
+     "pagina": 955
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 894040329,
+     "pagina": 1013
+    }
+   ],
+   "porcentaje_del_organo": 0.000280240351789357
+  },
+  {
+   "codigo": "E6709",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Papelón",
+   "monto": 895944395,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 895944395,
+     "pagina": 1014
+    }
+   ],
+   "porcentaje_del_organo": 0.00027896308611229136
+  },
+  {
+   "codigo": "E6710",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio San Genaro de Boconoíto",
+   "monto": 895057639,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 1761430,
+     "pagina": 955
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 893296209,
+     "pagina": 1014
+    }
+   ],
+   "porcentaje_del_organo": 0.00027868698394370916
+  },
+  {
+   "codigo": "E5210",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Guanta",
+   "monto": 888014671,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 24084551,
+     "pagina": 950
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 863930120,
+     "pagina": 1007
+    }
+   ],
+   "porcentaje_del_organo": 0.0002764940709687135
+  },
+  {
+   "codigo": "E6510",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Sotillo",
+   "monto": 884455346,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 3579189,
+     "pagina": 955
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 880876157,
+     "pagina": 1013
+    }
+   ],
+   "porcentaje_del_organo": 0.00027538583222977187
+  },
+  {
+   "codigo": "E6009",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Falcón",
+   "monto": 883674144,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 883674144,
+     "pagina": 1010
+    }
+   ],
+   "porcentaje_del_organo": 0.00027514259557132156
+  },
+  {
+   "codigo": "E5103",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Atabapo",
+   "monto": 882456263,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 882456263,
+     "pagina": 1007
+    }
+   ],
+   "porcentaje_del_organo": 0.0002747633936429725
+  },
+  {
+   "codigo": "E5204",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Manuel Ezequiel Bruzual",
+   "monto": 882285207,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 1414791,
+     "pagina": 950
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 880870416,
+     "pagina": 1007
+    }
+   ],
+   "porcentaje_del_organo": 0.0002747101332956515
+  },
+  {
+   "codigo": "E6106",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Julián Mellado",
+   "monto": 877318938,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 1794575,
+     "pagina": 953
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 875524363,
+     "pagina": 1011
+    }
+   ],
+   "porcentaje_del_organo": 0.0002731638255845532
+  },
+  {
+   "codigo": "E5106",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Manapiare",
+   "monto": 861539141,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 861539141,
+     "pagina": 1007
+    }
+   ],
+   "porcentaje_del_organo": 0.0002682505955962731
+  },
+  {
+   "codigo": "E6903",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Bolívar",
+   "monto": 859783591,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 6709185,
+     "pagina": 956
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 853074406,
+     "pagina": 1015
+    }
+   ],
+   "porcentaje_del_organo": 0.0002677039839443028
+  },
+  {
+   "codigo": "E6902",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Ayacucho",
+   "monto": 857701759,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 3331873,
+     "pagina": 956
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 854369886,
+     "pagina": 1015
+    }
+   ],
+   "porcentaje_del_organo": 0.00026705578045898795
+  },
+  {
+   "codigo": "E6810",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Mariño",
+   "monto": 856982444,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 5620847,
+     "pagina": 956
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 851361597,
+     "pagina": 1015
+    }
+   ],
+   "porcentaje_del_organo": 0.0002668318130639055
+  },
+  {
+   "codigo": "E5512",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Andrés Eloy Blanco",
+   "monto": 850543650,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 850543650,
+     "pagina": 1009
+    }
+   ],
+   "porcentaje_del_organo": 0.00026482701694585924
+  },
+  {
+   "codigo": "E5418",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Ocumare de la Costa de Oro",
+   "monto": 850290057,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 1769340,
+     "pagina": 951
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 848520717,
+     "pagina": 1008
+    }
+   ],
+   "porcentaje_del_organo": 0.00026474805770877795
+  },
+  {
+   "codigo": "E6706",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Monseñor José Vicente de Unda",
+   "monto": 849770180,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 849770180,
+     "pagina": 1014
+    }
+   ],
+   "porcentaje_del_organo": 0.00026458618773880197
+  },
+  {
+   "codigo": "E6109",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Ortiz",
+   "monto": 848473769,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 848473769,
+     "pagina": 1011
+    }
+   ],
+   "porcentaje_del_organo": 0.0002641825345484386
+  },
+  {
+   "codigo": "E5413",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Tovar",
+   "monto": 844505128,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 844505128,
+     "pagina": 1008
+    }
+   ],
+   "porcentaje_del_organo": 0.00026294685033945175
+  },
+  {
+   "codigo": "E5809",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Rómulo Gallegos",
+   "monto": 842686355,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 2820568,
+     "pagina": 952
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 839865787,
+     "pagina": 1010
+    }
+   ],
+   "porcentaje_del_organo": 0.00026238055344441095
+  },
+  {
+   "codigo": "E5104",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Autana",
+   "monto": 839950141,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 839950141,
+     "pagina": 1007
+    }
+   ],
+   "porcentaje_del_organo": 0.00026152860023619464
+  },
+  {
+   "codigo": "E6712",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Santa Rosalía",
+   "monto": 835327254,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 835327254,
+     "pagina": 1014
+    }
+   ],
+   "porcentaje_del_organo": 0.0002600892086495456
+  },
+  {
+   "codigo": "E6806",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Bolívar",
+   "monto": 829367759,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 17677117,
+     "pagina": 955
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 811690642,
+     "pagina": 1015
+    }
+   ],
+   "porcentaje_del_organo": 0.0002582336480520927
+  },
+  {
+   "codigo": "E6101",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Camaguán",
+   "monto": 829202245,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 708733,
+     "pagina": 953
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 828493512,
+     "pagina": 1011
+    }
+   ],
+   "porcentaje_del_organo": 0.00025818211327326883
+  },
+  {
+   "codigo": "E6807",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Cajigal",
+   "monto": 828911524,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 13808439,
+     "pagina": 956
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 815103085,
+     "pagina": 1015
+    }
+   ],
+   "porcentaje_del_organo": 0.00025809159378588744
+  },
+  {
+   "codigo": "E5803",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Girardot",
+   "monto": 828399216,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 6378348,
+     "pagina": 952
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 822020868,
+     "pagina": 1010
+    }
+   ],
+   "porcentaje_del_organo": 0.00025793208051528985
+  },
+  {
+   "codigo": "E7013",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Urdaneta",
+   "monto": 825098064,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 1411039,
+     "pagina": 957
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 823687025,
+     "pagina": 1016
+    }
+   ],
+   "porcentaje_del_organo": 0.0002569042270516318
+  },
+  {
+   "codigo": "E5801",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Anzoátegui",
+   "monto": 822984463,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 3889831,
+     "pagina": 952
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 819094632,
+     "pagina": 1010
+    }
+   ],
+   "porcentaje_del_organo": 0.0002562461319052583
+  },
+  {
+   "codigo": "E6907",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio García de Hevia",
+   "monto": 821411426,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 2753267,
+     "pagina": 956
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 818658159,
+     "pagina": 1015
+    }
+   ],
+   "porcentaje_del_organo": 0.0002557563478756492
+  },
+  {
+   "codigo": "E6701",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Agua Blanca",
+   "monto": 819030031,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 819030031,
+     "pagina": 1014
+    }
+   ],
+   "porcentaje_del_organo": 0.00025501487183968115
+  },
+  {
+   "codigo": "E6906",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Fernández Feo",
+   "monto": 815232241,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 6795013,
+     "pagina": 956
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 808437228,
+     "pagina": 1015
+    }
+   ],
+   "porcentaje_del_organo": 0.0002538323841487945
+  },
+  {
+   "codigo": "E6511",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Aguasay",
+   "monto": 813641434,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 2834359,
+     "pagina": 955
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 810807075,
+     "pagina": 1013
+    }
+   ],
+   "porcentaje_del_organo": 0.0002533370672155053
+  },
+  {
+   "codigo": "E6115",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio San Gerónimo de Guayabal",
+   "monto": 812466782,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 5326214,
+     "pagina": 953
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 807140568,
+     "pagina": 1011
+    }
+   ],
+   "porcentaje_del_organo": 0.0002529713251573411
+  },
+  {
+   "codigo": "E6501",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Acosta",
+   "monto": 811650352,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 4306322,
+     "pagina": 954
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 807344030,
+     "pagina": 1013
+    }
+   ],
+   "porcentaje_del_organo": 0.00025271711983649117
+  },
+  {
+   "codigo": "E6802",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Andrés Mata",
+   "monto": 807887010,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 807887010,
+     "pagina": 1014
+    }
+   ],
+   "porcentaje_del_organo": 0.00025154535794560284
+  },
+  {
+   "codigo": "E7003",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Carache",
+   "monto": 797250104,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 707210,
+     "pagina": 957
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 796542894,
+     "pagina": 1016
+    }
+   ],
+   "porcentaje_del_organo": 0.00024823342905692854
+  },
+  {
+   "codigo": "E5216",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Píritu",
+   "monto": 794717722,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 2477853,
+     "pagina": 950
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 792239869,
+     "pagina": 1007
+    }
+   ],
+   "porcentaje_del_organo": 0.00024744494139867916
+  },
+  {
+   "codigo": "E6711",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio San Rafael de Onoto",
+   "monto": 794381168,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 794381168,
+     "pagina": 1014
+    }
+   ],
+   "porcentaje_del_organo": 0.0002473401512543271
+  },
+  {
+   "codigo": "E6917",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Pedro María Ureña",
+   "monto": 786071138,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 4103183,
+     "pagina": 956
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 781967955,
+     "pagina": 1015
+    }
+   ],
+   "porcentaje_del_organo": 0.0002447527232538587
+  },
+  {
+   "codigo": "E6006",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Colina",
+   "monto": 782592412,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 3184565,
+     "pagina": 952
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 779407847,
+     "pagina": 1010
+    }
+   ],
+   "porcentaje_del_organo": 0.00024366957998501882
+  },
+  {
+   "codigo": "E6321",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Tovar",
+   "monto": 773028816,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 773028816,
+     "pagina": 1012
+    }
+   ],
+   "porcentaje_del_organo": 0.0002406918391013436
+  },
+  {
+   "codigo": "E7108",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Urachiche",
+   "monto": 770320298,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 1780757,
+     "pagina": 957
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 768539541,
+     "pagina": 1017
+    }
+   ],
+   "porcentaje_del_organo": 0.00023984850937654444
+  },
+  {
+   "codigo": "E6928",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Torbes",
+   "monto": 766717365,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 4355568,
+     "pagina": 957
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 762361797,
+     "pagina": 1016
+    }
+   ],
+   "porcentaje_del_organo": 0.00023872669276119992
+  },
+  {
+   "codigo": "E5212",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Libertad",
+   "monto": 763160494,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 1764080,
+     "pagina": 950
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 761396414,
+     "pagina": 1007
+    }
+   ],
+   "porcentaje_del_organo": 0.0002376192181047361
+  },
+  {
+   "codigo": "E5805",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Ricaurte",
+   "monto": 760677035,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 760677035,
+     "pagina": 1010
+    }
+   ],
+   "porcentaje_del_organo": 0.00023684596321220077
+  },
+  {
+   "codigo": "E6013",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Los Taques",
+   "monto": 758962566,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 2120222,
+     "pagina": 953
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 756842344,
+     "pagina": 1010
+    }
+   ],
+   "porcentaje_del_organo": 0.00023631214262472575
+  },
+  {
+   "codigo": "E7011",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Sucre",
+   "monto": 758811266,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 2855379,
+     "pagina": 957
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 755955887,
+     "pagina": 1016
+    }
+   ],
+   "porcentaje_del_organo": 0.00023626503354612184
+  },
+  {
+   "codigo": "E6103",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio El Socorro",
+   "monto": 755265898,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 1408348,
+     "pagina": 953
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 753857550,
+     "pagina": 1011
+    }
+   ],
+   "porcentaje_del_organo": 0.00023516114048735253
+  },
+  {
+   "codigo": "E6322",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Tulio Febres Cordero",
+   "monto": 751527043,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 751527043,
+     "pagina": 1012
+    }
+   ],
+   "porcentaje_del_organo": 0.0002339970029190536
+  },
+  {
+   "codigo": "E7109",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Arístide Bastidas",
+   "monto": 748260319,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 748260319,
+     "pagina": 1017
+    }
+   ],
+   "porcentaje_del_organo": 0.00023297986902815282
+  },
+  {
+   "codigo": "E5206",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Juan Manuel Cajigal",
+   "monto": 747914644,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 2121068,
+     "pagina": 950
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 745793576,
+     "pagina": 1007
+    }
+   ],
+   "porcentaje_del_organo": 0.0002328722389505163
+  },
+  {
+   "codigo": "E6513",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Uracoa",
+   "monto": 746183688,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 704294,
+     "pagina": 955
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 745479394,
+     "pagina": 1013
+    }
+   ],
+   "porcentaje_del_organo": 0.00023233328493687508
+  },
+  {
+   "codigo": "E7107",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Sucre",
+   "monto": 745653182,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 745653182,
+     "pagina": 1017
+    }
+   ],
+   "porcentaje_del_organo": 0.0002321681054996388
+  },
+  {
+   "codigo": "E6021",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Silva",
+   "monto": 744752935,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 3883291,
+     "pagina": 953
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 740869644,
+     "pagina": 1011
+    }
+   ],
+   "porcentaje_del_organo": 0.0002318878027456009
+  },
+  {
+   "codigo": "E7002",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Candelaria",
+   "monto": 743634503,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 743634503,
+     "pagina": 1016
+    }
+   ],
+   "porcentaje_del_organo": 0.0002315395654620508
+  },
+  {
+   "codigo": "E6811",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Mejía",
+   "monto": 743631396,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 5295641,
+     "pagina": 956
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 738335755,
+     "pagina": 1015
+    }
+   ],
+   "porcentaje_del_organo": 0.00023153859806015242
+  },
+  {
+   "codigo": "E7103",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio José Antonio Páez",
+   "monto": 742531421,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 742531421,
+     "pagina": 1017
+    }
+   ],
+   "porcentaje_del_organo": 0.00023119610758601272
+  },
+  {
+   "codigo": "E6112",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Santa María de Ipire",
+   "monto": 741543836,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 4229567,
+     "pagina": 953
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 737314269,
+     "pagina": 1011
+    }
+   ],
+   "porcentaje_del_organo": 0.00023088861109299855
+  },
+  {
+   "codigo": "E6611",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Villalba",
+   "monto": 740684534,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 351112,
+     "pagina": 955
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 740333422,
+     "pagina": 1014
+    }
+   ],
+   "porcentaje_del_organo": 0.00023062105705821666
+  },
+  {
+   "codigo": "E6910",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Jáuregui",
+   "monto": 729088536,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 8036389,
+     "pagina": 956
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 721052147,
+     "pagina": 1015
+    }
+   ],
+   "porcentaje_del_organo": 0.00022701050331550146
+  },
+  {
+   "codigo": "E6512",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Santa Barbara",
+   "monto": 726972201,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 2827227,
+     "pagina": 955
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 724144974,
+     "pagina": 1013
+    }
+   ],
+   "porcentaje_del_organo": 0.00022635155690527536
+  },
+  {
+   "codigo": "E5107",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Río Negro",
+   "monto": 726112413,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 726112413,
+     "pagina": 1007
+    }
+   ],
+   "porcentaje_del_organo": 0.00022608385154853576
+  },
+  {
+   "codigo": "E6102",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Chaguaramas",
+   "monto": 720051278,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 720051278,
+     "pagina": 1011
+    }
+   ],
+   "porcentaje_del_organo": 0.000224196644112026
+  },
+  {
+   "codigo": "E7020",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Pampanito",
+   "monto": 718410934,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 1417475,
+     "pagina": 957
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 716993459,
+     "pagina": 1016
+    }
+   ],
+   "porcentaje_del_organo": 0.00022368590323672226
+  },
+  {
+   "codigo": "E7004",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Escuque",
+   "monto": 714061771,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 1773980,
+     "pagina": 957
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 712287791,
+     "pagina": 1016
+    }
+   ],
+   "porcentaje_del_organo": 0.00022233173891664145
+  },
+  {
+   "codigo": "E6022",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Zamora",
+   "monto": 711751595,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 711751595,
+     "pagina": 1011
+    }
+   ],
+   "porcentaje_del_organo": 0.00022161243777471897
+  },
+  {
+   "codigo": "E6307",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Caracciolo Parra Olmedo",
+   "monto": 711321895,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 711321895,
+     "pagina": 1012
+    }
+   ],
+   "porcentaje_del_organo": 0.00022147864550058744
+  },
+  {
+   "codigo": "E6908",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Guásimos",
+   "monto": 708291626,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 351112,
+     "pagina": 956
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 707940514,
+     "pagina": 1015
+    }
+   ],
+   "porcentaje_del_organo": 0.00022053513472390535
+  },
+  {
+   "codigo": "E7112",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio La Trinidad",
+   "monto": 707549739,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 707549739,
+     "pagina": 1017
+    }
+   ],
+   "porcentaje_del_organo": 0.00022030413926456483
+  },
+  {
+   "codigo": "E6809",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Libertador",
+   "monto": 698508146,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 9887765,
+     "pagina": 956
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 688620381,
+     "pagina": 1015
+    }
+   ],
+   "porcentaje_del_organo": 0.00021748893030659007
+  },
+  {
+   "codigo": "E5205",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Carvajal",
+   "monto": 697084021,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 3186872,
+     "pagina": 950
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 693897149,
+     "pagina": 1007
+    }
+   ],
+   "porcentaje_del_organo": 0.0002170455118230025
+  },
+  {
+   "codigo": "E5220",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Sir Mc Gregor",
+   "monto": 696614626,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 696614626,
+     "pagina": 1007
+    }
+   ],
+   "porcentaje_del_organo": 0.00021689936003218107
+  },
+  {
+   "codigo": "E5221",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Santa Ana",
+   "monto": 695789776,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 1766412,
+     "pagina": 950
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 694023364,
+     "pagina": 1007
+    }
+   ],
+   "porcentaje_del_organo": 0.00021664253304284572
+  },
+  {
+   "codigo": "E7113",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Manuel Monge",
+   "monto": 690873760,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 690873760,
+     "pagina": 1017
+    }
+   ],
+   "porcentaje_del_organo": 0.00021511187220899186
+  },
+  {
+   "codigo": "E5808",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Lima Blanco",
+   "monto": 688553461,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 2467213,
+     "pagina": 952
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 686086248,
+     "pagina": 1010
+    }
+   ],
+   "porcentaje_del_organo": 0.00021438941914900784
+  },
+  {
+   "codigo": "E6010",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Federación",
+   "monto": 688077459,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 688077459,
+     "pagina": 1010
+    }
+   ],
+   "porcentaje_del_organo": 0.0002142412101891029
+  },
+  {
+   "codigo": "A0236",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fondo Nacional de Bomberos y Bomberas y Administración de Emergencias de Carácter Civil",
+   "monto": 686136049,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269999000",
+     "partida": "407.01.03.02",
+     "monto": 592006322,
+     "pagina": 962
+    },
+    {
+     "proyecto_o_accion": "0260002000",
+     "partida": "407.01.03.02",
+     "monto": 94129727,
+     "pagina": 993
+    }
+   ],
+   "porcentaje_del_organo": 0.0002136367287859805
+  },
+  {
+   "codigo": "E6113",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio San José de Guaribe",
+   "monto": 677586645,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 2827323,
+     "pagina": 953
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 674759322,
+     "pagina": 1011
+    }
+   ],
+   "porcentaje_del_organo": 0.00021097476880546097
+  },
+  {
+   "codigo": "E6003",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Buchivacoa",
+   "monto": 676446909,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 352404,
+     "pagina": 952
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 676094505,
+     "pagina": 1010
+    }
+   ],
+   "porcentaje_del_organo": 0.00021061989826473587
+  },
+  {
+   "codigo": "E6014",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Mauroa",
+   "monto": 676178729,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 7350706,
+     "pagina": 953
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 668828023,
+     "pagina": 1010
+    }
+   ],
+   "porcentaje_del_organo": 0.0002105363971893889
+  },
+  {
+   "codigo": "E7005",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Miranda",
+   "monto": 672303165,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 352251,
+     "pagina": 957
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 671950914,
+     "pagina": 1016
+    }
+   ],
+   "porcentaje_del_organo": 0.00020932969362619992
+  },
+  {
+   "codigo": "E5219",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio San Juan de Capistrano",
+   "monto": 664586198,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 7097168,
+     "pagina": 950
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 657489030,
+     "pagina": 1007
+    }
+   ],
+   "porcentaje_del_organo": 0.0002069269229389111
+  },
+  {
+   "codigo": "E5105",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Guainía",
+   "monto": 662178896,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 662178896,
+     "pagina": 1007
+    }
+   ],
+   "porcentaje_del_organo": 0.00020617738044623855
+  },
+  {
+   "codigo": "E6905",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Córdoba",
+   "monto": 660025631,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 3958299,
+     "pagina": 956
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 656067332,
+     "pagina": 1015
+    }
+   ],
+   "porcentaje_del_organo": 0.0002055069354353988
+  },
+  {
+   "codigo": "E6314",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Obispo Ramos de Lora",
+   "monto": 653596455,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 653596455,
+     "pagina": 1012
+    }
+   ],
+   "porcentaje_del_organo": 0.00020350513399757734
+  },
+  {
+   "codigo": "E6303",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Antonio Pinto Salinas",
+   "monto": 652448521,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 2482375,
+     "pagina": 954
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 649966146,
+     "pagina": 1012
+    }
+   ],
+   "porcentaje_del_organo": 0.00020314771091074256
+  },
+  {
+   "codigo": "E7009",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Alcaldía del Municipio Rafael Rangel",
+   "monto": 651685684,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 709850,
+     "pagina": 957
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 650975834,
+     "pagina": 1016
+    }
+   ],
+   "porcentaje_del_organo": 0.00020291019241639377
+  },
+  {
+   "codigo": "E6909",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Independencia",
+   "monto": 649862353,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 1432297,
+     "pagina": 956
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 648430056,
+     "pagina": 1015
+    }
+   ],
+   "porcentaje_del_organo": 0.00020234247633311585
+  },
+  {
+   "codigo": "E6916",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Panamericano",
+   "monto": 643801139,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 1772169,
+     "pagina": 956
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 642028970,
+     "pagina": 1015
+    }
+   ],
+   "porcentaje_del_organo": 0.00020045524429900392
+  },
+  {
+   "codigo": "E7019",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio La Ceiba",
+   "monto": 643095553,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 643095553,
+     "pagina": 1016
+    }
+   ],
+   "porcentaje_del_organo": 0.00020023555159354576
+  },
+  {
+   "codigo": "E6313",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Miranda",
+   "monto": 639537281,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 639537281,
+     "pagina": 1012
+    }
+   ],
+   "porcentaje_del_organo": 0.00019912764071884582
+  },
+  {
+   "codigo": "E6305",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Arzobispo Chacón",
+   "monto": 638821042,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 638821042,
+     "pagina": 1012
+    }
+   ],
+   "porcentaje_del_organo": 0.0001989046310734381
+  },
+  {
+   "codigo": "E6007",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Dabajuro",
+   "monto": 636384256,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 7937379,
+     "pagina": 952
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 628446877,
+     "pagina": 1010
+    }
+   ],
+   "porcentaje_del_organo": 0.00019814590838199782
+  },
+  {
+   "codigo": "E6922",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Uribante",
+   "monto": 626749128,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 1766398,
+     "pagina": 957
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 624982730,
+     "pagina": 1016
+    }
+   ],
+   "porcentaje_del_organo": 0.0001951458951479545
+  },
+  {
+   "codigo": "E7007",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Motatán",
+   "monto": 621784294,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 621784294,
+     "pagina": 1016
+    }
+   ],
+   "porcentaje_del_organo": 0.0001936000342414021
+  },
+  {
+   "codigo": "E6317",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Rangel",
+   "monto": 615209544,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 615209544,
+     "pagina": 1012
+    }
+   ],
+   "porcentaje_del_organo": 0.00019155290658409165
+  },
+  {
+   "codigo": "E6913",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Libertador",
+   "monto": 613256444,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 704139,
+     "pagina": 956
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 612552305,
+     "pagina": 1015
+    }
+   ],
+   "porcentaje_del_organo": 0.0001909447853585708
+  },
+  {
+   "codigo": "E6318",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Rivas Dávila",
+   "monto": 602894619,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 602894619,
+     "pagina": 1012
+    }
+   ],
+   "porcentaje_del_organo": 0.00018771850625477052
+  },
+  {
+   "codigo": "E6319",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Santos Marquina",
+   "monto": 593029350,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 593029350,
+     "pagina": 1012
+    }
+   ],
+   "porcentaje_del_organo": 0.00018464683584651053
+  },
+  {
+   "codigo": "E7015",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Andrés Bello",
+   "monto": 588594997,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 588594997,
+     "pagina": 1016
+    }
+   ],
+   "porcentaje_del_organo": 0.00018326614659314308
+  },
+  {
+   "codigo": "E7016",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Bolívar",
+   "monto": 586613009,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 586613009,
+     "pagina": 1016
+    }
+   ],
+   "porcentaje_del_organo": 0.00018264903074063804
+  },
+  {
+   "codigo": "E6016",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Monseñor Iturriza",
+   "monto": 586112564,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 3527504,
+     "pagina": 953
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 582585060,
+     "pagina": 1010
+    }
+   ],
+   "porcentaje_del_organo": 0.00018249321115807403
+  },
+  {
+   "codigo": "E6001",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Acosta",
+   "monto": 571092593,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 571092593,
+     "pagina": 1010
+    }
+   ],
+   "porcentaje_del_organo": 0.00017781656215300144
+  },
+  {
+   "codigo": "E6912",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Libertad",
+   "monto": 570351142,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 1416094,
+     "pagina": 956
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 568935048,
+     "pagina": 1015
+    }
+   ],
+   "porcentaje_del_organo": 0.00017758570244751597
+  },
+  {
+   "codigo": "E7006",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Monte Carmelo",
+   "monto": 566312977,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 1053438,
+     "pagina": 957
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 565259539,
+     "pagina": 1016
+    }
+   ],
+   "porcentaje_del_organo": 0.00017632837110316324
+  },
+  {
+   "codigo": "E6302",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Andrés Bello",
+   "monto": 550648965,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 550648965,
+     "pagina": 1012
+    }
+   ],
+   "porcentaje_del_organo": 0.00017145119217017827
+  },
+  {
+   "codigo": "E6008",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Democracia",
+   "monto": 543859559,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 351409,
+     "pagina": 952
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 543508150,
+     "pagina": 1010
+    }
+   ],
+   "porcentaje_del_organo": 0.0001693372287800403
+  },
+  {
+   "codigo": "E6012",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Unión",
+   "monto": 543252670,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 543252670,
+     "pagina": 1010
+    }
+   ],
+   "porcentaje_del_organo": 0.00016914826657511733
+  },
+  {
+   "codigo": "E6310",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Julio César Salas",
+   "monto": 538523102,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 538523102,
+     "pagina": 1012
+    }
+   ],
+   "porcentaje_del_organo": 0.0001676756585733027
+  },
+  {
+   "codigo": "E6918",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Samuel Darío Maldonado",
+   "monto": 534001771,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 1783383,
+     "pagina": 956
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 532218388,
+     "pagina": 1015
+    }
+   ],
+   "porcentaje_del_organo": 0.00016626788767129806
+  },
+  {
+   "codigo": "E6011",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Jacura",
+   "monto": 532267411,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 1762595,
+     "pagina": 952
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 530504816,
+     "pagina": 1010
+    }
+   ],
+   "porcentaje_del_organo": 0.00016572787378122878
+  },
+  {
+   "codigo": "E6018",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Petit",
+   "monto": 528310063,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 528310063,
+     "pagina": 1011
+    }
+   ],
+   "porcentaje_del_organo": 0.00016449570578390535
+  },
+  {
+   "codigo": "E6901",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Andrés Bello",
+   "monto": 511542918,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 5563864,
+     "pagina": 956
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 505979054,
+     "pagina": 1015
+    }
+   ],
+   "porcentaje_del_organo": 0.0001592750530954176
+  },
+  {
+   "codigo": "E6309",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Guaraque",
+   "monto": 509578234,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 509578234,
+     "pagina": 1012
+    }
+   ],
+   "porcentaje_del_organo": 0.00015866332505187598
+  },
+  {
+   "codigo": "E7018",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio José Felipe Márquez Cañizalez",
+   "monto": 503066180,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 503066180,
+     "pagina": 1016
+    }
+   ],
+   "porcentaje_del_organo": 0.00015663571854983418
+  },
+  {
+   "codigo": "E6308",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Cardenal Quintero",
+   "monto": 500508292,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 1061592,
+     "pagina": 954
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 499446700,
+     "pagina": 1012
+    }
+   ],
+   "porcentaje_del_organo": 0.0001558392892910635
+  },
+  {
+   "codigo": "E6323",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Zea",
+   "monto": 499410694,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 499410694,
+     "pagina": 1012
+    }
+   ],
+   "porcentaje_del_organo": 0.00015549753892452354
+  },
+  {
+   "codigo": "E6915",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Michelena",
+   "monto": 499162259,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 1438908,
+     "pagina": 956
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 497723351,
+     "pagina": 1015
+    }
+   ],
+   "porcentaje_del_organo": 0.0001554201856929111
+  },
+  {
+   "codigo": "E6019",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Píritu",
+   "monto": 497026922,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 704005,
+     "pagina": 953
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 496322917,
+     "pagina": 1011
+    }
+   ],
+   "porcentaje_del_organo": 0.00015475532278095576
+  },
+  {
+   "codigo": "E6316",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Pueblo Llano",
+   "monto": 492186026,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 492186026,
+     "pagina": 1012
+    }
+   ],
+   "porcentaje_del_organo": 0.00015324805146451582
+  },
+  {
+   "codigo": "E6304",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Aricagua",
+   "monto": 480637301,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 480637301,
+     "pagina": 1012
+    }
+   ],
+   "porcentaje_del_organo": 0.0001496522167401274
+  },
+  {
+   "codigo": "E6020",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio San Francisco",
+   "monto": 472039497,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 472039497,
+     "pagina": 1011
+    }
+   ],
+   "porcentaje_del_organo": 0.00014697518683624746
+  },
+  {
+   "codigo": "E6311",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Justo Briceño",
+   "monto": 466058538,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 466058538,
+     "pagina": 1012
+    }
+   ],
+   "porcentaje_del_organo": 0.0001451129431636911
+  },
+  {
+   "codigo": "E6004",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Cacique Manaure",
+   "monto": 465265226,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 465265226,
+     "pagina": 1010
+    }
+   ],
+   "porcentaje_del_organo": 0.00014486593591078015
+  },
+  {
+   "codigo": "E6025",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Urumaco",
+   "monto": 458497810,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 2480748,
+     "pagina": 953
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 456017062,
+     "pagina": 1011
+    }
+   ],
+   "porcentaje_del_organo": 0.0001427588193721855
+  },
+  {
+   "codigo": "E6914",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Lobatera",
+   "monto": 456142118,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 1061547,
+     "pagina": 956
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 455080571,
+     "pagina": 1015
+    }
+   ],
+   "porcentaje_del_organo": 0.00014202534627506317
+  },
+  {
+   "codigo": "E7017",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Juan Vicente Campo Elías",
+   "monto": 454209138,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 4258803,
+     "pagina": 957
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 449950335,
+     "pagina": 1016
+    }
+   ],
+   "porcentaje_del_organo": 0.0001414234896540467
+  },
+  {
+   "codigo": "A0813",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fundación Fondo para la Prevención y Administración de Desastres (FONPAD)",
+   "monto": 448523693,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0260002000",
+     "partida": "407.01.03.02",
+     "monto": 448523693,
+     "pagina": 993
+    }
+   ],
+   "porcentaje_del_organo": 0.00013965325782719132
+  },
+  {
+   "codigo": "E6002",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Bolívar",
+   "monto": 443974402,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 443974402,
+     "pagina": 1010
+    }
+   ],
+   "porcentaje_del_organo": 0.00013823678124218753
+  },
+  {
+   "codigo": "E6023",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Sucre",
+   "monto": 438360284,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 1776921,
+     "pagina": 953
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 436583363,
+     "pagina": 1011
+    }
+   ],
+   "porcentaje_del_organo": 0.0001364887579364794
+  },
+  {
+   "codigo": "E6923",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio José Maria Vargas",
+   "monto": 433330020,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 708630,
+     "pagina": 957
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 432621390,
+     "pagina": 1016
+    }
+   ],
+   "porcentaje_del_organo": 0.00013492252461080572
+  },
+  {
+   "codigo": "E6017",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Palmasola",
+   "monto": 430699264,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 430699264,
+     "pagina": 1011
+    }
+   ],
+   "porcentaje_del_organo": 0.00013410340702196426
+  },
+  {
+   "codigo": "E6920",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Seboruco",
+   "monto": 429428833,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 1055510,
+     "pagina": 957
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 428373323,
+     "pagina": 1015
+    }
+   ],
+   "porcentaje_del_organo": 0.00013370784301773526
+  },
+  {
+   "codigo": "E6924",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Antonio Rómulo Costa",
+   "monto": 427797550,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 427797550,
+     "pagina": 1016
+    }
+   ],
+   "porcentaje_del_organo": 0.00013319992339399286
+  },
+  {
+   "codigo": "E6921",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Sucre",
+   "monto": 425913952,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 425913952,
+     "pagina": 1016
+    }
+   ],
+   "porcentaje_del_organo": 0.00013261344245387273
+  },
+  {
+   "codigo": "E6315",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Padre Noguera",
+   "monto": 424406801,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 424406801,
+     "pagina": 1012
+    }
+   ],
+   "porcentaje_del_organo": 0.00013214417282448105
+  },
+  {
+   "codigo": "E6929",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio San Judas Tadeo",
+   "monto": 412950899,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 412950899,
+     "pagina": 1016
+    }
+   ],
+   "porcentaje_del_organo": 0.00012857723965992905
+  },
+  {
+   "codigo": "E6024",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Tocópero",
+   "monto": 410063820,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.11",
+     "monto": 4119357,
+     "pagina": 953
+    },
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 405944463,
+     "pagina": 1011
+    }
+   ],
+   "porcentaje_del_organo": 0.00012767831281560187
+  },
+  {
+   "codigo": "E6926",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Rafael Urdaneta",
+   "monto": 393431761,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 393431761,
+     "pagina": 1016
+    }
+   ],
+   "porcentaje_del_organo": 0.0001224997207813923
+  },
+  {
+   "codigo": "E6925",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Francisco de Miranda",
+   "monto": 387374099,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 387374099,
+     "pagina": 1016
+    }
+   ],
+   "porcentaje_del_organo": 0.00012061359470529226
+  },
+  {
+   "codigo": "E6927",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Municipio Simón Rodríguez",
+   "monto": 355427239,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0260004000",
+     "partida": "407.05.01.02",
+     "monto": 355427239,
+     "pagina": 1016
+    }
+   ],
+   "porcentaje_del_organo": 0.00011066655479195332
+  },
+  {
+   "codigo": "A0423",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fundación Misión Identidad",
+   "monto": 231836059,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0260002000",
+     "partida": "407.01.03.02",
+     "monto": 231836059,
+     "pagina": 993
+    }
+   ],
+   "porcentaje_del_organo": 7.218495126670362e-05
+  },
+  {
+   "codigo": "E7700",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Territorio Insular Francisco de Miranda",
+   "monto": 180000000,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0269997000",
+     "partida": "407.01.03.10",
+     "monto": 180000000,
+     "pagina": 950
+    }
+   ],
+   "porcentaje_del_organo": 5.6045169522169336e-05
+  },
+  {
+   "codigo": "A0145",
+   "tipo": "Ente descentralizado",
+   "nombre": "Comisión Nacional de Casinos, Salas de Bingo y Máquinas Traganíqueles",
+   "monto": 58636512,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0260002000",
+     "partida": "407.01.03.02",
+     "monto": 58636512,
+     "pagina": 993
+    }
+   ],
+   "porcentaje_del_organo": 1.825718475127065e-05
+  }
+ ]
+}

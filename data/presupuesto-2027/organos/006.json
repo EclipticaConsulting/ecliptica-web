@@ -1,0 +1,640 @@
+{
+ "codigo": "006",
+ "nombre": "Ministerio del Poder Popular para Relaciones Exteriores y Comercio Internacional",
+ "tipo": "Ministerio",
+ "poder": "Ejecutivo",
+ "vicepresidencia": "Vicepresidencia Sectorial de Defensa y Soberanía (no figura en el presupuesto 2027)",
+ "ejercicio": 2027,
+ "moneda": "VES",
+ "unidad": "bolívares",
+ "total": 57520038948,
+ "porcentaje_del_presupuesto_nacional": 0.0022144305392060933,
+ "fuentes_de_financiamiento": {
+  "ordinarios": 24115075774,
+  "endeudamiento": 0,
+  "deuda": 0,
+  "gestion_fiscal": 0,
+  "otras_fuentes": 33404963174
+ },
+ "fuente": {
+  "documento": "Distribución General del Presupuesto de Egresos para el Ejercicio Económico Financiero 2027",
+  "tomo": "Tomo I",
+  "paginas": [
+   167,
+   245
+  ],
+  "pagina_total": 176
+ },
+ "verificacion": {
+  "suma_proyectos_y_acciones": 57520038948,
+  "diferencia_proyectos": 0,
+  "suma_partidas": 57520038948,
+  "diferencia_partidas": 0,
+  "cuadra": true
+ },
+ "partidas": [
+  {
+   "codigo": "401",
+   "nombre": "Gastos de personal",
+   "monto": 3514011716,
+   "porcentaje": 0.061091956477581345
+  },
+  {
+   "codigo": "402",
+   "nombre": "Materiales, suministros y mercancías",
+   "monto": 3792215002,
+   "porcentaje": 0.06592858891191444
+  },
+  {
+   "codigo": "403",
+   "nombre": "Servicios no personales",
+   "monto": 22668817757,
+   "porcentaje": 0.39410296257784794
+  },
+  {
+   "codigo": "404",
+   "nombre": "Activos reales",
+   "monto": 4598454025,
+   "porcentaje": 0.07994525228255066
+  },
+  {
+   "codigo": "406",
+   "nombre": "Gastos de defensa y seguridad del estado",
+   "monto": 100000000,
+   "porcentaje": 0.0017385245529893203
+  },
+  {
+   "codigo": "407",
+   "nombre": "Transferencias y donaciones",
+   "monto": 22846540448,
+   "porcentaje": 0.3971927151971163
+  }
+ ],
+ "proyectos_y_acciones": [
+  {
+   "tipo": "Proyecto",
+   "codigo": "0060030000",
+   "numero_proyecto": "2111",
+   "nombre": "REALIZAR CONSENSO NACIONAL E INTERNACIONAL, FASE IV LA DEFENSA Y LOS",
+   "ejecutor": "DIRECCIÓN GENERAL DEL DESPACHO",
+   "monto": 2588892000,
+   "porcentaje_del_organo": 0.045008523070376276,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 2588892000
+   },
+   "partidas": {
+    "402": 622363044,
+    "403": 1919125356,
+    "404": 47403600
+   },
+   "pagina_total": 177,
+   "acciones_especificas": [
+    {
+     "codigo": "0060030001",
+     "nombre": "MANTENER UN DIÁLOGO PERMANENTE ENTRE EL ESTADO VENEZOLANO Y GUYANA, VINCULADO A LA DIPLOMACIA DE LOS PUEBLOS, PARA RESPALDAR Y DIFUNDIR",
+     "monto": 2540892000,
+     "pagina_total": 179
+    },
+    {
+     "codigo": "0060030002",
+     "nombre": "AFIANZAR Y CONSOLIDAR EL EQUIPO MULTIDISCIPLINARIO DE EXPERTOS DE TODO EL ESTADO INVOLUCRADOS EN LA DEFENSA DE NUESTRO ESEQUIBO",
+     "monto": 48000000,
+     "pagina_total": 180
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "0060031000",
+   "numero_proyecto": "2099",
+   "nombre": "FORTALECIMIENTO DE LOS PROCESOS DE COMERCIO EXTERIOR PARA EL FOMENTO A",
+   "ejecutor": "DESPACHO DEL VICEMINISTRO DEL COMERCIO INTERNACIONAL",
+   "monto": 15476688259,
+   "porcentaje_del_organo": 0.2690660253723304,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 15476688259
+   },
+   "partidas": {
+    "402": 886567188,
+    "403": 11461241671,
+    "404": 3128879400
+   },
+   "pagina_total": 182,
+   "acciones_especificas": [
+    {
+     "codigo": "0060031001",
+     "nombre": "IMPLEMENTAR EL PROGRAMA NACIONAL DE FORMACIÓN Y ACTUALIZACIÓN TÉCNICA EN COMERCIO INTERNACIONAL, A TRAVÉS DE DIPLOMADOS, TALLERES, SEMINARIOS Y",
+     "monto": 3869172065,
+     "pagina_total": 185
+    },
+    {
+     "codigo": "0060031002",
+     "nombre": "GENERAR INFORMES DE INTELIGENCIA COMERCIAL, MAXIMIZANDO EL USO DE HERRAMIENTAS DE INTELIGENCIA ARTIFICIAL Y ANÁLISIS DE DATOS, PARA ORIENTAR LA TOMA",
+     "monto": 3804966228,
+     "pagina_total": 186
+    },
+    {
+     "codigo": "0060031003",
+     "nombre": "AGILIZAR LA REVISIÓN E INTERPRETACIÓN DE INSTRUMENTOS COMERCIALES EN IDIOMAS EXTRANJEROS A TRAVÉS DE LA CONTRATACIÓN DE SERVICIOS DE TRADUCCIÓN",
+     "monto": 2711883266,
+     "pagina_total": 187
+    },
+    {
+     "codigo": "0060031004",
+     "nombre": "SIMPLIFICAR LOS PROCESOS Y TRÁMITES RELACIONADOS CON LAS EXPORTACIONES DE BIENES Y SERVICIOS NO PETROLEROS Y LA INVERSIÓN EXTRANJERA, MAXIMIZANDO",
+     "monto": 5090666700,
+     "pagina_total": 188
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "0060032000",
+   "numero_proyecto": "2087",
+   "nombre": "IMPULSAR LA INTEGRACIÓN GEOESTRATÉGICA, MULTICÉNTRICA Y PLURIPOLAR DESDE LA",
+   "ejecutor": "OFICINA DE PLANIFICACIÓN Y PRESUPUESTO",
+   "monto": 1582447,
+   "porcentaje_del_organo": 2.7511229633042912e-05,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 1582447
+   },
+   "partidas": {
+    "403": 1582447
+   },
+   "pagina_total": 189,
+   "acciones_especificas": [
+    {
+     "codigo": "0060032001",
+     "nombre": "EJECUTAR INICIATIVAS DIPLOMÁTICAS EN ASIA, MEDIO ORIENTE Y OCEANÍA ORIENTADAS A LA INSERCIÓN Y CONSOLIDACIÓN EN ESQUEMAS MULTILATERALES (MNOAL,",
+     "monto": 375295,
+     "pagina_total": 191
+    },
+    {
+     "codigo": "0060032002",
+     "nombre": "REALIZAR ACTUACIONES DIPLOMÁTICAS Y CONSULARES ESTRATÉGICAS QUE PERMITAN FORTALECER LAS RELACIONES BILATERALES Y POLÍTICAS CON ASIA, MEDIO",
+     "monto": 284005,
+     "pagina_total": 192
+    },
+    {
+     "codigo": "0060032003",
+     "nombre": "DESARROLLAR ACTIVIDADES DE DIPLOMACIA CULTURAL, ACADÉMICA Y DE PAZ ENTRE VENEZUELA Y ASIA, MEDIO ORIENTE Y OCEANÍA, PARA CONSOLIDAR EL DIÁLOGO",
+     "monto": 128446,
+     "pagina_total": 193
+    },
+    {
+     "codigo": "0060032004",
+     "nombre": "AFIANZAR Y GARANTIZAR EL SOPORTE OPERATIVO DE LAS MISIONES DIPLOMÁTICAS Y CONSULARES ACREDITADAS EN ASIA MEDIO ORIENTE Y OCEANÍA",
+     "monto": 30,
+     "pagina_total": 194
+    },
+    {
+     "codigo": "0060032005",
+     "nombre": "FOMENTAR INICIATIVAS BILATERALES Y MULTILATERALES EN LA MNOAL Y ESQUEMAS REGIONALES (ASEAN, SADC, LIGA ÁRABE) PARA CONSOLIDAR ALIANZAS",
+     "monto": 430661,
+     "pagina_total": 195
+    },
+    {
+     "codigo": "0060032006",
+     "nombre": "CONTINUAR EL FORTALECIMIENTO Y LA ARTICULACIÓN DE LA REPRESENTACIÓN OFICIAL EN ÁFRICA A TRAVÉS DE ACTUACIONES DIPLOMÁTICAS Y CONSULARES",
+     "monto": 363990,
+     "pagina_total": 196
+    },
+    {
+     "codigo": "0060032007",
+     "nombre": "AFIANZAR Y GARANTIZAR EL SOPORTE OPERATIVO DE LAS MISIONES DIPLOMÁTICAS Y CONSULARES ACREDITADAS EN ÁFRICA",
+     "monto": 20,
+     "pagina_total": 197
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "0060033000",
+   "numero_proyecto": "2061",
+   "nombre": "CONSOLIDACIÓN SOBERANA EN EL ESCENARIO MULTICÉNTRICO Y PLURIPOLAR,",
+   "ejecutor": "OFICINA DE PLANIFICACIÓN Y PRESUPUESTO",
+   "monto": 2731078,
+   "porcentaje_del_organo": 4.748046159128967e-05,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 2731078
+   },
+   "partidas": {
+    "403": 2731078
+   },
+   "pagina_total": 198,
+   "acciones_especificas": [
+    {
+     "codigo": "0060033001",
+     "nombre": "FORTALECER LAS RELACIONES DIPLOMÁTICAS Y CONSULARES EN AMÉRICA LATINA Y CON BLOQUES CLAVE GLOBALES PARA CONSOLIDAR LA INSTITUCIONALIDAD DE",
+     "monto": 554620,
+     "pagina_total": 200
+    },
+    {
+     "codigo": "0060033002",
+     "nombre": "DESARROLLAR ACTUACIONES DIPLOMÁTICAS Y CONSULARES EN AMÉRICA LATINA, PARA AFIANZAR LAS RELACIONES INTERNACIONALES, NACIONALES, REGIONALES Y",
+     "monto": 510180,
+     "pagina_total": 201
+    },
+    {
+     "codigo": "0060033003",
+     "nombre": "PROMOVER ACTIVIDADES CULTURALES E INTERNACIONALES CON PARTICIPACIÓN DE ORGANIZACIONES SOCIALES, POLÍTICAS Y MIGRANTES VENEZOLANOS,",
+     "monto": 189420,
+     "pagina_total": 202
+    },
+    {
+     "codigo": "0060033004",
+     "nombre": "AFIANZAR Y GARANTIZAR EL SOPORTE OPERATIVO DE LAS MISIONES DIPLOMÁTICAS Y CONSULARES ACREDITADAS EN AMÉRICA LATINA",
+     "monto": 28,
+     "pagina_total": 203
+    },
+    {
+     "codigo": "0060033005",
+     "nombre": "DISEÑAR E IMPULSAR INICIATIVAS ESTRATÉGICAS DE COMPLEMENTARIEDAD ECONÓMICA, DESARROLLO TECNOLÓGICO E INTENSIFICACIÓN DEL INTERCAMBIO COMERCIAL A",
+     "monto": 612810,
+     "pagina_total": 204
+    },
+    {
+     "codigo": "0060033006",
+     "nombre": "DESARROLLAR ACTUACIONES DIPLOMÁTICAS Y LAS RELACIONES INTERNACIONALES EN EL CARIBE, PARA PROYECTAR LA VERDAD DE VENEZUELA, NEUTRALIZAR EL CERCO",
+     "monto": 540265,
+     "pagina_total": 205
+    },
+    {
+     "codigo": "0060033007",
+     "nombre": "PROMOVER LA DIPLOMACIA CULTURAL EN LOS PUEBLOS DEL CARIBE, MEDIANTE ACTIVIDADES Y EVENTOS DE INTERCAMBIO, QUE CONSOLIDEN LA DIPLOMACIA BOLIVARIANA",
+     "monto": 323730,
+     "pagina_total": 206
+    },
+    {
+     "codigo": "0060033008",
+     "nombre": "AFIANZAR Y GARANTIZAR EL SOPORTE OPERATIVO DE LAS MISIONES DIPLOMÁTICAS Y CONSULARES ACREDITADAS EN EL CARIBE",
+     "monto": 25,
+     "pagina_total": 207
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "0060034000",
+   "numero_proyecto": "2066",
+   "nombre": "IMPULSAR LA INTEGRACIÓN GEOESTRATÉGICA, MULTICÉNTRICA Y PLURIPOLAR DESDE LA",
+   "ejecutor": "OFICINA DE PLANIFICACIÓN Y PRESUPUESTO",
+   "monto": 2482066,
+   "porcentaje_del_organo": 4.31513268313999e-05,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 2482066
+   },
+   "partidas": {
+    "403": 2482066
+   },
+   "pagina_total": 208,
+   "acciones_especificas": [
+    {
+     "codigo": "0060034001",
+     "nombre": "IMPULSAR, MEDIANTE LA DIPLOMACIA DE PAZ DESDE LAS MISIONES EN EUROPA Y AMÉRICA DEL NORTE, INICIATIVAS ESTRATÉGICAS DE ESTABILIDAD POLÍTICA,",
+     "monto": 885175,
+     "pagina_total": 210
+    },
+    {
+     "codigo": "0060034002",
+     "nombre": "EJECUTAR ACTUACIONES DIPLOMÁTICAS Y CONSULARES EN EUROPA Y AMÉRICA DEL NORTE PARA FORTALECER LAS RELACIONES BILATERALES Y MULTILATERALES,",
+     "monto": 782904,
+     "pagina_total": 211
+    },
+    {
+     "codigo": "0060034003",
+     "nombre": "EJECUTAR ACTIVIDADES DE DIPLOMACIA CULTURAL EN EUROPA Y AMÉRICA DEL NORTE, ARTICULANDO CON LA COMUNIDAD VENEZOLANA Y MOVIMIENTOS SOCIALES EN EL",
+     "monto": 257454,
+     "pagina_total": 212
+    },
+    {
+     "codigo": "0060034004",
+     "nombre": "AFIANZAR Y GARANTIZAR EL SOPORTE OPERATIVO DE LAS MISIONES DIPLOMÁTICAS Y CONSULARES ACREDITADAS EN EUROPA Y AMÉRICA DEL NORTE",
+     "monto": 36,
+     "pagina_total": 213
+    },
+    {
+     "codigo": "0060034005",
+     "nombre": "EJECUTAR, A TRAVÉS DEL FORTALECIMIENTO DE LAS MISIONES PERMANENTES, ACCIONES DE POLÍTICA EXTERIOR EN FOROS MULTILATERALES E INTERNACIONALES PARA",
+     "monto": 343970,
+     "pagina_total": 214
+    },
+    {
+     "codigo": "0060034006",
+     "nombre": "FORTALECER LAS ACTUACIONES DIPLOMÁTICAS DE LAS MISIONES PERMANENTES ANTE ORGANISMOS MULTILATERALES, PARA AFIANZAR EL POSICIONAMIENTO",
+     "monto": 212520,
+     "pagina_total": 215
+    },
+    {
+     "codigo": "0060034007",
+     "nombre": "AFIANZAR Y GARANTIZAR EL SOPORTE OPERATIVO DE LAS MISIONES DIPLOMÁTICAS Y CONSULARES ACREDITADAS EN LOS ORGANISMO MULTILATERALES",
+     "monto": 7,
+     "pagina_total": 216
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "0069999000",
+   "numero_proyecto": null,
+   "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DE LOS ENTES",
+   "ejecutor": "OFICINA DE GESTIÓN ADMINISTRATIVA",
+   "monto": 3405941972,
+   "porcentaje_del_organo": 0.059213137443788644,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 3405941972
+   },
+   "partidas": {
+    "407": 3405941972
+   },
+   "pagina_total": 217,
+   "acciones_especificas": [
+    {
+     "codigo": "0069999001",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DE LOS ENTES DESCENTRALIZADOS",
+     "monto": 3405941972,
+     "pagina_total": 219
+    }
+   ]
+  },
+  {
+   "tipo": "Acción centralizada",
+   "codigo": "0060001000",
+   "numero_proyecto": null,
+   "nombre": "DIRECCIÓN Y COORDINACIÓN DE LOS GASTOS DE LOS TRABAJADORES Y",
+   "ejecutor": null,
+   "monto": 3514298855,
+   "porcentaje_del_organo": 0.06109694845959755,
+   "fuentes": {
+    "ordinarios": 3514298855,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 0
+   },
+   "partidas": {
+    "401": 3514011716,
+    "403": 287139
+   },
+   "pagina_total": 224,
+   "acciones_especificas": [
+    {
+     "codigo": "0060001001",
+     "nombre": "ASIGNACIÓN Y CONTROL DE LOS RECURSOS PARA GASTOS DE LOS TRABAJADORES Y TRABAJADORAS",
+     "monto": 3514298855,
+     "pagina_total": 231
+    }
+   ]
+  },
+  {
+   "tipo": "Acción centralizada",
+   "codigo": "0060002000",
+   "numero_proyecto": null,
+   "nombre": "GESTIÓN ADMINISTRATIVA",
+   "ejecutor": null,
+   "monto": 31485336190,
+   "porcentaje_del_organo": 0.5473803002543822,
+   "fuentes": {
+    "ordinarios": 19558690838,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 11926645352
+   },
+   "partidas": {
+    "402": 2283284770,
+    "403": 9281368000,
+    "404": 1422171025,
+    "406": 100000000,
+    "407": 18398512395
+   },
+   "pagina_total": 235,
+   "acciones_especificas": [
+    {
+     "codigo": "0060002001",
+     "nombre": "APOYO INSTITUCIONAL A LAS ACCIONES ESPECÍFICAS DE LOS PROYECTOS DEL ORGANISMO",
+     "monto": 13086823795,
+     "pagina_total": 240
+    },
+    {
+     "codigo": "0060002002",
+     "nombre": "APOYO INSTITUCIONAL AL SECTOR PRIVADO Y AL SECTOR EXTERNO",
+     "monto": 9877809015,
+     "pagina_total": 241
+    },
+    {
+     "codigo": "0060002003",
+     "nombre": "APOYO INSTITUCIONAL AL SECTOR PÚBLICO",
+     "monto": 8520703380,
+     "pagina_total": 242
+    }
+   ]
+  },
+  {
+   "tipo": "Acción centralizada",
+   "codigo": "0060003000",
+   "numero_proyecto": null,
+   "nombre": "PREVISIÓN Y PROTECCIÓN SOCIAL",
+   "ejecutor": null,
+   "monto": 1042086081,
+   "porcentaje_del_organo": 0.018116922381469176,
+   "fuentes": {
+    "ordinarios": 1042086081,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 0
+   },
+   "partidas": {
+    "407": 1042086081
+   },
+   "pagina_total": 243,
+   "acciones_especificas": [
+    {
+     "codigo": "0060003001",
+     "nombre": "ASIGNACIÓN Y CONTROL DE LOS RECURSOS PARA GASTOS DE LOS PENSIONADOS, PENSIONADAS, JUBILADOS Y",
+     "monto": 1042086081,
+     "pagina_total": 245
+    }
+   ]
+  }
+ ],
+ "transferencias": {
+  "partida_407_total": 22846540448,
+  "con_receptor_nombrado": 11926645352,
+  "con_receptor_en_otras_partidas": 0,
+  "sin_receptor_nombrado": 10919895096,
+  "sin_receptor_detalle": [
+   {
+    "proyecto_o_accion": "0060002000",
+    "partida": "407.02.02.01",
+    "denominacion": "Donaciones corrientes a personas",
+    "monto": 9877809015,
+    "pagina": 235
+   },
+   {
+    "proyecto_o_accion": "0060003000",
+    "partida": "407.01.01.01",
+    "denominacion": "Pensiones del personal empleado, obrero y militar",
+    "monto": 504079,
+    "pagina": 243
+   },
+   {
+    "proyecto_o_accion": "0060003000",
+    "partida": "407.01.01.02",
+    "denominacion": "Jubilaciones del personal empleado, obrero y militar",
+    "monto": 4689224,
+    "pagina": 243
+   },
+   {
+    "proyecto_o_accion": "0060003000",
+    "partida": "407.01.01.09",
+    "denominacion": "Aguinaldos al personal pensionado",
+    "monto": 256673,
+    "pagina": 243
+   },
+   {
+    "proyecto_o_accion": "0060003000",
+    "partida": "407.01.01.10",
+    "denominacion": "Aportes a caja de ahorro del personal pensionado",
+    "monto": 99840,
+    "pagina": 243
+   },
+   {
+    "proyecto_o_accion": "0060003000",
+    "partida": "407.01.01.11",
+    "denominacion": "Aportes a los servicios de salud, accidentes personales y gastos funerarios al",
+    "monto": 200000,
+    "pagina": 243
+   },
+   {
+    "proyecto_o_accion": "0060003000",
+    "partida": "407.01.01.12",
+    "denominacion": "Otras subvenciones socio - económicas del personal pensionado",
+    "monto": 462283088,
+    "pagina": 243
+   },
+   {
+    "proyecto_o_accion": "0060003000",
+    "partida": "407.01.01.13",
+    "denominacion": "Aguinaldos al personal jubilado",
+    "monto": 2411043,
+    "pagina": 243
+   },
+   {
+    "proyecto_o_accion": "0060003000",
+    "partida": "407.01.01.14",
+    "denominacion": "Aportes a caja de ahorro del personal jubilado",
+    "monto": 937845,
+    "pagina": 243
+   },
+   {
+    "proyecto_o_accion": "0060003000",
+    "partida": "407.01.01.15",
+    "denominacion": "Aportes a los servicios de salud, accidentes personales y gastos funerarios del",
+    "monto": 200000,
+    "pagina": 243
+   },
+   {
+    "proyecto_o_accion": "0060003000",
+    "partida": "407.01.01.16",
+    "denominacion": "Otras subvenciones socio - económicas del personal jubilado",
+    "monto": 570504289,
+    "pagina": 243
+   }
+  ],
+  "n_receptores": 3,
+  "n_por_tipo": {
+   "Ente descentralizado": 3
+  }
+ },
+ "receptores": [
+  {
+   "codigo": "A1385",
+   "tipo": "Ente descentralizado",
+   "nombre": "Agencia de Promoción de Exportaciones, S.A.",
+   "monto": 9215720619,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0069999000",
+     "partida": "407.01.03.07",
+     "monto": 2145549895,
+     "pagina": 218
+    },
+    {
+     "proyecto_o_accion": "0060002000",
+     "partida": "407.01.03.07",
+     "monto": 7070170724,
+     "pagina": 236
+    }
+   ],
+   "porcentaje_del_organo": 0.16021756569621437
+  },
+  {
+   "codigo": "A0870",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fundación Instituto Simón Bolívar para la Paz y la Solidaridad entre los Pueblos",
+   "monto": 2014026336,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0069999000",
+     "partida": "407.01.03.02",
+     "monto": 1029943680,
+     "pagina": 218
+    },
+    {
+     "proyecto_o_accion": "0060002000",
+     "partida": "407.01.03.02",
+     "monto": 984082656,
+     "pagina": 236
+    }
+   ],
+   "porcentaje_del_organo": 0.03501434235503119
+  },
+  {
+   "codigo": "A0170",
+   "tipo": "Ente descentralizado",
+   "nombre": "Servicio Autónomo Instituto de Altos Estudios Diplomáticos Pedro Gual",
+   "monto": 696898397,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0069999000",
+     "partida": "407.01.03.02",
+     "monto": 230448397,
+     "pagina": 218
+    },
+    {
+     "proyecto_o_accion": "0060002000",
+     "partida": "407.01.03.02",
+     "monto": 466450000,
+     "pagina": 236
+    }
+   ],
+   "porcentaje_del_organo": 0.01211574974123399
+  }
+ ]
+}

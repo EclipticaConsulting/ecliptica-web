@@ -1,0 +1,722 @@
+{
+ "codigo": "057",
+ "nombre": "Ministerio del Poder Popular para las Comunas, Movimientos Sociales y Agricultura Urbana",
+ "tipo": "Ministerio",
+ "poder": "Ejecutivo",
+ "vicepresidencia": "Vicepresidencia Sectorial del Socialismo Social y Territorial",
+ "ejercicio": 2027,
+ "moneda": "VES",
+ "unidad": "bolívares",
+ "total": 83138193128,
+ "porcentaje_del_presupuesto_nacional": 0.0032006889634322603,
+ "fuentes_de_financiamiento": {
+  "ordinarios": 35927502476,
+  "endeudamiento": 2992000000,
+  "deuda": 0,
+  "gestion_fiscal": 0,
+  "otras_fuentes": 44218690652
+ },
+ "fuente": {
+  "documento": "Distribución General del Presupuesto de Egresos para el Ejercicio Económico Financiero 2027",
+  "tomo": "Tomo I",
+  "paginas": [
+   1792,
+   1853
+  ],
+  "pagina_total": 1798
+ },
+ "verificacion": {
+  "suma_proyectos_y_acciones": 83138193128,
+  "diferencia_proyectos": 0,
+  "suma_partidas": 83138193128,
+  "diferencia_partidas": 0,
+  "cuadra": true
+ },
+ "partidas": [
+  {
+   "codigo": "401",
+   "nombre": "Gastos de personal",
+   "monto": 6601209252,
+   "porcentaje": 0.07940044164583591
+  },
+  {
+   "codigo": "402",
+   "nombre": "Materiales, suministros y mercancías",
+   "monto": 7833421840,
+   "porcentaje": 0.09422169938116916
+  },
+  {
+   "codigo": "403",
+   "nombre": "Servicios no personales",
+   "monto": 7394669716,
+   "porcentaje": 0.08894431593690191
+  },
+  {
+   "codigo": "404",
+   "nombre": "Activos reales",
+   "monto": 2155111769,
+   "porcentaje": 0.025922042420166366
+  },
+  {
+   "codigo": "407",
+   "nombre": "Transferencias y donaciones",
+   "monto": 59153780551,
+   "porcentaje": 0.7115115006159266
+  }
+ ],
+ "proyectos_y_acciones": [
+  {
+   "tipo": "Proyecto",
+   "codigo": "0570028000",
+   "numero_proyecto": "1762",
+   "nombre": "OBSERVATORIO DE INFORMACIÓN E INDICADORES DEL PODER POPULAR OIIPP.",
+   "ejecutor": "OFICINA DE GESTIÓN ADMINISTRATIVA",
+   "monto": 779766000,
+   "porcentaje_del_organo": 0.009379155002797188,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 779766000
+   },
+   "partidas": {
+    "402": 158600000,
+    "403": 621166000
+   },
+   "pagina_total": 1799,
+   "acciones_especificas": [
+    {
+     "codigo": "0570028001",
+     "nombre": "FORMACIÓN CONTINUA Y PERMANENTE AL PODER POPULAR Y DISEÑO DE HERRAMIENTA DE SISTEMATIZACIÓN DE INFORMACIÓN DEL PODER POPULAR.",
+     "monto": 187100000,
+     "pagina_total": 1801
+    },
+    {
+     "codigo": "0570028002",
+     "nombre": "ACOMPAÑAMIENTO EN SITUS DEL DESARROLLO Y/O EJECUCIÓN DE LOS PROYECTOS, PLANES Y/O PROGRAMAS DEL PODER POPULAR EN COMUNAS Y/O CIRCUITOS",
+     "monto": 423500000,
+     "pagina_total": 1802
+    },
+    {
+     "codigo": "0570028003",
+     "nombre": "INVESTIGACIONES Y/O PUBLICACIONES DE RESULTADOS.",
+     "monto": 169166000,
+     "pagina_total": 1803
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "0570029000",
+   "numero_proyecto": "1749",
+   "nombre": "FORTALECIMIENTO DE LAS UNIDADES PRODUCTIVAS SOCIALISTA COMUNAL UPSC",
+   "ejecutor": "OFICINA DE GESTIÓN ADMINISTRATIVA",
+   "monto": 566657000,
+   "porcentaje_del_organo": 0.006815844543645204,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 566657000
+   },
+   "partidas": {
+    "401": 2266628,
+    "402": 265195476,
+    "403": 9066512,
+    "404": 290128384
+   },
+   "pagina_total": 1804,
+   "acciones_especificas": [
+    {
+     "codigo": "0570029001",
+     "nombre": "FORTALECIMIENTO Y CONSTRUCCIÓN DE MÓDULOS DE PRODUCCIÓN PECUARIO.",
+     "monto": 226662800,
+     "pagina_total": 1806
+    },
+    {
+     "codigo": "0570029002",
+     "nombre": "GESTIONAR LA COMPRA DE SEMOVIENTES DE ALTA CALIDAD GENÉTICA PARA MEJORAR LA CAPACIDAD PRODUCTIVA Y LA DIVERSIDAD GENÉTICA EN LAS UNIDADES",
+     "monto": 283328500,
+     "pagina_total": 1807
+    },
+    {
+     "codigo": "0570029003",
+     "nombre": "PLAN DE FORMACIÓN DISEÑADO PARA LAS FAMILIAS COMUNERAS ORGANIZADAS DE ADMINISTRACIÓN DE UNIDADES DE PRODUCCIÓN PECUARIA.",
+     "monto": 56665700,
+     "pagina_total": 1808
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "0570030000",
+   "numero_proyecto": "1744",
+   "nombre": "FORTALECIMIENTO DE ESTRUCTURAS ADMINISTRATIVAS DEL PODER POPULAR COMUNA",
+   "ejecutor": "OFICINA DE GESTIÓN ADMINISTRATIVA",
+   "monto": 325325000,
+   "porcentaje_del_organo": 0.003913063151362069,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 325325000
+   },
+   "partidas": {
+    "402": 181531350,
+    "404": 143793650
+   },
+   "pagina_total": 1809,
+   "acciones_especificas": [
+    {
+     "codigo": "0570030001",
+     "nombre": "FORTALECIMIENTO Y ACONDICIONAMIENTO DE LA INFRAESTRUCTURA DEL ÁREA ADMINISTRATIVA (SALA)",
+     "monto": 48798750,
+     "pagina_total": 1811
+    },
+    {
+     "codigo": "0570030002",
+     "nombre": "DOTACIÓN PROGRAMADA DE EQUIPOS ADMINISTRATIVOS Y TECNOLÓGICOS AL PODER POPULAR COMUNAL ORGANIZADOS ¿COMUNAS PILOTO¿.",
+     "monto": 276526250,
+     "pagina_total": 1812
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "0570031000",
+   "numero_proyecto": "1745",
+   "nombre": "ACONDICIONAMIENTO DE VIALIDADES RURAL DE LOS TERRITORIOS COMUNALES A NIVEL",
+   "ejecutor": "OFICINA DE GESTIÓN ADMINISTRATIVA",
+   "monto": 3132066441,
+   "porcentaje_del_organo": 0.037673015531836905,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 3132066441
+   },
+   "partidas": {
+    "401": 595092624,
+    "402": 789280743,
+    "407": 1747693074
+   },
+   "pagina_total": 1813,
+   "acciones_especificas": [
+    {
+     "codigo": "0570031001",
+     "nombre": "FORTALECER LA INFRAESTRUCTURA VIAL RURAL EN LOS TERRITORIOS COMUNALES INTERVINIENDO UN TOTAL DE 1.200 KILÓMETROS DE VIALIDAD RURAL A NIVEL NACIONAL.",
+     "monto": 2818859797,
+     "pagina_total": 1815
+    },
+    {
+     "codigo": "0570031002",
+     "nombre": "CONSOLIDAR MECANISMOS DE GESTIÓN COMUNAL PARTICIPATIVA PARA EL SEGUIMIENTO, CONTROL Y MANTENIMIENTO DE LAS VIALIDADES INTERVENIDAS,",
+     "monto": 313206644,
+     "pagina_total": 1816
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "0570034000",
+   "numero_proyecto": "2233",
+   "nombre": "FORTALECIMIENTO DEL PLAN AGROALIMENTARIO COMUNAL A NIVEL NACIONAL EN EL",
+   "ejecutor": "OFICINA DE GESTIÓN ADMINISTRATIVA",
+   "monto": 2992000000,
+   "porcentaje_del_organo": 0.03598827310804675,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 2992000000,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 0
+   },
+   "partidas": {
+    "402": 1007306670,
+    "403": 965418663,
+    "404": 1019274667
+   },
+   "pagina_total": 1818,
+   "acciones_especificas": [
+    {
+     "codigo": "0570034001",
+     "nombre": "AMPLIACIÓN Y MODERNIZACIÓN DE LA INFRAESTRUCTURA DE LAS LÍNEAS DE RECEPCIÓN, ALMACENAJE, ACONDICIONAMIENTO Y PROCESAMIENTO DE PLANTAS",
+     "monto": 2393600000,
+     "pagina_total": 1821
+    },
+    {
+     "codigo": "0570034002",
+     "nombre": "RECUPERACIÓN DE LA VIALIDAD AGRÍCOLA EN DISTINTOS EJES DEL TERRITORIO PARA CONSOLIDAR LA RUTA DE DISTRIBUCIÓN Y COMERCIALIZACIÓN DE LOS PRODUCTOS Y",
+     "monto": 598400000,
+     "pagina_total": 1822
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "0579999000",
+   "numero_proyecto": null,
+   "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DE LOS ENTES",
+   "ejecutor": "OFICINA DE GESTIÓN ADMINISTRATIVA",
+   "monto": 24191914619,
+   "porcentaje_del_organo": 0.2909843684208292,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 24191914619
+   },
+   "partidas": {
+    "407": 24191914619
+   },
+   "pagina_total": 1823,
+   "acciones_especificas": [
+    {
+     "codigo": "0579999001",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE FUNDACIÓN \"CENTRO DE ESTUDIOS BIOLÓGICOS SOBRE CRECIMIENTO Y DESARROLLO DE LA",
+     "monto": 160000000,
+     "pagina_total": 1825
+    },
+    {
+     "codigo": "0579999002",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE FUNDACIÓN PARA EL DESARROLLO Y PROMOCIÓN DEL PODER COMUNAL (FUNDACOMUNAL)",
+     "monto": 3000000000,
+     "pagina_total": 1826
+    },
+    {
+     "codigo": "0579999003",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE SUPERINTENDENCIA NACIONAL DE COOPERATIVAS (SUNACOOP)",
+     "monto": 2000000000,
+     "pagina_total": 1827
+    },
+    {
+     "codigo": "0579999004",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE FUNDACIÓN ESCUELA PARA EL FORTALECIMIENTO DEL PODER POPULAR",
+     "monto": 800000000,
+     "pagina_total": 1828
+    },
+    {
+     "codigo": "0579999005",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE FUNDACIÓN JÓVENES DEL BARRIO ANTONIO CERMEÑO",
+     "monto": 180000000,
+     "pagina_total": 1829
+    },
+    {
+     "codigo": "0579999006",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE FONDO DE DESARROLLO MICROFINANCIERO (FONDEMI)",
+     "monto": 200000000,
+     "pagina_total": 1830
+    },
+    {
+     "codigo": "0579999007",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE SERVICIO FONDO NACIONAL DEL PODER POPULAR (SAFONAPP)",
+     "monto": 100000000,
+     "pagina_total": 1831
+    },
+    {
+     "codigo": "0579999008",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE UNIVERSIDAD NACIONAL DE LAS COMUNAS (UNACOM)",
+     "monto": 13569985203,
+     "pagina_total": 1832
+    },
+    {
+     "codigo": "0579999009",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE FUNDACIÓN DE CAPACITACIÓN E INNOVACIÓN PARA APOYAR LA REVOLUCIÓN AGRARIA (CIARA)",
+     "monto": 3076200356,
+     "pagina_total": 1833
+    },
+    {
+     "codigo": "0579999010",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE CORPORACIÓN VENEZOLANA PARA LA AGRICULTURA URBANA Y PERIURBANA, S.A.",
+     "monto": 1105729060,
+     "pagina_total": 1834
+    }
+   ]
+  },
+  {
+   "tipo": "Acción centralizada",
+   "codigo": "0570001000",
+   "numero_proyecto": null,
+   "nombre": "DIRECCIÓN Y COORDINACIÓN DE LOS GASTOS DE LOS TRABAJADORES Y",
+   "ejecutor": null,
+   "monto": 6003868541,
+   "porcentaje_del_organo": 0.0722155283283149,
+   "fuentes": {
+    "ordinarios": 6003868541,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 0
+   },
+   "partidas": {
+    "401": 6003850000,
+    "403": 18541
+   },
+   "pagina_total": 1838,
+   "acciones_especificas": [
+    {
+     "codigo": "0570001001",
+     "nombre": "ASIGNACIÓN Y CONTROL DE LOS RECURSOS PARA GASTOS DE LOS TRABAJADORES Y TRABAJADORAS",
+     "monto": 6003868541,
+     "pagina_total": 1843
+    }
+   ]
+  },
+  {
+   "tipo": "Acción centralizada",
+   "codigo": "0570002000",
+   "numero_proyecto": null,
+   "nombre": "GESTIÓN ADMINISTRATIVA",
+   "ejecutor": null,
+   "monto": 43646595527,
+   "porcentaje_del_organo": 0.5249885026945614,
+   "fuentes": {
+    "ordinarios": 28423633935,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 15222961592
+   },
+   "partidas": {
+    "402": 5431507601,
+    "403": 5799000000,
+    "404": 701915068,
+    "407": 31714172858
+   },
+   "pagina_total": 1845,
+   "acciones_especificas": [
+    {
+     "codigo": "0570002001",
+     "nombre": "APOYO INSTITUCIONAL A LAS ACCIONES ESPECÍFICAS DE LOS PROYECTOS DEL ORGANISMO",
+     "monto": 11932422669,
+     "pagina_total": 1848
+    },
+    {
+     "codigo": "0570002002",
+     "nombre": "APOYO INSTITUCIONAL AL SECTOR PRIVADO Y AL SECTOR EXTERNO",
+     "monto": 1000000,
+     "pagina_total": 1849
+    },
+    {
+     "codigo": "0570002003",
+     "nombre": "APOYO INSTITUCIONAL AL SECTOR PÚBLICO",
+     "monto": 31713172858,
+     "pagina_total": 1850
+    }
+   ]
+  },
+  {
+   "tipo": "Acción centralizada",
+   "codigo": "0570003000",
+   "numero_proyecto": null,
+   "nombre": "PREVISIÓN Y PROTECCIÓN SOCIAL",
+   "ejecutor": null,
+   "monto": 1500000000,
+   "porcentaje_del_organo": 0.018042249218606327,
+   "fuentes": {
+    "ordinarios": 1500000000,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 0
+   },
+   "partidas": {
+    "407": 1500000000
+   },
+   "pagina_total": 1851,
+   "acciones_especificas": [
+    {
+     "codigo": "0570003001",
+     "nombre": "ASIGNACIÓN Y CONTROL DE LOS RECURSOS PARA GASTOS DE LOS PENSIONADOS, PENSIONADAS, JUBILADOS Y",
+     "monto": 1500000000,
+     "pagina_total": 1853
+    }
+   ]
+  }
+ ],
+ "transferencias": {
+  "partida_407_total": 59153780551,
+  "con_receptor_nombrado": 55905087477,
+  "con_receptor_en_otras_partidas": 0,
+  "sin_receptor_nombrado": 3248693074,
+  "sin_receptor_detalle": [
+   {
+    "proyecto_o_accion": "0570031000",
+    "partida": "407.01.02.01",
+    "denominacion": "Donaciones corrientes a personas",
+    "monto": 1747693074,
+    "pagina": 1813
+   },
+   {
+    "proyecto_o_accion": "0570002000",
+    "partida": "407.01.02.01",
+    "denominacion": "Donaciones corrientes a personas",
+    "monto": 1000000,
+    "pagina": 1845
+   },
+   {
+    "proyecto_o_accion": "0570003000",
+    "partida": "407.01.01.01",
+    "denominacion": "Pensiones del personal empleado, obrero y militar",
+    "monto": 1326000,
+    "pagina": 1851
+   },
+   {
+    "proyecto_o_accion": "0570003000",
+    "partida": "407.01.01.02",
+    "denominacion": "Jubilaciones del personal empleado, obrero y militar",
+    "monto": 3291600,
+    "pagina": 1851
+   },
+   {
+    "proyecto_o_accion": "0570003000",
+    "partida": "407.01.01.09",
+    "denominacion": "Aguinaldos al personal pensionado",
+    "monto": 112320000,
+    "pagina": 1851
+   },
+   {
+    "proyecto_o_accion": "0570003000",
+    "partida": "407.01.01.11",
+    "denominacion": "Aportes a los servicios de salud, accidentes personales y gastos funerarios al",
+    "monto": 597120000,
+    "pagina": 1851
+   },
+   {
+    "proyecto_o_accion": "0570003000",
+    "partida": "407.01.01.13",
+    "denominacion": "Aguinaldos al personal jubilado",
+    "monto": 188822400,
+    "pagina": 1851
+   },
+   {
+    "proyecto_o_accion": "0570003000",
+    "partida": "407.01.01.15",
+    "denominacion": "Aportes a los servicios de salud, accidentes personales y gastos funerarios del",
+    "monto": 597120000,
+    "pagina": 1851
+   }
+  ],
+  "n_receptores": 10,
+  "n_por_tipo": {
+   "Ente descentralizado": 10
+  }
+ },
+ "receptores": [
+  {
+   "codigo": "A0803",
+   "tipo": "Ente descentralizado",
+   "nombre": "Universidad Nacional de las Comunas (UNACOM)",
+   "monto": 29485209713,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0579999000",
+     "partida": "407.01.03.02",
+     "monto": 13569985203,
+     "pagina": 1824
+    },
+    {
+     "proyecto_o_accion": "0570002000",
+     "partida": "407.01.03.02",
+     "monto": 15915224510,
+     "pagina": 1846
+    }
+   ],
+   "porcentaje_del_organo": 0.35465300126987864
+  },
+  {
+   "codigo": "A0465",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fundación de Capacitación e Innovación para Apoyar la Revolución Agraria (CIARA)",
+   "monto": 8849989151,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0579999000",
+     "partida": "407.01.03.02",
+     "monto": 3076200356,
+     "pagina": 1824
+    },
+    {
+     "proyecto_o_accion": "0570002000",
+     "partida": "407.01.03.02",
+     "monto": 5773788795,
+     "pagina": 1846
+    }
+   ],
+   "porcentaje_del_organo": 0.10644913989620282
+  },
+  {
+   "codigo": "A0326",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fundación para el Desarrollo y Promoción del Poder Comunal (FUNDACOMUNAL)",
+   "monto": 7809008865,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0579999000",
+     "partida": "407.01.03.02",
+     "monto": 3000000000,
+     "pagina": 1824
+    },
+    {
+     "proyecto_o_accion": "0570002000",
+     "partida": "407.01.03.02",
+     "monto": 4809008865,
+     "pagina": 1846
+    }
+   ],
+   "porcentaje_del_organo": 0.09392805606175743
+  },
+  {
+   "codigo": "A0729",
+   "tipo": "Ente descentralizado",
+   "nombre": "Superintendencia Nacional de Cooperativas (Sunacoop)",
+   "monto": 3459699862,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0579999000",
+     "partida": "407.01.03.02",
+     "monto": 2000000000,
+     "pagina": 1824
+    },
+    {
+     "proyecto_o_accion": "0570002000",
+     "partida": "407.01.03.02",
+     "monto": 1459699862,
+     "pagina": 1846
+    }
+   ],
+   "porcentaje_del_organo": 0.04161384475452128
+  },
+  {
+   "codigo": "A0254",
+   "tipo": "Ente descentralizado",
+   "nombre": "Corporación Venezolana para la Agricultura Urbana y Periurbana, S.A.",
+   "monto": 2652684060,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0579999000",
+     "partida": "407.01.03.07",
+     "monto": 1105729060,
+     "pagina": 1824
+    },
+    {
+     "proyecto_o_accion": "0570002000",
+     "partida": "407.01.03.07",
+     "monto": 1546955000,
+     "pagina": 1846
+    }
+   ],
+   "porcentaje_del_organo": 0.03190692460582964
+  },
+  {
+   "codigo": "A0751",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fundación Escuela para el Fortalecimiento del Poder Popular",
+   "monto": 1920000000,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0579999000",
+     "partida": "407.01.03.02",
+     "monto": 800000000,
+     "pagina": 1824
+    },
+    {
+     "proyecto_o_accion": "0570002000",
+     "partida": "407.01.03.02",
+     "monto": 1120000000,
+     "pagina": 1846
+    }
+   ],
+   "porcentaje_del_organo": 0.0230940789998161
+  },
+  {
+   "codigo": "A0842",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fondo de Desarrollo Microfinanciero (FONDEMI)",
+   "monto": 686775788,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0579999000",
+     "partida": "407.01.03.09",
+     "monto": 200000000,
+     "pagina": 1824
+    },
+    {
+     "proyecto_o_accion": "0570002000",
+     "partida": "407.01.03.09",
+     "monto": 486775788,
+     "pagina": 1846
+    }
+   ],
+   "porcentaje_del_organo": 0.00826065328293383
+  },
+  {
+   "codigo": "A0753",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fundación Jóvenes del Barrio Antonio Cermeño",
+   "monto": 418613239,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0579999000",
+     "partida": "407.01.03.02",
+     "monto": 180000000,
+     "pagina": 1824
+    },
+    {
+     "proyecto_o_accion": "0570002000",
+     "partida": "407.01.03.02",
+     "monto": 238613239,
+     "pagina": 1846
+    }
+   ],
+   "porcentaje_del_organo": 0.0050351495894973425
+  },
+  {
+   "codigo": "A0953",
+   "tipo": "Ente descentralizado",
+   "nombre": "Servicio Fondo Nacional del Poder Popular (SAFONAPP)",
+   "monto": 323024503,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0579999000",
+     "partida": "407.01.03.02",
+     "monto": 100000000,
+     "pagina": 1824
+    },
+    {
+     "proyecto_o_accion": "0570002000",
+     "partida": "407.01.03.02",
+     "monto": 223024503,
+     "pagina": 1846
+    }
+   ],
+   "porcentaje_del_organo": 0.003885392391228298
+  },
+  {
+   "codigo": "A0305",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fundación \"Centro de Estudios Biológicos sobre Crecimiento y Desarrollo de la Población Venezolana\" (FUNDACREDESA)",
+   "monto": 300082296,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0579999000",
+     "partida": "407.01.03.02",
+     "monto": 160000000,
+     "pagina": 1824
+    },
+    {
+     "proyecto_o_accion": "0570002000",
+     "partida": "407.01.03.02",
+     "monto": 140082296,
+     "pagina": 1846
+    }
+   ],
+   "porcentaje_del_organo": 0.003609439713682395
+  }
+ ]
+}

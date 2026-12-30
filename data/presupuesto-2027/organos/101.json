@@ -1,0 +1,1648 @@
+{
+ "codigo": "101",
+ "nombre": "Ministerio del Poder Popular para la Ciencia y Tecnología",
+ "tipo": "Ministerio",
+ "poder": "Ejecutivo",
+ "vicepresidencia": "Vicepresidencia Sectorial de Ciencia, Tecnología, Educación y Salud",
+ "ejercicio": 2027,
+ "moneda": "VES",
+ "unidad": "bolívares",
+ "total": 122204438367,
+ "porcentaje_del_presupuesto_nacional": 0.004704677627062402,
+ "fuentes_de_financiamiento": {
+  "ordinarios": 59945351869,
+  "endeudamiento": 0,
+  "deuda": 0,
+  "gestion_fiscal": 0,
+  "otras_fuentes": 62259086498
+ },
+ "fuente": {
+  "documento": "Distribución General del Presupuesto de Egresos para el Ejercicio Económico Financiero 2027",
+  "tomo": "Tomo II",
+  "paginas": [
+   875,
+   967
+  ],
+  "pagina_total": 883
+ },
+ "verificacion": {
+  "suma_proyectos_y_acciones": 122204438367,
+  "diferencia_proyectos": 0,
+  "suma_partidas": 122204438367,
+  "diferencia_partidas": 0,
+  "cuadra": true
+ },
+ "partidas": [
+  {
+   "codigo": "401",
+   "nombre": "Gastos de personal",
+   "monto": 3974651738,
+   "porcentaje": 0.032524610326046165
+  },
+  {
+   "codigo": "402",
+   "nombre": "Materiales, suministros y mercancías",
+   "monto": 23031721788,
+   "porcentaje": 0.18846878309633858
+  },
+  {
+   "codigo": "403",
+   "nombre": "Servicios no personales",
+   "monto": 30405746972,
+   "porcentaje": 0.2488104963969193
+  },
+  {
+   "codigo": "404",
+   "nombre": "Activos reales",
+   "monto": 7415853726,
+   "porcentaje": 0.060683996629721196
+  },
+  {
+   "codigo": "407",
+   "nombre": "Transferencias y donaciones",
+   "monto": 57376464143,
+   "porcentaje": 0.4695121135509748
+  }
+ ],
+ "proyectos_y_acciones": [
+  {
+   "tipo": "Proyecto",
+   "codigo": "1010021000",
+   "numero_proyecto": "2008",
+   "nombre": "DESARROLLO DE LAS CAPACIDADES CIENTÍFICAS Y TECNOLÓGICAS EN EL TERRITORIO",
+   "ejecutor": "DESPACHO DEL VICEMINISTRO O DE LA VICEMINISTRA DE APLICACIÓN DEL CONOCIENTO CIENTIFICO",
+   "monto": 7631822292,
+   "porcentaje_del_organo": 0.062451269315443224,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 7631822292
+   },
+   "partidas": {
+    "402": 2289546685,
+    "403": 4579093369,
+    "404": 763182238
+   },
+   "pagina_total": 885,
+   "acciones_especificas": [
+    {
+     "codigo": "1010021001",
+     "nombre": "SEMBRAR Y PRESERVAR EL TALENTO CIENTÍFICO NACIONAL PARA CAPACITACIÓN Y DESARROLLO DE NUEVOS TALENTOS.",
+     "monto": 930641949,
+     "pagina_total": 888
+    },
+    {
+     "codigo": "1010021002",
+     "nombre": "DESARROLLAR LA TRANSFORMACIÓN DIGITAL EN VENEZUELA MEDIANTE EL IMPULSO DEL PLAN NACIONAL DE INTELIGENCIA ARTIFICIAL.",
+     "monto": 3661083343,
+     "pagina_total": 889
+    },
+    {
+     "codigo": "1010021003",
+     "nombre": "IMPULSAR LA CIENCIA, TECNOLOGÍA E INNOVACIÓN PARA LA PRODUCCIÓN NACIONAL.",
+     "monto": 3040097000,
+     "pagina_total": 891
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "1019999000",
+   "numero_proyecto": null,
+   "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DE LOS ENTES",
+   "ejecutor": "OFICINA DE GESTIÓN ADMINISTRATIVA",
+   "monto": 21363906768,
+   "porcentaje_del_organo": 0.17482103803661106,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 21363906768
+   },
+   "partidas": {
+    "407": 21363906768
+   },
+   "pagina_total": 892,
+   "acciones_especificas": [
+    {
+     "codigo": "1019999001",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE INSTITUTO VENEZOLANO DE INVESTIGACIONES CIENTÍFICAS (IVIC)",
+     "monto": 5908837704,
+     "pagina_total": 896
+    },
+    {
+     "codigo": "1019999002",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE OBSERVATORIO NACIONAL DE CIENCIA, TECNOLOGÍA E INNOVACIÓN (ONCTI)",
+     "monto": 155106990,
+     "pagina_total": 897
+    },
+    {
+     "codigo": "1019999003",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE CENTRO NACIONAL DE TECNOLOGÍAS DE INFORMACIÓN (CNTI)",
+     "monto": 250300031,
+     "pagina_total": 898
+    },
+    {
+     "codigo": "1019999004",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE ACADEMIA DE CIENCIAS AGRÍCOLAS DE VENEZUELA (ACAV)",
+     "monto": 838000000,
+     "pagina_total": 899
+    },
+    {
+     "codigo": "1019999005",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE FUNDACIÓN CENTRO NACIONAL DE INVESTIGACIÓN Y CERTIFICACIÓN EN VIVIENDA, HÁBITAT Y",
+     "monto": 59088377,
+     "pagina_total": 900
+    },
+    {
+     "codigo": "1019999006",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE FUNDACIÓN CENTRO DE INVESTIGACIONES DEL ESTADO PARA LA PRODUCCIÓN EXPERIMENTAL",
+     "monto": 351000000,
+     "pagina_total": 901
+    },
+    {
+     "codigo": "1019999007",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE FUNDACIÓN INSTITUTO DE ESTUDIOS AVANZADOS (IDEA)",
+     "monto": 1451000000,
+     "pagina_total": 902
+    },
+    {
+     "codigo": "1019999008",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE FUNDACIÓN INSTITUTO DE INGENIERÍA PARA LA INVESTIGACIÓN Y DESARROLLO TECNOLÓGICO",
+     "monto": 449979499,
+     "pagina_total": 903
+    },
+    {
+     "codigo": "1019999009",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE FUNDACIÓN INSTITUTO ZULIANO DE INVESTIGACIONES TECNOLÓGICAS (INZIT-CICASI)",
+     "monto": 153992595,
+     "pagina_total": 904
+    },
+    {
+     "codigo": "1019999010",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE FUNDACIÓN VENEZOLANA DE INVESTIGACIONES SISMOLÓGICAS (FUNVISIS)",
+     "monto": 654000000,
+     "pagina_total": 905
+    },
+    {
+     "codigo": "1019999011",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE CENTRO DE INVESTIGACIONES DE ASTRONOMÍA Y TECNOLOGÍAS APLICADAS FRANCISCO J.",
+     "monto": 245032114,
+     "pagina_total": 906
+    },
+    {
+     "codigo": "1019999012",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE FUNDACIÓN CENTRO NACIONAL DE TECNOLOGÍA QUÍMICA (CNTQ)",
+     "monto": 471000000,
+     "pagina_total": 907
+    },
+    {
+     "codigo": "1019999013",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE FUNDACIÓN CENTRO NACIONAL DE DESARROLLO E INVESTIGACIÓN EN TELECOMUNICACIONES",
+     "monto": 413596118,
+     "pagina_total": 908
+    },
+    {
+     "codigo": "1019999014",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE FUNDACIÓN CENTRO NACIONAL DE DESARROLLO E INVESTIGACIÓN EN TECNOLOGÍAS LIBRES",
+     "monto": 746000000,
+     "pagina_total": 909
+    },
+    {
+     "codigo": "1019999015",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE FUNDACIÓN CONCIENCIA TELEVISIÓN",
+     "monto": 157378571,
+     "pagina_total": 910
+    },
+    {
+     "codigo": "1019999016",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE COMISIÓN NACIONAL DE LAS TECNOLOGÍAS DE INFORMACIÓN",
+     "monto": 85648145,
+     "pagina_total": 911
+    },
+    {
+     "codigo": "1019999017",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE SUPERINTENDENCIA DE SERVICIOS DE CERTIFICACIÓN ELECTRÓNICA (SUSCERTE)",
+     "monto": 590883770,
+     "pagina_total": 912
+    },
+    {
+     "codigo": "1019999018",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE AGENCIA BOLIVARIANA PARA ACTIVIDADES ESPACIALES (ABAE)",
+     "monto": 2600000000,
+     "pagina_total": 913
+    },
+    {
+     "codigo": "1019999019",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE CENTRO DE INVESTIGACIONES CIENTÍFICAS PARA LA MEDICINA TRADICIONAL Y ANCESTRAL",
+     "monto": 161115214,
+     "pagina_total": 914
+    },
+    {
+     "codigo": "1019999020",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE CENTRO NACIONAL DE INVESTIGACIÓN, DESARROLLO E INNOVACIÓN DEL CACAO (CENIDIC)",
+     "monto": 74607774,
+     "pagina_total": 915
+    },
+    {
+     "codigo": "1019999021",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE UNIVERSIDAD NACIONAL DE LAS CIENCIAS DR. HUMBERTO FERNÁNDEZ MORÁN",
+     "monto": 1551069897,
+     "pagina_total": 916
+    },
+    {
+     "codigo": "1019999022",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE FUNDACIÓN PARA EL DESARROLLO DE LA CIENCIA Y LA TECNOLOGÍA EN EL ESTADO ANZOÁTEGUI",
+     "monto": 59088377,
+     "pagina_total": 917
+    },
+    {
+     "codigo": "1019999023",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE FUNDACIÓN PARA EL DESARROLLO DE LA CIENCIA Y LA TECNOLOGÍA DEL ESTADO ARAGUA",
+     "monto": 59088377,
+     "pagina_total": 918
+    },
+    {
+     "codigo": "1019999024",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE FUNDACIÓN PARA EL DESARROLLO DE LA CIENCIA Y LA TECNOLOGÍA DEL ESTADO CARABOBO",
+     "monto": 59088377,
+     "pagina_total": 919
+    },
+    {
+     "codigo": "1019999025",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE FUNDACIÓN PARA EL DESARROLLO DE LA CIENCIA Y LA TECNOLOGÍA DEL ESTADO FALCÓN",
+     "monto": 59088377,
+     "pagina_total": 920
+    },
+    {
+     "codigo": "1019999026",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE FUNDACIÓN PARA EL DESARROLLO DE LA CIENCIA Y LA TECNOLOGÍA EN EL ESTADO BOLÍVAR",
+     "monto": 59088377,
+     "pagina_total": 921
+    },
+    {
+     "codigo": "1019999027",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE FUNDACIÓN PARA EL DESARROLLO DE LA CIENCIA Y LA TECNOLOGÍA DEL ESTADO MÉRIDA",
+     "monto": 59088377,
+     "pagina_total": 922
+    },
+    {
+     "codigo": "1019999028",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE FUNDACIÓN PARA EL DESARROLLO DE LA CIENCIA Y LA TECNOLOGÍA DEL ESTADO TÁCHIRA",
+     "monto": 59088377,
+     "pagina_total": 923
+    },
+    {
+     "codigo": "1019999029",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE FUNDACIÓN PARA EL DESARROLLO DE LA CIENCIA Y LA TECNOLOGÍA DEL ESTADO SUCRE",
+     "monto": 59088377,
+     "pagina_total": 924
+    },
+    {
+     "codigo": "1019999030",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE FUNDACIÓN PARA EL DESARROLLO DE LA CIENCIA Y LA TECNOLOGÍA EN EL ESTADO ZULIA",
+     "monto": 59088377,
+     "pagina_total": 925
+    },
+    {
+     "codigo": "1019999031",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE FUNDACIÓN PARA EL DESARROLLO DE LA CIENCIA Y LA TECNOLOGÍA DEL ESTADO LARA",
+     "monto": 59088377,
+     "pagina_total": 926
+    },
+    {
+     "codigo": "1019999032",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE FUNDACIÓN PARA EL DESARROLLO DE LA CIENCIA Y LA TECNOLOGÍA EN EL ESTADO AMAZONAS",
+     "monto": 59088377,
+     "pagina_total": 927
+    },
+    {
+     "codigo": "1019999033",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE FUNDACIÓN PARA EL DESARROLLO DE LA CIENCIA Y LA TECNOLOGÍA EN EL ESTADO APURE",
+     "monto": 59088377,
+     "pagina_total": 928
+    },
+    {
+     "codigo": "1019999034",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE FUNDACIÓN PARA EL DESARROLLO DE LA CIENCIA Y LA TECNOLOGÍA EN EL ESTADO BARINAS",
+     "monto": 59088377,
+     "pagina_total": 929
+    },
+    {
+     "codigo": "1019999035",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE FUNDACIÓN PARA EL DESARROLLO DE LA CIENCIA Y LA TECNOLOGÍA EN EL ESTADO COJEDES",
+     "monto": 59088377,
+     "pagina_total": 930
+    },
+    {
+     "codigo": "1019999036",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE FUNDACIÓN PARA EL DESARROLLO DE LA CIENCIA Y LA TECNOLOGÍA EN EL ESTADO DELTA",
+     "monto": 59088377,
+     "pagina_total": 931
+    },
+    {
+     "codigo": "1019999037",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE FUNDACIÓN PARA EL DESARROLLO DE LA CIENCIA Y LA TECNOLOGÍA EN EL ESTADO GUÁRICO",
+     "monto": 59088377,
+     "pagina_total": 932
+    },
+    {
+     "codigo": "1019999038",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE FUNDACIÓN PARA EL DESARROLLO DE LA CIENCIA Y LA TECNOLOGÍA EN EL ESTADO MIRANDA",
+     "monto": 59088377,
+     "pagina_total": 933
+    },
+    {
+     "codigo": "1019999039",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE FUNDACIÓN PARA EL DESARROLLO DE LA CIENCIA Y LA TECNOLOGÍA DEL ESTADO MONAGAS",
+     "monto": 59088377,
+     "pagina_total": 934
+    },
+    {
+     "codigo": "1019999040",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE FUNDACIÓN PARA EL DESARROLLO DE LA CIENCIA Y LA TECNOLOGÍA EN EL ESTADO NUEVA",
+     "monto": 59088377,
+     "pagina_total": 935
+    },
+    {
+     "codigo": "1019999041",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE FUNDACIÓN PARA EL DESARROLLO DE LA CIENCIA Y LA TECNOLOGÍA EN EL ESTADO",
+     "monto": 59088377,
+     "pagina_total": 936
+    },
+    {
+     "codigo": "1019999042",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE FUNDACIÓN PARA EL DESARROLLO DE LA CIENCIA Y LA TECNOLOGÍA EN EL ESTADO TRUJILLO",
+     "monto": 59088377,
+     "pagina_total": 937
+    },
+    {
+     "codigo": "1019999043",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE FUNDACIÓN PARA EL DESARROLLO DE LA CIENCIA Y TECNOLOGÍA EN EL ESTADO LA GUAIRA",
+     "monto": 59088377,
+     "pagina_total": 938
+    },
+    {
+     "codigo": "1019999044",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE FUNDACIÓN PARA EL DESARROLLO DE LA CIENCIA Y LA TECNOLOGÍA EN EL ESTADO YARACUY",
+     "monto": 59088377,
+     "pagina_total": 939
+    },
+    {
+     "codigo": "1019999045",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE FUNDACIÓN PARA EL DESARROLLO DE LA CIENCIA Y LA TECNOLOGÍA DE CARACAS (FUNDACITE-",
+     "monto": 59088377,
+     "pagina_total": 940
+    },
+    {
+     "codigo": "1019999046",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE INDUSTRIA CANAIMA, C.A.",
+     "monto": 201000000,
+     "pagina_total": 941
+    },
+    {
+     "codigo": "1019999047",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE TELECOM VENEZUELA, C.A.",
+     "monto": 32305152,
+     "pagina_total": 942
+    },
+    {
+     "codigo": "1019999048",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE PARQUE CIENTÍFICO TECNOLÓGICO DE VENEZUELA MÁS CIENCIA, S.A.",
+     "monto": 201477965,
+     "pagina_total": 943
+    },
+    {
+     "codigo": "1019999049",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE FUNDACIÓN INFOCENTRO",
+     "monto": 323365804,
+     "pagina_total": 944
+    },
+    {
+     "codigo": "1019999050",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE CORPORACIÓN PARA EL DESARROLLO CIENTÍFICO Y TECNOLÓGICO, S.A. (CODECYT S.A)",
+     "monto": 1820000000,
+     "pagina_total": 945
+    }
+   ]
+  },
+  {
+   "tipo": "Acción centralizada",
+   "codigo": "1010001000",
+   "numero_proyecto": null,
+   "nombre": "DIRECCIÓN Y COORDINACIÓN DE LOS GASTOS DE LOS TRABAJADORES Y TRABAJADORAS",
+   "ejecutor": null,
+   "monto": 3974780030,
+   "porcentaje_del_organo": 0.03252566014061685,
+   "fuentes": {
+    "ordinarios": 3974780030,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 0
+   },
+   "partidas": {
+    "401": 3974651738,
+    "403": 128292
+   },
+   "pagina_total": 949,
+   "acciones_especificas": [
+    {
+     "codigo": "1010001001",
+     "nombre": "ASIGNACIÓN Y CONTROL DE LOS RECURSOS PARA GASTOS DE LOS TRABAJADORES Y TRABAJADORAS",
+     "monto": 3974780030,
+     "pagina_total": 954
+    }
+   ]
+  },
+  {
+   "tipo": "Acción centralizada",
+   "codigo": "1010002000",
+   "numero_proyecto": null,
+   "nombre": "GESTIÓN ADMINISTRATIVA",
+   "ejecutor": null,
+   "monto": 89177138325,
+   "porcentaje_del_organo": 0.7297373116448227,
+   "fuentes": {
+    "ordinarios": 55913780887,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 33263357438
+   },
+   "partidas": {
+    "402": 20742175103,
+    "403": 25826525311,
+    "404": 6652671488,
+    "407": 35955766423
+   },
+   "pagina_total": 957,
+   "acciones_especificas": [
+    {
+     "codigo": "1010002001",
+     "nombre": "APOYO INSTITUCIONAL A LAS ACCIONES ESPECÍFICAS DE LOS PROYECTOS DEL ORGANISMO",
+     "monto": 53221371902,
+     "pagina_total": 963
+    },
+    {
+     "codigo": "1010002003",
+     "nombre": "APOYO INSTITUCIONAL AL SECTOR PÚBLICO",
+     "monto": 35955766423,
+     "pagina_total": 964
+    }
+   ]
+  },
+  {
+   "tipo": "Acción centralizada",
+   "codigo": "1010003000",
+   "numero_proyecto": null,
+   "nombre": "PREVISIÓN Y PROTECCIÓN SOCIAL",
+   "ejecutor": null,
+   "monto": 56790952,
+   "porcentaje_del_organo": 0.00046472086250621636,
+   "fuentes": {
+    "ordinarios": 56790952,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 0
+   },
+   "partidas": {
+    "407": 56790952
+   },
+   "pagina_total": 965,
+   "acciones_especificas": [
+    {
+     "codigo": "1010003001",
+     "nombre": "ASIGNACIÓN Y CONTROL DE LOS RECURSOS PARA GASTOS DE LOS PENSIONADOS, PENSIONADAS, JUBILADOS Y",
+     "monto": 56790952,
+     "pagina_total": 967
+    }
+   ]
+  }
+ ],
+ "transferencias": {
+  "partida_407_total": 57376464143,
+  "con_receptor_nombrado": 57319673191,
+  "con_receptor_en_otras_partidas": 0,
+  "sin_receptor_nombrado": 56790952,
+  "sin_receptor_detalle": [
+   {
+    "proyecto_o_accion": "1010003000",
+    "partida": "407.01.01.01",
+    "denominacion": "Pensiones del personal empleado, obrero y militar",
+    "monto": 4716,
+    "pagina": 965
+   },
+   {
+    "proyecto_o_accion": "1010003000",
+    "partida": "407.01.01.02",
+    "denominacion": "Jubilaciones del personal empleado, obrero y militar",
+    "monto": 118644,
+    "pagina": 965
+   },
+   {
+    "proyecto_o_accion": "1010003000",
+    "partida": "407.01.01.09",
+    "denominacion": "Aguinaldos al personal pensionado",
+    "monto": 36892,
+    "pagina": 965
+   },
+   {
+    "proyecto_o_accion": "1010003000",
+    "partida": "407.01.01.12",
+    "denominacion": "Otras subvenciones socio - económicas del personal pensionado",
+    "monto": 3394800,
+    "pagina": 965
+   },
+   {
+    "proyecto_o_accion": "1010003000",
+    "partida": "407.01.01.13",
+    "denominacion": "Aguinaldos al personal jubilado",
+    "monto": 50700,
+    "pagina": 965
+   },
+   {
+    "proyecto_o_accion": "1010003000",
+    "partida": "407.01.01.16",
+    "denominacion": "Otras subvenciones socio - económicas del personal jubilado",
+    "monto": 53185200,
+    "pagina": 965
+   }
+  ],
+  "n_receptores": 51,
+  "n_por_tipo": {
+   "Ente descentralizado": 51
+  }
+ },
+ "receptores": [
+  {
+   "codigo": "A0063",
+   "tipo": "Ente descentralizado",
+   "nombre": "Instituto Venezolano de Investigaciones Científicas (IVIC)",
+   "monto": 18803779051,
+   "detalle": [
+    {
+     "proyecto_o_accion": "1019999000",
+     "partida": "407.01.03.02",
+     "monto": 5908837704,
+     "pagina": 893
+    },
+    {
+     "proyecto_o_accion": "1010002000",
+     "partida": "407.01.03.02",
+     "monto": 12894941347,
+     "pagina": 958
+    }
+   ],
+   "porcentaje_del_organo": 0.1538714902852314
+  },
+  {
+   "codigo": "A1301",
+   "tipo": "Ente descentralizado",
+   "nombre": "Agencia Bolivariana para Actividades Espaciales (ABAE)",
+   "monto": 4025101124,
+   "detalle": [
+    {
+     "proyecto_o_accion": "1019999000",
+     "partida": "407.01.03.02",
+     "monto": 2600000000,
+     "pagina": 894
+    },
+    {
+     "proyecto_o_accion": "1010002000",
+     "partida": "407.01.03.02",
+     "monto": 1425101124,
+     "pagina": 959
+    }
+   ],
+   "porcentaje_del_organo": 0.0329374380978861
+  },
+  {
+   "codigo": "A1386",
+   "tipo": "Ente descentralizado",
+   "nombre": "Universidad Nacional de las Ciencias Dr. Humberto Fernández Morán",
+   "monto": 3453000950,
+   "detalle": [
+    {
+     "proyecto_o_accion": "1019999000",
+     "partida": "407.01.03.02",
+     "monto": 1551069897,
+     "pagina": 895
+    },
+    {
+     "proyecto_o_accion": "1010002000",
+     "partida": "407.01.03.02",
+     "monto": 1901931053,
+     "pagina": 959
+    }
+   ],
+   "porcentaje_del_organo": 0.028255937314077505
+  },
+  {
+   "codigo": "A0464",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fundación Infocentro",
+   "monto": 3143732873,
+   "detalle": [
+    {
+     "proyecto_o_accion": "1019999000",
+     "partida": "407.01.03.02",
+     "monto": 323365804,
+     "pagina": 894
+    },
+    {
+     "proyecto_o_accion": "1010002000",
+     "partida": "407.01.03.02",
+     "monto": 2820367069,
+     "pagina": 959
+    }
+   ],
+   "porcentaje_del_organo": 0.025725193904650615
+  },
+  {
+   "codigo": "A1267",
+   "tipo": "Ente descentralizado",
+   "nombre": "Corporación para el Desarrollo Científico y Tecnológico, S.A. (CODECYT S.A)",
+   "monto": 2719175844,
+   "detalle": [
+    {
+     "proyecto_o_accion": "1019999000",
+     "partida": "407.01.03.07",
+     "monto": 1820000000,
+     "pagina": 895
+    },
+    {
+     "proyecto_o_accion": "1010002000",
+     "partida": "407.01.03.07",
+     "monto": 899175844,
+     "pagina": 960
+    }
+   ],
+   "porcentaje_del_organo": 0.022251039981329223
+  },
+  {
+   "codigo": "A0313",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fundación Instituto de Estudios Avanzados (IDEA)",
+   "monto": 2199957064,
+   "detalle": [
+    {
+     "proyecto_o_accion": "1019999000",
+     "partida": "407.01.03.02",
+     "monto": 1451000000,
+     "pagina": 893
+    },
+    {
+     "proyecto_o_accion": "1010002000",
+     "partida": "407.01.03.02",
+     "monto": 748957064,
+     "pagina": 958
+    }
+   ],
+   "porcentaje_del_organo": 0.018002268112334574
+  },
+  {
+   "codigo": "A0363",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fundación Venezolana de Investigaciones Sismológicas (FUNVISIS)",
+   "monto": 1375068205,
+   "detalle": [
+    {
+     "proyecto_o_accion": "1019999000",
+     "partida": "407.01.03.02",
+     "monto": 654000000,
+     "pagina": 893
+    },
+    {
+     "proyecto_o_accion": "1010002000",
+     "partida": "407.01.03.02",
+     "monto": 721068205,
+     "pagina": 958
+    }
+   ],
+   "porcentaje_del_organo": 0.011252195283369695
+  },
+  {
+   "codigo": "A0226",
+   "tipo": "Ente descentralizado",
+   "nombre": "Academia de Ciencias Agrícolas de Venezuela (ACAV)",
+   "monto": 1290809538,
+   "detalle": [
+    {
+     "proyecto_o_accion": "1019999000",
+     "partida": "407.01.03.02",
+     "monto": 838000000,
+     "pagina": 893
+    },
+    {
+     "proyecto_o_accion": "1010002000",
+     "partida": "407.01.03.02",
+     "monto": 452809538,
+     "pagina": 958
+    }
+   ],
+   "porcentaje_del_organo": 0.010562705866078995
+  },
+  {
+   "codigo": "A0461",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fundación Centro Nacional de Desarrollo e Investigación en Tecnologías Libres (CENDITEL)",
+   "monto": 1176538739,
+   "detalle": [
+    {
+     "proyecto_o_accion": "1019999000",
+     "partida": "407.01.03.02",
+     "monto": 746000000,
+     "pagina": 894
+    },
+    {
+     "proyecto_o_accion": "1010002000",
+     "partida": "407.01.03.02",
+     "monto": 430538739,
+     "pagina": 959
+    }
+   ],
+   "porcentaje_del_organo": 0.009627626907188599
+  },
+  {
+   "codigo": "A0334",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fundación Instituto de Ingeniería para la Investigación y Desarrollo Tecnológico (FIIDT)",
+   "monto": 1096820886,
+   "detalle": [
+    {
+     "proyecto_o_accion": "1019999000",
+     "partida": "407.01.03.02",
+     "monto": 449979499,
+     "pagina": 893
+    },
+    {
+     "proyecto_o_accion": "1010002000",
+     "partida": "407.01.03.02",
+     "monto": 646841387,
+     "pagina": 958
+    }
+   ],
+   "porcentaje_del_organo": 0.008975295011021341
+  },
+  {
+   "codigo": "A0209",
+   "tipo": "Ente descentralizado",
+   "nombre": "Centro Nacional de Tecnologías de Información (CNTI)",
+   "monto": 1092107255,
+   "detalle": [
+    {
+     "proyecto_o_accion": "1019999000",
+     "partida": "407.01.03.02",
+     "monto": 250300031,
+     "pagina": 893
+    },
+    {
+     "proyecto_o_accion": "1010002000",
+     "partida": "407.01.03.02",
+     "monto": 841807224,
+     "pagina": 958
+    }
+   ],
+   "porcentaje_del_organo": 0.008936723326858412
+  },
+  {
+   "codigo": "A0937",
+   "tipo": "Ente descentralizado",
+   "nombre": "Superintendencia de Servicios de Certificación Electrónica (SUSCERTE)",
+   "monto": 1031813672,
+   "detalle": [
+    {
+     "proyecto_o_accion": "1019999000",
+     "partida": "407.01.03.02",
+     "monto": 590883770,
+     "pagina": 894
+    },
+    {
+     "proyecto_o_accion": "1010002000",
+     "partida": "407.01.03.02",
+     "monto": 440929902,
+     "pagina": 959
+    }
+   ],
+   "porcentaje_del_organo": 0.008443340403900013
+  },
+  {
+   "codigo": "A0303",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fundación Centro de Investigaciones del Estado para la Producción Experimental Agroindustrial (CIEPE)",
+   "monto": 1020000571,
+   "detalle": [
+    {
+     "proyecto_o_accion": "1019999000",
+     "partida": "407.01.03.02",
+     "monto": 351000000,
+     "pagina": 893
+    },
+    {
+     "proyecto_o_accion": "1010002000",
+     "partida": "407.01.03.02",
+     "monto": 669000571,
+     "pagina": 958
+    }
+   ],
+   "porcentaje_del_organo": 0.008346673693935491
+  },
+  {
+   "codigo": "A0276",
+   "tipo": "Ente descentralizado",
+   "nombre": "Industria Canaima, C.A.",
+   "monto": 966623136,
+   "detalle": [
+    {
+     "proyecto_o_accion": "1019999000",
+     "partida": "407.01.03.07",
+     "monto": 201000000,
+     "pagina": 895
+    },
+    {
+     "proyecto_o_accion": "1010002000",
+     "partida": "407.01.03.07",
+     "monto": 765623136,
+     "pagina": 960
+    }
+   ],
+   "porcentaje_del_organo": 0.007909885671231284
+  },
+  {
+   "codigo": "A1272",
+   "tipo": "Ente descentralizado",
+   "nombre": "Parque Científico Tecnológico de Venezuela más Ciencia, S.A.",
+   "monto": 961618789,
+   "detalle": [
+    {
+     "proyecto_o_accion": "1019999000",
+     "partida": "407.01.03.07",
+     "monto": 201477965,
+     "pagina": 895
+    },
+    {
+     "proyecto_o_accion": "1010002000",
+     "partida": "407.01.03.07",
+     "monto": 760140824,
+     "pagina": 960
+    }
+   ],
+   "porcentaje_del_organo": 0.007868935055469106
+  },
+  {
+   "codigo": "A0429",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fundación Centro Nacional de Tecnología Química (CNTQ)",
+   "monto": 880829518,
+   "detalle": [
+    {
+     "proyecto_o_accion": "1019999000",
+     "partida": "407.01.03.02",
+     "monto": 471000000,
+     "pagina": 894
+    },
+    {
+     "proyecto_o_accion": "1010002000",
+     "partida": "407.01.03.02",
+     "monto": 409829518,
+     "pagina": 958
+    }
+   ],
+   "porcentaje_del_organo": 0.007207835736331641
+  },
+  {
+   "codigo": "A0443",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fundación Centro Nacional de Desarrollo e Investigación en Telecomunicaciones (CENDIT)",
+   "monto": 811867648,
+   "detalle": [
+    {
+     "proyecto_o_accion": "1019999000",
+     "partida": "407.01.03.02",
+     "monto": 413596118,
+     "pagina": 894
+    },
+    {
+     "proyecto_o_accion": "1010002000",
+     "partida": "407.01.03.02",
+     "monto": 398271530,
+     "pagina": 959
+    }
+   ],
+   "porcentaje_del_organo": 0.006643520144185173
+  },
+  {
+   "codigo": "A0382",
+   "tipo": "Ente descentralizado",
+   "nombre": "Centro de Investigaciones de Astronomía y Tecnologías Aplicadas Francisco J. Duarte (CIDATA)",
+   "monto": 782533766,
+   "detalle": [
+    {
+     "proyecto_o_accion": "1019999000",
+     "partida": "407.01.03.02",
+     "monto": 245032114,
+     "pagina": 893
+    },
+    {
+     "proyecto_o_accion": "1010002000",
+     "partida": "407.01.03.02",
+     "monto": 537501652,
+     "pagina": 958
+    }
+   ],
+   "porcentaje_del_organo": 0.00640348072833429
+  },
+  {
+   "codigo": "A0191",
+   "tipo": "Ente descentralizado",
+   "nombre": "Observatorio Nacional de Ciencia, Tecnología e Innovación (ONCTI)",
+   "monto": 690444799,
+   "detalle": [
+    {
+     "proyecto_o_accion": "1019999000",
+     "partida": "407.01.03.02",
+     "monto": 155106990,
+     "pagina": 893
+    },
+    {
+     "proyecto_o_accion": "1010002000",
+     "partida": "407.01.03.02",
+     "monto": 535337809,
+     "pagina": 958
+    }
+   ],
+   "porcentaje_del_organo": 0.005649915896888138
+  },
+  {
+   "codigo": "A0338",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fundación Instituto Zuliano de Investigaciones Tecnológicas (INZIT- CICASI)",
+   "monto": 635052951,
+   "detalle": [
+    {
+     "proyecto_o_accion": "1019999000",
+     "partida": "407.01.03.02",
+     "monto": 153992595,
+     "pagina": 893
+    },
+    {
+     "proyecto_o_accion": "1010002000",
+     "partida": "407.01.03.02",
+     "monto": 481060356,
+     "pagina": 958
+    }
+   ],
+   "porcentaje_del_organo": 0.005196643914788362
+  },
+  {
+   "codigo": "A0507",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fundación Conciencia Televisión",
+   "monto": 610629790,
+   "detalle": [
+    {
+     "proyecto_o_accion": "1019999000",
+     "partida": "407.01.03.02",
+     "monto": 157378571,
+     "pagina": 894
+    },
+    {
+     "proyecto_o_accion": "1010002000",
+     "partida": "407.01.03.02",
+     "monto": 453251219,
+     "pagina": 959
+    }
+   ],
+   "porcentaje_del_organo": 0.004996788972313579
+  },
+  {
+   "codigo": "A1384",
+   "tipo": "Ente descentralizado",
+   "nombre": "Centro Nacional de Investigación, Desarrollo e Innovación del Cacao (CENIDIC)",
+   "monto": 513819563,
+   "detalle": [
+    {
+     "proyecto_o_accion": "1019999000",
+     "partida": "407.01.03.02",
+     "monto": 74607774,
+     "pagina": 894
+    },
+    {
+     "proyecto_o_accion": "1010002000",
+     "partida": "407.01.03.02",
+     "monto": 439211789,
+     "pagina": 959
+    }
+   ],
+   "porcentaje_del_organo": 0.004204590028530023
+  },
+  {
+   "codigo": "A0570",
+   "tipo": "Ente descentralizado",
+   "nombre": "Comisión Nacional de las Tecnologías de Información",
+   "monto": 453332365,
+   "detalle": [
+    {
+     "proyecto_o_accion": "1019999000",
+     "partida": "407.01.03.02",
+     "monto": 85648145,
+     "pagina": 894
+    },
+    {
+     "proyecto_o_accion": "1010002000",
+     "partida": "407.01.03.02",
+     "monto": 367684220,
+     "pagina": 959
+    }
+   ],
+   "porcentaje_del_organo": 0.003709622752314187
+  },
+  {
+   "codigo": "A1383",
+   "tipo": "Ente descentralizado",
+   "nombre": "Centro de Investigaciones Científicas para la Medicina Tradicional y Ancestral",
+   "monto": 390473981,
+   "detalle": [
+    {
+     "proyecto_o_accion": "1019999000",
+     "partida": "407.01.03.02",
+     "monto": 161115214,
+     "pagina": 894
+    },
+    {
+     "proyecto_o_accion": "1010002000",
+     "partida": "407.01.03.02",
+     "monto": 229358767,
+     "pagina": 959
+    }
+   ],
+   "porcentaje_del_organo": 0.0031952520400882864
+  },
+  {
+   "codigo": "A0929",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fondo Nacional de Ciencia, Tecnología e Innovación (FONACIT)",
+   "monto": 382794159,
+   "detalle": [
+    {
+     "proyecto_o_accion": "1010002000",
+     "partida": "407.01.03.02",
+     "monto": 382794159,
+     "pagina": 959
+    }
+   ],
+   "porcentaje_del_organo": 0.0031324079887377434
+  },
+  {
+   "codigo": "A0355",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fundación para el Desarrollo de la Ciencia y la Tecnología en el Estado Zulia (Fundacite-Zulia)",
+   "monto": 347158206,
+   "detalle": [
+    {
+     "proyecto_o_accion": "1019999000",
+     "partida": "407.01.03.02",
+     "monto": 59088377,
+     "pagina": 893
+    },
+    {
+     "proyecto_o_accion": "1010002000",
+     "partida": "407.01.03.02",
+     "monto": 288069829,
+     "pagina": 958
+    }
+   ],
+   "porcentaje_del_organo": 0.0028407986701548997
+  },
+  {
+   "codigo": "A0320",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fundación para el Desarrollo de la Ciencia y la Tecnología del Estado Mérida (Fundacite-Mérida)",
+   "monto": 324071805,
+   "detalle": [
+    {
+     "proyecto_o_accion": "1019999000",
+     "partida": "407.01.03.02",
+     "monto": 59088377,
+     "pagina": 893
+    },
+    {
+     "proyecto_o_accion": "1010002000",
+     "partida": "407.01.03.02",
+     "monto": 264983428,
+     "pagina": 958
+    }
+   ],
+   "porcentaje_del_organo": 0.0026518824465831523
+  },
+  {
+   "codigo": "A0315",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fundación para el Desarrollo de la Ciencia y la Tecnología del Estado Aragua (Fundacite-Aragua)",
+   "monto": 320210410,
+   "detalle": [
+    {
+     "proyecto_o_accion": "1019999000",
+     "partida": "407.01.03.02",
+     "monto": 59088377,
+     "pagina": 893
+    },
+    {
+     "proyecto_o_accion": "1010002000",
+     "partida": "407.01.03.02",
+     "monto": 261122033,
+     "pagina": 958
+    }
+   ],
+   "porcentaje_del_organo": 0.0026202846171458644
+  },
+  {
+   "codigo": "A0318",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fundación para el Desarrollo de la Ciencia y la Tecnología del Estado Falcón (Fundacite-Falcón)",
+   "monto": 290889935,
+   "detalle": [
+    {
+     "proyecto_o_accion": "1019999000",
+     "partida": "407.01.03.02",
+     "monto": 59088377,
+     "pagina": 893
+    },
+    {
+     "proyecto_o_accion": "1010002000",
+     "partida": "407.01.03.02",
+     "monto": 231801558,
+     "pagina": 958
+    }
+   ],
+   "porcentaje_del_organo": 0.0023803549108945598
+  },
+  {
+   "codigo": "A0442",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fundación para el Desarrollo de la Ciencia y la Tecnología en el Estado Yaracuy (Fundacite-Yaracuy)",
+   "monto": 289955355,
+   "detalle": [
+    {
+     "proyecto_o_accion": "1019999000",
+     "partida": "407.01.03.02",
+     "monto": 59088377,
+     "pagina": 894
+    },
+    {
+     "proyecto_o_accion": "1010002000",
+     "partida": "407.01.03.02",
+     "monto": 230866978,
+     "pagina": 959
+    }
+   ],
+   "porcentaje_del_organo": 0.0023727072344886233
+  },
+  {
+   "codigo": "A0431",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fundación para el Desarrollo de la Ciencia y la Tecnología en el Estado Apure (Fundacite-Apure)",
+   "monto": 282483951,
+   "detalle": [
+    {
+     "proyecto_o_accion": "1019999000",
+     "partida": "407.01.03.02",
+     "monto": 59088377,
+     "pagina": 894
+    },
+    {
+     "proyecto_o_accion": "1010002000",
+     "partida": "407.01.03.02",
+     "monto": 223395574,
+     "pagina": 959
+    }
+   ],
+   "porcentaje_del_organo": 0.0023115686694754434
+  },
+  {
+   "codigo": "A0433",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fundación para el Desarrollo de la Ciencia y la Tecnología en el Estado Cojedes (Fundacite-Cojedes)",
+   "monto": 281596306,
+   "detalle": [
+    {
+     "proyecto_o_accion": "1019999000",
+     "partida": "407.01.03.02",
+     "monto": 59088377,
+     "pagina": 894
+    },
+    {
+     "proyecto_o_accion": "1010002000",
+     "partida": "407.01.03.02",
+     "monto": 222507929,
+     "pagina": 959
+    }
+   ],
+   "porcentaje_del_organo": 0.0023043050625896257
+  },
+  {
+   "codigo": "A0314",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fundación para el Desarrollo de la Ciencia y la Tecnología en el Estado Anzoátegui (Fundacite-Anzoátegui)",
+   "monto": 279066935,
+   "detalle": [
+    {
+     "proyecto_o_accion": "1019999000",
+     "partida": "407.01.03.02",
+     "monto": 59088377,
+     "pagina": 893
+    },
+    {
+     "proyecto_o_accion": "1010002000",
+     "partida": "407.01.03.02",
+     "monto": 219978558,
+     "pagina": 958
+    }
+   ],
+   "porcentaje_del_organo": 0.0022836071973254862
+  },
+  {
+   "codigo": "A0430",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fundación para el Desarrollo de la Ciencia y la Tecnología en el Estado Amazonas (Fundacite-Amazonas)",
+   "monto": 272530912,
+   "detalle": [
+    {
+     "proyecto_o_accion": "1019999000",
+     "partida": "407.01.03.02",
+     "monto": 59088377,
+     "pagina": 894
+    },
+    {
+     "proyecto_o_accion": "1010002000",
+     "partida": "407.01.03.02",
+     "monto": 213442535,
+     "pagina": 959
+    }
+   ],
+   "porcentaje_del_organo": 0.002230122863308327
+  },
+  {
+   "codigo": "A0434",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fundación para el Desarrollo de la Ciencia y la Tecnología en el Estado Delta Amacuro (Fundacite-Delta Amacuro)",
+   "monto": 260352897,
+   "detalle": [
+    {
+     "proyecto_o_accion": "1019999000",
+     "partida": "407.01.03.02",
+     "monto": 59088377,
+     "pagina": 894
+    },
+    {
+     "proyecto_o_accion": "1010002000",
+     "partida": "407.01.03.02",
+     "monto": 201264520,
+     "pagina": 959
+    }
+   ],
+   "porcentaje_del_organo": 0.0021304700588543066
+  },
+  {
+   "codigo": "A0405",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fundación para el Desarrollo de la Ciencia y la Tecnología del Estado Lara (Fundacite-Lara)",
+   "monto": 260341629,
+   "detalle": [
+    {
+     "proyecto_o_accion": "1019999000",
+     "partida": "407.01.03.02",
+     "monto": 59088377,
+     "pagina": 893
+    },
+    {
+     "proyecto_o_accion": "1010002000",
+     "partida": "407.01.03.02",
+     "monto": 201253252,
+     "pagina": 958
+    }
+   ],
+   "porcentaje_del_organo": 0.0021303778527106466
+  },
+  {
+   "codigo": "A0322",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fundación para el Desarrollo de la Ciencia y la Tecnología del Estado Sucre (Fundacite-Sucre)",
+   "monto": 258291410,
+   "detalle": [
+    {
+     "proyecto_o_accion": "1019999000",
+     "partida": "407.01.03.02",
+     "monto": 59088377,
+     "pagina": 893
+    },
+    {
+     "proyecto_o_accion": "1010002000",
+     "partida": "407.01.03.02",
+     "monto": 199203033,
+     "pagina": 958
+    }
+   ],
+   "porcentaje_del_organo": 0.0021136008925003893
+  },
+  {
+   "codigo": "A0319",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fundación para el Desarrollo de la Ciencia y la Tecnología en el Estado Bolívar (Fundacite-Bolívar)",
+   "monto": 257976554,
+   "detalle": [
+    {
+     "proyecto_o_accion": "1019999000",
+     "partida": "407.01.03.02",
+     "monto": 59088377,
+     "pagina": 893
+    },
+    {
+     "proyecto_o_accion": "1010002000",
+     "partida": "407.01.03.02",
+     "monto": 198888177,
+     "pagina": 958
+    }
+   ],
+   "porcentaje_del_organo": 0.002111024423067631
+  },
+  {
+   "codigo": "A0316",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fundación para el Desarrollo de la Ciencia y la Tecnología del Estado Carabobo (Fundacite-Carabobo)",
+   "monto": 253268393,
+   "detalle": [
+    {
+     "proyecto_o_accion": "1019999000",
+     "partida": "407.01.03.02",
+     "monto": 59088377,
+     "pagina": 893
+    },
+    {
+     "proyecto_o_accion": "1010002000",
+     "partida": "407.01.03.02",
+     "monto": 194180016,
+     "pagina": 958
+    }
+   ],
+   "porcentaje_del_organo": 0.0020724974999630818
+  },
+  {
+   "codigo": "A0436",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fundación para el Desarrollo de la Ciencia y la Tecnología en el Estado Miranda (Fundacite-Miranda)",
+   "monto": 252065763,
+   "detalle": [
+    {
+     "proyecto_o_accion": "1019999000",
+     "partida": "407.01.03.02",
+     "monto": 59088377,
+     "pagina": 894
+    },
+    {
+     "proyecto_o_accion": "1010002000",
+     "partida": "407.01.03.02",
+     "monto": 192977386,
+     "pagina": 959
+    }
+   ],
+   "porcentaje_del_organo": 0.002062656368036365
+  },
+  {
+   "codigo": "A0432",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fundación para el Desarrollo de la Ciencia y la Tecnología en el Estado Barinas (Fundacite-Barinas)",
+   "monto": 251020618,
+   "detalle": [
+    {
+     "proyecto_o_accion": "1019999000",
+     "partida": "407.01.03.02",
+     "monto": 59088377,
+     "pagina": 894
+    },
+    {
+     "proyecto_o_accion": "1010002000",
+     "partida": "407.01.03.02",
+     "monto": 191932241,
+     "pagina": 959
+    }
+   ],
+   "porcentaje_del_organo": 0.002054103937257531
+  },
+  {
+   "codigo": "A0435",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fundación para el Desarrollo de la Ciencia y la Tecnología en el Estado Guárico (Fundacite-Guárico)",
+   "monto": 250996965,
+   "detalle": [
+    {
+     "proyecto_o_accion": "1019999000",
+     "partida": "407.01.03.02",
+     "monto": 59088377,
+     "pagina": 894
+    },
+    {
+     "proyecto_o_accion": "1010002000",
+     "partida": "407.01.03.02",
+     "monto": 191908588,
+     "pagina": 959
+    }
+   ],
+   "porcentaje_del_organo": 0.002053910384549331
+  },
+  {
+   "codigo": "A0441",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fundación para el Desarrollo de la Ciencia y Tecnología en el Estado La Guaira (Fundacite-La Guaira)",
+   "monto": 250597362,
+   "detalle": [
+    {
+     "proyecto_o_accion": "1019999000",
+     "partida": "407.01.03.02",
+     "monto": 59088377,
+     "pagina": 894
+    },
+    {
+     "proyecto_o_accion": "1010002000",
+     "partida": "407.01.03.02",
+     "monto": 191508985,
+     "pagina": 959
+    }
+   ],
+   "porcentaje_del_organo": 0.002050640429666024
+  },
+  {
+   "codigo": "A0321",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fundación para el Desarrollo de la Ciencia y la Tecnología del Estado Táchira (Fundacite-Táchira)",
+   "monto": 243878464,
+   "detalle": [
+    {
+     "proyecto_o_accion": "1019999000",
+     "partida": "407.01.03.02",
+     "monto": 59088377,
+     "pagina": 893
+    },
+    {
+     "proyecto_o_accion": "1010002000",
+     "partida": "407.01.03.02",
+     "monto": 184790087,
+     "pagina": 958
+    }
+   ],
+   "porcentaje_del_organo": 0.0019956596279064177
+  },
+  {
+   "codigo": "A0440",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fundación para el Desarrollo de la Ciencia y la Tecnología en el Estado Trujillo (Fundacite-Trujillo)",
+   "monto": 232233854,
+   "detalle": [
+    {
+     "proyecto_o_accion": "1019999000",
+     "partida": "407.01.03.02",
+     "monto": 59088377,
+     "pagina": 894
+    },
+    {
+     "proyecto_o_accion": "1010002000",
+     "partida": "407.01.03.02",
+     "monto": 173145477,
+     "pagina": 959
+    }
+   ],
+   "porcentaje_del_organo": 0.0019003716812851232
+  },
+  {
+   "codigo": "A0271",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fundación Centro Nacional de Investigación y Certificación en Vivienda, Hábitat y Desarrollo Urbano",
+   "monto": 231170001,
+   "detalle": [
+    {
+     "proyecto_o_accion": "1019999000",
+     "partida": "407.01.03.02",
+     "monto": 59088377,
+     "pagina": 893
+    },
+    {
+     "proyecto_o_accion": "1010002000",
+     "partida": "407.01.03.02",
+     "monto": 172081624,
+     "pagina": 958
+    }
+   ],
+   "porcentaje_del_organo": 0.0018916661627768258
+  },
+  {
+   "codigo": "A0437",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fundación para el Desarrollo de la Ciencia y la Tecnología del Estado Monagas (Fundacite-Monagas)",
+   "monto": 229775791,
+   "detalle": [
+    {
+     "proyecto_o_accion": "1019999000",
+     "partida": "407.01.03.02",
+     "monto": 59088377,
+     "pagina": 894
+    },
+    {
+     "proyecto_o_accion": "1010002000",
+     "partida": "407.01.03.02",
+     "monto": 170687414,
+     "pagina": 959
+    }
+   ],
+   "porcentaje_del_organo": 0.0018802573300156706
+  },
+  {
+   "codigo": "A0467",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fundación para el Desarrollo de la Ciencia y la Tecnología de Caracas (Fundacite-Caracas)",
+   "monto": 228657351,
+   "detalle": [
+    {
+     "proyecto_o_accion": "1019999000",
+     "partida": "407.01.03.02",
+     "monto": 59088377,
+     "pagina": 894
+    },
+    {
+     "proyecto_o_accion": "1010002000",
+     "partida": "407.01.03.02",
+     "monto": 169568974,
+     "pagina": 959
+    }
+   ],
+   "porcentaje_del_organo": 0.001871105125603576
+  },
+  {
+   "codigo": "A0439",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fundación para el Desarrollo de la Ciencia y la Tecnología en el Estado Portuguesa (Fundacite-Portuguesa)",
+   "monto": 228246185,
+   "detalle": [
+    {
+     "proyecto_o_accion": "1019999000",
+     "partida": "407.01.03.02",
+     "monto": 59088377,
+     "pagina": 894
+    },
+    {
+     "proyecto_o_accion": "1010002000",
+     "partida": "407.01.03.02",
+     "monto": 169157808,
+     "pagina": 959
+    }
+   ],
+   "porcentaje_del_organo": 0.0018677405505889992
+  },
+  {
+   "codigo": "A0438",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fundación para el Desarrollo de la Ciencia y la Tecnología en el Estado Nueva Esparta (Fundacite-Nueva Esparta)",
+   "monto": 227428958,
+   "detalle": [
+    {
+     "proyecto_o_accion": "1019999000",
+     "partida": "407.01.03.02",
+     "monto": 59088377,
+     "pagina": 894
+    },
+    {
+     "proyecto_o_accion": "1010002000",
+     "partida": "407.01.03.02",
+     "monto": 168340581,
+     "pagina": 959
+    }
+   ],
+   "porcentaje_del_organo": 0.001861053174819997
+  },
+  {
+   "codigo": "A1211",
+   "tipo": "Ente descentralizado",
+   "nombre": "Telecom Venezuela, C.A.",
+   "monto": 207480944,
+   "detalle": [
+    {
+     "proyecto_o_accion": "1019999000",
+     "partida": "407.01.03.07",
+     "monto": 32305152,
+     "pagina": 895
+    },
+    {
+     "proyecto_o_accion": "1010002000",
+     "partida": "407.01.03.07",
+     "monto": 175175792,
+     "pagina": 960
+    }
+   ],
+   "porcentaje_del_organo": 0.0016978183998268594
+  }
+ ]
+}

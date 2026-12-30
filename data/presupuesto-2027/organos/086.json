@@ -1,0 +1,513 @@
+{
+ "codigo": "086",
+ "nombre": "Ministerio del Poder Popular de Desarrollo Minero Ecológico e Industrias Básicas",
+ "tipo": "Ministerio",
+ "poder": "Ejecutivo",
+ "vicepresidencia": "Vicepresidencia Sectorial de Economía",
+ "ejercicio": 2027,
+ "moneda": "VES",
+ "unidad": "bolívares",
+ "total": 292028966671,
+ "porcentaje_del_presupuesto_nacional": 0.011242653411860147,
+ "fuentes_de_financiamiento": {
+  "ordinarios": 30510814068,
+  "endeudamiento": 224570573700,
+  "deuda": 0,
+  "gestion_fiscal": 0,
+  "otras_fuentes": 36947578903
+ },
+ "fuente": {
+  "documento": "Distribución General del Presupuesto de Egresos para el Ejercicio Económico Financiero 2027",
+  "tomo": "Tomo II",
+  "paginas": [
+   546,
+   604
+  ],
+  "pagina_total": 555
+ },
+ "verificacion": {
+  "suma_proyectos_y_acciones": 292028966671,
+  "diferencia_proyectos": 0,
+  "suma_partidas": 292028966671,
+  "diferencia_partidas": 0,
+  "cuadra": true
+ },
+ "partidas": [
+  {
+   "codigo": "401",
+   "nombre": "Gastos de personal",
+   "monto": 4573163751,
+   "porcentaje": 0.01565996621202351
+  },
+  {
+   "codigo": "402",
+   "nombre": "Materiales, suministros y mercancías",
+   "monto": 8567524138,
+   "porcentaje": 0.029337925739579725
+  },
+  {
+   "codigo": "403",
+   "nombre": "Servicios no personales",
+   "monto": 26258113009,
+   "porcentaje": 0.08991612478834131
+  },
+  {
+   "codigo": "404",
+   "nombre": "Activos reales",
+   "monto": 15203918294,
+   "porcentaje": 0.05206304863287327
+  },
+  {
+   "codigo": "407",
+   "nombre": "Transferencias y donaciones",
+   "monto": 237426247479,
+   "porcentaje": 0.8130229346271822
+  }
+ ],
+ "proyectos_y_acciones": [
+  {
+   "tipo": "Proyecto",
+   "codigo": "0860027000",
+   "numero_proyecto": "2128",
+   "nombre": "REFORESTACIÓN DE ÁREAS DEGRADADAS POR LA ACTIVIDAD EXTRACTIVA EN EL ARCO",
+   "ejecutor": "DESPACHO DE VICEMINISTRO O VICEMINISTRA DE ORO",
+   "monto": 4600000000,
+   "porcentaje_del_organo": 0.01575186205819905,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 4600000000
+   },
+   "partidas": {
+    "402": 308800000,
+    "403": 2131800000,
+    "404": 2159400000
+   },
+   "pagina_total": 557,
+   "acciones_especificas": [
+    {
+     "codigo": "0860027001",
+     "nombre": "1. INSTALACIÓN DEL SEMILLERO PARA LA RECOLECCIÓN, SECADO, ESCARIFICACIÓN Y GERMINACIÓN DE SEMILLAS AUTÓCTONAS.",
+     "monto": 829400000,
+     "pagina_total": 559
+    },
+    {
+     "codigo": "0860027002",
+     "nombre": "2. CONSTRUCCIÓN DEL VIVERO INSTITUCIONAL.",
+     "monto": 1914000000,
+     "pagina_total": 560
+    },
+    {
+     "codigo": "0860027003",
+     "nombre": "3. CARACTERIZACIÓN TÉCNICA, NIVELACIÓN Y ADECUACIÓN DE SUELOS EN ÁREAS PRIORIZADAS EN EL ARCO MINERO DEL ORINOCO.",
+     "monto": 928000000,
+     "pagina_total": 562
+    },
+    {
+     "codigo": "0860027004",
+     "nombre": "4. SIEMBRA, TRASPLANTE Y PLANTACIÓN MASIVA DE ESPECIES FORESTALES NATIVAS PRODUCIDAS EN VIVERO.",
+     "monto": 556800000,
+     "pagina_total": 564
+    },
+    {
+     "codigo": "0860027005",
+     "nombre": "5. FORMACIÓN INTEGRAL A LA CIUDADANÍA EN MEJORES PRÁCTICAS ECOMINERAS.",
+     "monto": 371800000,
+     "pagina_total": 565
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "0860028000",
+   "numero_proyecto": "2134",
+   "nombre": "REHABILITACIÓN INTEGRAL DE LA INFRAESTRUCTURA Y SERVICIOS DEL MINISTERIO DEL",
+   "ejecutor": "OFICINA DE GESTIÓN ADMINISTRATIVA",
+   "monto": 9083914368,
+   "porcentaje_del_organo": 0.03110621001591922,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 9083914368
+   },
+   "partidas": {
+    "403": 2651598706,
+    "404": 6432315662
+   },
+   "pagina_total": 566,
+   "acciones_especificas": [
+    {
+     "codigo": "0860028001",
+     "nombre": "REHABILITACIÓN INTEGRAL DE LOS ESPACIOS PARA LA ATENCIÓN ÓPTIMA DE INVERSIONISTAS NACIONALES E INTERNACIONALES.",
+     "monto": 2228314368,
+     "pagina_total": 568
+    },
+    {
+     "codigo": "0860028002",
+     "nombre": "ADECUACIÓN DE ÁREAS DE TRABAJO CLAVES DE LA INSTITUCIÓN.",
+     "monto": 4640000000,
+     "pagina_total": 569
+    },
+    {
+     "codigo": "0860028003",
+     "nombre": "MANTENIMIENTO PREVENTIVO Y CORRECTIVO DE ÁREAS EXTERNAS CLAVES DE LA INSTITUCIÓN.",
+     "monto": 2215600000,
+     "pagina_total": 570
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "0860029000",
+   "numero_proyecto": "2144",
+   "nombre": "ADECUACIÓN DE SISTEMAS Y APLICATIVOS DE GESTIÓN DE LA ACTIVIDAD MINERA EN",
+   "ejecutor": "OFICINA DE TECNOLOGÍAS DE LA INFORMACIÓN Y LA COMUNICACIÓN",
+   "monto": 4129261936,
+   "porcentaje_del_organo": 0.014139905308270426,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 4129261936
+   },
+   "partidas": {
+    "403": 3969276506,
+    "404": 159985430
+   },
+   "pagina_total": 571,
+   "acciones_especificas": [
+    {
+     "codigo": "0860029001",
+     "nombre": "ACTUALIZACIÓN DEL MÓDULO DE INFORMACIÓN DE LOS SISTEMAS INTEGRADOS DE GESTIÓN DE MINERALES.",
+     "monto": 928000000,
+     "pagina_total": 573
+    },
+    {
+     "codigo": "0860029002",
+     "nombre": "ACTUALIZACIÓN DE LOS APLICATIVOS DE LOS SISTEMAS INTEGRADOS DE GESTIÓN DE MINERALES.",
+     "monto": 1276000000,
+     "pagina_total": 574
+    },
+    {
+     "codigo": "0860029003",
+     "nombre": "ADAPTACIÓN DE LOS MÓDULOS DE LOS SISTEMAS INTEGRADOS DE GESTIÓN DE MINERALES.",
+     "monto": 1925261936,
+     "pagina_total": 575
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "0869999000",
+   "numero_proyecto": null,
+   "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DE LOS ENTES",
+   "ejecutor": "OFICINA DE GESTIÓN ADMINISTRATIVA",
+   "monto": 228235715218,
+   "porcentaje_del_organo": 0.7815516310583344,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 224570573700,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 3665141518
+   },
+   "partidas": {
+    "407": 228235715218
+   },
+   "pagina_total": 576,
+   "acciones_especificas": [
+    {
+     "codigo": "0869999001",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE INSTITUTO NACIONAL DE GEOLOGÍA Y MINERÍA (INGEOMIN)",
+     "monto": 3665141518,
+     "pagina_total": 578
+    },
+    {
+     "codigo": "0869999002",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE EMPRESA DE PRODUCCIÓN SOCIAL SIDERÚRGICA NACIONAL, C.A.",
+     "monto": 224570573700,
+     "pagina_total": 579
+    }
+   ]
+  },
+  {
+   "tipo": "Acción centralizada",
+   "codigo": "0860001000",
+   "numero_proyecto": null,
+   "nombre": "DIRECCIÓN Y COORDINACIÓN DE LOS GASTOS DE LOS TRABAJADORES Y",
+   "ejecutor": null,
+   "monto": 4871167241,
+   "porcentaje_del_organo": 0.016680424878836968,
+   "fuentes": {
+    "ordinarios": 4871167241,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 0
+   },
+   "partidas": {
+    "401": 4573163751,
+    "403": 298003490
+   },
+   "pagina_total": 584,
+   "acciones_especificas": [
+    {
+     "codigo": "0860001001",
+     "nombre": "ASIGNACIÓN Y CONTROL DE LOS RECURSOS PARA GASTOS DE LOS TRABAJADORES Y TRABAJADORAS",
+     "monto": 4871167241,
+     "pagina_total": 590
+    }
+   ]
+  },
+  {
+   "tipo": "Acción centralizada",
+   "codigo": "0860002000",
+   "numero_proyecto": null,
+   "nombre": "GESTIÓN ADMINISTRATIVA",
+   "ejecutor": null,
+   "monto": 40878302876,
+   "porcentaje_del_organo": 0.13998030175565945,
+   "fuentes": {
+    "ordinarios": 25409041795,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 15469261081
+   },
+   "partidas": {
+    "402": 8258724138,
+    "403": 17207434307,
+    "404": 6452217202,
+    "407": 8959927229
+   },
+   "pagina_total": 594,
+   "acciones_especificas": [
+    {
+     "codigo": "0860002001",
+     "nombre": "APOYO INSTITUCIONAL A LAS ACCIONES ESPECÍFICAS DE LOS PROYECTOS DEL ORGANISMO",
+     "monto": 31918375647,
+     "pagina_total": 599
+    },
+    {
+     "codigo": "0860002002",
+     "nombre": "APOYO INSTITUCIONAL AL SECTOR PRIVADO Y AL SECTOR EXTERNO",
+     "monto": 25000000,
+     "pagina_total": 600
+    },
+    {
+     "codigo": "0860002003",
+     "nombre": "APOYO INSTITUCIONAL AL SECTOR PÚBLICO",
+     "monto": 8934927229,
+     "pagina_total": 601
+    }
+   ]
+  },
+  {
+   "tipo": "Acción centralizada",
+   "codigo": "0860003000",
+   "numero_proyecto": null,
+   "nombre": "PREVISIÓN Y PROTECCIÓN SOCIAL",
+   "ejecutor": null,
+   "monto": 230605032,
+   "porcentaje_del_organo": 0.0007896649247805604,
+   "fuentes": {
+    "ordinarios": 230605032,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 0
+   },
+   "partidas": {
+    "407": 230605032
+   },
+   "pagina_total": 602,
+   "acciones_especificas": [
+    {
+     "codigo": "0860003001",
+     "nombre": "ASIGNACIÓN Y CONTROL DE LOS RECURSOS PARA GASTOS DE LOS PENSIONADOS, PENSIONADAS, JUBILADOS Y",
+     "monto": 230605032,
+     "pagina_total": 604
+    }
+   ]
+  }
+ ],
+ "transferencias": {
+  "partida_407_total": 237426247479,
+  "con_receptor_nombrado": 237170642447,
+  "con_receptor_en_otras_partidas": 0,
+  "sin_receptor_nombrado": 255605032,
+  "sin_receptor_detalle": [
+   {
+    "proyecto_o_accion": "0860002000",
+    "partida": "407.01.02.01",
+    "denominacion": "Donaciones corrientes a personas",
+    "monto": 25000000,
+    "pagina": 594
+   },
+   {
+    "proyecto_o_accion": "0860003000",
+    "partida": "407.01.01.01",
+    "denominacion": "Pensiones del personal empleado, obrero y militar",
+    "monto": 75144,
+    "pagina": 602
+   },
+   {
+    "proyecto_o_accion": "0860003000",
+    "partida": "407.01.01.02",
+    "denominacion": "Jubilaciones del personal empleado, obrero y militar",
+    "monto": 111288,
+    "pagina": 602
+   },
+   {
+    "proyecto_o_accion": "0860003000",
+    "partida": "407.01.01.09",
+    "denominacion": "Aguinaldos al personal pensionado",
+    "monto": 300576,
+    "pagina": 602
+   },
+   {
+    "proyecto_o_accion": "0860003000",
+    "partida": "407.01.01.12",
+    "denominacion": "Otras subvenciones socio - económicas del personal pensionado",
+    "monto": 95541967,
+    "pagina": 602
+   },
+   {
+    "proyecto_o_accion": "0860003000",
+    "partida": "407.01.01.13",
+    "denominacion": "Aguinaldos al personal jubilado",
+    "monto": 445152,
+    "pagina": 602
+   },
+   {
+    "proyecto_o_accion": "0860003000",
+    "partida": "407.01.01.16",
+    "denominacion": "Otras subvenciones socio - económicas del personal jubilado",
+    "monto": 134130905,
+    "pagina": 602
+   }
+  ],
+  "n_receptores": 7,
+  "n_por_tipo": {
+   "Ente descentralizado": 7
+  }
+ },
+ "receptores": [
+  {
+   "codigo": "A1232",
+   "tipo": "Ente descentralizado",
+   "nombre": "Empresa de Producción Social Siderúrgica Nacional, C.A.",
+   "monto": 224570573700,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0869999000",
+     "partida": "407.03.03.05",
+     "monto": 224570573700,
+     "pagina": 577
+    }
+   ],
+   "porcentaje_del_organo": 0.7690010215767442
+  },
+  {
+   "codigo": "A0199",
+   "tipo": "Ente descentralizado",
+   "nombre": "Instituto Nacional de Geología y Minería (INGEOMIN)",
+   "monto": 8933579893,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0869999000",
+     "partida": "407.01.03.02",
+     "monto": 3665141518,
+     "pagina": 577
+    },
+    {
+     "proyecto_o_accion": "0860002000",
+     "partida": "407.01.03.02",
+     "monto": 5268438375,
+     "pagina": 595
+    }
+   ],
+   "porcentaje_del_organo": 0.030591416991399268
+  },
+  {
+   "codigo": "A0832",
+   "tipo": "Ente descentralizado",
+   "nombre": "Servicio Nacional de Fiscalización e Inspección Minera (SENAFIM)",
+   "monto": 2406909395,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0860002000",
+     "partida": "407.01.03.02",
+     "monto": 2406909395,
+     "pagina": 595
+    }
+   ],
+   "porcentaje_del_organo": 0.008242022777526812
+  },
+  {
+   "codigo": "A0428",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fundación Misión Piar",
+   "monto": 783059488,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0860002000",
+     "partida": "407.01.03.02",
+     "monto": 783059488,
+     "pagina": 595
+    }
+   ],
+   "porcentaje_del_organo": 0.0026814445735521683
+  },
+  {
+   "codigo": "A1238",
+   "tipo": "Ente descentralizado",
+   "nombre": "Empresa de Producción Social Minera Nacional, C.A.",
+   "monto": 171850023,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0860002000",
+     "partida": "407.01.03.07",
+     "monto": 171850023,
+     "pagina": 595
+    }
+   ],
+   "porcentaje_del_organo": 0.0005884690993465944
+  },
+  {
+   "codigo": "A0633",
+   "tipo": "Ente descentralizado",
+   "nombre": "Carbones del Suroeste C.A. (CARBOSUROESTE)",
+   "monto": 163936672,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0860002000",
+     "partida": "407.01.03.07",
+     "monto": 163936672,
+     "pagina": 595
+    }
+   ],
+   "porcentaje_del_organo": 0.0005613712703530919
+  },
+  {
+   "codigo": "A0652",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fosfatos del Suroeste C.A. (FOSFASUROESTE)",
+   "monto": 140733276,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0860002000",
+     "partida": "407.01.03.07",
+     "monto": 140733276,
+     "pagina": 595
+    }
+   ],
+   "porcentaje_del_organo": 0.0004819154675109685
+  }
+ ]
+}

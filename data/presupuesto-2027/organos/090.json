@@ -1,0 +1,179 @@
+{
+ "codigo": "090",
+ "nombre": "Vicepresidencia Sectorial de Obras Públicas y Servicios",
+ "tipo": "Vicepresidencia sectorial",
+ "poder": "Ejecutivo",
+ "vicepresidencia": null,
+ "ejercicio": 2027,
+ "moneda": "VES",
+ "unidad": "bolívares",
+ "total": 29687458390,
+ "porcentaje_del_presupuesto_nacional": 0.0011429202012477426,
+ "fuentes_de_financiamiento": {
+  "ordinarios": 15936802391,
+  "endeudamiento": 0,
+  "deuda": 0,
+  "gestion_fiscal": 0,
+  "otras_fuentes": 13750655999
+ },
+ "fuente": {
+  "documento": "Distribución General del Presupuesto de Egresos para el Ejercicio Económico Financiero 2027",
+  "tomo": "Tomo II",
+  "paginas": [
+   630,
+   650
+  ],
+  "pagina_total": 634
+ },
+ "verificacion": {
+  "suma_proyectos_y_acciones": 29687458390,
+  "diferencia_proyectos": 0,
+  "suma_partidas": 29687458390,
+  "diferencia_partidas": 0,
+  "cuadra": true
+ },
+ "partidas": [
+  {
+   "codigo": "401",
+   "nombre": "Gastos de personal",
+   "monto": 43964635,
+   "porcentaje": 0.0014809160967046327
+  },
+  {
+   "codigo": "402",
+   "nombre": "Materiales, suministros y mercancías",
+   "monto": 8696831728,
+   "porcentaje": 0.2929463214314589
+  },
+  {
+   "codigo": "403",
+   "nombre": "Servicios no personales",
+   "monto": 15692259959,
+   "porcentaje": 0.5285821289533436
+  },
+  {
+   "codigo": "404",
+   "nombre": "Activos reales",
+   "monto": 1195000000,
+   "porcentaje": 0.040252687997114865
+  },
+  {
+   "codigo": "407",
+   "nombre": "Transferencias y donaciones",
+   "monto": 4059402068,
+   "porcentaje": 0.13673794552137813
+  }
+ ],
+ "proyectos_y_acciones": [
+  {
+   "tipo": "Proyecto",
+   "codigo": "0900022000",
+   "numero_proyecto": "1761",
+   "nombre": "FORTALECIMIENTO DE LA ARTICULACIÓN Y COOPERACIÓN ESTRATÉGICA PARA LA TRANSFORMACIÓN DEL ESTADO, A TRAVÉS DEL DESARROLLO DE LOS PROYECTOS POPULARES PRIORIZADOS EN MATERIA DE OBRAS Y SERVICIOS PÚBLICOS EN VENEZUELA",
+   "ejecutor": "UNIDAD DE GESTIÓN INTERNA",
+   "monto": 4059402068,
+   "porcentaje_del_organo": 0.13673794552137813,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 4059402068
+   },
+   "partidas": {
+    "407": 4059402068
+   },
+   "pagina_total": 635,
+   "acciones_especificas": [
+    {
+     "codigo": "0900022001",
+     "nombre": "APOYO INTERINSTITUCIONAL Y COOPERACIÓN A LOS ÓRGANOS Y ENTES RESPONSABLES DE OBRAS Y SERVICIOS PÚBLICOS EN VENEZUELA (ENERGÍA ELÉCTRICA, ATENCIÓN",
+     "monto": 3247521655,
+     "pagina_total": 637
+    },
+    {
+     "codigo": "0900022002",
+     "nombre": "FORTALECIMIENTO DE PROYECTOS COMUNITARIOS PRIORIZADOS POR EL 1X10 DEL BUEN GOBIERNO, VINCULADOS A LOS ÓRGANOS EN MATERIA DE OBRAS Y SERVICIOS",
+     "monto": 811880413,
+     "pagina_total": 638
+    }
+   ]
+  },
+  {
+   "tipo": "Acción centralizada",
+   "codigo": "0900001000",
+   "numero_proyecto": null,
+   "nombre": "DIRECCIÓN Y COORDINACIÓN DE LOS GASTOS DE LOS TRABAJADORES Y TRABAJADORAS",
+   "ejecutor": null,
+   "monto": 43964635,
+   "porcentaje_del_organo": 0.0014809160967046327,
+   "fuentes": {
+    "ordinarios": 43964635,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 0
+   },
+   "partidas": {
+    "401": 43964635
+   },
+   "pagina_total": 640,
+   "acciones_especificas": [
+    {
+     "codigo": "0900001001",
+     "nombre": "ASIGNACIÓN Y CONTROL DE LOS RECURSOS PARA GASTOS DE LOS TRABAJADORES Y TRABAJADORAS",
+     "monto": 43964635,
+     "pagina_total": 643
+    }
+   ]
+  },
+  {
+   "tipo": "Acción centralizada",
+   "codigo": "0900002000",
+   "numero_proyecto": null,
+   "nombre": "GESTIÓN ADMINISTRATIVA",
+   "ejecutor": null,
+   "monto": 25584091687,
+   "porcentaje_del_organo": 0.8617811383819173,
+   "fuentes": {
+    "ordinarios": 15892837756,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 9691253931
+   },
+   "partidas": {
+    "402": 8696831728,
+    "403": 15692259959,
+    "404": 1195000000
+   },
+   "pagina_total": 646,
+   "acciones_especificas": [
+    {
+     "codigo": "0900002001",
+     "nombre": "APOYO INSTITUCIONAL A LAS ACCIONES ESPECÍFICAS DE LOS PROYECTOS DEL ORGANISMO",
+     "monto": 25584091687,
+     "pagina_total": 650
+    }
+   ]
+  }
+ ],
+ "transferencias": {
+  "partida_407_total": 4059402068,
+  "con_receptor_nombrado": 0,
+  "con_receptor_en_otras_partidas": 0,
+  "sin_receptor_nombrado": 4059402068,
+  "sin_receptor_detalle": [
+   {
+    "proyecto_o_accion": "0900022000",
+    "partida": "407.01.03.99",
+    "denominacion": "Otras transferencias corrientes internas al sector público",
+    "monto": 4059402068,
+    "pagina": 635
+   }
+  ],
+  "n_receptores": 0,
+  "n_por_tipo": {}
+ },
+ "receptores": []
+}

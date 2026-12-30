@@ -1,0 +1,356 @@
+{
+ "codigo": "052",
+ "nombre": "Ministerio del Poder Popular para los Pueblos Indígenas",
+ "tipo": "Ministerio",
+ "poder": "Ejecutivo",
+ "vicepresidencia": "Vicepresidencia Sectorial del Socialismo Social y Territorial",
+ "ejercicio": 2027,
+ "moneda": "VES",
+ "unidad": "bolívares",
+ "total": 47941812005,
+ "porcentaje_del_presupuesto_nacional": 0.0018456839485926785,
+ "fuentes_de_financiamiento": {
+  "ordinarios": 16679561882,
+  "endeudamiento": 0,
+  "deuda": 0,
+  "gestion_fiscal": 0,
+  "otras_fuentes": 31262250123
+ },
+ "fuente": {
+  "documento": "Distribución General del Presupuesto de Egresos para el Ejercicio Económico Financiero 2027",
+  "tomo": "Tomo I",
+  "paginas": [
+   1623,
+   1688
+  ],
+  "pagina_total": 1630
+ },
+ "verificacion": {
+  "suma_proyectos_y_acciones": 47941812005,
+  "diferencia_proyectos": 0,
+  "suma_partidas": 47941812005,
+  "diferencia_partidas": 0,
+  "cuadra": true
+ },
+ "partidas": [
+  {
+   "codigo": "401",
+   "nombre": "Gastos de personal",
+   "monto": 634727958,
+   "porcentaje": 0.013239548766613207
+  },
+  {
+   "codigo": "402",
+   "nombre": "Materiales, suministros y mercancías",
+   "monto": 23059649833,
+   "porcentaje": 0.48099245457378703
+  },
+  {
+   "codigo": "403",
+   "nombre": "Servicios no personales",
+   "monto": 13972152824,
+   "porcentaje": 0.29143981505210526
+  },
+  {
+   "codigo": "404",
+   "nombre": "Activos reales",
+   "monto": 1693116944,
+   "porcentaje": 0.035316081582886766
+  },
+  {
+   "codigo": "407",
+   "nombre": "Transferencias y donaciones",
+   "monto": 8582164446,
+   "porcentaje": 0.17901210002460774
+  }
+ ],
+ "proyectos_y_acciones": [
+  {
+   "tipo": "Proyecto",
+   "codigo": "0520029000",
+   "numero_proyecto": "2140",
+   "nombre": "INCLUSIÓN DE LA POBLACIÓN INDÍGENA EN PROGRAMAS EDUCATIVOS Y DE FORMACIÓN.",
+   "ejecutor": "OFICINA DE GESTIÓN ADMINISTRATIVA",
+   "monto": 4295663566,
+   "porcentaje_del_organo": 0.08960161050133007,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 4295663566
+   },
+   "partidas": {
+    "402": 2500539584,
+    "403": 1295123982,
+    "407": 500000000
+   },
+   "pagina_total": 1632,
+   "acciones_especificas": [
+    {
+     "codigo": "0520029001",
+     "nombre": "NCLUSIÓN DE NIÑAS, NIÑOS, JÓVENES Y ADULTOS INDÍGENAS EN EL SISTEMA EDUCATIVO VENEZOLANO (BÁSICA Y UNIVERSITARIO)",
+     "monto": 1718265426,
+     "pagina_total": 1635
+    },
+    {
+     "codigo": "0520029002",
+     "nombre": "EJECUCIÓN DE ACTIVIDADES DE FORMACIÓN SOBRE CONOCIMIENTOS Y SABERES ANCESTRALES",
+     "monto": 859132713,
+     "pagina_total": 1637
+    },
+    {
+     "codigo": "0520029003",
+     "nombre": "ABORDAJE A INSTITUCIONES EDUCATIVAS JUNTO CON LAS COMUNIDADES INDÍGENAS A NIVEL NACIONAL",
+     "monto": 859132713,
+     "pagina_total": 1639
+    },
+    {
+     "codigo": "0520029004",
+     "nombre": "REGISTRO DE LOS SABERES ANCESTRALES EN LAS COMUNIDADES INDÍGENAS",
+     "monto": 429566357,
+     "pagina_total": 1641
+    },
+    {
+     "codigo": "0520029005",
+     "nombre": "APOYO A ESTUDIANTES INDÍGENA",
+     "monto": 429566357,
+     "pagina_total": 1643
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "0520030000",
+   "numero_proyecto": "2130",
+   "nombre": "PROMOVER LA ATENCION INTEGRAL PARA EL VIVIR BIEN DE LOS PUEBLOS Y",
+   "ejecutor": "OFICINA DE GESTIÓN ADMINISTRATIVA",
+   "monto": 9239158911,
+   "porcentaje_del_organo": 0.1927160973814761,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 9239158911
+   },
+   "partidas": {
+    "402": 4421500000,
+    "403": 1574494465,
+    "407": 3243164446
+   },
+   "pagina_total": 1645,
+   "acciones_especificas": [
+    {
+     "codigo": "0520030001",
+     "nombre": "GARANTIZAR ATENCIÓN EN SALUD A HERMANOS INDÍGENAS",
+     "monto": 1778420000,
+     "pagina_total": 1648
+    },
+    {
+     "codigo": "0520030002",
+     "nombre": "ENTREGA DE MÓDULOS DE ALIMENTACIÓN A NUESTROS PUEBLOS Y COMUNIDADES INDÍGENAS",
+     "monto": 2870620000,
+     "pagina_total": 1650
+    },
+    {
+     "codigo": "0520030003",
+     "nombre": "ENTREGA DE DONACIONES A NUESTROS PUEBLOS Y COMUNIDADES INDÍGENAS",
+     "monto": 2643164446,
+     "pagina_total": 1651
+    },
+    {
+     "codigo": "0520030004",
+     "nombre": "GARANTIZAR INFORMACIÓN AL SEGURO SOCIALES (IVSS), PARA LA INCLUSIÓN DE NUESTRAS ABUELAS Y ABUELOS INDÍGENAS EN AMOR MAYOR.",
+     "monto": 762234465,
+     "pagina_total": 1653
+    },
+    {
+     "codigo": "0520030005",
+     "nombre": "ORGANIZAR Y EJECUTAR JUEGOS DEPORTIVOS NACIONALES, ESTADALES, INTERPARROQUIALES Y COMUNITARIOS INDÍGENAS.",
+     "monto": 1184720000,
+     "pagina_total": 1655
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "0520031000",
+   "numero_proyecto": "2155",
+   "nombre": "FORTALECIMIENTO DEL HÁBITAT DE LAS COMUNIDADES INDÍGENAS",
+   "ejecutor": "OFICINA DE GESTIÓN ADMINISTRATIVA",
+   "monto": 7943495345,
+   "porcentaje_del_organo": 0.16569034445697522,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 7943495345
+   },
+   "partidas": {
+    "402": 3357781503,
+    "403": 914563842,
+    "404": 21150000,
+    "407": 3650000000
+   },
+   "pagina_total": 1657,
+   "acciones_especificas": [
+    {
+     "codigo": "0520031001",
+     "nombre": "REHABILITAR Y RECUPERAR ESPACIOS COMUNITARIOS INDÍGENAS",
+     "monto": 1061145059,
+     "pagina_total": 1660
+    },
+    {
+     "codigo": "0520031002",
+     "nombre": "IMPULSAR LAS ACTIVIDADES ECONÓMICAS EN COMUNIDADES Y PUEBLOS INDÍGENAS",
+     "monto": 1895321317,
+     "pagina_total": 1662
+    },
+    {
+     "codigo": "0520031003",
+     "nombre": "ENTREGAR INSUMOS PARA LAS MEJORAS DE VIVIENDAS EN COMUNIDADES Y PUEBLOS INDÍGENAS",
+     "monto": 1883114106,
+     "pagina_total": 1664
+    },
+    {
+     "codigo": "0520031004",
+     "nombre": "ENTREGAR VIVIENDAS TRADICIONALES EN TERRITORIOS INDÍGENAS",
+     "monto": 1096745319,
+     "pagina_total": 1666
+    },
+    {
+     "codigo": "0520031005",
+     "nombre": "GARANTIZAR LA CERTIFICACIÓN DE RUTA TURÍSTICA DE PUEBLOS Y COMUNIDADES INDÍGENAS.",
+     "monto": 336721482,
+     "pagina_total": 1668
+    },
+    {
+     "codigo": "0520031006",
+     "nombre": "CEDULACIÓN Y REGISTRO CIVIL EN COMUNIDADES Y PUEBLOS INDÍGENAS",
+     "monto": 170448062,
+     "pagina_total": 1670
+    },
+    {
+     "codigo": "0520031007",
+     "nombre": "FORTALECER EL PODER POPULAR A TRAVÉS DE APOYOS A COMUNAS Y CONSEJOS COMUNALES INDÍGENAS",
+     "monto": 1500000000,
+     "pagina_total": 1671
+    }
+   ]
+  },
+  {
+   "tipo": "Acción centralizada",
+   "codigo": "0520001000",
+   "numero_proyecto": null,
+   "nombre": "DIRECCIÓN Y COORDINACIÓN DE LOS GASTOS DE LOS TRABAJADORES Y TRABAJADORAS",
+   "ejecutor": null,
+   "monto": 634739427,
+   "porcentaje_del_organo": 0.013239787994116724,
+   "fuentes": {
+    "ordinarios": 634739427,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 0
+   },
+   "partidas": {
+    "401": 634727958,
+    "403": 11469
+   },
+   "pagina_total": 1675,
+   "acciones_especificas": [
+    {
+     "codigo": "0520001001",
+     "nombre": "ASIGNACIÓN Y CONTROL DE LOS RECURSOS PARA GASTOS DE LOS TRABAJADORES Y TRABAJADORAS",
+     "monto": 634739427,
+     "pagina_total": 1680
+    }
+   ]
+  },
+  {
+   "tipo": "Acción centralizada",
+   "codigo": "0520002000",
+   "numero_proyecto": null,
+   "nombre": "GESTIÓN ADMINISTRATIVA",
+   "ejecutor": null,
+   "monto": 25828754756,
+   "porcentaje_del_organo": 0.5387521596661019,
+   "fuentes": {
+    "ordinarios": 16044822455,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 9783932301
+   },
+   "partidas": {
+    "402": 12779828746,
+    "403": 10187959066,
+    "404": 1671966944,
+    "407": 1189000000
+   },
+   "pagina_total": 1683,
+   "acciones_especificas": [
+    {
+     "codigo": "0520002001",
+     "nombre": "APOYO INSTITUCIONAL A LAS ACCIONES ESPECÍFICAS DE LOS PROYECTOS DEL ORGANISMO",
+     "monto": 24639754756,
+     "pagina_total": 1687
+    },
+    {
+     "codigo": "0520002002",
+     "nombre": "APOYO INSTITUCIONAL AL SECTOR PRIVADO Y AL SECTOR EXTERNO",
+     "monto": 1189000000,
+     "pagina_total": 1688
+    }
+   ]
+  }
+ ],
+ "transferencias": {
+  "partida_407_total": 8582164446,
+  "con_receptor_nombrado": 0,
+  "con_receptor_en_otras_partidas": 0,
+  "sin_receptor_nombrado": 8582164446,
+  "sin_receptor_detalle": [
+   {
+    "proyecto_o_accion": "0520029000",
+    "partida": "407.01.02.01",
+    "denominacion": "Donaciones corrientes a personas",
+    "monto": 500000000,
+    "pagina": 1632
+   },
+   {
+    "proyecto_o_accion": "0520030000",
+    "partida": "407.01.02.01",
+    "denominacion": "Donaciones corrientes a personas",
+    "monto": 3243164446,
+    "pagina": 1645
+   },
+   {
+    "proyecto_o_accion": "0520031000",
+    "partida": "407.01.02.01",
+    "denominacion": "Donaciones corrientes a personas",
+    "monto": 2150000000,
+    "pagina": 1657
+   },
+   {
+    "proyecto_o_accion": "0520031000",
+    "partida": "407.12.01.01",
+    "denominacion": "Transferencias corrientes de Organismos del Sector Público a Consejos",
+    "monto": 1500000000,
+    "pagina": 1657
+   },
+   {
+    "proyecto_o_accion": "0520002000",
+    "partida": "407.01.02.01",
+    "denominacion": "Donaciones corrientes a personas",
+    "monto": 1189000000,
+    "pagina": 1683
+   }
+  ],
+  "n_receptores": 0,
+  "n_por_tipo": {}
+ },
+ "receptores": []
+}

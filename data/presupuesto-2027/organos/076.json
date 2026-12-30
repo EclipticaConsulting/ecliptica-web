@@ -1,0 +1,773 @@
+{
+ "codigo": "076",
+ "nombre": "Ministerio del Poder Popular para Hábitat y Vivienda",
+ "tipo": "Ministerio",
+ "poder": "Ejecutivo",
+ "vicepresidencia": "Vicepresidencia Sectorial del Socialismo Social y Territorial",
+ "ejercicio": 2027,
+ "moneda": "VES",
+ "unidad": "bolívares",
+ "total": 81057907704,
+ "porcentaje_del_presupuesto_nacional": 0.003120601264302997,
+ "fuentes_de_financiamiento": {
+  "ordinarios": 40806324908,
+  "endeudamiento": 0,
+  "deuda": 0,
+  "gestion_fiscal": 0,
+  "otras_fuentes": 40251582796
+ },
+ "fuente": {
+  "documento": "Distribución General del Presupuesto de Egresos para el Ejercicio Económico Financiero 2027",
+  "tomo": "Tomo II",
+  "paginas": [
+   371,
+   426
+  ],
+  "pagina_total": 378
+ },
+ "verificacion": {
+  "suma_proyectos_y_acciones": 81057907704,
+  "diferencia_proyectos": 0,
+  "suma_partidas": 81057907704,
+  "diferencia_partidas": 0,
+  "cuadra": true
+ },
+ "partidas": [
+  {
+   "codigo": "401",
+   "nombre": "Gastos de personal",
+   "monto": 1387150927,
+   "porcentaje": 0.017113085771538458
+  },
+  {
+   "codigo": "402",
+   "nombre": "Materiales, suministros y mercancías",
+   "monto": 24535736121,
+   "porcentaje": 0.30269392359098884
+  },
+  {
+   "codigo": "403",
+   "nombre": "Servicios no personales",
+   "monto": 6882374103,
+   "porcentaje": 0.0849068807466933
+  },
+  {
+   "codigo": "404",
+   "nombre": "Activos reales",
+   "monto": 1912330123,
+   "porcentaje": 0.023592147603701735
+  },
+  {
+   "codigo": "407",
+   "nombre": "Transferencias y donaciones",
+   "monto": 46212935052,
+   "porcentaje": 0.570122476153175
+  },
+  {
+   "codigo": "411",
+   "nombre": "Disminución de pasivos",
+   "monto": 127381378,
+   "porcentaje": 0.0015714861339026897
+  }
+ ],
+ "proyectos_y_acciones": [
+  {
+   "tipo": "Proyecto",
+   "codigo": "0760024000",
+   "numero_proyecto": "1717",
+   "nombre": "GESTIÓN INTEGRAL PARA LA SUPERVISIÓN DE PROYECTOS DE INFRAESTRUCTURA HABITACIONAL Y DE HÁBITAT BAJO EL MARCO DE LA NUEVA GOBERNANZA COMUNAL, AÑO 2027",
+   "ejecutor": "DESPACHO DEL VICEMINISTRO O DE LA VICEMINISTRA DE GESTIÓN, SUPERVISIÓN Y SEGUIMIENTO DE OBRAS",
+   "monto": 1565819188,
+   "porcentaje_del_organo": 0.019317290963368042,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 1565819188
+   },
+   "partidas": {
+    "402": 39245725,
+    "403": 1432112663,
+    "404": 94460800
+   },
+   "pagina_total": 379,
+   "acciones_especificas": [
+    {
+     "codigo": "0760024001",
+     "nombre": "SUPERVISIONES ESPECIALIZADAS REGIONALES Y NACIONALES",
+     "monto": 1317044660,
+     "pagina_total": 381
+    },
+    {
+     "codigo": "0760024002",
+     "nombre": "SEGUIMIENTO Y CONTROL DEL AVANCE FÍSICO DE LAS OBRAS DE HÁBITAT Y VIVIENDA PARA SU DINAMIZACIÓN Y CULMINACIÓN",
+     "monto": 109574528,
+     "pagina_total": 382
+    },
+    {
+     "codigo": "0760024003",
+     "nombre": "PROGRAMA DE CAPACITACIÓN Y ASESORÍA A LAS COMUNIDADES",
+     "monto": 139200000,
+     "pagina_total": 383
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "0760025000",
+   "numero_proyecto": "1475",
+   "nombre": "IMPLEMENTACIÓN DE UN SISTEMA INTEGRAL DE GESTIÓN Y CONTROL SIGC DE PLATAFORMA VIRTUAL, PARA LA AUTOMATIZACIÓN DE LA OPERATIVIDAD INDUSTRIAL Y ADMINISTRATIVA DE LAS EMPRESAS ADSCRITAS AL VICEMINISTERIO DE INDUSTRIA PARA HÁBITAT Y VIVIENDA",
+   "ejecutor": "DESPACHO DEL VICEMINISTRO O DE LA VICEMINISTRA DE INDUSTRIA PARA EL HÁBITAT Y VIVIENDA",
+   "monto": 121250000,
+   "porcentaje_del_organo": 0.0014958441863904244,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 121250000
+   },
+   "partidas": {
+    "403": 21250000,
+    "404": 100000000
+   },
+   "pagina_total": 384,
+   "acciones_especificas": [
+    {
+     "codigo": "0760025001",
+     "nombre": "CONTAR CON EQUIPOS DE MESA DE COMPUTACIÓN CON TECNOLOGÍA MÁS ACTUALIZADA, ESPECIFICACIONES TÉCNICAS Y COMPONENTES REQUERIDOS PARA EL MANEJO",
+     "monto": 5250000,
+     "pagina_total": 386
+    },
+    {
+     "codigo": "0760025002",
+     "nombre": "DISEÑO, DESARROLLO Y CONFIGURACIÓN DE LOS MÓDULOS QUE REPRESENTARÁN EL NUEVO FLUJO DE TRABAJO",
+     "monto": 40020000,
+     "pagina_total": 387
+    },
+    {
+     "codigo": "0760025003",
+     "nombre": "DETERMINAR LA INFRAESTRUCTURA REQUERIDA, IMPLEMENTACIÓN, PUESTA EN MARCHA, MONITOREO E INDUCCIÓN AL SISTEMA INTEGRADO DE GESTIÓN Y CONTROL",
+     "monto": 15950000,
+     "pagina_total": 388
+    },
+    {
+     "codigo": "0760025004",
+     "nombre": "MODERNIZACIÓN TECNOLÓGICA DE LA OFICINA DE LA DIRECCIÓN GENERAL DE LOGÍSTICA Y DISTRIBUCIÓN DEL VICEMINISTERIO DE INDUSTRIA",
+     "monto": 60030000,
+     "pagina_total": 389
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "0769999000",
+   "numero_proyecto": null,
+   "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DE LOS ENTES DESCENTRALIZADOS",
+   "ejecutor": "OFICINA DE GESTIÓN ADMINISTRATIVA",
+   "monto": 19791248634,
+   "porcentaje_del_organo": 0.2441618491593924,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 19791248634
+   },
+   "partidas": {
+    "407": 19791248634
+   },
+   "pagina_total": 390,
+   "acciones_especificas": [
+    {
+     "codigo": "0769999001",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE INSTITUTO NACIONAL DE TIERRAS URBANAS",
+     "monto": 1651567367,
+     "pagina_total": 392
+    },
+    {
+     "codigo": "0769999002",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE SUPERINTENDENCIA NACIONAL DE ARRENDAMIENTO DE VIVIENDA",
+     "monto": 250000000,
+     "pagina_total": 393
+    },
+    {
+     "codigo": "0769999003",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE FUNDACIÓN MISIÓN HÁBITAT",
+     "monto": 873205903,
+     "pagina_total": 394
+    },
+    {
+     "codigo": "0769999004",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE BANCO NACIONAL DE VIVIENDA Y HÁBITAT (BANAVIH)",
+     "monto": 2068581153,
+     "pagina_total": 395
+    },
+    {
+     "codigo": "0769999005",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE INMOBILIARIA NACIONAL, S.A.",
+     "monto": 4467348263,
+     "pagina_total": 396
+    },
+    {
+     "codigo": "0769999006",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE PETROCASA, S.A.",
+     "monto": 2278753528,
+     "pagina_total": 397
+    },
+    {
+     "codigo": "0769999007",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE CONSTRUPATRIA, S.A.",
+     "monto": 1813423328,
+     "pagina_total": 398
+    },
+    {
+     "codigo": "0769999008",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE EMPRESA SOCIALISTA PEDRO ZARAZA, S.A.",
+     "monto": 468813750,
+     "pagina_total": 399
+    },
+    {
+     "codigo": "0769999009",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE PLANTAS MÓVILES DE VENEZUELA, PMV C.A.",
+     "monto": 879759722,
+     "pagina_total": 400
+    },
+    {
+     "codigo": "0769999010",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE COMPLEJO ALFARERO JIRAJARA C.A.",
+     "monto": 642549923,
+     "pagina_total": 401
+    },
+    {
+     "codigo": "0769999011",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE CONSTRUCCIONES 27 DE FEBRERO, S.A.",
+     "monto": 1260920545,
+     "pagina_total": 402
+    },
+    {
+     "codigo": "0769999012",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE CONSTRUCTORA DEL ALBA BOLIVARIANA, C.A",
+     "monto": 743133725,
+     "pagina_total": 403
+    },
+    {
+     "codigo": "0769999013",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE PROMOTORA DEL DESARROLLO URBANO DE LA REGIÓN ZULIANA, C.A. (PRODUZCA)",
+     "monto": 341358565,
+     "pagina_total": 404
+    },
+    {
+     "codigo": "0769999014",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE FONDO SIMÓN BOLÍVAR PARA LA RECONSTRUCCIÓN, S.A.",
+     "monto": 2051832862,
+     "pagina_total": 405
+    }
+   ]
+  },
+  {
+   "tipo": "Acción centralizada",
+   "codigo": "0760001000",
+   "numero_proyecto": null,
+   "nombre": "DIRECCIÓN Y COORDINACIÓN DE LOS GASTOS DE LOS TRABAJADORES Y TRABAJADORAS",
+   "ejecutor": null,
+   "monto": 1387323291,
+   "porcentaje_del_organo": 0.017115212201949535,
+   "fuentes": {
+    "ordinarios": 1387323291,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 0
+   },
+   "partidas": {
+    "401": 1387150927,
+    "403": 172364
+   },
+   "pagina_total": 408,
+   "acciones_especificas": [
+    {
+     "codigo": "0760001001",
+     "nombre": "ASIGNACIÓN Y CONTROL DE LOS RECURSOS PARA GASTOS DE LOS TRABAJADORES Y TRABAJADORAS",
+     "monto": 1387323291,
+     "pagina_total": 413
+    }
+   ]
+  },
+  {
+   "tipo": "Acción centralizada",
+   "codigo": "0760002000",
+   "numero_proyecto": null,
+   "nombre": "GESTIÓN ADMINISTRATIVA",
+   "ejecutor": null,
+   "monto": 50850393774,
+   "porcentaje_del_organo": 0.6273341517732102,
+   "fuentes": {
+    "ordinarios": 32077128800,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 18773264974
+   },
+   "partidas": {
+    "402": 24496490396,
+    "403": 5428839076,
+    "404": 1717869323,
+    "407": 19079813601,
+    "411": 127381378
+   },
+   "pagina_total": 417,
+   "acciones_especificas": [
+    {
+     "codigo": "0760002001",
+     "nombre": "APOYO INSTITUCIONAL A LAS ACCIONES ESPECÍFICAS DE LOS PROYECTOS DEL ORGANISMO",
+     "monto": 31770580173,
+     "pagina_total": 422
+    },
+    {
+     "codigo": "0760002003",
+     "nombre": "APOYO INSTITUCIONAL AL SECTOR PÚBLICO",
+     "monto": 19079813601,
+     "pagina_total": 423
+    }
+   ]
+  },
+  {
+   "tipo": "Acción centralizada",
+   "codigo": "0760003000",
+   "numero_proyecto": null,
+   "nombre": "PREVISIÓN Y PROTECCIÓN SOCIAL",
+   "ejecutor": null,
+   "monto": 7341872817,
+   "porcentaje_del_organo": 0.09057565171568939,
+   "fuentes": {
+    "ordinarios": 7341872817,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 0
+   },
+   "partidas": {
+    "407": 7341872817
+   },
+   "pagina_total": 424,
+   "acciones_especificas": [
+    {
+     "codigo": "0760003001",
+     "nombre": "ASIGNACIÓN Y CONTROL DE LOS RECURSOS PARA GASTOS DE LOS PENSIONADOS, PENSIONADAS, JUBILADOS Y",
+     "monto": 7341872817,
+     "pagina_total": 426
+    }
+   ]
+  }
+ ],
+ "transferencias": {
+  "partida_407_total": 46212935052,
+  "con_receptor_nombrado": 38871062235,
+  "con_receptor_en_otras_partidas": 0,
+  "sin_receptor_nombrado": 7341872817,
+  "sin_receptor_detalle": [
+   {
+    "proyecto_o_accion": "0760003000",
+    "partida": "407.01.01.01",
+    "denominacion": "Pensiones del personal empleado, obrero y militar",
+    "monto": 3327396,
+    "pagina": 424
+   },
+   {
+    "proyecto_o_accion": "0760003000",
+    "partida": "407.01.01.02",
+    "denominacion": "Jubilaciones del personal empleado, obrero y militar",
+    "monto": 15602531,
+    "pagina": 424
+   },
+   {
+    "proyecto_o_accion": "0760003000",
+    "partida": "407.01.01.09",
+    "denominacion": "Aguinaldos al personal pensionado",
+    "monto": 1109130,
+    "pagina": 424
+   },
+   {
+    "proyecto_o_accion": "0760003000",
+    "partida": "407.01.01.10",
+    "denominacion": "Aportes a caja de ahorro del personal pensionado",
+    "monto": 1435230,
+    "pagina": 424
+   },
+   {
+    "proyecto_o_accion": "0760003000",
+    "partida": "407.01.01.11",
+    "denominacion": "Aportes a los servicios de salud, accidentes personales y gastos funerarios al",
+    "monto": 1723954623,
+    "pagina": 424
+   },
+   {
+    "proyecto_o_accion": "0760003000",
+    "partida": "407.01.01.12",
+    "denominacion": "Otras subvenciones socio - económicas del personal pensionado",
+    "monto": 709092721,
+    "pagina": 424
+   },
+   {
+    "proyecto_o_accion": "0760003000",
+    "partida": "407.01.01.13",
+    "denominacion": "Aguinaldos al personal jubilado",
+    "monto": 5200844,
+    "pagina": 424
+   },
+   {
+    "proyecto_o_accion": "0760003000",
+    "partida": "407.01.01.14",
+    "denominacion": "Aportes a caja de ahorro del personal jubilado",
+    "monto": 4239079,
+    "pagina": 424
+   },
+   {
+    "proyecto_o_accion": "0760003000",
+    "partida": "407.01.01.15",
+    "denominacion": "Aportes a los servicios de salud, accidentes personales y gastos funerarios del",
+    "monto": 2410911263,
+    "pagina": 424
+   },
+   {
+    "proyecto_o_accion": "0760003000",
+    "partida": "407.01.01.16",
+    "denominacion": "Otras subvenciones socio - económicas del personal jubilado",
+    "monto": 2467000000,
+    "pagina": 424
+   }
+  ],
+  "n_receptores": 16,
+  "n_por_tipo": {
+   "Ente descentralizado": 16
+  }
+ },
+ "receptores": [
+  {
+   "codigo": "A0518",
+   "tipo": "Ente descentralizado",
+   "nombre": "Inmobiliaria Nacional, S.A.",
+   "monto": 5505891544,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0769999000",
+     "partida": "407.01.03.07",
+     "monto": 4467348263,
+     "pagina": 391
+    },
+    {
+     "proyecto_o_accion": "0760002000",
+     "partida": "407.01.03.07",
+     "monto": 1038543281,
+     "pagina": 418
+    }
+   ],
+   "porcentaje_del_organo": 0.06792540912980287
+  },
+  {
+   "codigo": "A0726",
+   "tipo": "Ente descentralizado",
+   "nombre": "Construpatria, S.A.",
+   "monto": 4591798404,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0769999000",
+     "partida": "407.01.03.07",
+     "monto": 1813423328,
+     "pagina": 391
+    },
+    {
+     "proyecto_o_accion": "0760002000",
+     "partida": "407.01.03.07",
+     "monto": 2778375076,
+     "pagina": 418
+    }
+   ],
+   "porcentaje_del_organo": 0.056648370702682305
+  },
+  {
+   "codigo": "A0568",
+   "tipo": "Ente descentralizado",
+   "nombre": "Petrocasa, S.A.",
+   "monto": 4570781731,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0769999000",
+     "partida": "407.01.03.07",
+     "monto": 2278753528,
+     "pagina": 391
+    },
+    {
+     "proyecto_o_accion": "0760002000",
+     "partida": "407.01.03.07",
+     "monto": 2292028203,
+     "pagina": 418
+    }
+   ],
+   "porcentaje_del_organo": 0.056389090965574526
+  },
+  {
+   "codigo": "A0711",
+   "tipo": "Ente descentralizado",
+   "nombre": "Banco Nacional de Vivienda y Hábitat (BANAVIH)",
+   "monto": 3785023033,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0769999000",
+     "partida": "407.03.03.07",
+     "monto": 2068581153,
+     "pagina": 391
+    },
+    {
+     "proyecto_o_accion": "0760002000",
+     "partida": "407.01.03.09",
+     "monto": 1716441880,
+     "pagina": 418
+    }
+   ],
+   "porcentaje_del_organo": 0.04669529648879919
+  },
+  {
+   "codigo": "A0251",
+   "tipo": "Ente descentralizado",
+   "nombre": "Instituto Nacional de Tierras Urbanas",
+   "monto": 3493727024,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0769999000",
+     "partida": "407.01.03.02",
+     "monto": 1651567367,
+     "pagina": 391
+    },
+    {
+     "proyecto_o_accion": "0760002000",
+     "partida": "407.01.03.02",
+     "monto": 1842159657,
+     "pagina": 418
+    }
+   ],
+   "porcentaje_del_organo": 0.043101618620086754
+  },
+  {
+   "codigo": "A0268",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fondo Simón Bolívar para la Reconstrucción, S.A.",
+   "monto": 2761741895,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0769999000",
+     "partida": "407.01.03.07",
+     "monto": 2051832862,
+     "pagina": 391
+    },
+    {
+     "proyecto_o_accion": "0760002000",
+     "partida": "407.01.03.07",
+     "monto": 709909033,
+     "pagina": 418
+    }
+   ],
+   "porcentaje_del_organo": 0.034071221096467
+  },
+  {
+   "codigo": "A1512",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fabrica de Insumos 27 de Febrero, S.A.",
+   "monto": 2131082622,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0769999000",
+     "partida": "407.01.03.07",
+     "monto": 1260920545,
+     "pagina": 391
+    },
+    {
+     "proyecto_o_accion": "0760002000",
+     "partida": "407.01.03.07",
+     "monto": 870162077,
+     "pagina": 418
+    }
+   ],
+   "porcentaje_del_organo": 0.02629086639865041
+  },
+  {
+   "codigo": "A0444",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fundación Misión Hábitat",
+   "monto": 1840215888,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0769999000",
+     "partida": "407.01.03.02",
+     "monto": 873205903,
+     "pagina": 391
+    },
+    {
+     "proyecto_o_accion": "0760002000",
+     "partida": "407.01.03.02",
+     "monto": 967009985,
+     "pagina": 418
+    }
+   ],
+   "porcentaje_del_organo": 0.022702484435200763
+  },
+  {
+   "codigo": "A1378",
+   "tipo": "Ente descentralizado",
+   "nombre": "Constructora del Alba Bolivariana, C.A",
+   "monto": 1710742934,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0769999000",
+     "partida": "407.01.03.07",
+     "monto": 743133725,
+     "pagina": 391
+    },
+    {
+     "proyecto_o_accion": "0760002000",
+     "partida": "407.01.03.07",
+     "monto": 967609209,
+     "pagina": 418
+    }
+   ],
+   "porcentaje_del_organo": 0.02110519482253524
+  },
+  {
+   "codigo": "A0788",
+   "tipo": "Ente descentralizado",
+   "nombre": "Complejo Alfarero Jirajara C.A.",
+   "monto": 1566323151,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0769999000",
+     "partida": "407.01.03.07",
+     "monto": 642549923,
+     "pagina": 391
+    },
+    {
+     "proyecto_o_accion": "0760002000",
+     "partida": "407.01.03.07",
+     "monto": 923773228,
+     "pagina": 418
+    }
+   ],
+   "porcentaje_del_organo": 0.019323508283975926
+  },
+  {
+   "codigo": "A0763",
+   "tipo": "Ente descentralizado",
+   "nombre": "Plantas Móviles de Venezuela, PMV C.A.",
+   "monto": 1556645889,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0769999000",
+     "partida": "407.01.03.07",
+     "monto": 879759722,
+     "pagina": 391
+    },
+    {
+     "proyecto_o_accion": "0760002000",
+     "partida": "407.01.03.07",
+     "monto": 676886167,
+     "pagina": 418
+    }
+   ],
+   "porcentaje_del_organo": 0.019204121264570755
+  },
+  {
+   "codigo": "A0757",
+   "tipo": "Ente descentralizado",
+   "nombre": "Empresa Socialista Pedro Zaraza, S.A.",
+   "monto": 1385595969,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0769999000",
+     "partida": "407.01.03.07",
+     "monto": 468813750,
+     "pagina": 391
+    },
+    {
+     "proyecto_o_accion": "0760002000",
+     "partida": "407.01.03.07",
+     "monto": 916782219,
+     "pagina": 418
+    }
+   ],
+   "porcentaje_del_organo": 0.017093902473522944
+  },
+  {
+   "codigo": "A0255",
+   "tipo": "Ente descentralizado",
+   "nombre": "Superintendencia Nacional de Arrendamiento de Vivienda",
+   "monto": 1323748087,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0769999000",
+     "partida": "407.01.03.02",
+     "monto": 250000000,
+     "pagina": 391
+    },
+    {
+     "proyecto_o_accion": "0760002000",
+     "partida": "407.01.03.02",
+     "monto": 1073748087,
+     "pagina": 418
+    }
+   ],
+   "porcentaje_del_organo": 0.016330893857190894
+  },
+  {
+   "codigo": "A0675",
+   "tipo": "Ente descentralizado",
+   "nombre": "Promotora del Desarrollo Urbano de la Región Zuliana, C.A. (PRODUZCA)",
+   "monto": 1176902223,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0769999000",
+     "partida": "407.01.03.07",
+     "monto": 341358565,
+     "pagina": 391
+    },
+    {
+     "proyecto_o_accion": "0760002000",
+     "partida": "407.01.03.07",
+     "monto": 835543658,
+     "pagina": 418
+    }
+   ],
+   "porcentaje_del_organo": 0.014519277098758903
+  },
+  {
+   "codigo": "A0636",
+   "tipo": "Ente descentralizado",
+   "nombre": "Centro Rafael Urdaneta, S.A.",
+   "monto": 785268543,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0760002000",
+     "partida": "407.01.03.07",
+     "monto": 785268543,
+     "pagina": 418
+    }
+   ],
+   "porcentaje_del_organo": 0.00968774750352024
+  },
+  {
+   "codigo": "A0563",
+   "tipo": "Ente descentralizado",
+   "nombre": "Autoridad Única de Área para el Estado Carabobo \"Ciudad Hugo Chávez\"",
+   "monto": 685573298,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0760002000",
+     "partida": "407.01.03.02",
+     "monto": 685573298,
+     "pagina": 418
+    }
+   ],
+   "porcentaje_del_organo": 0.008457821296146887
+  }
+ ]
+}

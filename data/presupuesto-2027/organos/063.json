@@ -1,0 +1,229 @@
+{
+ "codigo": "063",
+ "nombre": "Consejo Federal de Gobierno",
+ "tipo": "Otro órgano",
+ "poder": "Ejecutivo",
+ "vicepresidencia": null,
+ "ejercicio": 2027,
+ "moneda": "VES",
+ "unidad": "bolívares",
+ "total": 848548784027,
+ "porcentaje_del_presupuesto_nacional": 0.03266778631798753,
+ "fuentes_de_financiamiento": {
+  "ordinarios": 836787920991,
+  "endeudamiento": 0,
+  "deuda": 0,
+  "gestion_fiscal": 0,
+  "otras_fuentes": 11760863036
+ },
+ "fuente": {
+  "documento": "Distribución General del Presupuesto de Egresos para el Ejercicio Económico Financiero 2027",
+  "tomo": "Tomo II",
+  "paginas": [
+   2,
+   15
+  ],
+  "pagina_total": 4
+ },
+ "verificacion": {
+  "suma_proyectos_y_acciones": 848548784027,
+  "diferencia_proyectos": 0,
+  "suma_partidas": 848548784027,
+  "diferencia_partidas": 0,
+  "cuadra": true
+ },
+ "partidas": [
+  {
+   "codigo": "401",
+   "nombre": "Gastos de personal",
+   "monto": 9144644,
+   "porcentaje": 1.0776804082614802e-05
+  },
+  {
+   "codigo": "407",
+   "nombre": "Transferencias y donaciones",
+   "monto": 848539639383,
+   "porcentaje": 0.9999892231959174
+  }
+ ],
+ "proyectos_y_acciones": [
+  {
+   "tipo": "Proyecto",
+   "codigo": "0639999000",
+   "numero_proyecto": null,
+   "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DE LOS ENTES DESCENTRALIZADOS",
+   "ejecutor": "COORDINACIÓN DE ADMINISTRACIÓN",
+   "monto": 821689719732,
+   "porcentaje_del_organo": 0.9683470593552281,
+   "fuentes": {
+    "ordinarios": 819756671128,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 1933048604
+   },
+   "partidas": {
+    "407": 821689719732
+   },
+   "pagina_total": 5,
+   "acciones_especificas": [
+    {
+     "codigo": "0639999001",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE FONDO DE COMPENSACIÓN INTERTERRITORIAL",
+     "monto": 820916500290,
+     "pagina_total": 7
+    },
+    {
+     "codigo": "0639999002",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE AUTORIDAD ÚNICA DEL DISTRITO MOTOR DE DESARROLLO CIUDAD CARIBIA",
+     "monto": 386609721,
+     "pagina_total": 8
+    },
+    {
+     "codigo": "0639999003",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE AUTORIDAD ÚNICA DISTRITAL DEL DISTRITO MOTOR DE DESARROLLO CIUDAD TIUNA",
+     "monto": 386609721,
+     "pagina_total": 9
+    }
+   ]
+  },
+  {
+   "tipo": "Acción centralizada",
+   "codigo": "0630001000",
+   "numero_proyecto": null,
+   "nombre": "DIRECCIÓN Y COORDINACIÓN DE LOS GASTOS DE LOS TRABAJADORES Y TRABAJADORAS",
+   "ejecutor": null,
+   "monto": 9144644,
+   "porcentaje_del_organo": 1.0776804082614802e-05,
+   "fuentes": {
+    "ordinarios": 9144644,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 0
+   },
+   "partidas": {
+    "401": 9144644
+   },
+   "pagina_total": 10,
+   "acciones_especificas": [
+    {
+     "codigo": "0630001001",
+     "nombre": "ASIGNACIÓN Y CONTROL DE LOS RECURSOS PARA GASTOS DE LOS TRABAJADORES Y TRABAJADORAS",
+     "monto": 9144644,
+     "pagina_total": 12
+    }
+   ]
+  },
+  {
+   "tipo": "Acción centralizada",
+   "codigo": "0630002000",
+   "numero_proyecto": null,
+   "nombre": "GESTIÓN ADMINISTRATIVA",
+   "ejecutor": null,
+   "monto": 26849919651,
+   "porcentaje_del_organo": 0.03164216384068928,
+   "fuentes": {
+    "ordinarios": 17022105219,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 9827814432
+   },
+   "partidas": {
+    "407": 26849919651
+   },
+   "pagina_total": 13,
+   "acciones_especificas": [
+    {
+     "codigo": "0630002003",
+     "nombre": "APOYO INSTITUCIONAL AL SECTOR PÚBLICO",
+     "monto": 26849919651,
+     "pagina_total": 15
+    }
+   ]
+  }
+ ],
+ "transferencias": {
+  "partida_407_total": 848539639383,
+  "con_receptor_nombrado": 848539639383,
+  "con_receptor_en_otras_partidas": 0,
+  "sin_receptor_nombrado": 0,
+  "sin_receptor_detalle": [],
+  "n_receptores": 3,
+  "n_por_tipo": {
+   "Ente descentralizado": 3
+  }
+ },
+ "receptores": [
+  {
+   "codigo": "A0249",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fondo de Compensación Interterritorial",
+   "monto": 837022794222,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0639999000",
+     "partida": "407.01.03.02",
+     "monto": 1159829162,
+     "pagina": 6
+    },
+    {
+     "proyecto_o_accion": "0639999000",
+     "partida": "407.03.03.02",
+     "monto": 819756671128,
+     "pagina": 6
+    },
+    {
+     "proyecto_o_accion": "0630002000",
+     "partida": "407.01.03.02",
+     "monto": 16106293932,
+     "pagina": 14
+    }
+   ],
+   "porcentaje_del_organo": 0.9864168212577
+  },
+  {
+   "codigo": "A0553",
+   "tipo": "Ente descentralizado",
+   "nombre": "Autoridad Única del Distrito Motor de Desarrollo Ciudad Caribia",
+   "monto": 6341327087,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0639999000",
+     "partida": "407.01.03.02",
+     "monto": 386609721,
+     "pagina": 6
+    },
+    {
+     "proyecto_o_accion": "0630002000",
+     "partida": "407.01.03.02",
+     "monto": 5954717366,
+     "pagina": 14
+    }
+   ],
+   "porcentaje_del_organo": 0.007473143803124259
+  },
+  {
+   "codigo": "A0930",
+   "tipo": "Ente descentralizado",
+   "nombre": "Autoridad Única Distrital del Distrito Motor de Desarrollo Ciudad Tiuna",
+   "monto": 5175518074,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0639999000",
+     "partida": "407.01.03.02",
+     "monto": 386609721,
+     "pagina": 6
+    },
+    {
+     "proyecto_o_accion": "0630002000",
+     "partida": "407.01.03.02",
+     "monto": 4788908353,
+     "pagina": 14
+    }
+   ],
+   "porcentaje_del_organo": 0.006099258135093055
+  }
+ ]
+}

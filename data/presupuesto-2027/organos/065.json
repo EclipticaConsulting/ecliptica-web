@@ -1,0 +1,440 @@
+{
+ "codigo": "065",
+ "nombre": "Ministerio del Poder Popular para el Servicio Penitenciario",
+ "tipo": "Ministerio",
+ "poder": "Ejecutivo",
+ "vicepresidencia": "Vicepresidencia Sectorial de Política, Seguridad Ciudadana y Paz",
+ "ejercicio": 2027,
+ "moneda": "VES",
+ "unidad": "bolívares",
+ "total": 68397547327,
+ "porcentaje_del_presupuesto_nacional": 0.0026331974104647103,
+ "fuentes_de_financiamiento": {
+  "ordinarios": 27642505818,
+  "endeudamiento": 0,
+  "deuda": 0,
+  "gestion_fiscal": 0,
+  "otras_fuentes": 40755041509
+ },
+ "fuente": {
+  "documento": "Distribución General del Presupuesto de Egresos para el Ejercicio Económico Financiero 2027",
+  "tomo": "Tomo II",
+  "paginas": [
+   16,
+   63
+  ],
+  "pagina_total": 23
+ },
+ "verificacion": {
+  "suma_proyectos_y_acciones": 68397547327,
+  "diferencia_proyectos": 0,
+  "suma_partidas": 68397547327,
+  "diferencia_partidas": 0,
+  "cuadra": true
+ },
+ "partidas": [
+  {
+   "codigo": "401",
+   "nombre": "Gastos de personal",
+   "monto": 6784781472,
+   "porcentaje": 0.09919626853815124
+  },
+  {
+   "codigo": "402",
+   "nombre": "Materiales, suministros y mercancías",
+   "monto": 25574690280,
+   "porcentaje": 0.37391238837455165
+  },
+  {
+   "codigo": "403",
+   "nombre": "Servicios no personales",
+   "monto": 11702475076,
+   "porcentaje": 0.17109495198785346
+  },
+  {
+   "codigo": "404",
+   "nombre": "Activos reales",
+   "monto": 2656532507,
+   "porcentaje": 0.03883958724864
+  },
+  {
+   "codigo": "406",
+   "nombre": "Gastos de defensa y seguridad del estado",
+   "monto": 24000000,
+   "porcentaje": 0.00035088977511516667
+  },
+  {
+   "codigo": "407",
+   "nombre": "Transferencias y donaciones",
+   "monto": 21655067992,
+   "porcentaje": 0.3166059140756885
+  }
+ ],
+ "proyectos_y_acciones": [
+  {
+   "tipo": "Proyecto",
+   "codigo": "0650027000",
+   "numero_proyecto": "2178",
+   "nombre": "IMPULSAR EL BIENESTAR SOCIO ECONOMICO DE LOS FUNCIONARIOS PUBLICOS Y SU",
+   "ejecutor": "OFICINA DE GESTIÓN HUMANA",
+   "monto": 6793699319,
+   "porcentaje_del_organo": 0.0993266510934988,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 6793699319
+   },
+   "partidas": {
+    "402": 6399664758,
+    "403": 394034561
+   },
+   "pagina_total": 24,
+   "acciones_especificas": [
+    {
+     "codigo": "0650027001",
+     "nombre": "EFECTUAR JORNADAS PARA LA ENTREGA DE BOLSAS DE ALIMENTOS, COMBOS PROTEICOS, LEGUMBRES Y HORTALIZAS, ENTRE OTROS, DIRIGIDAS AL PERSONAL ACTIVO Y",
+     "monto": 5774644421,
+     "pagina_total": 26
+    },
+    {
+     "codigo": "0650027002",
+     "nombre": "REALIZAR JORNADAS DE ESPARCIMIENTO EN ESPACIOS RECREATIVOS, CULTURALES, VACACIONALES, DEPORTIVOS Y DE SALUD PARA LOS SERVIDORES PÚBLICOS Y SUS",
+     "monto": 271747973,
+     "pagina_total": 27
+    },
+    {
+     "codigo": "0650027003",
+     "nombre": "CONSOLIDAR LA ATENCIÓN MÉDICA INTEGRAL PARA LA PREVENCIÓN Y PROMOCIÓN DE LA SALUD DE LOS SERVIDORES PÚBLICOS Y SUS GRUPOS FAMILIARES EN ESTE ENTE",
+     "monto": 543495945,
+     "pagina_total": 28
+    },
+    {
+     "codigo": "0650027004",
+     "nombre": "ESTABLECER ESTRATEGIAS QUE PERMITAN LA ELABORACIÓN DE TALLERES Y CURSOS EN MATERIA PENITENCIARIA, DIRIGIDOS A LAS Y LOS SERVIDORES PÚBLICOS, CON EL",
+     "monto": 203810980,
+     "pagina_total": 29
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "0650028000",
+   "numero_proyecto": "2181",
+   "nombre": "PROGRAMA INTEGRAL DE NUTRICIÓN Y SALUD PARA PERSONAS PRIVADAS DE LIBERTAD",
+   "ejecutor": "DESPACHO DEL VICEMINISTRO(A) DE FORMACIÓN EDUCATIVA Y ASUNTOS SOCIALES",
+   "monto": 12763919932,
+   "porcentaje_del_organo": 0.1866137081053114,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 12763919932
+   },
+   "partidas": {
+    "402": 9675025522,
+    "403": 1364756479,
+    "404": 1724137931
+   },
+   "pagina_total": 30,
+   "acciones_especificas": [
+    {
+     "codigo": "0650028001",
+     "nombre": "SUSTENTO PARA LA EVOLUCIÓN",
+     "monto": 9104610341,
+     "pagina_total": 32
+    },
+    {
+     "codigo": "0650028002",
+     "nombre": "PROTEGER LA VIDA",
+     "monto": 1021113595,
+     "pagina_total": 33
+    },
+    {
+     "codigo": "0650028003",
+     "nombre": "ADQUISICIÓN Y MANTENINIENTO DE VEHICULOS",
+     "monto": 2638195996,
+     "pagina_total": 34
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "0650029000",
+   "numero_proyecto": "2168",
+   "nombre": "MODERNIZACIÓN TECNOLÓGICA INTEGRAL DE LAS SEDES, ESTABLECIMIENTOS Y",
+   "ejecutor": "OFICINA DE TECNOLOGÍAS DE LA INFORMACIÓN Y LA COMUNICACIÓN",
+   "monto": 1029348382,
+   "porcentaje_del_organo": 0.015049492594797528,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 1029348382
+   },
+   "partidas": {
+    "403": 496953806,
+    "404": 532394576
+   },
+   "pagina_total": 35,
+   "acciones_especificas": [
+    {
+     "codigo": "0650029001",
+     "nombre": "INSTALACION DE EQUIPOS MODERNOS, SISTEMAS DE SEGURIDAD FIREWALL, PORTALES Y CERTIFICADAS",
+     "monto": 617609029,
+     "pagina_total": 37
+    },
+    {
+     "codigo": "0650029002",
+     "nombre": "INSTALACION DE EQUIPOS DE VIGILANCIA E INHIBIDORES DE SEÑAL EN LAS ENTIDADES Y ESTABLECIMIENTOS DEL SISTEMA PENITENCIARIO.",
+     "monto": 411739353,
+     "pagina_total": 38
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "0659999000",
+   "numero_proyecto": null,
+   "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DE LOS ENTES",
+   "ejecutor": "OFICINA DE GESTIÓN ADMINISTRATIVA",
+   "monto": 8408761427,
+   "porcentaje_del_organo": 0.12293951692154659,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 8408761427
+   },
+   "partidas": {
+    "407": 8408761427
+   },
+   "pagina_total": 39,
+   "acciones_especificas": [
+    {
+     "codigo": "0659999001",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE INSTITUTO AUTÓNOMO CAJA DE TRABAJO PENITENCIARIO",
+     "monto": 3189530197,
+     "pagina_total": 41
+    },
+    {
+     "codigo": "0659999002",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE FONDO NACIONAL PARA EDIFICACIONES PENITENCIARIAS (FONEP)",
+     "monto": 5219231230,
+     "pagina_total": 42
+    }
+   ]
+  },
+  {
+   "tipo": "Acción centralizada",
+   "codigo": "0650001000",
+   "numero_proyecto": null,
+   "nombre": "DIRECCIÓN Y COORDINACIÓN DE LOS GASTOS DE LOS TRABAJADORES Y TRABAJADORAS",
+   "ejecutor": null,
+   "monto": 6871232680,
+   "porcentaje_del_organo": 0.10046022041038268,
+   "fuentes": {
+    "ordinarios": 6871232680,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 0
+   },
+   "partidas": {
+    "401": 6784781472,
+    "403": 86451208
+   },
+   "pagina_total": 46,
+   "acciones_especificas": [
+    {
+     "codigo": "0650001001",
+     "nombre": "ASIGNACIÓN Y CONTROL DE LOS RECURSOS PARA GASTOS DE LOS TRABAJADORES Y TRABAJADORAS",
+     "monto": 6871232680,
+     "pagina_total": 52
+    }
+   ]
+  },
+  {
+   "tipo": "Acción centralizada",
+   "codigo": "0650002000",
+   "numero_proyecto": null,
+   "nombre": "GESTIÓN ADMINISTRATIVA",
+   "ejecutor": null,
+   "monto": 31879414150,
+   "porcentaje_del_organo": 0.46609001924569843,
+   "fuentes": {
+    "ordinarios": 20120101701,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 11759312449
+   },
+   "partidas": {
+    "402": 9500000000,
+    "403": 9360279022,
+    "404": 400000000,
+    "406": 24000000,
+    "407": 12595135128
+   },
+   "pagina_total": 55,
+   "acciones_especificas": [
+    {
+     "codigo": "0650002001",
+     "nombre": "APOYO INSTITUCIONAL A LAS ACCIONES ESPECÍFICAS DE LOS PROYECTOS DEL ORGANISMO",
+     "monto": 19284279022,
+     "pagina_total": 59
+    },
+    {
+     "codigo": "0650002003",
+     "nombre": "APOYO INSTITUCIONAL AL SECTOR PÚBLICO",
+     "monto": 12595135128,
+     "pagina_total": 60
+    }
+   ]
+  },
+  {
+   "tipo": "Acción centralizada",
+   "codigo": "0650003000",
+   "numero_proyecto": null,
+   "nombre": "PREVISIÓN Y PROTECCIÓN SOCIAL",
+   "ejecutor": null,
+   "monto": 651171437,
+   "porcentaje_del_organo": 0.00952039162876458,
+   "fuentes": {
+    "ordinarios": 651171437,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 0
+   },
+   "partidas": {
+    "407": 651171437
+   },
+   "pagina_total": 61,
+   "acciones_especificas": [
+    {
+     "codigo": "0650003001",
+     "nombre": "ASIGNACIÓN Y CONTROL DE LOS RECURSOS PARA GASTOS DE LOS PENSIONADOS, PENSIONADAS, JUBILADOS Y",
+     "monto": 651171437,
+     "pagina_total": 63
+    }
+   ]
+  }
+ ],
+ "transferencias": {
+  "partida_407_total": 21655067992,
+  "con_receptor_nombrado": 21003896555,
+  "con_receptor_en_otras_partidas": 0,
+  "sin_receptor_nombrado": 651171437,
+  "sin_receptor_detalle": [
+   {
+    "proyecto_o_accion": "0650003000",
+    "partida": "407.01.01.01",
+    "denominacion": "Pensiones del personal empleado, obrero y militar",
+    "monto": 1000000,
+    "pagina": 61
+   },
+   {
+    "proyecto_o_accion": "0650003000",
+    "partida": "407.01.01.02",
+    "denominacion": "Jubilaciones del personal empleado, obrero y militar",
+    "monto": 5000000,
+    "pagina": 61
+   },
+   {
+    "proyecto_o_accion": "0650003000",
+    "partida": "407.01.01.09",
+    "denominacion": "Aguinaldos al personal pensionado",
+    "monto": 4000000,
+    "pagina": 61
+   },
+   {
+    "proyecto_o_accion": "0650003000",
+    "partida": "407.01.01.10",
+    "denominacion": "Aportes a caja de ahorro del personal pensionado",
+    "monto": 150000000,
+    "pagina": 61
+   },
+   {
+    "proyecto_o_accion": "0650003000",
+    "partida": "407.01.01.11",
+    "denominacion": "Aportes a los servicios de salud, accidentes personales y gastos funerarios al",
+    "monto": 141000000,
+    "pagina": 61
+   },
+   {
+    "proyecto_o_accion": "0650003000",
+    "partida": "407.01.01.13",
+    "denominacion": "Aguinaldos al personal jubilado",
+    "monto": 16000000,
+    "pagina": 61
+   },
+   {
+    "proyecto_o_accion": "0650003000",
+    "partida": "407.01.01.14",
+    "denominacion": "Aportes a caja de ahorro del personal jubilado",
+    "monto": 161605240,
+    "pagina": 61
+   },
+   {
+    "proyecto_o_accion": "0650003000",
+    "partida": "407.01.01.15",
+    "denominacion": "Aportes a los servicios de salud, accidentes personales y gastos funerarios del",
+    "monto": 172566197,
+    "pagina": 61
+   }
+  ],
+  "n_receptores": 2,
+  "n_por_tipo": {
+   "Ente descentralizado": 2
+  }
+ },
+ "receptores": [
+  {
+   "codigo": "A0118",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fondo Nacional para Edificaciones Penitenciarias (FONEP)",
+   "monto": 10657126739,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0659999000",
+     "partida": "407.01.03.02",
+     "monto": 5219231230,
+     "pagina": 40
+    },
+    {
+     "proyecto_o_accion": "0650002000",
+     "partida": "407.01.03.02",
+     "monto": 5437895509,
+     "pagina": 56
+    }
+   ],
+   "porcentaje_del_organo": 0.15581153353423083
+  },
+  {
+   "codigo": "A0003",
+   "tipo": "Ente descentralizado",
+   "nombre": "Instituto Autónomo Caja de Trabajo Penitenciario",
+   "monto": 10346769816,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0659999000",
+     "partida": "407.01.03.02",
+     "monto": 3189530197,
+     "pagina": 40
+    },
+    {
+     "proyecto_o_accion": "0650002000",
+     "partida": "407.01.03.02",
+     "monto": 7157239619,
+     "pagina": 56
+    }
+   ],
+   "porcentaje_del_organo": 0.1512739889126931
+  }
+ ]
+}

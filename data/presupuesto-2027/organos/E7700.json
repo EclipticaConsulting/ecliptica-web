@@ -1,0 +1,603 @@
+{
+ "codigo": "E7700",
+ "nombre": "Territorio Insular Francisco De Miranda",
+ "tipo": "Entidad federal",
+ "poder": null,
+ "vicepresidencia": null,
+ "ejercicio": 2027,
+ "moneda": "VES",
+ "unidad": "bolívares",
+ "total": 6305625959,
+ "porcentaje_del_presupuesto_nacional": null,
+ "fuentes_de_financiamiento": {
+  "ingresos_propios": 5825625959,
+  "situado_constitucional": 0,
+  "cfg_fci": 0,
+  "otras_fuentes_ordinarias": 480000000,
+  "otras_fuentes_extraordinarias": 0
+ },
+ "fuente": {
+  "documento": "Distribución General del Presupuesto de Egresos para el Ejercicio Económico Financiero 2027",
+  "tomo": "Tomo II",
+  "paginas": [
+   1431,
+   1511
+  ],
+  "pagina_total": 1440
+ },
+ "verificacion": {
+  "suma_proyectos_y_acciones": 6305625959,
+  "diferencia_proyectos": 0,
+  "suma_partidas": 6305625959,
+  "diferencia_partidas": 0,
+  "cuadra": true
+ },
+ "partidas": [
+  {
+   "codigo": "401",
+   "nombre": "Gastos de personal",
+   "monto": 179500000,
+   "porcentaje": 0.028466642513706387
+  },
+  {
+   "codigo": "402",
+   "nombre": "Materiales, suministros y mercancías",
+   "monto": 2668207526,
+   "porcentaje": 0.4231471297772866
+  },
+  {
+   "codigo": "403",
+   "nombre": "Servicios no personales",
+   "monto": 1107301302,
+   "porcentaje": 0.17560529425624308
+  },
+  {
+   "codigo": "404",
+   "nombre": "Activos reales",
+   "monto": 322825956,
+   "porcentaje": 0.05119649628745129
+  },
+  {
+   "codigo": "407",
+   "nombre": "Transferencias y donaciones",
+   "monto": 1967791175,
+   "porcentaje": 0.31206912490446376
+  },
+  {
+   "codigo": "411",
+   "nombre": "Disminución de pasivos",
+   "monto": 50000000,
+   "porcentaje": 0.007929426884040776
+  },
+  {
+   "codigo": "498",
+   "nombre": "Rectificaciones al presupuesto",
+   "monto": 10000000,
+   "porcentaje": 0.0015858853768081552
+  }
+ ],
+ "proyectos_y_acciones": [
+  {
+   "tipo": "Proyecto",
+   "codigo": "E77000040000",
+   "numero_proyecto": null,
+   "nombre": "MEJORAMIENTO DE LA INFRAESTRUCTURA BÁSICA PARA EL DESARROLLO INTEGRAL Y",
+   "ejecutor": "SECRETARÍA DE INFRAESTRUCTURA",
+   "monto": 50000000,
+   "porcentaje_del_organo": 0.007929426884040776,
+   "fuentes": {
+    "ingresos_propios": 50000000,
+    "situado_constitucional": 0,
+    "cfg_fci": 0,
+    "otras_fuentes_ordinarias": 0,
+    "otras_fuentes_extraordinarias": 0
+   },
+   "partidas": {
+    "402": 18060000,
+    "403": 17000000,
+    "404": 14940000
+   },
+   "pagina_total": 1441,
+   "acciones_especificas": [
+    {
+     "codigo": "E77000040001",
+     "nombre": "CONTINUAR CON EL DISEÑO Y EJECUCIÓN DE LOS EQUIPAMIENTOS E INFRAESTRUCTURA DE SERVICIOS REQUERIDOS PARA LA CONSOLIDACIÓN DEL TERRITORIO",
+     "monto": 15000000,
+     "pagina_total": 1443
+    },
+    {
+     "codigo": "E77000040002",
+     "nombre": "MANTENIMIENTO OPERATIVO Y ADECUACIONES GENERALES DE LA SEDE Y DEPENDENCIAS DE LA JEFATURA DE GOBIERNO DEL TERRITORIO INSULAR FRANCISCO",
+     "monto": 35000000,
+     "pagina_total": 1444
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "E77000041000",
+   "numero_proyecto": null,
+   "nombre": "FORTALECIMIENTO DEL PODER POPULAR Y LAS ORGANIZACIONES DE BASES SOCIALES PARA",
+   "ejecutor": "SECRETARÍA DE GESTION SOCIAL",
+   "monto": 20000000,
+   "porcentaje_del_organo": 0.0031717707536163104,
+   "fuentes": {
+    "ingresos_propios": 20000000,
+    "situado_constitucional": 0,
+    "cfg_fci": 0,
+    "otras_fuentes_ordinarias": 0,
+    "otras_fuentes_extraordinarias": 0
+   },
+   "partidas": {
+    "402": 14000000,
+    "403": 6000000
+   },
+   "pagina_total": 1445,
+   "acciones_especificas": [
+    {
+     "codigo": "E77000041001",
+     "nombre": "GARANTIZAR LA INCLUSIÓN SOCIAL Y CON ELLO ASEGURAR LA MAYOR SUMA DE FELICIDAD POSIBLE, LA MAYOR SUMA DE SEGURIDAD SOCIAL Y LA MAYOR SUMA",
+     "monto": 10000000,
+     "pagina_total": 1447
+    },
+    {
+     "codigo": "E77000041002",
+     "nombre": "FORTALECER Y EXPANDIR EL PODER POPULAR PARA LA DEFENSA DE LA SOBERANÍA Y DEL EJERCICIO DE LA DEMOCRACIA PARTICIPATIVA Y PROTAGÓNICA",
+     "monto": 10000000,
+     "pagina_total": 1448
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "E77000042000",
+   "numero_proyecto": null,
+   "nombre": "IMPULSAR ESTRATEGIAS EDUCATIVAS QUE PERMITAN GARANTIZAR UNA EDUCACIÓN",
+   "ejecutor": "SECRETARIA DE EDUCACION",
+   "monto": 5000000,
+   "porcentaje_del_organo": 0.0007929426884040776,
+   "fuentes": {
+    "ingresos_propios": 5000000,
+    "situado_constitucional": 0,
+    "cfg_fci": 0,
+    "otras_fuentes_ordinarias": 0,
+    "otras_fuentes_extraordinarias": 0
+   },
+   "partidas": {
+    "402": 3200000,
+    "403": 1800000
+   },
+   "pagina_total": 1449,
+   "acciones_especificas": [
+    {
+     "codigo": "E77000042001",
+     "nombre": "GARANTIZAR UNA EDUCACIÓN INCLUSIVA, PERTINENTE, PRODUCTIVA Y DE CALIDAD A TRAVÉS DE LA GESTIÓN Y ARTICULACIÓN EDUCATIVA.",
+     "monto": 2500000,
+     "pagina_total": 1451
+    },
+    {
+     "codigo": "E77000042002",
+     "nombre": "FORTALECER EL DESARROLLO DOCENTE, ASISTENCIA Y ORIENTACIÓN PEDAGÓGICA EN EL TERRITORIO INSULAR FRANCISCO DE MIRANDA.",
+     "monto": 1250000,
+     "pagina_total": 1452
+    },
+    {
+     "codigo": "E77000042003",
+     "nombre": "FORTALECER EL DESARROLLO DOCENTE PARA EL GENTILICIO ROQUEÑO DE IDENTIDAD CULTURAL Y PRODUCTIVA EN EL TERRITORIO INSULAR FRANCISCO DE",
+     "monto": 1250000,
+     "pagina_total": 1453
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "E77000043000",
+   "numero_proyecto": null,
+   "nombre": "MAXIMIZAR LAS ESTRATEGIAS DE ATENCIÓN INTEGRAL EN EL TERRITORIO INSULAR",
+   "ejecutor": "SECRETARIA DE SALUD",
+   "monto": 15000000,
+   "porcentaje_del_organo": 0.0023788280652122327,
+   "fuentes": {
+    "ingresos_propios": 15000000,
+    "situado_constitucional": 0,
+    "cfg_fci": 0,
+    "otras_fuentes_ordinarias": 0,
+    "otras_fuentes_extraordinarias": 0
+   },
+   "partidas": {
+    "402": 7550000,
+    "403": 7450000
+   },
+   "pagina_total": 1454,
+   "acciones_especificas": [
+    {
+     "codigo": "E77000043001",
+     "nombre": "IMPULSAR JORNADAS DE ATENCIÓN MEDICA A LA POBLACIÓN DEL TERRITORIO INSULAR FRANCISCO DE MIRANDA.",
+     "monto": 7500000,
+     "pagina_total": 1456
+    },
+    {
+     "codigo": "E77000043002",
+     "nombre": "OPTIMIZACIÓN, DOTACIÓN DE MEDICAMENTOS Y DE EQUIPOS MÉDICOS PARA LAS CONSULTAS EN EL TERRITORIO INSULAR FRANCISCO DE MIRANDA.",
+     "monto": 7500000,
+     "pagina_total": 1457
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "E77000044000",
+   "numero_proyecto": null,
+   "nombre": "IMPLEMENTAR UN SISTEMA DE INFORMACIÓN GEOGRÁFICA SIG EN EL MARCO DE LAS",
+   "ejecutor": "SECRETARIA DE CATASTRO Y CONTROL URBANO",
+   "monto": 10000000,
+   "porcentaje_del_organo": 0.0015858853768081552,
+   "fuentes": {
+    "ingresos_propios": 10000000,
+    "situado_constitucional": 0,
+    "cfg_fci": 0,
+    "otras_fuentes_ordinarias": 0,
+    "otras_fuentes_extraordinarias": 0
+   },
+   "partidas": {
+    "402": 3474000,
+    "403": 4600000,
+    "404": 1926000
+   },
+   "pagina_total": 1458,
+   "acciones_especificas": [
+    {
+     "codigo": "E77000044001",
+     "nombre": "IMPLEMENTACIÓN DE UN SISTEMA DE INFORMACIÓN GEOGRÁFICA (SIG), ADAPTADO A SUS NECESIDADES OPERATIVAS Y ESTRATÉGICAS",
+     "monto": 7000000,
+     "pagina_total": 1460
+    },
+    {
+     "codigo": "E77000044002",
+     "nombre": "ADQUISICIÓN Y PUESTA EN MARCHA DE LOS EQUIPOS DE VANGUARDIA NECESARIOS PARA LA IMPLEMENTACIÓN DEL SISTEMA DE INFORMACIÓN GEOGRÁFICA",
+     "monto": 3000000,
+     "pagina_total": 1461
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "E77000045000",
+   "numero_proyecto": null,
+   "nombre": "IMPLEMENTACIÓN DEL OBSERVATORIO Y CENTRO PARA LA REPRODUCCIÓN DE ESPECIES",
+   "ejecutor": "SECRETARIA DE ECOSOCIALISMO Y PESCA",
+   "monto": 32500000,
+   "porcentaje_del_organo": 0.005154127474626504,
+   "fuentes": {
+    "ingresos_propios": 32500000,
+    "situado_constitucional": 0,
+    "cfg_fci": 0,
+    "otras_fuentes_ordinarias": 0,
+    "otras_fuentes_extraordinarias": 0
+   },
+   "partidas": {
+    "402": 13650000,
+    "403": 9247500,
+    "404": 9602500
+   },
+   "pagina_total": 1463,
+   "acciones_especificas": [
+    {
+     "codigo": "E77000045001",
+     "nombre": "EJECUTAR LAS OBRAS CIVILES DE INFRAESTRUCTURA, ADECUACIÓN DE ESPACIOS FÍSICOS Y EQUIPAMIENTO TÉCNICO E INSUMOS NECESARIOS PARA LA PUESTA",
+     "monto": 19500000,
+     "pagina_total": 1466
+    },
+    {
+     "codigo": "E77000045002",
+     "nombre": "FORMACIÓN Y PRIMERA ETAPA DE REPRODUCCIÓN DE ESPECIES FORESTALES Y FLORÍSTICAS DEL GRAN ROQUE.",
+     "monto": 13000000,
+     "pagina_total": 1468
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "E77000046000",
+   "numero_proyecto": null,
+   "nombre": "FORMACIÓN Y CAPACITACIÓN ECO SOCIALISTA Y AMBIENTALISTA PARA LOS RESIDENTES EN",
+   "ejecutor": "SECRETARIA DE ECOSOCIALISMO Y PESCA",
+   "monto": 20000000,
+   "porcentaje_del_organo": 0.0031717707536163104,
+   "fuentes": {
+    "ingresos_propios": 20000000,
+    "situado_constitucional": 0,
+    "cfg_fci": 0,
+    "otras_fuentes_ordinarias": 0,
+    "otras_fuentes_extraordinarias": 0
+   },
+   "partidas": {
+    "402": 11730000,
+    "403": 8270000
+   },
+   "pagina_total": 1469,
+   "acciones_especificas": [
+    {
+     "codigo": "E77000046001",
+     "nombre": "CAPTACIÓN Y FORMACIÓN A JÓVENES, HOMBRES Y MUJERES PARA EL DESARROLLO DE HABILIDADES EN MATERIA ECO-SOCIALISTA PARA QUE SEAN LA",
+     "monto": 10000000,
+     "pagina_total": 1471
+    },
+    {
+     "codigo": "E77000046002",
+     "nombre": "DESARROLLO DE ACTIVIDADES DE MONITOREO, PREVENCIÓN Y RESGUARDO POR PARTE DE LAS BRIGADAS DE ECO-GUARDIANES.",
+     "monto": 10000000,
+     "pagina_total": 1472
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "E77000047000",
+   "numero_proyecto": null,
+   "nombre": "DIFUSIÓN DEL MOVIMIENTO DE LAS ARTES LOS ROQUES.",
+   "ejecutor": "SECRETARIA DE CULTURA",
+   "monto": 8000000,
+   "porcentaje_del_organo": 0.0012687083014465241,
+   "fuentes": {
+    "ingresos_propios": 8000000,
+    "situado_constitucional": 0,
+    "cfg_fci": 0,
+    "otras_fuentes_ordinarias": 0,
+    "otras_fuentes_extraordinarias": 0
+   },
+   "partidas": {
+    "402": 4310000,
+    "403": 3690000
+   },
+   "pagina_total": 1473,
+   "acciones_especificas": [
+    {
+     "codigo": "E77000047001",
+     "nombre": "PLAN DE ESTRUCTURACIÓN Y FUNCIONAMIENTO DEL MOVIMIENTO DE LAS ARTES DE LOS ROQUES (MAR)",
+     "monto": 4000000,
+     "pagina_total": 1475
+    },
+    {
+     "codigo": "E77000047002",
+     "nombre": "PROMOCIÓN, FORMACIÓN Y DIFUSIÓN DE LAS ARTES ESCÉNICAS A LOS POBLADORES Y TRABAJADORES DEL TERRITORIO INSULAR FRANCISCO DE MIRANDA, A",
+     "monto": 4000000,
+     "pagina_total": 1476
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "E77000048000",
+   "numero_proyecto": null,
+   "nombre": "OPERACIÓN EFICIENTE DE LOS SERVICIOS PÚBLICOS EN EL TERRITORIO INSULAR FRANCISCO",
+   "ejecutor": "SECRETARÍA DE APOYO Y SERVICIOS PÚBLICOS",
+   "monto": 362211258,
+   "porcentaje_del_organo": 0.05744255373774859,
+   "fuentes": {
+    "ingresos_propios": 362211258,
+    "situado_constitucional": 0,
+    "cfg_fci": 0,
+    "otras_fuentes_ordinarias": 0,
+    "otras_fuentes_extraordinarias": 0
+   },
+   "partidas": {
+    "402": 133400000,
+    "403": 107953802,
+    "404": 120857456
+   },
+   "pagina_total": 1478,
+   "acciones_especificas": [
+    {
+     "codigo": "E77000048001",
+     "nombre": "OPERACIÓN DEL SERVICIO DE AGUA.",
+     "monto": 260000000,
+     "pagina_total": 1481
+    },
+    {
+     "codigo": "E77000048002",
+     "nombre": "MANEJO INTEGRAL DE LOS DESECHOS SÓLIDOS EN EL ARCHIPIÉLAGO DE LOS ROQUES.",
+     "monto": 102211258,
+     "pagina_total": 1483
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "E77000049000",
+   "numero_proyecto": null,
+   "nombre": "FORTALECIMIENTO Y ACTUALIZACIÓN DE LA PLATAFORMA TECNOLÓGICA DEL GOBIERNO DEL",
+   "ejecutor": "DIRECCIÓN DE TECNOLOGÍA E INFORMÁTICA",
+   "monto": 90000000,
+   "porcentaje_del_organo": 0.014272968391273396,
+   "fuentes": {
+    "ingresos_propios": 90000000,
+    "situado_constitucional": 0,
+    "cfg_fci": 0,
+    "otras_fuentes_ordinarias": 0,
+    "otras_fuentes_extraordinarias": 0
+   },
+   "partidas": {
+    "402": 49210000,
+    "403": 23790000,
+    "404": 17000000
+   },
+   "pagina_total": 1484,
+   "acciones_especificas": [
+    {
+     "codigo": "E77000049001",
+     "nombre": "ADQUISICIÓN E INSTALACIÓN DE ALMACENAMIENTO E INFRAESTRUCTURA DE HARDWARE Y RED SECURIZADA CON SEGMENTOS DE RED Y SEGURIDAD",
+     "monto": 67500000,
+     "pagina_total": 1487
+    },
+    {
+     "codigo": "E77000049002",
+     "nombre": "IMPLEMENTACIÓN DE SISTEMA DE GESTIÓN DOCUMENTAL, CONTROL DE TRÁMITES Y SEGUIMIENTO DE INDICADORES.",
+     "monto": 22500000,
+     "pagina_total": 1488
+    }
+   ]
+  },
+  {
+   "tipo": "Acción centralizada",
+   "codigo": "E77000001000",
+   "numero_proyecto": null,
+   "nombre": "DIRECCION Y COORDINACION DE LOS GASTOS DE LOS TRABAJADORES Y",
+   "ejecutor": null,
+   "monto": 179500000,
+   "porcentaje_del_organo": 0.028466642513706387,
+   "fuentes": {
+    "ingresos_propios": 0,
+    "situado_constitucional": 0,
+    "cfg_fci": 0,
+    "otras_fuentes_ordinarias": 179500000,
+    "otras_fuentes_extraordinarias": 0
+   },
+   "partidas": {
+    "401": 179500000
+   },
+   "pagina_total": 1491,
+   "acciones_especificas": [
+    {
+     "codigo": "E77000001001",
+     "nombre": "ASIGNACION Y CONTROL DE LOS RECURSOS PARA GASTOS DE LOS TRABAJADORES Y TRABAJADORAS",
+     "monto": 179500000,
+     "pagina_total": 1496
+    }
+   ]
+  },
+  {
+   "tipo": "Acción centralizada",
+   "codigo": "E77000002000",
+   "numero_proyecto": null,
+   "nombre": "GESTION ADMINISTRATIVA",
+   "ejecutor": null,
+   "monto": 5512914701,
+   "porcentaje_del_organo": 0.8742850807906604,
+   "fuentes": {
+    "ingresos_propios": 5212914701,
+    "situado_constitucional": 0,
+    "cfg_fci": 0,
+    "otras_fuentes_ordinarias": 300000000,
+    "otras_fuentes_extraordinarias": 0
+   },
+   "partidas": {
+    "402": 2409623526,
+    "403": 917500000,
+    "404": 158500000,
+    "407": 1967291175,
+    "411": 50000000,
+    "498": 10000000
+   },
+   "pagina_total": 1501,
+   "acciones_especificas": [
+    {
+     "codigo": "E77000002001",
+     "nombre": "APOYO INSTITUCIONAL A LAS ACCIONES ESPECIFICAS DE LOS PROYECTOS DEL ORGANISMO",
+     "monto": 4095623526,
+     "pagina_total": 1507
+    },
+    {
+     "codigo": "E77000002003",
+     "nombre": "APOYO INSTITUCIONAL AL SECTOR PÚBLICO",
+     "monto": 1417291175,
+     "pagina_total": 1508
+    }
+   ]
+  },
+  {
+   "tipo": "Acción centralizada",
+   "codigo": "E77000003000",
+   "numero_proyecto": null,
+   "nombre": "PREVISION Y PROTECCION SOCIAL",
+   "ejecutor": null,
+   "monto": 500000,
+   "porcentaje_del_organo": 7.929426884040776e-05,
+   "fuentes": {
+    "ingresos_propios": 0,
+    "situado_constitucional": 0,
+    "cfg_fci": 0,
+    "otras_fuentes_ordinarias": 500000,
+    "otras_fuentes_extraordinarias": 0
+   },
+   "partidas": {
+    "407": 500000
+   },
+   "pagina_total": 1509,
+   "acciones_especificas": [
+    {
+     "codigo": "E77000003001",
+     "nombre": "ASIGNACION Y CONTROL DE LOS RECURSOS PARA GASTOS DE LOS PENSIONADOS, PENSIONADAS, JUBILADOS Y",
+     "monto": 500000,
+     "pagina_total": 1511
+    }
+   ]
+  }
+ ],
+ "transferencias": {
+  "partida_407_total": 1967791175,
+  "con_receptor_nombrado": 1417291175,
+  "con_receptor_en_otras_partidas": 0,
+  "sin_receptor_nombrado": 550500000,
+  "sin_receptor_detalle": [
+   {
+    "proyecto_o_accion": "E77000002000",
+    "partida": "407.01.01.56",
+    "denominacion": "Otras asignaciones",
+    "monto": 550000000,
+    "pagina": 1500
+   },
+   {
+    "proyecto_o_accion": "E77000003000",
+    "partida": "407.01.01.01",
+    "denominacion": "Pensiones del personal empleado, obrero y militar",
+    "monto": 249800,
+    "pagina": 1509
+   },
+   {
+    "proyecto_o_accion": "E77000003000",
+    "partida": "407.01.01.02",
+    "denominacion": "Jubilaciones del personal empleado, obrero y militar",
+    "monto": 250200,
+    "pagina": 1509
+   }
+  ],
+  "n_receptores": 2,
+  "n_por_tipo": {
+   "Ente descentralizado": 2
+  }
+ },
+ "receptores": [
+  {
+   "codigo": "A0288",
+   "tipo": "Ente descentralizado",
+   "nombre": "Servicio de Administración Tributaria Insular Miranda (SATIM)",
+   "monto": 1271041175,
+   "detalle": [
+    {
+     "proyecto_o_accion": "E77000002000",
+     "partida": "407.01.03.02",
+     "monto": 1271041175,
+     "pagina": 1502
+    }
+   ],
+   "porcentaje_del_organo": 0.20157256127535553
+  },
+  {
+   "codigo": "A0582",
+   "tipo": "Ente descentralizado",
+   "nombre": "Corporación de Turismo Insular Miranda, C.A.",
+   "monto": 146250000,
+   "detalle": [
+    {
+     "proyecto_o_accion": "E77000002000",
+     "partida": "407.01.03.07",
+     "monto": 146250000,
+     "pagina": 1502
+    }
+   ],
+   "porcentaje_del_organo": 0.02319357363581927
+  }
+ ],
+ "nota": "Entidad con presupuesto propio dentro de la Distribución General; queda fuera del total de la República (Resumen Nacional). Parte de sus ingresos son transferencias de ministerios, por eso no se suma al total nacional."
+}

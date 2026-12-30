@@ -1,0 +1,604 @@
+{
+ "codigo": "059",
+ "nombre": "Ministerio del Poder Popular para la Energía Eléctrica",
+ "tipo": "Ministerio",
+ "poder": "Ejecutivo",
+ "vicepresidencia": "Vicepresidencia Sectorial de Obras Públicas y Servicios",
+ "ejercicio": 2027,
+ "moneda": "VES",
+ "unidad": "bolívares",
+ "total": 2348458126768,
+ "porcentaje_del_presupuesto_nacional": 0.09041192410636602,
+ "fuentes_de_financiamiento": {
+  "ordinarios": 92885286339,
+  "endeudamiento": 2172866961100,
+  "deuda": 0,
+  "gestion_fiscal": 0,
+  "otras_fuentes": 82705879329
+ },
+ "fuente": {
+  "documento": "Distribución General del Presupuesto de Egresos para el Ejercicio Económico Financiero 2027",
+  "tomo": "Tomo I",
+  "paginas": [
+   1908,
+   1963
+  ],
+  "pagina_total": 1916
+ },
+ "verificacion": {
+  "suma_proyectos_y_acciones": 2348458126768,
+  "diferencia_proyectos": 0,
+  "suma_partidas": 2348458126768,
+  "diferencia_partidas": 0,
+  "cuadra": true
+ },
+ "partidas": [
+  {
+   "codigo": "401",
+   "nombre": "Gastos de personal",
+   "monto": 2675724025,
+   "porcentaje": 0.0011393535164633277
+  },
+  {
+   "codigo": "402",
+   "nombre": "Materiales, suministros y mercancías",
+   "monto": 10440943913,
+   "porcentaje": 0.004445871865456276
+  },
+  {
+   "codigo": "403",
+   "nombre": "Servicios no personales",
+   "monto": 18938409173,
+   "porcentaje": 0.008064188565739282
+  },
+  {
+   "codigo": "404",
+   "nombre": "Activos reales",
+   "monto": 28156176029,
+   "porcentaje": 0.011989217822567334
+  },
+  {
+   "codigo": "407",
+   "nombre": "Transferencias y donaciones",
+   "monto": 2288246173628,
+   "porcentaje": 0.9743610701618661
+  },
+  {
+   "codigo": "411",
+   "nombre": "Disminución de pasivos",
+   "monto": 700000,
+   "porcentaje": 2.9806790762897506e-07
+  }
+ ],
+ "proyectos_y_acciones": [
+  {
+   "tipo": "Proyecto",
+   "codigo": "0590024000",
+   "numero_proyecto": "1408",
+   "nombre": "VIRTUALIZACIÓN Y EMULACIÓN DE LA PLATAFORMA DEL SISTEMA DE SUPERVISIÓN Y CONTROL SCADA .",
+   "ejecutor": "CENTRO NACIONAL DEL DESPACHO",
+   "monto": 28777007906,
+   "porcentaje_del_organo": 0.012253575049091275,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 28777007906
+   },
+   "partidas": {
+    "403": 5755401582,
+    "404": 23021606324
+   },
+   "pagina_total": 1917,
+   "acciones_especificas": [
+    {
+     "codigo": "0590024001",
+     "nombre": "VIRTUALIZAR/ EMULAR TODOS LOS SISTEMAS SCADA, SERVICIOS AUXILIARES (UPS, BANCO DE BATERÍAS, TRANSFER ELÉCTRICO) Y CLIMATIZACIÓN DE LAS ÁREAS EN CADA",
+     "monto": 11510803164,
+     "pagina_total": 1919
+    },
+    {
+     "codigo": "0590024002",
+     "nombre": "INSTALAR Y PONER EN MARCHA TODOS LOS EQUIPOS, SOFTWARE Y LICENCIAS QUE ESTÉN CONTEMPLADOS EN ESTE PROYECTO, EN LOS DESPACHOS Y SUS CED",
+     "monto": 10071952768,
+     "pagina_total": 1920
+    },
+    {
+     "codigo": "0590024003",
+     "nombre": "CAPACITAR AL PERSONAL TÉCNICO ESPECIALIZADO EN LOS DESPACHOS PARA EL MANEJO DE LA NUEVA HERRAMIENTA TECNOLÓGICA Y SUS SERVICIOS AUXILIARES. (UPS,",
+     "monto": 4316551185,
+     "pagina_total": 1921
+    },
+    {
+     "codigo": "0590024004",
+     "nombre": "LEVANTAR LA INGENIERÍA DE DETALLES Y FACTIBILIDAD TÉCNICA PARA EL PROYECTO DE MODERNIZACIÓN SCADA.",
+     "monto": 2877700789,
+     "pagina_total": 1922
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "0590025000",
+   "numero_proyecto": "1417",
+   "nombre": "ACTUALIZACIÓN Y OPTIMIZACIÓN DE LA PLATAFORMA TECNOLÓGICA DEL MPPEE.",
+   "ejecutor": "OFICINA DE TECNOLOGÍAS DE LA INFORMACIÓN Y COMUNICACIÓN",
+   "monto": 3613800000,
+   "porcentaje_del_organo": 0.0015387968636994143,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 3613800000
+   },
+   "partidas": {
+    "402": 654222414,
+    "403": 1090370689,
+    "404": 1869206897
+   },
+   "pagina_total": 1923,
+   "acciones_especificas": [
+    {
+     "codigo": "0590025001",
+     "nombre": "GESTIONAR LA ADQUISICIÓN DE EQUIPOS TECNOLÓGICOS PARA EL FORTALECIMIENTO DE LA INFRAESTRUCTURA DIGITAL INSTITUCIONAL.",
+     "monto": 1806900000,
+     "pagina_total": 1925
+    },
+    {
+     "codigo": "0590025002",
+     "nombre": "ADECUAR LA INFRAESTRUCTURA FÍSICA DE SOPORTE TECNOLÓGICO EN SEDES CRÍTICAS DEL MPPEE, A FIN DE OPTIMIZAR LAS CONDICIONES OPERATIVAS, ENERGÉTICAS Y",
+     "monto": 614346000,
+     "pagina_total": 1926
+    },
+    {
+     "codigo": "0590025003",
+     "nombre": "ADQUIRIR HERRAMIENTAS TÉCNICAS, EQUIPOS DE DIAGNÓSTICO Y CONSUMIBLES ESPECIALIZADOS COMO DOTACIÓN INICIAL.",
+     "monto": 144552000,
+     "pagina_total": 1927
+    },
+    {
+     "codigo": "0590025004",
+     "nombre": "HOMOLOGAR Y MIGRAR LA INFRAESTRUCTURA DE SERVIDORES A PLATAFORMAS Y ESTÁNDARES ABIERTOS.",
+     "monto": 108414000,
+     "pagina_total": 1928
+    },
+    {
+     "codigo": "0590025005",
+     "nombre": "IMPLEMENTAR LA INTEROPERABILIDAD E INTEGRACIÓN DIGITAL CON EL CNTI, SAIME Y CND.",
+     "monto": 108414000,
+     "pagina_total": 1929
+    },
+    {
+     "codigo": "0590025006",
+     "nombre": "DESARROLLAR E IMPLEMENTAR SISTEMAS DE GESTIÓN CON ARQUITECTURA API Y AGENTE DE IA OPENCLAW.",
+     "monto": 289104000,
+     "pagina_total": 1930
+    },
+    {
+     "codigo": "0590025007",
+     "nombre": "REPOTENCIAR EQUIPOS DE CÓMPUTO Y ESTACIONES DE TRABAJO INSTITUCIONALES.",
+     "monto": 361380000,
+     "pagina_total": 1931
+    },
+    {
+     "codigo": "0590025008",
+     "nombre": "ADQUIRIR E IMPLEMENTAR CERTIFICADOS DIGITALES SSL/TLS PARA EL BLINDAJE DE LOS PORTALES DEL MPPEE.",
+     "monto": 180690000,
+     "pagina_total": 1932
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "0599999000",
+   "numero_proyecto": null,
+   "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DE LOS ENTES DESCENTRALIZADOS",
+   "ejecutor": "OFICINA DE GESTIÓN ADMINISTRATIVA",
+   "monto": 2198467611314,
+   "porcentaje_del_organo": 0.9361323441349069,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 2172866961100,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 25600650214
+   },
+   "partidas": {
+    "407": 2198467611314
+   },
+   "pagina_total": 1933,
+   "acciones_especificas": [
+    {
+     "codigo": "0599999001",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE FUNDACIÓN \"INSTITUTO PARA EL DESARROLLO ENERGÉTICO LUIS ZAMBRANO\"",
+     "monto": 87553757,
+     "pagina_total": 1935
+    },
+    {
+     "codigo": "0599999002",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE FUNDACIÓN PARA EL DESARROLLO DEL SERVICIO ELÉCTRICO (FUNDELEC)",
+     "monto": 3224209942,
+     "pagina_total": 1936
+    },
+    {
+     "codigo": "0599999003",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE CORPORACIÓN INDUSTRIAL PARA LA ENERGÍA ELÉCTRICA, S.A. (CORPOELEC INDUSTRIAL)",
+     "monto": 2878656207,
+     "pagina_total": 1937
+    },
+    {
+     "codigo": "0599999004",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE UNIVERSIDAD NACIONAL EXPERIMENTAL DE ESPECIALIDADES ELÉCTRICAS (UNEXEE)",
+     "monto": 965497591,
+     "pagina_total": 1938
+    },
+    {
+     "codigo": "0599999005",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE CORPORACIÓN ELÉCTRICA NACIONAL, S.A. (CORPOELEC)",
+     "monto": 2191311693817,
+     "pagina_total": 1939
+    }
+   ]
+  },
+  {
+   "tipo": "Acción centralizada",
+   "codigo": "0590001000",
+   "numero_proyecto": null,
+   "nombre": "DIRECCIÓN Y COORDINACIÓN DE LOS GASTOS DE LOS TRABAJADORES Y TRABAJADORAS",
+   "ejecutor": null,
+   "monto": 3065163259,
+   "porcentaje_del_organo": 0.0013051811416447715,
+   "fuentes": {
+    "ordinarios": 3065163259,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 0
+   },
+   "partidas": {
+    "401": 2675724025,
+    "403": 389439234
+   },
+   "pagina_total": 1943,
+   "acciones_especificas": [
+    {
+     "codigo": "0590001001",
+     "nombre": "ASIGNACIÓN Y CONTROL DE LOS RECURSOS PARA GASTOS DE LOS TRABAJADORES Y TRABAJADORAS",
+     "monto": 3065163259,
+     "pagina_total": 1949
+    }
+   ]
+  },
+  {
+   "tipo": "Acción centralizada",
+   "codigo": "0590002000",
+   "numero_proyecto": null,
+   "nombre": "GESTIÓN ADMINISTRATIVA",
+   "ejecutor": null,
+   "monto": 114200750048,
+   "porcentaje_del_organo": 0.04862796945209562,
+   "fuentes": {
+    "ordinarios": 89486328839,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 24714421209
+   },
+   "partidas": {
+    "402": 9786721499,
+    "403": 11661636902,
+    "404": 3265362808,
+    "407": 89486328839,
+    "411": 700000
+   },
+   "pagina_total": 1953,
+   "acciones_especificas": [
+    {
+     "codigo": "0590002001",
+     "nombre": "APOYO INSTITUCIONAL A LAS ACCIONES ESPECÍFICAS DE LOS PROYECTOS DEL ORGANISMO",
+     "monto": 24714421209,
+     "pagina_total": 1958
+    },
+    {
+     "codigo": "0590002002",
+     "nombre": "APOYO INSTITUCIONAL AL SECTOR PRIVADO Y AL SECTOR EXTERNO",
+     "monto": 150000000,
+     "pagina_total": 1959
+    },
+    {
+     "codigo": "0590002003",
+     "nombre": "APOYO INSTITUCIONAL AL SECTOR PÚBLICO",
+     "monto": 89336328839,
+     "pagina_total": 1960
+    }
+   ]
+  },
+  {
+   "tipo": "Acción centralizada",
+   "codigo": "0590003000",
+   "numero_proyecto": null,
+   "nombre": "PREVISIÓN Y PROTECCIÓN SOCIAL",
+   "ejecutor": null,
+   "monto": 333794241,
+   "porcentaje_del_organo": 0.00014213335856210263,
+   "fuentes": {
+    "ordinarios": 333794241,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 0
+   },
+   "partidas": {
+    "403": 41560766,
+    "407": 292233475
+   },
+   "pagina_total": 1961,
+   "acciones_especificas": [
+    {
+     "codigo": "0590003001",
+     "nombre": "ASIGNACIÓN Y CONTROL DE LOS RECURSOS PARA GASTOS DE LOS PENSIONADOS, PENSIONADAS, JUBILADOS Y",
+     "monto": 333794241,
+     "pagina_total": 1963
+    }
+   ]
+  }
+ ],
+ "transferencias": {
+  "partida_407_total": 2288246173628,
+  "con_receptor_nombrado": 2287953940153,
+  "con_receptor_en_otras_partidas": 0,
+  "sin_receptor_nombrado": 292233475,
+  "sin_receptor_detalle": [
+   {
+    "proyecto_o_accion": "0590003000",
+    "partida": "407.01.01.01",
+    "denominacion": "Pensiones del personal empleado, obrero y militar",
+    "monto": 88126,
+    "pagina": 1961
+   },
+   {
+    "proyecto_o_accion": "0590003000",
+    "partida": "407.01.01.02",
+    "denominacion": "Jubilaciones del personal empleado, obrero y militar",
+    "monto": 255951,
+    "pagina": 1961
+   },
+   {
+    "proyecto_o_accion": "0590003000",
+    "partida": "407.01.01.09",
+    "denominacion": "Aguinaldos al personal pensionado",
+    "monto": 39648,
+    "pagina": 1961
+   },
+   {
+    "proyecto_o_accion": "0590003000",
+    "partida": "407.01.01.10",
+    "denominacion": "Aportes a caja de ahorro del personal pensionado",
+    "monto": 13356,
+    "pagina": 1961
+   },
+   {
+    "proyecto_o_accion": "0590003000",
+    "partida": "407.01.01.11",
+    "denominacion": "Aportes a los servicios de salud, accidentes personales y gastos funerarios al",
+    "monto": 1924528,
+    "pagina": 1961
+   },
+   {
+    "proyecto_o_accion": "0590003000",
+    "partida": "407.01.01.12",
+    "denominacion": "Otras subvenciones socio - económicas del personal pensionado",
+    "monto": 91623859,
+    "pagina": 1961
+   },
+   {
+    "proyecto_o_accion": "0590003000",
+    "partida": "407.01.01.13",
+    "denominacion": "Aguinaldos al personal jubilado",
+    "monto": 113823,
+    "pagina": 1961
+   },
+   {
+    "proyecto_o_accion": "0590003000",
+    "partida": "407.01.01.14",
+    "denominacion": "Aportes a caja de ahorro del personal jubilado",
+    "monto": 38415,
+    "pagina": 1961
+   },
+   {
+    "proyecto_o_accion": "0590003000",
+    "partida": "407.01.01.15",
+    "denominacion": "Aportes a los servicios de salud, accidentes personales y gastos funerarios del",
+    "monto": 4075472,
+    "pagina": 1961
+   },
+   {
+    "proyecto_o_accion": "0590003000",
+    "partida": "407.01.01.16",
+    "denominacion": "Otras subvenciones socio - económicas del personal jubilado",
+    "monto": 194060297,
+    "pagina": 1961
+   }
+  ],
+  "n_receptores": 9,
+  "n_por_tipo": {
+   "Ente descentralizado": 8,
+   "Sector privado": 1
+  }
+ },
+ "receptores": [
+  {
+   "codigo": "A1291",
+   "tipo": "Ente descentralizado",
+   "nombre": "Corporación Eléctrica Nacional, S.A. (CORPOELEC)",
+   "monto": 2254840000573,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0599999000",
+     "partida": "407.01.03.07",
+     "monto": 18444732717,
+     "pagina": 1934
+    },
+    {
+     "proyecto_o_accion": "0599999000",
+     "partida": "407.03.03.05",
+     "monto": 2172866961100,
+     "pagina": 1934
+    },
+    {
+     "proyecto_o_accion": "0590002000",
+     "partida": "407.01.03.07",
+     "monto": 63528306756,
+     "pagina": 1954
+    }
+   ],
+   "porcentaje_del_organo": 0.9601363442984443
+  },
+  {
+   "codigo": "A0874",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fondo Autoadministrado de Salud para el Ministerio del Poder Popular para la Energía Eléctrica, sus Órganos Integrados y Entes Adscritos (FASMEE)",
+   "monto": 17058960419,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0590002000",
+     "partida": "407.01.03.02",
+     "monto": 17058960419,
+     "pagina": 1954
+    }
+   ],
+   "porcentaje_del_organo": 0.007263898054881191
+  },
+  {
+   "codigo": "A0522",
+   "tipo": "Ente descentralizado",
+   "nombre": "Corporación Industrial para la Energía Eléctrica, S.A. (Corpoelec Industrial)",
+   "monto": 7070308192,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0599999000",
+     "partida": "407.01.03.07",
+     "monto": 2878656207,
+     "pagina": 1934
+    },
+    {
+     "proyecto_o_accion": "0590002000",
+     "partida": "407.01.03.07",
+     "monto": 4191651985,
+     "pagina": 1954
+    }
+   ],
+   "porcentaje_del_organo": 0.003010617098687774
+  },
+  {
+   "codigo": "A0364",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fundación para el Desarrollo del Servicio Eléctrico (FUNDELEC)",
+   "monto": 4620082046,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0599999000",
+     "partida": "407.01.03.02",
+     "monto": 3224209942,
+     "pagina": 1934
+    },
+    {
+     "proyecto_o_accion": "0590002000",
+     "partida": "407.01.03.02",
+     "monto": 1395872104,
+     "pagina": 1954
+    }
+   ],
+   "porcentaje_del_organo": 0.0019672831264648774
+  },
+  {
+   "codigo": "A0740",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fondo para la Energía Eléctrica",
+   "monto": 1840039376,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0590002000",
+     "partida": "407.01.03.02",
+     "monto": 1840039376,
+     "pagina": 1954
+    }
+   ],
+   "porcentaje_del_organo": 0.000783509552513207
+  },
+  {
+   "codigo": "A0896",
+   "tipo": "Ente descentralizado",
+   "nombre": "Universidad Nacional Experimental de Especialidades Eléctricas (UNEXEE)",
+   "monto": 1610208560,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0599999000",
+     "partida": "407.01.03.02",
+     "monto": 965497591,
+     "pagina": 1934
+    },
+    {
+     "proyecto_o_accion": "0590002000",
+     "partida": "407.01.03.02",
+     "monto": 644710969,
+     "pagina": 1954
+    }
+   ],
+   "porcentaje_del_organo": 0.0006856449947506642
+  },
+  {
+   "codigo": "A0897",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fundación Servicio de Alimentación para los Trabajadores y Trabajadoras del Sector Eléctrico Nacional",
+   "monto": 408327271,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0590002000",
+     "partida": "407.01.03.02",
+     "monto": 408327271,
+     "pagina": 1954
+    }
+   ],
+   "porcentaje_del_organo": 0.00017387036470688496
+  },
+  {
+   "codigo": "A0292",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fundación \"Instituto para el Desarrollo Energético Luis Zambrano\"",
+   "monto": 356013716,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0599999000",
+     "partida": "407.01.03.02",
+     "monto": 87553757,
+     "pagina": 1934
+    },
+    {
+     "proyecto_o_accion": "0590002000",
+     "partida": "407.01.03.02",
+     "monto": 268459959,
+     "pagina": 1954
+    }
+   ],
+   "porcentaje_del_organo": 0.0001515946620219088
+  },
+  {
+   "codigo": "S2288",
+   "tipo": "Sector privado",
+   "nombre": "Asociación Civil del Ministerio del Poder Popular para la Energía Eléctrica (ASOELEC)",
+   "monto": 150000000,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0590002000",
+     "partida": "407.01.01.73",
+     "monto": 150000000,
+     "pagina": 1954
+    }
+   ],
+   "porcentaje_del_organo": 6.387169449192322e-05
+  }
+ ]
+}

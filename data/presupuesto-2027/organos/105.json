@@ -1,0 +1,279 @@
+{
+ "codigo": "105",
+ "nombre": "Vicepresidencia Sectorial de Ciencia, Tecnología, Educación y Salud",
+ "tipo": "Vicepresidencia sectorial",
+ "poder": "Ejecutivo",
+ "vicepresidencia": null,
+ "ejercicio": 2027,
+ "moneda": "VES",
+ "unidad": "bolívares",
+ "total": 29687458390,
+ "porcentaje_del_presupuesto_nacional": 0.0011429202012477426,
+ "fuentes_de_financiamiento": {
+  "ordinarios": 15936802391,
+  "endeudamiento": 0,
+  "deuda": 0,
+  "gestion_fiscal": 0,
+  "otras_fuentes": 13750655999
+ },
+ "fuente": {
+  "documento": "Distribución General del Presupuesto de Egresos para el Ejercicio Económico Financiero 2027",
+  "tomo": "Tomo II",
+  "paginas": [
+   1081,
+   1121
+  ],
+  "pagina_total": 1087
+ },
+ "verificacion": {
+  "suma_proyectos_y_acciones": 29687458390,
+  "diferencia_proyectos": 0,
+  "suma_partidas": 29687458390,
+  "diferencia_partidas": 0,
+  "cuadra": true
+ },
+ "partidas": [
+  {
+   "codigo": "401",
+   "nombre": "Gastos de personal",
+   "monto": 43964251,
+   "porcentaje": 0.0014809031619496614
+  },
+  {
+   "codigo": "402",
+   "nombre": "Materiales, suministros y mercancías",
+   "monto": 14865686861,
+   "porcentaje": 0.5007396276808727
+  },
+  {
+   "codigo": "403",
+   "nombre": "Servicios no personales",
+   "monto": 8913272278,
+   "porcentaje": 0.30023696070265044
+  },
+  {
+   "codigo": "404",
+   "nombre": "Activos reales",
+   "monto": 5864535000,
+   "porcentaje": 0.19754250845452723
+  }
+ ],
+ "proyectos_y_acciones": [
+  {
+   "tipo": "Proyecto",
+   "codigo": "1050032000",
+   "numero_proyecto": "1881",
+   "nombre": "PLAN DE FORTALECIMIENTO LOGÍSTICO, DOTACIÓN Y EQUIPAMIENTO PARA OPTIMIZAR LA",
+   "ejecutor": "DIRECCION GENERAL DE PROYECTOS ESTRATEGICOS Y EMBLEMATICOS",
+   "monto": 1036910178,
+   "porcentaje_del_organo": 0.03492754968708522,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 1036910178
+   },
+   "partidas": {
+    "402": 301035000,
+    "403": 589100178,
+    "404": 146775000
+   },
+   "pagina_total": 1089,
+   "acciones_especificas": [
+    {
+     "codigo": "1050032001",
+     "nombre": "GESTIONAR Y ASEGURAR, LA DOTACIÓN DIRECTA DE INSUMOS Y EQUIPOS MÉDICO-QUIRÚRGICOS A LOS ESTABLECIMIENTOS DE SALUD PRIORIZADOS",
+     "monto": 248449422,
+     "pagina_total": 1091
+    },
+    {
+     "codigo": "1050032002",
+     "nombre": "REPARAR EQUIPOS TECNOLÓGICOS EN LOS ESTABLECIMIENTO DE SALUD PRIORIZADOS",
+     "monto": 597858844,
+     "pagina_total": 1092
+    },
+    {
+     "codigo": "1050032003",
+     "nombre": "ACONDICIONAR ESPACIOS EN ESTABLECIMIENTOS DE SALUD PRIORIZADOS.",
+     "monto": 190601912,
+     "pagina_total": 1094
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "1050033000",
+   "numero_proyecto": "1884",
+   "nombre": "FORTALECIMIENTO DEL SISTEMA NACIONAL INTEGRADO DE GESTIÓN DE INSUMOS PARA",
+   "ejecutor": "DIRECCION GENERAL DE PROYECTOS ESTRATEGICOS Y EMBLEMATICOS",
+   "monto": 1826854290,
+   "porcentaje_del_organo": 0.061536230754444185,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 1826854290
+   },
+   "partidas": {
+    "402": 660158400,
+    "403": 1166695890
+   },
+   "pagina_total": 1095,
+   "acciones_especificas": [
+    {
+     "codigo": "1050033001",
+     "nombre": "DESARROLLAR E IMPLEMENTAR UN SISTEMA INTEGRADO DE GESTIÓN DE ALMACENES E IMAGENOLOGIA EN LA RED HOSPITALARIA PRIORIZADA",
+     "monto": 995799890,
+     "pagina_total": 1097
+    },
+    {
+     "codigo": "1050033002",
+     "nombre": "IMPULSAR LA PRODUCCIÓN NACIONAL DE INSUMOS PARA LA SALUD APOYANDO A LA INDUSTRIA FAMACEUTICA NACIONAL",
+     "monto": 831054400,
+     "pagina_total": 1098
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "1050034000",
+   "numero_proyecto": "1886",
+   "nombre": "APOYAR EL PLAN VENEZUELA RENACE ECOLÓGICA CON ÉNFASIS EN LA MITIGACIÓN DE",
+   "ejecutor": "DIRECCION GENERAL DE PROYECTOS ESTRATEGICOS Y EMBLEMATICOS",
+   "monto": 891373746,
+   "porcentaje_del_organo": 0.03002526300130336,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 891373746
+   },
+   "partidas": {
+    "402": 161181680,
+    "403": 730192066
+   },
+   "pagina_total": 1099,
+   "acciones_especificas": [
+    {
+     "codigo": "1050034001",
+     "nombre": "FORMULAR, DIAGNOSTICAR E IMPLEMENTAR PLANES ESTRATÉGICOS Y MEDIDAS DE ADAPTACIÓN PREVENTIVA ORIENTADOS A LA MITIGACIÓN DE RIESGOS POR FENÓMENOS",
+     "monto": 412479644,
+     "pagina_total": 1101
+    },
+    {
+     "codigo": "1050034002",
+     "nombre": "FORMULAR E IMPLEMENTAR PLANES PARA LA REDUCCIÓN Y MANEJO INTEGRAL DE RESÍDUOS SÓLIDOS.",
+     "monto": 478894102,
+     "pagina_total": 1102
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "1050035000",
+   "numero_proyecto": "1891",
+   "nombre": "PROMOVER LA INVESTIGACIÓN EN CIENCIA Y TECNOLOGÍA ORIENTADA A LAS",
+   "ejecutor": "DIRECCION GENERAL DE PROYECTOS ESTRATEGICOS Y EMBLEMATICOS",
+   "monto": 304263854,
+   "porcentaje_del_organo": 0.010248902078545364,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 304263854
+   },
+   "partidas": {
+    "402": 75218000,
+    "403": 229045854
+   },
+   "pagina_total": 1103,
+   "acciones_especificas": [
+    {
+     "codigo": "1050035001",
+     "nombre": "REALIZAR MESAS TÉCNICAS INTERMINISTERIALES PARA IDENTIFICAR LAS LÍNEAS DE INVESTIGACIÓN PRIORITARIAS POR SECTOR PARA EL PAÍS.",
+     "monto": 239800334,
+     "pagina_total": 1105
+    },
+    {
+     "codigo": "1050035002",
+     "nombre": "ESTABLECER A PARTIR DE LAS LÍNEAS ESTRATÉGICAS FORMULADAS, LA AGENDA DE PROYECTOS PRIORIZADOS PARA SU FINANCIAMIENTO.",
+     "monto": 64463520,
+     "pagina_total": 1106
+    }
+   ]
+  },
+  {
+   "tipo": "Acción centralizada",
+   "codigo": "1050001000",
+   "numero_proyecto": null,
+   "nombre": "DIRECCIÓN Y COORDINACIÓN DE LOS GASTOS DE LOS TRABAJADORES Y",
+   "ejecutor": null,
+   "monto": 43964635,
+   "porcentaje_del_organo": 0.0014809160967046327,
+   "fuentes": {
+    "ordinarios": 43964635,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 0
+   },
+   "partidas": {
+    "401": 43964251,
+    "403": 384
+   },
+   "pagina_total": 1109,
+   "acciones_especificas": [
+    {
+     "codigo": "1050001001",
+     "nombre": "ASIGNACIÓN Y CONTROL DE LOS RECURSOS PARA GASTOS DE LOS TRABAJADORES Y TRABAJADORAS",
+     "monto": 43964635,
+     "pagina_total": 1113
+    }
+   ]
+  },
+  {
+   "tipo": "Acción centralizada",
+   "codigo": "1050002000",
+   "numero_proyecto": null,
+   "nombre": "GESTIÓN ADMINISTRATIVA",
+   "ejecutor": null,
+   "monto": 25584091687,
+   "porcentaje_del_organo": 0.8617811383819173,
+   "fuentes": {
+    "ordinarios": 15892837756,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 9691253931
+   },
+   "partidas": {
+    "402": 13668093781,
+    "403": 6198237906,
+    "404": 5717760000
+   },
+   "pagina_total": 1116,
+   "acciones_especificas": [
+    {
+     "codigo": "1050002001",
+     "nombre": "APOYO INSTITUCIONAL A LAS ACCIONES ESPECÍFICAS DE LOS PROYECTOS DEL ORGANISMO",
+     "monto": 25584091687,
+     "pagina_total": 1121
+    }
+   ]
+  }
+ ],
+ "transferencias": {
+  "partida_407_total": 0,
+  "con_receptor_nombrado": 0,
+  "con_receptor_en_otras_partidas": 0,
+  "sin_receptor_nombrado": 0,
+  "sin_receptor_detalle": [],
+  "n_receptores": 0,
+  "n_por_tipo": {}
+ },
+ "receptores": []
+}

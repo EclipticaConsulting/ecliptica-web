@@ -1,0 +1,1457 @@
+{
+ "codigo": "008",
+ "nombre": "Ministerio del Poder Popular para la Defensa",
+ "tipo": "Ministerio",
+ "poder": "Ejecutivo",
+ "vicepresidencia": "Vicepresidencia Sectorial de Defensa y Soberanía (no figura en el presupuesto 2027)",
+ "ejercicio": 2027,
+ "moneda": "VES",
+ "unidad": "bolívares",
+ "total": 678205675562,
+ "porcentaje_del_presupuesto_nacional": 0.026109846017056845,
+ "fuentes_de_financiamiento": {
+  "ordinarios": 453527082928,
+  "endeudamiento": 0,
+  "deuda": 0,
+  "gestion_fiscal": 0,
+  "otras_fuentes": 224678592634
+ },
+ "fuente": {
+  "documento": "Distribución General del Presupuesto de Egresos para el Ejercicio Económico Financiero 2027",
+  "tomo": "Tomo I",
+  "paginas": [
+   246,
+   512
+  ],
+  "pagina_total": 257
+ },
+ "verificacion": {
+  "suma_proyectos_y_acciones": 678205675562,
+  "diferencia_proyectos": 0,
+  "suma_partidas": 678205675562,
+  "diferencia_partidas": 0,
+  "cuadra": true
+ },
+ "partidas": [
+  {
+   "codigo": "401",
+   "nombre": "Gastos de personal",
+   "monto": 274897842817,
+   "porcentaje": 0.405331085719983
+  },
+  {
+   "codigo": "402",
+   "nombre": "Materiales, suministros y mercancías",
+   "monto": 99181660335,
+   "porcentaje": 0.14624127150338634
+  },
+  {
+   "codigo": "403",
+   "nombre": "Servicios no personales",
+   "monto": 132072581816,
+   "porcentaje": 0.19473824324244574
+  },
+  {
+   "codigo": "404",
+   "nombre": "Activos reales",
+   "monto": 29157492211,
+   "porcentaje": 0.04299210882722035
+  },
+  {
+   "codigo": "406",
+   "nombre": "Gastos de defensa y seguridad del estado",
+   "monto": 50170035381,
+   "porcentaje": 0.07397466165323113
+  },
+  {
+   "codigo": "407",
+   "nombre": "Transferencias y donaciones",
+   "monto": 92726063002,
+   "porcentaje": 0.13672262905373342
+  }
+ ],
+ "proyectos_y_acciones": [
+  {
+   "tipo": "Proyecto",
+   "codigo": "0080053000",
+   "numero_proyecto": "1478",
+   "nombre": "CONSOLIDACIÓN DE LA FUSIÓN POPULAR MILITAR Y POLICIAL A NIVEL NACIONAL",
+   "ejecutor": "COMANDO ESTRATÉGICO OPERACIONAL",
+   "monto": 262325180600,
+   "porcentaje_del_organo": 0.3867929597944198,
+   "fuentes": {
+    "ordinarios": 211367752982,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 50957427618
+   },
+   "partidas": {
+    "401": 211367752982,
+    "402": 23945696659,
+    "403": 23440518106,
+    "404": 2771212853,
+    "406": 800000000
+   },
+   "pagina_total": 262,
+   "acciones_especificas": [
+    {
+     "codigo": "0080053001",
+     "nombre": "DESPLIEGUE DE SEGURIDAD CONJUNTO EN EL TERRITORIO NACIONAL EN PERFECTA UNIÓN POPULAR-MILITAR",
+     "monto": 4860727648,
+     "pagina_total": 265
+    },
+    {
+     "codigo": "0080053002",
+     "nombre": "DESPLIEGUE DE SEGURIDAD PARA LA DEFENSA TERRESTRE",
+     "monto": 14617301563,
+     "pagina_total": 268
+    },
+    {
+     "codigo": "0080053003",
+     "nombre": "DESPLIEGUE DE SEGURIDAD PARA LA DEFENSA NAVAL",
+     "monto": 6229218055,
+     "pagina_total": 270
+    },
+    {
+     "codigo": "0080053004",
+     "nombre": "DESPLIEGUE DE SEGURIDAD PARA LA DEFENSA AÉREA",
+     "monto": 8802727909,
+     "pagina_total": 273
+    },
+    {
+     "codigo": "0080053005",
+     "nombre": "DESPLIEGUE DE SEGURIDAD PARA LA DEFENSA DEL ORDEN INTERNO",
+     "monto": 7820403646,
+     "pagina_total": 275
+    },
+    {
+     "codigo": "0080053006",
+     "nombre": "DESPLIEGUE DE SEGURIDAD DEL PUEBLO EN ARMAS",
+     "monto": 1491820433,
+     "pagina_total": 277
+    },
+    {
+     "codigo": "0080053007",
+     "nombre": "DESPLIEGUE DE SEGURIDAD PARA LA DEFENSA AEROESPACIAL INTEGRAL",
+     "monto": 2647367115,
+     "pagina_total": 279
+    },
+    {
+     "codigo": "0080053008",
+     "nombre": "ACTUALIZACIÓN DE LOS PLANES ESTRATÉGICOS, GEODÉSICOS Y CARTOGRÁFICOS MILITARES",
+     "monto": 2634344461,
+     "pagina_total": 281
+    },
+    {
+     "codigo": "0080053009",
+     "nombre": "DESPLIEGUE DE SEGURIDAD DE LOS SISTEMAS DE INTELIGENCIA",
+     "monto": 1853516788,
+     "pagina_total": 283
+    },
+    {
+     "codigo": "0080053010",
+     "nombre": "ADMINISTRACION DEL PERSONAL PARA LA DEFENSA Y SEGURIDAD NACIONAL",
+     "monto": 211367752982,
+     "pagina_total": 284
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "0080054000",
+   "numero_proyecto": "1473",
+   "nombre": "REHABILITACIÓN, ADECUACIÓN Y MANTENIMIENTO DE LOS SERVICIOS MÉDICOS DE LA RED SANITARIA MILITAR",
+   "ejecutor": "OFICINA DE GESTIÓN ADMINISTRATIVA",
+   "monto": 28611098592,
+   "porcentaje_del_organo": 0.042186462931456906,
+   "fuentes": {
+    "ordinarios": 5755438062,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 22855660530
+   },
+   "partidas": {
+    "401": 5755438062,
+    "402": 10429532501,
+    "403": 6388248774,
+    "404": 6037879255
+   },
+   "pagina_total": 290,
+   "acciones_especificas": [
+    {
+     "codigo": "0080054001",
+     "nombre": "MODERNIZACIÓN Y REORGANIZACIÓN DEL FLUJO DE ATENCIÓN AMBULATORIA EN DIGESALUD",
+     "monto": 7155179923,
+     "pagina_total": 295
+    },
+    {
+     "codigo": "0080054002",
+     "nombre": "REHABILITACIÓN, ADECUACIÓN Y MANTENIMIENTO DE LOS HOSPITALES MILITARES TIPO I Y TIPO II DE LA RED SANITARIA MILITAR",
+     "monto": 6612336370,
+     "pagina_total": 299
+    },
+    {
+     "codigo": "0080054003",
+     "nombre": "ADECUACIÓN FÍSICA Y TECNOLÓGICA DE LA INFRAESTRUCTURA DEL HOSPITAL MILITAR TIPO II CNEL. NELSON SAYAGO MORA",
+     "monto": 567681067,
+     "pagina_total": 302
+    },
+    {
+     "codigo": "0080054004",
+     "nombre": "OPTIMIZACIÓN Y ADECUACIÓN DE LA INFRAESTRUCTURA Y SERVICIOS ASISTENCIALES EN EL HOSPITAL MILITAR TIPO III CNEL. (F) ELBANO PAREDES VIVAS",
+     "monto": 1323029177,
+     "pagina_total": 305
+    },
+    {
+     "codigo": "0080054005",
+     "nombre": "INTERVENCIÓN INTEGRAL DE LA INFRAESTRUCTURA Y ACTUALIZACIÓN TECNOLÓGICA EN EL HOSPITAL MILITAR UNIVERSITARIO TIPO IV DR. CARLOS ARVELO",
+     "monto": 4789677039,
+     "pagina_total": 307
+    },
+    {
+     "codigo": "0080054006",
+     "nombre": "ADECUACIÓN E INTEGRACIÓN FUNCIONAL DE LAS ÁREAS DE ODONTOLOGÍA Y ENFERMERÍA EN LOS SERVICIOS DEL EJÉRCITO BOLIVARIANO Y LA ARMADA BOLIVARIANA",
+     "monto": 716352942,
+     "pagina_total": 310
+    },
+    {
+     "codigo": "0080054007",
+     "nombre": "MODERNIZACIÓN Y MEJORA OPERATIVA DE LOS SERVICIOS DE ODONTOLOGÍA Y ENFERMERÍA EN LA SANIDAD AERONÁUTICA Y DE GUARDIA NACIONAL BOLIVARIANA",
+     "monto": 471864344,
+     "pagina_total": 312
+    },
+    {
+     "codigo": "0080054008",
+     "nombre": "DESARROLLO DE INFRAESTRUCTURA EN LOS AMBULATORIOS MILITARES ESPECIALIZADOS EN ZONAS FRONTERIZA Y DE DIFÍCIL ACCESO",
+     "monto": 720261589,
+     "pagina_total": 314
+    },
+    {
+     "codigo": "0080054009",
+     "nombre": "HABILITACIÓN, EQUIPAMIENTO Y PUESTA EN MARCHA DE LOS SERVICIOS DE ATENCIÓN GERIÁTRICA EN LAS CASAS DE AÑOS DORADOS DE LA RED SANITARIA MILITAR",
+     "monto": 499278079,
+     "pagina_total": 316
+    },
+    {
+     "codigo": "0080054010",
+     "nombre": "ADMINISTRACIÓN DE LOS RECURSOS DEL TALENTO HUMANO REQUERIDO A LA RED SANITARIA MILITAR",
+     "monto": 5755438062,
+     "pagina_total": 318
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "0080055000",
+   "numero_proyecto": "1710",
+   "nombre": "APRESTO OPERACIONAL Y LOGÍSTICO PARA LA EJECUCIÓN DE LAS ACTIVIDADES DE CONTRAINTELIGENCIA MILITAR FASE I",
+   "ejecutor": "DIRECCIÓN GENERAL DE CONTRAINTELIGENCIA MILITAR (DGCIM)",
+   "monto": 8268502161,
+   "porcentaje_del_organo": 0.012191732477243348,
+   "fuentes": {
+    "ordinarios": 3354016152,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 4914486009
+   },
+   "partidas": {
+    "402": 1350000000,
+    "403": 219344103,
+    "406": 6699158058
+   },
+   "pagina_total": 319,
+   "acciones_especificas": [
+    {
+     "codigo": "0080055001",
+     "nombre": "CAPACIDAD LOGÍSTICA PARA LA CONTRAINTELIGENCIA MILITAR",
+     "monto": 1480406364,
+     "pagina_total": 321
+    },
+    {
+     "codigo": "0080055002",
+     "nombre": "CAPACIDAD OPERATIVA PARA LA CONTRAINTELIGENCIA MILITAR",
+     "monto": 1864735542,
+     "pagina_total": 322
+    },
+    {
+     "codigo": "0080055003",
+     "nombre": "APRENDIZAJE CONTINUO PARA LAS LABORES DE CONTRAINTELIGENCIA MILITAR",
+     "monto": 3354016152,
+     "pagina_total": 323
+    },
+    {
+     "codigo": "0080055004",
+     "nombre": "CAPACIDAD FUNCIONAL EN LA CONTRAINTELIGENCIA MILITAR",
+     "monto": 1569344103,
+     "pagina_total": 325
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "0080056000",
+   "numero_proyecto": "1460",
+   "nombre": "SOSTENIBILIDAD Y ADECUACIÓN DE LA MODALIDAD EDUCATIVA MILITAR",
+   "ejecutor": "VICEMINISTERIO DE EDUCACIÓN PARA LA DEFENSA",
+   "monto": 7107767328,
+   "porcentaje_del_organo": 0.010480253386423076,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 7107767328
+   },
+   "partidas": {
+    "402": 2596394362,
+    "403": 3701204966,
+    "404": 810168000
+   },
+   "pagina_total": 329,
+   "acciones_especificas": [
+    {
+     "codigo": "0080056001",
+     "nombre": "SOSTENIBILIDAD DE LA MODALIDAD EDUCATIVA MILITAR DEL EJERCITO BOLIVARIANO",
+     "monto": 1605413850,
+     "pagina_total": 332
+    },
+    {
+     "codigo": "0080056002",
+     "nombre": "SOSTENIBILIDAD DE LA MODALIDAD EDUCATIVA MILITAR DE LA ARMADA BOLIVARIANA",
+     "monto": 1340969000,
+     "pagina_total": 335
+    },
+    {
+     "codigo": "0080056003",
+     "nombre": "ADECUACIÓN DOCTRINARIA TECNOLÓGICA Y DE INFRAESTRUCTURA DE LOS CENTROS DE FORMACIÓN DE LA AVIACIÓN MILITAR BOLIVARIANA",
+     "monto": 1340969000,
+     "pagina_total": 337
+    },
+    {
+     "codigo": "0080056004",
+     "nombre": "ENSEÑANZA APRENDIZAJE DE LOS CENTROS EDUCATIVOS DE LA GUARDIA NACIONAL BOLIVARIANA",
+     "monto": 1340969000,
+     "pagina_total": 339
+    },
+    {
+     "codigo": "0080056005",
+     "nombre": "CAPACITAR ADIESTRAR Y REENTRENAR EN ACTIVIDADES PATRIÓTICAS SUSTENTADAS EN VALORES ÉTICOS Y MORALES AL PERSONAL DE LA MILICIA BOLIVARIANA",
+     "monto": 440203169,
+     "pagina_total": 341
+    },
+    {
+     "codigo": "0080056006",
+     "nombre": "SOSTENIBILIDAD EDUCATIVA DE LOS CENTROS EDUCATIVOS PERTENECIENTES AL VICEMINISTERIO DE EDUCACIÓN PARA LA DEFENSA",
+     "monto": 784480186,
+     "pagina_total": 344
+    },
+    {
+     "codigo": "0080056007",
+     "nombre": "FORTALECIMIENTO DEL SISTEMA IDEOLÓGICO Y FILOSÓFICO DE LA FANB",
+     "monto": 128332542,
+     "pagina_total": 346
+    },
+    {
+     "codigo": "0080056008",
+     "nombre": "EVALUACIÓN DE LOS PROYECTOS TECNOLÓGICOS Y CIENTÍFICOS EN OIDIFANB",
+     "monto": 126430581,
+     "pagina_total": 348
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "0080057000",
+   "numero_proyecto": "1373",
+   "nombre": "GERENCIA INTEGRAL EN LA CUSTODIA PRESIDENCIAL",
+   "ejecutor": "GUARDIA DE HONOR PRESIDENCIAL",
+   "monto": 3760768056,
+   "porcentaje_del_organo": 0.005545173376621498,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 3760768056
+   },
+   "partidas": {
+    "402": 935660000,
+    "403": 25920000,
+    "406": 2799188056
+   },
+   "pagina_total": 349,
+   "acciones_especificas": [
+    {
+     "codigo": "0080057001",
+     "nombre": "ACTUALIZACIÓN DE LOS PLANES DE SEGURIDAD",
+     "monto": 760768056,
+     "pagina_total": 351
+    },
+    {
+     "codigo": "0080057002",
+     "nombre": "MOVILIZACIÓN DEL ASEGURAMIENTO PRESIDENCIAL",
+     "monto": 500000000,
+     "pagina_total": 352
+    },
+    {
+     "codigo": "0080057003",
+     "nombre": "PRESTACIÓN DE SERVICIO A LAS INSTALACIONES PRESIDENCIALES",
+     "monto": 500000000,
+     "pagina_total": 353
+    },
+    {
+     "codigo": "0080057004",
+     "nombre": "FUNCIONAMIENTO DEL GRUPO AÉREO N° 4",
+     "monto": 500000000,
+     "pagina_total": 354
+    },
+    {
+     "codigo": "0080057005",
+     "nombre": "PROTECCIÓN DE LAS ALTAS PERSONALIDADES",
+     "monto": 500000000,
+     "pagina_total": 355
+    },
+    {
+     "codigo": "0080057006",
+     "nombre": "UNIDAD DE OPERACIONES ESTRATÉGICAS Y TÁCTICAS",
+     "monto": 500000000,
+     "pagina_total": 356
+    },
+    {
+     "codigo": "0080057007",
+     "nombre": "GESTIÓN MILITAR Y POPULAR PARA LA SEGURIDAD PRESIDENCIAL",
+     "monto": 500000000,
+     "pagina_total": 357
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "0080058000",
+   "numero_proyecto": "1491",
+   "nombre": "PARTICIPACIÓN DE LA MILICIA BOLIVARIANA EN LAS BRIGADAS COMUNALES MILITARES PARA LA EDUCACIÓN Y LA SALUD.",
+   "ejecutor": "OFICINA DE GESTION ADMINISTRATIVA DE LA MILICIA BOLIVARIANA",
+   "monto": 3379134540,
+   "porcentaje_del_organo": 0.004982462786380925,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 3379134540
+   },
+   "partidas": {
+    "402": 1666622100,
+    "403": 1712512440
+   },
+   "pagina_total": 359,
+   "acciones_especificas": [
+    {
+     "codigo": "0080058001",
+     "nombre": "RECIBIR REPORTES ASIGNADOS A LA MILICIA BOLIVARIANA A TRAVÉS DEL SISTEMA 1 X 10 DEL BUEN GOBIERNO Y VENAPP.",
+     "monto": 312033930,
+     "pagina_total": 361
+    },
+    {
+     "codigo": "0080058002",
+     "nombre": "EVALUAR EN TIEMPO REAL EL ESTATUS DE LOS CASOS MEDIANTE TABLEROS DE CONTROL CIVIL-MILITAR.",
+     "monto": 545497134,
+     "pagina_total": 362
+    },
+    {
+     "codigo": "0080058003",
+     "nombre": "IMPLEMENTAR LAS BRIGADAS DE MILICIANOS(AS) DE INFRAESTRUCTURA PARA LOS CENTROS EDUCATIVOS.",
+     "monto": 1231801738,
+     "pagina_total": 364
+    },
+    {
+     "codigo": "0080058004",
+     "nombre": "IMPLEMENTAR LAS BRIGADAS DE MILICIANOS(AS) DE INFRAESTRUCTURA PARA LOS CENTROS DE SALUD.",
+     "monto": 1289801738,
+     "pagina_total": 366
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "0080059000",
+   "numero_proyecto": "1466",
+   "nombre": "DISEÑAR UN PLAN PARA MITIGAR LA MINERÍA ILEGAL EN EL ESTADO BOLÍVAR.",
+   "ejecutor": "OFICINA DE GESTION ADMINISTRATIVA DE LA MILICIA BOLIVARIANA",
+   "monto": 3389758433,
+   "porcentaje_del_organo": 0.004998127493095738,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 3389758433
+   },
+   "partidas": {
+    "402": 2533188000,
+    "403": 856570433
+   },
+   "pagina_total": 368,
+   "acciones_especificas": [
+    {
+     "codigo": "0080059001",
+     "nombre": "PROPONER PUNTOS DE CONTROL MÓVIL INTEGRADOS (FANB Y MILICIA BOLIVARIANA) EN EJES VIALES CLAVE.",
+     "monto": 826291200,
+     "pagina_total": 371
+    },
+    {
+     "codigo": "0080059002",
+     "nombre": "PROPONER UN PROGRAMA DE INTELIGENCIA SOCIAL COMUNITARIA.",
+     "monto": 1215579713,
+     "pagina_total": 373
+    },
+    {
+     "codigo": "0080059003",
+     "nombre": "ESTABLECER ESTRATEGIAS DE CONTROL Y PROTECCIÓN COMUNITARIA PARA LOS CIUDADANOS DESALOJADOS DE LAS ZONAS MINERAS DEL ESTADO BOLÍVAR,",
+     "monto": 673943760,
+     "pagina_total": 374
+    },
+    {
+     "codigo": "0080059004",
+     "nombre": "ESTABLECER PERÍMETROS DE SEGURIDAD RESTRICTIVOS EN LOS ACCESOS DE LOS YACIMIENTOS ESTRATÉGICOS.",
+     "monto": 673943760,
+     "pagina_total": 375
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "0080060000",
+   "numero_proyecto": "1502",
+   "nombre": "DESARROLLO DE ESPACIOS DE COORDINACIÓN DE MODELOS DE INTERVENCIÓN SOCIOLABORAL A LOS PRIVADOS DE LIBERTAD",
+   "ejecutor": "SERVICIO PENITENCIARIO MILITAR DE LA FUERZA ARMADA NACIONAL BOLIVARIANA",
+   "monto": 197090062,
+   "porcentaje_del_organo": 0.00029060514988565953,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 197090062
+   },
+   "partidas": {
+    "402": 182476012,
+    "403": 14614050
+   },
+   "pagina_total": 377,
+   "acciones_especificas": [
+    {
+     "codigo": "0080060001",
+     "nombre": "ESTABLECIMIENTO DEL MODELO DE INTERVENCIÓN SOCIOLABORAL A LOS PRIVADOS DE LIBERTAD",
+     "monto": 171702302,
+     "pagina_total": 380
+    },
+    {
+     "codigo": "0080060002",
+     "nombre": "MANTENIMIENTO EN LA INFRAESTRUCTURA DE LOS CENTROS DE PROCESADOS Y PENADOS MILITARES",
+     "monto": 25387760,
+     "pagina_total": 381
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "0080061000",
+   "numero_proyecto": "1691",
+   "nombre": "MEJORAS EN LAS UNIDADES OPERATIVAS Y ADMINISTRATIVAS DE LA FUERZA ARMADA NACIONAL BOLIVARIANA FASE II",
+   "ejecutor": "VICEMINISTERIO DE SERVICIOS",
+   "monto": 13266195900,
+   "porcentaje_del_organo": 0.019560726750048017,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 13266195900
+   },
+   "partidas": {
+    "402": 6293652604,
+    "403": 5674550328,
+    "404": 1297992968
+   },
+   "pagina_total": 386,
+   "acciones_especificas": [
+    {
+     "codigo": "0080061001",
+     "nombre": "ABASTECIMIENTO DE INSUMOS Y PRESTACIÓN DE SERVICIOS DEL EJERCITO BOLIVARIANO",
+     "monto": 2240020579,
+     "pagina_total": 390
+    },
+    {
+     "codigo": "0080061002",
+     "nombre": "ABASTECIMIENTO DE INSUMOS Y PRESTACIÓN DE SERVICIOS DE LA ARMADA BOLIVARIANA",
+     "monto": 1788493632,
+     "pagina_total": 393
+    },
+    {
+     "codigo": "0080061003",
+     "nombre": "ABASTECIMIENTO DE INSUMOS Y PRESTACIÓN DE SERVICIOS DE LA AVIACIÓN MILITAR BOLIVARIANA",
+     "monto": 1788493625,
+     "pagina_total": 395
+    },
+    {
+     "codigo": "0080061004",
+     "nombre": "ABASTECIMIENTO DE INSUMOS Y PRESTACIÓN DE SERVICIOS DE LA GUARDIA NACIONAL BOLIVARIANA",
+     "monto": 1298832748,
+     "pagina_total": 397
+    },
+    {
+     "codigo": "0080061005",
+     "nombre": "ABASTECIMIENTO DE INSUMOS Y PRESTACIÓN DE SERVICIOS DE LA MILICIA BOLIVARIANA",
+     "monto": 503022926,
+     "pagina_total": 400
+    },
+    {
+     "codigo": "0080061006",
+     "nombre": "PROCURA DE SUMINISTRO DE BIENES Y PRESTACIÓN DE SERVICIOS DEL VICEMINISTERIO DE SALUD Y BIENESTAR SOCIAL PARA LA DEFENSA",
+     "monto": 4220736664,
+     "pagina_total": 402
+    },
+    {
+     "codigo": "0080061007",
+     "nombre": "PRESTACIÓN DE SERVICIOS DE ARMAS Y EXPLOSIVOS",
+     "monto": 303657965,
+     "pagina_total": 406
+    },
+    {
+     "codigo": "0080061008",
+     "nombre": "MANTENIMIENTO PREVENTIVO Y CORRECTIVO EN LAS INFRAESTRUCTURAS DE LAS UNIDADES OPERATIVAS Y ADMINISTRATIVAS DE LA FUERZA ARMADA NACIONAL",
+     "monto": 763436782,
+     "pagina_total": 408
+    },
+    {
+     "codigo": "0080061009",
+     "nombre": "PRESTACIÓN DE SERVICIOS DE IMPRENTA Y REPRODUCCIÓN Y LAS POLÍTICAS DE INFORMACIÓN Y PRENSA DE LA FUERZA ARMADA NACIONAL BOLIVARIANA",
+     "monto": 97690917,
+     "pagina_total": 410
+    },
+    {
+     "codigo": "0080061010",
+     "nombre": "PROCURA DE SUMINISTRO DE LOS CONSCRIPTOS MILITARES",
+     "monto": 261810062,
+     "pagina_total": 413
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "0080062000",
+   "numero_proyecto": "1479",
+   "nombre": "FORTALECIMIENTO DEL SISTEMA LOGÍSTICO EN APOYO A LA DEFENSA INTEGRAL DE LA NACIÓN",
+   "ejecutor": "CENTRO DE LOS SERVICIOS LOGÍSTICOS DEL COMANDO DE DEFENSA AEROESPACIAL INTEGRAL",
+   "monto": 31062019154,
+   "porcentaje_del_organo": 0.045800293735761256,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 31062019154
+   },
+   "partidas": {
+    "402": 12983801744,
+    "403": 10471962510,
+    "404": 7606254900
+   },
+   "pagina_total": 418,
+   "acciones_especificas": [
+    {
+     "codigo": "0080062001",
+     "nombre": "SERVICIO LOGÍSTICO DE LA ARMADA BOLIVARIANA.",
+     "monto": 6243422191,
+     "pagina_total": 423
+    },
+    {
+     "codigo": "0080062002",
+     "nombre": "SERVICIO LOGÍSTICO DE LA AVIACIÓN MILITAR BOLIVARIANA",
+     "monto": 6543900054,
+     "pagina_total": 426
+    },
+    {
+     "codigo": "0080062003",
+     "nombre": "SERVICIO LOGÍSTICO DE LA GUARDIA NACIONAL BOLIVARIANA",
+     "monto": 6171510617,
+     "pagina_total": 428
+    },
+    {
+     "codigo": "0080062004",
+     "nombre": "SERVICIO LOGÍSTICO DEL EJÉRCITO BOLIVARIANO",
+     "monto": 6966275172,
+     "pagina_total": 431
+    },
+    {
+     "codigo": "0080062005",
+     "nombre": "RECEPCIÓN, ALMACENAMIENTO Y DISTRIBUCIÓN DE MATERIAL E INTENDENCIA MILITAR DE LA MILICIA BOLIVARIANA",
+     "monto": 879355272,
+     "pagina_total": 434
+    },
+    {
+     "codigo": "0080062006",
+     "nombre": "SERVICIO LOGÍSTICO AL COMANDO LOGÍSTICO OPERACIONAL (COLOP)",
+     "monto": 2608635451,
+     "pagina_total": 436
+    },
+    {
+     "codigo": "0080062007",
+     "nombre": "SOSTENIBILIDAD DEL APOYO LOGÍSTICO DE LOS SISTEMAS COMUNICACIONALES",
+     "monto": 430884047,
+     "pagina_total": 440
+    },
+    {
+     "codigo": "0080062008",
+     "nombre": "SERVICIO LOGÍSTICO A LOS SISTEMAS DE ARMAS DEL COMANDO DE DEFENSA AEROESPACIAL INTEGRAL (CODAI)",
+     "monto": 1091855187,
+     "pagina_total": 442
+    },
+    {
+     "codigo": "0080062009",
+     "nombre": "SERVICIO LOGÍSTICO A LAS BASES LOGÍSTICAS DE LAS REDI",
+     "monto": 126181163,
+     "pagina_total": 444
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "0080063000",
+   "numero_proyecto": "1560",
+   "nombre": "AMPLIACIÓN Y MEJORAMIENTO DE LAS INFRAESTRUCTURAS DE LA DEFENSA PÚBLICA MILITAR A NIVEL NACIONAL FASE II",
+   "ejecutor": "DEFENSA PÚBLICA MILITAR",
+   "monto": 418643359,
+   "porcentaje_del_organo": 0.0006172808251023381,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 418643359
+   },
+   "partidas": {
+    "403": 57743913,
+    "404": 360899446
+   },
+   "pagina_total": 445,
+   "acciones_especificas": [
+    {
+     "codigo": "0080063001",
+     "nombre": "CONSERVACIÓN Y MEJORAS EN LA SEDE DEFENSA PUBLICA MILITAR",
+     "monto": 167457343,
+     "pagina_total": 447
+    },
+    {
+     "codigo": "0080063002",
+     "nombre": "AMPLIACIÓN EN LA INFRAESTRUCTURAS DE LAS COORDINACIONES REGIONALES A NIVEL NACIONAL",
+     "monto": 251186016,
+     "pagina_total": 448
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "0089999000",
+   "numero_proyecto": null,
+   "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DE LOS ENTES DESCENTRALIZADOS",
+   "ejecutor": "OFICINA DE GESTIÓN ADMINISTRATIVA",
+   "monto": 7535791520,
+   "porcentaje_del_organo": 0.011111366052422685,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 7535791520
+   },
+   "partidas": {
+    "407": 7535791520
+   },
+   "pagina_total": 449,
+   "acciones_especificas": [
+    {
+     "codigo": "0089999001",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE FUNDACIÓN DE CARDIOLOGÍA INTEGRAL (FUNDACARDIN)",
+     "monto": 1369960152,
+     "pagina_total": 451
+    },
+    {
+     "codigo": "0089999002",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE UNIVERSIDAD MILITAR BOLIVARIANA DE VENEZUELA (UMBV)",
+     "monto": 6165831368,
+     "pagina_total": 452
+    }
+   ]
+  },
+  {
+   "tipo": "Acción centralizada",
+   "codigo": "0080001000",
+   "numero_proyecto": null,
+   "nombre": "DIRECCIÓN Y COORDINACIÓN DE LOS GASTOS DE LOS TRABAJADORES Y TRABAJADORAS",
+   "ejecutor": null,
+   "monto": 59460657281,
+   "porcentaje_del_organo": 0.08767348818148345,
+   "fuentes": {
+    "ordinarios": 59460657281,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 0
+   },
+   "partidas": {
+    "401": 57774651773,
+    "403": 1686005508
+   },
+   "pagina_total": 455,
+   "acciones_especificas": [
+    {
+     "codigo": "0080001001",
+     "nombre": "ASIGNACIÓN Y CONTROL DE LOS RECURSOS PARA GASTOS DE LOS TRABAJADORES Y TRABAJADORAS",
+     "monto": 59460657281,
+     "pagina_total": 460
+    }
+   ]
+  },
+  {
+   "tipo": "Acción centralizada",
+   "codigo": "0080002000",
+   "numero_proyecto": null,
+   "nombre": "GESTIÓN ADMINISTRATIVA",
+   "ejecutor": null,
+   "monto": 236300065465,
+   "porcentaje_del_organo": 0.348419475064387,
+   "fuentes": {
+    "ordinarios": 160466215340,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 75833850125
+   },
+   "partidas": {
+    "402": 33308982261,
+    "403": 73323151564,
+    "404": 9847817625,
+    "406": 39871689267,
+    "407": 79948424748
+   },
+   "pagina_total": 464,
+   "acciones_especificas": [
+    {
+     "codigo": "0080002001",
+     "nombre": "APOYO INSTITUCIONAL A LAS ACCIONES ESPECÍFICAS DE LOS PROYECTOS DEL ORGANISMO",
+     "monto": 156351640717,
+     "pagina_total": 471
+    },
+    {
+     "codigo": "0080002002",
+     "nombre": "APOYO INSTITUCIONAL AL SECTOR PRIVADO Y AL SECTOR EXTERNO",
+     "monto": 139,
+     "pagina_total": 472
+    },
+    {
+     "codigo": "0080002003",
+     "nombre": "APOYO INSTITUCIONAL AL SECTOR PÚBLICO",
+     "monto": 79948424609,
+     "pagina_total": 473
+    }
+   ]
+  },
+  {
+   "tipo": "Acción centralizada",
+   "codigo": "0080003000",
+   "numero_proyecto": null,
+   "nombre": "PREVISIÓN Y PROTECCIÓN SOCIAL",
+   "ejecutor": null,
+   "monto": 5241846734,
+   "porcentaje_del_organo": 0.007728992727252402,
+   "fuentes": {
+    "ordinarios": 5241846734,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 0
+   },
+   "partidas": {
+    "407": 5241846734
+   },
+   "pagina_total": 474,
+   "acciones_especificas": [
+    {
+     "codigo": "0080003001",
+     "nombre": "ASIGNACIÓN Y CONTROL DE LOS RECURSOS PARA GASTOS DE LOS PENSIONADOS, PENSIONADAS, JUBILADOS Y",
+     "monto": 5241846734,
+     "pagina_total": 476
+    }
+   ]
+  },
+  {
+   "tipo": "Acción centralizada",
+   "codigo": "0080007000",
+   "numero_proyecto": null,
+   "nombre": "PROTECCIÓN Y ATENCIÓN INTEGRAL A LAS FAMILIAS Y PERSONAS EN LOS REFUGIOS EN CASO DE EMERGENCIAS O DESASTRES",
+   "ejecutor": null,
+   "monto": 277413,
+   "porcentaje_del_organo": 4.090396320704921e-07,
+   "fuentes": {
+    "ordinarios": 277413,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 0
+   },
+   "partidas": {
+    "402": 233027,
+    "403": 44386
+   },
+   "pagina_total": 477,
+   "acciones_especificas": [
+    {
+     "codigo": "0080007001",
+     "nombre": "ASIGNACIÓN Y CONTROL DE LOS RECURSOS PARA LA ATENCIÓN DE LAS FAMILIAS Y PERSONAS EN LOS REFUGIOS",
+     "monto": 277413,
+     "pagina_total": 479
+    }
+   ]
+  },
+  {
+   "tipo": "Acción centralizada",
+   "codigo": "0080012000",
+   "numero_proyecto": null,
+   "nombre": "EJERCICIO DEL CONTROL FISCAL EN EL SECTOR DEFENSA POR LA CONGEFANB",
+   "ejecutor": null,
+   "monto": 3803364001,
+   "porcentaje_del_organo": 0.005607980201357524,
+   "fuentes": {
+    "ordinarios": 3803364001,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 0
+   },
+   "partidas": {
+    "402": 1202634000,
+    "403": 2351266341,
+    "404": 249463660
+   },
+   "pagina_total": 481,
+   "acciones_especificas": [
+    {
+     "codigo": "0080012001",
+     "nombre": "EJERCER EL CONTROL FISCAL AL SISTEMA DEFENSIVO TERRITORIAL",
+     "monto": 518432140,
+     "pagina_total": 483
+    },
+    {
+     "codigo": "0080012002",
+     "nombre": "EJERCER EL CONTROL FISCAL A LAS UNIDADES ADMINISTRATIVAS Y LOS ENTES DESCENTRALIZADOS Y",
+     "monto": 3015453561,
+     "pagina_total": 485
+    },
+    {
+     "codigo": "0080012003",
+     "nombre": "FORTALECER LA CAPACITACIÓN Y ADIESTRAMIENTO EN MATERIA DE CONTROL FISCAL",
+     "monto": 269478300,
+     "pagina_total": 486
+    }
+   ]
+  },
+  {
+   "tipo": "Acción centralizada",
+   "codigo": "0080013000",
+   "numero_proyecto": null,
+   "nombre": "GARANTIZAR LA DEFENSA PÚBLICA MILITAR",
+   "ejecutor": null,
+   "monto": 840407405,
+   "porcentaje_del_organo": 0.0012391630375307467,
+   "fuentes": {
+    "ordinarios": 840407405,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 0
+   },
+   "partidas": {
+    "402": 412722962,
+    "403": 427684443
+   },
+   "pagina_total": 487,
+   "acciones_especificas": [
+    {
+     "codigo": "0080013001",
+     "nombre": "GARANTIZAR EL CUMPLIMIENTO DEL DEBIDO PROCESO Y TUTELA JUDICIAL EFECTIVA, EN MATERIA PENAL MILITAR Y",
+     "monto": 336162962,
+     "pagina_total": 489
+    },
+    {
+     "codigo": "0080013002",
+     "nombre": "GARANTIZAR EL FUNCIONAMIENTO DE LAS DIFERENTES COORDINACIONES REGIONALES Y DIRECCIONES QUE CONFORMAN",
+     "monto": 504244443,
+     "pagina_total": 490
+    }
+   ]
+  },
+  {
+   "tipo": "Acción centralizada",
+   "codigo": "0080014000",
+   "numero_proyecto": null,
+   "nombre": "GARANTIZAR EL DEBIDO PROCESO DE LA ADMINISTRACIÓN DE JUSTICIA MILITAR",
+   "ejecutor": null,
+   "monto": 708703284,
+   "porcentaje_del_organo": 0.001044968082009529,
+   "fuentes": {
+    "ordinarios": 708703284,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 0
+   },
+   "partidas": {
+    "402": 500916800,
+    "403": 191022216,
+    "404": 16764268
+   },
+   "pagina_total": 492,
+   "acciones_especificas": [
+    {
+     "codigo": "0080014001",
+     "nombre": "INVESTIGACIÓN DE DELITOS DE NATURALEZA PENAL MILITAR",
+     "monto": 336099904,
+     "pagina_total": 494
+    },
+    {
+     "codigo": "0080014002",
+     "nombre": "ASEGURAR EL FUNCIONAMIENTO DE LA JUSTICIA MILITAR",
+     "monto": 372603380,
+     "pagina_total": 496
+    }
+   ]
+  },
+  {
+   "tipo": "Acción centralizada",
+   "codigo": "0080015000",
+   "numero_proyecto": null,
+   "nombre": "GESTIÓN PARA LA PLANIFICACIÓN ECONÓMICO FINANCIERA MILITAR",
+   "ejecutor": null,
+   "monto": 872788693,
+   "porcentaje_del_organo": 0.0012869085654241353,
+   "fuentes": {
+    "ordinarios": 872788693,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 0
+   },
+   "partidas": {
+    "402": 236629875,
+    "403": 636158818
+   },
+   "pagina_total": 498,
+   "acciones_especificas": [
+    {
+     "codigo": "0080015001",
+     "nombre": "PLANIFICACIÓN TÉCNICA MILITAR",
+     "monto": 281174910,
+     "pagina_total": 501
+    },
+    {
+     "codigo": "0080015002",
+     "nombre": "EVALUACIÓN DE LA GESTIÓN MILITAR",
+     "monto": 291403888,
+     "pagina_total": 503
+    },
+    {
+     "codigo": "0080015003",
+     "nombre": "GESTIÓN Y CONTROL PRESUPUESTO MILITAR",
+     "monto": 300209895,
+     "pagina_total": 505
+    }
+   ]
+  },
+  {
+   "tipo": "Acción centralizada",
+   "codigo": "0080016000",
+   "numero_proyecto": null,
+   "nombre": "ADMINISTRACIÓN DE JUSTICIA PENAL MILITAR",
+   "ejecutor": null,
+   "monto": 1655615581,
+   "porcentaje_del_organo": 0.002441170342061886,
+   "fuentes": {
+    "ordinarios": 1655615581,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 0
+   },
+   "partidas": {
+    "402": 602517428,
+    "403": 894058917,
+    "404": 159039236
+   },
+   "pagina_total": 507,
+   "acciones_especificas": [
+    {
+     "codigo": "0080016001",
+     "nombre": "TRIBUNALES MILITARES",
+     "monto": 951430340,
+     "pagina_total": 510
+    },
+    {
+     "codigo": "0080016002",
+     "nombre": "GESTIÓN JUDICIAL MILITAR",
+     "monto": 704185241,
+     "pagina_total": 512
+    }
+   ]
+  }
+ ],
+ "transferencias": {
+  "partida_407_total": 92726063002,
+  "con_receptor_nombrado": 87484216268,
+  "con_receptor_en_otras_partidas": 0,
+  "sin_receptor_nombrado": 5241846734,
+  "sin_receptor_detalle": [
+   {
+    "proyecto_o_accion": "0080003000",
+    "partida": "407.01.01.01",
+    "denominacion": "Pensiones del personal empleado, obrero y militar",
+    "monto": 6744000,
+    "pagina": 474
+   },
+   {
+    "proyecto_o_accion": "0080003000",
+    "partida": "407.01.01.02",
+    "denominacion": "Jubilaciones del personal empleado, obrero y militar",
+    "monto": 21113208,
+    "pagina": 474
+   },
+   {
+    "proyecto_o_accion": "0080003000",
+    "partida": "407.01.01.09",
+    "denominacion": "Aguinaldos al personal pensionado",
+    "monto": 5944254,
+    "pagina": 474
+   },
+   {
+    "proyecto_o_accion": "0080003000",
+    "partida": "407.01.01.10",
+    "denominacion": "Aportes a caja de ahorro del personal pensionado",
+    "monto": 97608,
+    "pagina": 474
+   },
+   {
+    "proyecto_o_accion": "0080003000",
+    "partida": "407.01.01.12",
+    "denominacion": "Otras subvenciones socio - económicas del personal pensionado",
+    "monto": 1134797505,
+    "pagina": 474
+   },
+   {
+    "proyecto_o_accion": "0080003000",
+    "partida": "407.01.01.13",
+    "denominacion": "Aguinaldos al personal jubilado",
+    "monto": 23131794,
+    "pagina": 474
+   },
+   {
+    "proyecto_o_accion": "0080003000",
+    "partida": "407.01.01.14",
+    "denominacion": "Aportes a caja de ahorro del personal jubilado",
+    "monto": 497976,
+    "pagina": 474
+   },
+   {
+    "proyecto_o_accion": "0080003000",
+    "partida": "407.01.01.16",
+    "denominacion": "Otras subvenciones socio - económicas del personal jubilado",
+    "monto": 4049520389,
+    "pagina": 474
+   }
+  ],
+  "n_receptores": 17,
+  "n_por_tipo": {
+   "Ente descentralizado": 13,
+   "Sector privado": 1,
+   "Organismo internacional": 3
+  }
+ },
+ "receptores": [
+  {
+   "codigo": "A0050",
+   "tipo": "Ente descentralizado",
+   "nombre": "Instituto de Previsión Social de las Fuerzas Armadas Nacionales (IPSFA)",
+   "monto": 45920526195,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0080002000",
+     "partida": "407.01.03.04",
+     "monto": 1606476158,
+     "pagina": 465
+    },
+    {
+     "proyecto_o_accion": "0080002000",
+     "partida": "407.01.03.05",
+     "monto": 44314050037,
+     "pagina": 465
+    }
+   ],
+   "porcentaje_del_organo": 0.06770884976293899
+  },
+  {
+   "codigo": "A1375",
+   "tipo": "Ente descentralizado",
+   "nombre": "Universidad Militar Bolivariana de Venezuela (UMBV)",
+   "monto": 26829981466,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0089999000",
+     "partida": "407.01.03.02",
+     "monto": 6165831368,
+     "pagina": 450
+    },
+    {
+     "proyecto_o_accion": "0080002000",
+     "partida": "407.01.03.02",
+     "monto": 20664150098,
+     "pagina": 465
+    }
+   ],
+   "porcentaje_del_organo": 0.0395602432016912
+  },
+  {
+   "codigo": "A0100",
+   "tipo": "Ente descentralizado",
+   "nombre": "Unidad Naval Coordinadora de los Servicios de Carenado, Reparaciones de Casco, Reparaciones y Mantenimiento de Equipos y Sistemas de los Buques (UCOCAR)",
+   "monto": 9890655984,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0080002000",
+     "partida": "407.01.03.02",
+     "monto": 9890655984,
+     "pagina": 465
+    }
+   ],
+   "porcentaje_del_organo": 0.014583564161128609
+  },
+  {
+   "codigo": "A0485",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fundación de Cardiología Integral (FUNDACARDIN)",
+   "monto": 2706241196,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0089999000",
+     "partida": "407.01.03.02",
+     "monto": 1369960152,
+     "pagina": 450
+    },
+    {
+     "proyecto_o_accion": "0080002000",
+     "partida": "407.01.03.02",
+     "monto": 1336281044,
+     "pagina": 465
+    }
+   ],
+   "porcentaje_del_organo": 0.003990295707504149
+  },
+  {
+   "codigo": "A0065",
+   "tipo": "Ente descentralizado",
+   "nombre": "Oficina Coordinadora de la Prestación de los Servicios Educativos del Ministerio de la Defensa (OCPSE)",
+   "monto": 866915280,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0080002000",
+     "partida": "407.01.03.02",
+     "monto": 866915280,
+     "pagina": 465
+    }
+   ],
+   "porcentaje_del_organo": 0.0012782483415250461
+  },
+  {
+   "codigo": "A0005",
+   "tipo": "Ente descentralizado",
+   "nombre": "Instituto Autónomo Círculo de las Fuerzas Armadas (IACFA)",
+   "monto": 591536900,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0080002000",
+     "partida": "407.01.03.02",
+     "monto": 591536900,
+     "pagina": 465
+    }
+   ],
+   "porcentaje_del_organo": 0.000872208713838643
+  },
+  {
+   "codigo": "A0196",
+   "tipo": "Ente descentralizado",
+   "nombre": "Universidad Nacional Experimental Politécnica de la Fuerza Armada Nacional (UNEFA)",
+   "monto": 383911237,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0080002000",
+     "partida": "407.01.03.02",
+     "monto": 383911237,
+     "pagina": 465
+    }
+   ],
+   "porcentaje_del_organo": 0.0005660690419346155
+  },
+  {
+   "codigo": "A0448",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fundación de Atención Social del Ministerio de la Defensa (FUNDASMIN)",
+   "monto": 81383736,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0080002000",
+     "partida": "407.01.03.02",
+     "monto": 81383736,
+     "pagina": 465
+    }
+   ],
+   "porcentaje_del_organo": 0.00011999860651794277
+  },
+  {
+   "codigo": "A0126",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fondo Autónomo de Inversiones y Previsión Socio-económica para el Personal de Empleados y Obreros de las Fuerzas Armadas Nacionales (FONDOEFA)",
+   "monto": 66958730,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0080002000",
+     "partida": "407.01.03.02",
+     "monto": 66958730,
+     "pagina": 465
+    }
+   ],
+   "porcentaje_del_organo": 9.872923865538897e-05
+  },
+  {
+   "codigo": "A0194",
+   "tipo": "Ente descentralizado",
+   "nombre": "Servicio Autónomo sin Personalidad Jurídica de la Fuerza Aérea Venezolana (SAFAV)",
+   "monto": 61029054,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0080002000",
+     "partida": "407.01.03.02",
+     "monto": 61029054,
+     "pagina": 465
+    }
+   ],
+   "porcentaje_del_organo": 8.998605614650428e-05
+  },
+  {
+   "codigo": "A0515",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fundación Müröntö: Centro de Innovación para el Desarrollo",
+   "monto": 36856349,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0080002000",
+     "partida": "407.01.03.02",
+     "monto": 36856349,
+     "pagina": 465
+    }
+   ],
+   "porcentaje_del_organo": 5.4343911188090134e-05
+  },
+  {
+   "codigo": "A0044",
+   "tipo": "Ente descentralizado",
+   "nombre": "Instituto de Oficiales de las Fuerzas Armadas en Situación de Retiro (IORFAN)",
+   "monto": 35671675,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0080002000",
+     "partida": "407.01.03.02",
+     "monto": 35671675,
+     "pagina": 465
+    }
+   ],
+   "porcentaje_del_organo": 5.2597134299179096e-05
+  },
+  {
+   "codigo": "A0610",
+   "tipo": "Ente descentralizado",
+   "nombre": "Compañia Anónima Venezolana de Industrias Militares (CAVIM)",
+   "monto": 12548327,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0080002000",
+     "partida": "407.01.03.07",
+     "monto": 12548327,
+     "pagina": 465
+    }
+   ],
+   "porcentaje_del_organo": 1.8502244160079816e-05
+  },
+  {
+   "codigo": "S0940",
+   "tipo": "Sector privado",
+   "nombre": "Sociedad Divulgativa de la Historia Militar",
+   "monto": 130,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0080002000",
+     "partida": "407.01.01.73",
+     "monto": 130,
+     "pagina": 465
+    }
+   ],
+   "porcentaje_del_organo": 1.9168226495933488e-10
+  },
+  {
+   "codigo": "I0090",
+   "tipo": "Organismo internacional",
+   "nombre": "Organización Mundial de la Salud (O.M.S.)",
+   "monto": 3,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0080002000",
+     "partida": "407.02.01.04",
+     "monto": 3,
+     "pagina": 466
+    }
+   ],
+   "porcentaje_del_organo": 4.423436883676959e-12
+  },
+  {
+   "codigo": "I0225",
+   "tipo": "Organismo internacional",
+   "nombre": "Unión Deportiva Militar Sudamericana (UDMSA)",
+   "monto": 3,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0080002000",
+     "partida": "407.02.01.04",
+     "monto": 3,
+     "pagina": 466
+    }
+   ],
+   "porcentaje_del_organo": 4.423436883676959e-12
+  },
+  {
+   "codigo": "I0226",
+   "tipo": "Organismo internacional",
+   "nombre": "Consejo Internacional del Deporte Militar (CISM)",
+   "monto": 3,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0080002000",
+     "partida": "407.02.01.04",
+     "monto": 3,
+     "pagina": 466
+    }
+   ],
+   "porcentaje_del_organo": 4.423436883676959e-12
+  }
+ ]
+}

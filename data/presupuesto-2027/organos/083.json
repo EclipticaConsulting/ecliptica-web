@@ -1,0 +1,240 @@
+{
+ "codigo": "083",
+ "nombre": "Vicepresidencia Sectorial de Planificación",
+ "tipo": "Vicepresidencia sectorial",
+ "poder": "Ejecutivo",
+ "vicepresidencia": null,
+ "ejercicio": 2027,
+ "moneda": "VES",
+ "unidad": "bolívares",
+ "total": 29687458389,
+ "porcentaje_del_presupuesto_nacional": 0.0011429202012092443,
+ "fuentes_de_financiamiento": {
+  "ordinarios": 15936802390,
+  "endeudamiento": 0,
+  "deuda": 0,
+  "gestion_fiscal": 0,
+  "otras_fuentes": 13750655999
+ },
+ "fuente": {
+  "documento": "Distribución General del Presupuesto de Egresos para el Ejercicio Económico Financiero 2027",
+  "tomo": "Tomo II",
+  "paginas": [
+   486,
+   515
+  ],
+  "pagina_total": 489
+ },
+ "verificacion": {
+  "suma_proyectos_y_acciones": 29687458389,
+  "diferencia_proyectos": 0,
+  "suma_partidas": 29687458389,
+  "diferencia_partidas": 0,
+  "cuadra": true
+ },
+ "partidas": [
+  {
+   "codigo": "401",
+   "nombre": "Gastos de personal",
+   "monto": 39964635,
+   "porcentaje": 0.001346179065797292
+  },
+  {
+   "codigo": "402",
+   "nombre": "Materiales, suministros y mercancías",
+   "monto": 10097473919,
+   "porcentaje": 0.3401259140035169
+  },
+  {
+   "codigo": "403",
+   "nombre": "Servicios no personales",
+   "monto": 12365034737,
+   "porcentaje": 0.41650701703658055
+  },
+  {
+   "codigo": "404",
+   "nombre": "Activos reales",
+   "monto": 7184985098,
+   "porcentaje": 0.24202088989410525
+  }
+ ],
+ "proyectos_y_acciones": [
+  {
+   "tipo": "Proyecto",
+   "codigo": "0830023000",
+   "numero_proyecto": "2165",
+   "nombre": "SISTEMA DE GOBIERNO POPULAR Y COMUNAL ACA7T Y REINGENIERÍA DE GOBIERNO EN EL MARCO DEL PODER OBEDIENCIAL.",
+   "ejecutor": "DESPACHO DEL VICEPRESIDENTE SECTORIAL DE PLANIFICACIÓN",
+   "monto": 2029701034,
+   "porcentaje_del_organo": 0.06836897276299202,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 2029701034
+   },
+   "partidas": {
+    "402": 229356217,
+    "403": 673860742,
+    "404": 1126484075
+   },
+   "pagina_total": 491,
+   "acciones_especificas": [
+    {
+     "codigo": "0830023001",
+     "nombre": "DOCTRINA, INSTRUMENTOS, INJERTO E IMPULSO DE LOS MÉTODOS DE PLANIFICACIÓN POPULAR, COMO DESARROLLO CONCRETO DE LA DEMOCRACIA DIRECTA, EN",
+     "monto": 60891031,
+     "pagina_total": 493
+    },
+    {
+     "codigo": "0830023002",
+     "nombre": "MARCO METODOLÓGICO E INSTRUMENTAL DEL SISTEMA DE GOBIERNO POPULAR Y COMUNAL. FUNCIONES DE CADA ESCALA, INTERRELACIÓN DEL SISTEMA DE DECISIONES,",
+     "monto": 60891031,
+     "pagina_total": 494
+    },
+    {
+     "codigo": "0830023003",
+     "nombre": "SISTEMA INTEGRADO DE SOPORTE Y GESTIÓN PARA LA TRANSFERENCIA DE COMPETENCIAS Y FLORECIMIENTO DEL INJERTO COMUNAL. POLÍTICAS PÚBLICAS DE ECONOMÍA",
+     "monto": 81188041,
+     "pagina_total": 495
+    },
+    {
+     "codigo": "0830023004",
+     "nombre": "SISTEMA ACA7T. CONSOLIDACIÓN DE LAS PLATAFORMAS INTEGRADA DEL ESTADO DE PLANIFICACIÓN POPULAR DEL PLAN DE LA PATRIA Y SISTEMA DE GOBIERNO POPULAR",
+     "monto": 1014850517,
+     "pagina_total": 496
+    },
+    {
+     "codigo": "0830023005",
+     "nombre": "FORTALECIMIENTO DEL MÓDULO DE PLANIFICACIÓN DE LAS SALAS DE AUTOGOBIERNO POPULAR Y COMUNAL. DESARROLLO DE SISTEMAS DE MONITOREO Y SEGUIMIENTO",
+     "monto": 608910310,
+     "pagina_total": 497
+    },
+    {
+     "codigo": "0830023006",
+     "nombre": "PROCESOS DE REINGENIERÍA DEL ESTADO. DESARROLLO DE LAS PLATAFORMAS E INSTRUMENTOS TECNOLÓGICOS DE LA FUNCIÓN PÚBLICA, COMO MÚSCULO",
+     "monto": 202970104,
+     "pagina_total": 498
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "0830024000",
+   "numero_proyecto": "2170",
+   "nombre": "PLATAFORMA DE SOPORTE TECNOLÓGICO Y DESARROLLO DEL SISTEMA DE DATOS NACIONALES, DEL SEGEN.",
+   "ejecutor": "DESPACHO DEL VICEPRESIDENTE SECTORIAL DE PLANIFICACIÓN",
+   "monto": 2029701034,
+   "porcentaje_del_organo": 0.06836897276299202,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 2029701034
+   },
+   "partidas": {
+    "402": 284158146,
+    "403": 548019281,
+    "404": 1197523607
+   },
+   "pagina_total": 500,
+   "acciones_especificas": [
+    {
+     "codigo": "0830024001",
+     "nombre": "DESARROLLO INSTRUMENTAL DE APLICACIONES Y HARDWARE PARA EL IMPULSO DE LA CONECTIVIDAD DE LOS SISTEMAS DE PLANES Y LEVANTAMIENTO DE INFORMACIÓN Y",
+     "monto": 405940206,
+     "pagina_total": 502
+    },
+    {
+     "codigo": "0830024002",
+     "nombre": "LÍNEAS DE INVESTIGACIÓN - ACCIÓN QUE ATIENDAN LOS PROBLEMAS A RESOLVER CON RELACIÓN A LAS POLÍTICAS PUBLICAS Y SISTEMAS DE INFORMACIÓN PARA LA TOMA",
+     "monto": 202970103,
+     "pagina_total": 503
+    },
+    {
+     "codigo": "0830024003",
+     "nombre": "FORMACIÓN PARA EL FORTALECIMIENTO DE LOS EQUIPOS DE TRABAJO",
+     "monto": 202970105,
+     "pagina_total": 504
+    },
+    {
+     "codigo": "0830024004",
+     "nombre": "ADQUISICIÓN DE INFRAESTRUCTURA TECNOLÓGICA PARA EL CENTRO DE DATOS.",
+     "monto": 1217820620,
+     "pagina_total": 505
+    }
+   ]
+  },
+  {
+   "tipo": "Acción centralizada",
+   "codigo": "0830001000",
+   "numero_proyecto": null,
+   "nombre": "DIRECCIÓN Y COORDINACIÓN DE LOS GASTOS DE LOS TRABAJADORES Y TRABAJADORAS",
+   "ejecutor": null,
+   "monto": 43964635,
+   "porcentaje_del_organo": 0.0014809160967545164,
+   "fuentes": {
+    "ordinarios": 43964635,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 0
+   },
+   "partidas": {
+    "401": 39964635,
+    "403": 4000000
+   },
+   "pagina_total": 507,
+   "acciones_especificas": [
+    {
+     "codigo": "0830001001",
+     "nombre": "ASIGNACIÓN Y CONTROL DE LOS RECURSOS PARA GASTOS DE LOS TRABAJADORES Y TRABAJADORAS",
+     "monto": 43964635,
+     "pagina_total": 510
+    }
+   ]
+  },
+  {
+   "tipo": "Acción centralizada",
+   "codigo": "0830002000",
+   "numero_proyecto": null,
+   "nombre": "GESTIÓN ADMINISTRATIVA",
+   "ejecutor": null,
+   "monto": 25584091686,
+   "porcentaje_del_organo": 0.8617811383772614,
+   "fuentes": {
+    "ordinarios": 15892837755,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 9691253931
+   },
+   "partidas": {
+    "402": 9583959556,
+    "403": 11139154714,
+    "404": 4860977416
+   },
+   "pagina_total": 512,
+   "acciones_especificas": [
+    {
+     "codigo": "0830002001",
+     "nombre": "APOYO INSTITUCIONAL A LAS ACCIONES ESPECÍFICAS DE LOS PROYECTOS DEL ORGANISMO",
+     "monto": 25584091686,
+     "pagina_total": 515
+    }
+   ]
+  }
+ ],
+ "transferencias": {
+  "partida_407_total": 0,
+  "con_receptor_nombrado": 0,
+  "con_receptor_en_otras_partidas": 0,
+  "sin_receptor_nombrado": 0,
+  "sin_receptor_detalle": [],
+  "n_receptores": 0,
+  "n_por_tipo": {}
+ },
+ "receptores": []
+}

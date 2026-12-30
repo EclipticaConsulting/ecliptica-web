@@ -46,15 +46,16 @@
   // Ficha flotante que sigue al puntero
   const globo = el('div', 'globo globo-pagina', null, document.body);
   globo.setAttribute('aria-hidden', 'true');
-  function verGlobo(e, titulo, valor, nota) {
+  function verGlobo(e, titulo, valor, nota, extra) {
     globo.replaceChildren();
     el('span', '', titulo, globo);
     if (valor) el('b', '', valor, globo);
     if (nota) el('span', '', nota, globo);
+    extra?.(globo);
     globo.classList.add('visible');
     const w = globo.offsetWidth, h = globo.offsetHeight;
     const x = e.clientX + 16 + w > innerWidth - 8 ? e.clientX - 16 - w : e.clientX + 16;
-    const y = e.clientY - h - 14 < 80 ? e.clientY + 18 : e.clientY - h - 14;
+    const y = e.clientY - h - 14 >= 80 ? e.clientY - h - 14 : Math.max(8, Math.min(innerHeight - h - 8, e.clientY + 18));
     globo.style.transform = `translate(${Math.max(8, Math.min(innerWidth - w - 8, x))}px, ${y}px)`;
   }
   const quitarGlobo = () => globo.classList.remove('visible');
@@ -127,12 +128,13 @@
 
   function mosaico(organos, total) {
     const caja = $('#mosaico'), estado = $('#estado-organos'), volver = $('.volver'), botones = [...document.querySelectorAll('.agrupar button')];
-    const SIN = 'Sin vicepresidencia asignada', PRIMEROS = 10;
-    let grupo = 'organo', zoom = null, todos = false, pedido = 0;
+    const SIN = 'Sin vicepresidencia asignada', PRIMEROS = 10, RECEPTORES = 12;
+    const detalle = $('#detalle'), cabecera = $('#cabecera-organos'), pestanas = [...document.querySelectorAll('.pestanas button')], cargados = new Map();
+    let grupo = 'organo', zoom = null, vista = 'proyectos', todos = false, pedido = 0;
 
     const items = organos.map(o => ({
       nombre: breve(o.nombre), completo: o.nombre, valor: Number(o.total_bs), codigo: o.codigo, clase: o.tipo === 'Ministerio' ? '' : 'no-ministerio',
-      vice: o.vicepresidencia ? breveVice(o.vicepresidencia) : SIN, nota: `${o.tomo}, p. ${o.pagina_total}`,
+      viceCompleta: o.vicepresidencia || SIN, vice: o.vicepresidencia ? breveVice(o.vicepresidencia) : SIN, nota: `${o.tomo}, p. ${o.pagina_total}`,
     }));
     const porVice = () => {
       const g = new Map();
@@ -145,22 +147,37 @@
     function celda(i, padre) {
       const b = el(i.codigo ? 'button' : 'div', 'celda ' + (i.clase || ''), null, padre);
       if (i.codigo) { b.type = 'button'; b.dataset.codigo = i.codigo; b.addEventListener('click', () => abrir(i)); }
-      else b.tabIndex = 0;
+      else if (!estrecho.matches) b.tabIndex = 0;
       b.setAttribute('aria-label', `${i.completo}: ${dinero(i.valor)}, ${pct(i.valor / base())} ${de()}`);
-      if (!i.codigo) b.setAttribute('role', 'img');
+      if (!i.codigo && !estrecho.matches) b.setAttribute('role', 'img');
       return b;
+    }
+    // Ejecutor y acciones específicas de un proyecto. `tope` limita la lista en la ficha flotante
+    function ponerAcciones(r, padre, tope = Infinity) {
+      if (r.ejecutor) el('span', 'ejecutor', `Ejecutor: ${r.ejecutor}`, padre);
+      if (!r.acciones.length) return;
+      el('span', 'rotulo', r.acciones.length === 1 ? 'Acción específica' : `${r.acciones.length} acciones específicas`, padre);
+      const ul = el('ul', '', null, padre);
+      r.acciones.slice(0, tope).forEach(a => el('li', '', `${a.nombre} · ${dinero(a.monto)}`, ul));
+      if (r.acciones.length > tope) el('li', '', `y ${r.acciones.length - tope} más`, ul);
     }
     function ponerCelda(r, padre, extra) {
       const b = celda(r, padre);
       b.style.cssText = `left:${r.x}px;top:${r.y}px;width:${Math.max(1, r.w - 2)}px;height:${Math.max(1, r.h - 2)}px`;
-      if (r.w > 84 && r.h > 40) {
+      if (r.w > 84 && r.h > 46) {
         const n = el('span', 'nombre', r.nombre, b), lineas = Math.max(1, Math.floor((r.h - 34) / 17));
         n.style.webkitLineClamp = Math.min(4, lineas);
         const valor = r.w > 210 && r.h > 90 ? `${pct(r.valor / base())} · ${dinero(r.valor, true)}` : pct(r.valor / base());
         el('span', 'valor', valor, b);
       }
-      b.addEventListener('pointermove', e => { if (e.pointerType === 'mouse') verGlobo(e, r.completo, dinero(r.valor), [`${pct(r.valor / base())} ${de()}`, extra, r.nota].filter(Boolean).join(' · ')); });
-      b.addEventListener('pointerleave', quitarGlobo);
+      const ver = e => verGlobo(e, r.completo, dinero(r.valor), [`${pct(r.valor / base())} ${de()}`, extra, r.nota].filter(Boolean).join(' · '), r.acciones && (g => ponerAcciones(r, g, 5)));
+      b.addEventListener('pointermove', e => { if (e.pointerType === 'mouse') ver(e); });
+      b.addEventListener('pointerleave', e => { if (e.pointerType === 'mouse') quitarGlobo(); });
+      if (!r.codigo) { // en el desglose, la ficha también sale al tocar o con el teclado
+        b.addEventListener('pointerdown', e => { if (e.pointerType !== 'mouse') ver(e); });
+        b.addEventListener('focus', () => { if (b.matches(':focus-visible')) { const c = b.getBoundingClientRect(); ver({ clientX: c.left + c.width / 2, clientY: c.top + 20 }); } });
+        b.addEventListener('blur', quitarGlobo);
+      }
     }
     function enMosaico(lista) {
       const w = caja.clientWidth, h = caja.clientHeight;
@@ -182,14 +199,19 @@
         el('span', 'nombre', i.nombre, linea);
         el('span', 'valor', pct(i.valor / base()), linea);
         el('span', 'relleno', null, el('span', 'pista', null, b)).style.width = `${i.valor / tope * 100}%`;
-        el('span', 'monto', dinero(i.valor, true), b);
+        el('span', 'monto', dinero(i.valor, true) + (zoom && i.nota ? ` · ${i.nota}` : ''), b);
+        if (i.acciones?.length) {
+          const d = el('details', 'acciones', null, caja);
+          el('summary', '', i.ejecutor ? 'Ver ejecutor y acciones específicas' : 'Ver acciones específicas', d);
+          ponerAcciones(i, d);
+        }
       });
       const maximo = Math.max(...lista.map(i => i.valor));
       if (!zoom && grupo === 'vicepresidencia') {
         porVice().forEach(g => { el('p', 'grupo', `${g.nombre} · ${pct(g.valor / total)}`, caja); filas(g.hijos, maximo); });
         return;
       }
-      const corta = lista.length > PRIMEROS + 6 && !todos;
+      const corta = !zoom && lista.length > PRIMEROS + 6 && !todos;
       filas(corta ? lista.slice(0, PRIMEROS) : lista, maximo);
       if (corta) {
         const mas = el('button', 'boton boton-contorno', `Ver los ${lista.length} órganos`, caja);
@@ -199,36 +221,109 @@
     }
     function pintar() {
       quitarGlobo();
-      const lista = zoom ? zoom.items : items;
       caja.classList.toggle('lista', estrecho.matches);
       caja.replaceChildren();
-      volver.hidden = !zoom;
-      $('.agrupar').hidden = !!zoom;
-      if (zoom) {
-        estado.textContent = `${zoom.nombre}: ${dinero(zoom.total)}. ` + (zoom.items.length
-          ? `Sus ${zoom.items.length} proyectos y acciones centralizadas suman el ${num(suma(zoom.items.map(x => x.valor)) / zoom.total * 100)}\u00a0%. En turquesa, los proyectos; en gris, las acciones.` + (zoom.receptor ? ` Principal receptor de transferencias: ${zoom.receptor.nombre}, con ${dinero(zoom.receptor.monto)} (${pct(zoom.receptor.monto / zoom.total)}).` : '')
-          : '');
-        if (!zoom.items.length) { el('p', 'proximamente', zoom.aviso, caja); return; }
-      } else estado.textContent = 'En turquesa, los ministerios; en gris, los órganos no ministeriales. ' + (estrecho.matches ? 'Toca un órgano para ver su desglose.' : 'Pasa el puntero para ver el monto. Haz clic para ver el desglose.');
-      (estrecho.matches ? enLista : enMosaico)(lista);
+      detalle.hidden = !zoom;
+      cabecera.hidden = $('#fuente-mosaico').hidden = !!zoom;
+      $('#fuente-detalle').hidden = !zoom || !$('#fuente-detalle').textContent;
+      if (zoom) caja.setAttribute('role', 'tabpanel'); else { caja.removeAttribute('role'); caja.removeAttribute('aria-labelledby'); }
+      if (!zoom) {
+        estado.textContent = 'En turquesa, los ministerios; en gris, los órganos no ministeriales. ' + (estrecho.matches ? 'Toca un órgano para ver su desglose.' : 'Pasa el puntero para ver el monto. Haz clic para ver el desglose.');
+        (estrecho.matches ? enLista : enMosaico)(items);
+        return;
+      }
+      $('#detalle-datos').textContent = `${dinero(zoom.total)} · ${pct(zoom.total / total)} del presupuesto nacional · ${zoom.vice}`;
+      $('.pestanas').hidden = !zoom.vistas;
+      pestanas.forEach(p => { const si = p.dataset.vista === vista; p.setAttribute('aria-selected', si); p.tabIndex = si ? 0 : -1; if (si) caja.setAttribute('aria-labelledby', p.id); });
+      const v = zoom.vistas?.[vista];
+      estado.textContent = v ? v.leyenda() : '';
+      if (!v || !v.items.length) {
+        const p = el('div', 'proximamente', null, caja);
+        el('p', '', v ? 'Este órgano no transfiere a instituciones con nombre' : zoom.aviso, p);
+        return;
+      }
+      (estrecho.matches ? enLista : enMosaico)(v.items);
+    }
+
+    // Lee un desglose y comprueba que cada vista sume el total del órgano. Si algo no cuadra, lanza un error
+    function leerDesglose(d, i) {
+      const T = i.valor, montos = l => suma(l.map(x => x.monto)), tr = d.transferencias, nombrado = montos(d.receptores);
+      const exigir = (ok, que) => { if (!ok) throw new Error(`${d.codigo}: ${que}`); };
+      exigir(d.codigo === i.codigo && d.total === T, 'el total no coincide con organos.csv');
+      exigir(montos(d.proyectos_y_acciones) === T, 'los proyectos y acciones no suman el total');
+      exigir(montos(d.partidas) === T, 'las partidas no suman el total');
+      d.proyectos_y_acciones.forEach(p => exigir(!p.acciones_especificas.length || montos(p.acciones_especificas) === p.monto, `las acciones específicas de ${p.codigo} no suman su monto`));
+      exigir(nombrado === tr.con_receptor_nombrado + tr.con_receptor_en_otras_partidas, 'los receptores no suman lo transferido');
+      exigir(tr.con_receptor_nombrado + tr.sin_receptor_nombrado === tr.partida_407_total, 'las transferencias no suman la partida 4.07');
+      const resto = T - nombrado - tr.sin_receptor_nombrado;
+      exigir(resto >= 0, 'las transferencias superan el total');
+
+      const orden = l => l.filter(x => x.valor > 0).sort((a, b) => b.valor - a.valor);
+      const receptores = orden(d.receptores.map(r => ({ nombre: r.nombre, completo: r.nombre, valor: r.monto, nota: r.tipo })));
+      const mayores = receptores.length > RECEPTORES ? receptores.slice(0, RECEPTORES) : receptores, otros = receptores.slice(mayores.length);
+      if (otros.length) mayores.push({ nombre: `Otros (${num(otros.length)} receptores)`, completo: `Otros (${num(otros.length)} receptores)`, valor: suma(otros.map(o => o.valor)), clase: 'otros' });
+      const sinNombre = tr.sin_receptor_nombrado;
+      const cuantos = receptores.length === 1 ? 'un receptor' : `${num(receptores.length)} receptores`;
+      return {
+        proyectos: {
+          items: orden(d.proyectos_y_acciones.map(p => {
+            const nombre = nombreOracion(p.nombre);
+            return { nombre, completo: nombre, valor: p.monto, nota: `${p.tipo}, p. ${p.pagina_total}`, clase: p.tipo === 'Proyecto' ? '' : 'no-ministerio', ejecutor: nombreOracion(p.ejecutor), acciones: p.acciones_especificas.map(a => ({ nombre: nombreOracion(a.nombre), monto: a.monto })) };
+          })),
+          leyenda: () => 'En turquesa, los proyectos; en gris, las acciones centralizadas.',
+        },
+        receptores: {
+          items: receptores.length ? [...mayores,
+            ...(sinNombre ? [{ nombre: 'Sin receptor nombrado en la ley', completo: 'Sin receptor nombrado en la ley', valor: sinNombre, clase: 'no-ministerio' }] : []),
+            ...(resto ? [{ nombre: 'Gasto que no se transfiere', completo: 'Gasto que no se transfiere a otros', valor: resto, clase: 'resto' }] : [])] : [],
+          leyenda: () => receptores.length
+            ? `Transfiere ${dinero(nombrado)} (${pct(nombrado / T)}) a ${cuantos} con nombre.` + (resto ? ' En tono oscuro, el gasto que no se transfiere.' : '')
+            : sinNombre ? `La ley asigna ${dinero(sinNombre)} (${pct(sinNombre / T)}) a transferencias sin receptor nombrado.` : '',
+        },
+        partidas: {
+          items: orden(d.partidas.map(p => { const n = `${p.codigo.replace(/^4/, '4.')} ${p.nombre}`; return { nombre: n, completo: n, valor: p.monto }; })),
+          leyenda: () => 'Las partidas son los tipos de gasto que fija la ley.',
+        },
+      };
     }
     async function abrir(i) {
       const turno = ++pedido;
-      let items = [], receptor, aviso = 'Desglose próximamente';
-      try {
-        const r = await fetch(`${RUTA}organos/${i.codigo}.json`, { cache: 'no-cache' });
-        if (r.ok) {
-          const d = await r.json();
-          items = d.proyectos_y_acciones.map(p => ({ nombre: p.nombre, completo: `${p.tipo}: ${p.nombre}`, valor: p.monto, nota: `${d.fuente.tomo}, p. ${p.pagina_total}`, clase: p.tipo === 'Proyecto' ? '' : 'no-ministerio' })).sort((a, b) => b.valor - a.valor);
-          receptor = [...d.receptores].sort((a, b) => b.monto - a.monto)[0];
-        } else if (r.status !== 404) throw new Error(`HTTP ${r.status}`);
-      } catch (e) { console.error('No se pudo cargar el desglose', e); items = []; aviso = 'No se pudo cargar el desglose. Vuelve a intentarlo.'; }
+      let vistas = cargados.get(i.codigo), aviso = 'Desglose próximamente', cita = '';
+      if (!vistas) {
+        estado.textContent = 'Cargando el desglose…';
+        try {
+          const r = await fetch(`${RUTA}organos/${i.codigo}.json`, { cache: 'no-cache' });
+          if (r.ok) {
+            const d = await r.json();
+            cita = `Distribución General, ${d.fuente.tomo}, pp. ${d.fuente.paginas.join('-')}`;
+            try { vistas = leerDesglose(d, i); vistas.cita = cita; cargados.set(i.codigo, vistas); }
+            catch (e) { console.error('Desglose en revisión:', e.message); aviso = 'Desglose en revisión'; }
+          } else if (r.status !== 404) throw new Error(`HTTP ${r.status}`);
+          else console.warn(`No existe el desglose del órgano ${i.codigo}`);
+        } catch (e) { console.error('No se pudo cargar el desglose', e); aviso = 'No se pudo cargar el desglose. Vuelve a intentarlo.'; }
+      }
       if (turno !== pedido) return;
-      zoom = { codigo: i.codigo, nombre: i.completo, total: i.valor, items, receptor, aviso };
+      zoom = { codigo: i.codigo, total: i.valor, vice: i.viceCompleta, vistas, aviso };
+      vista = 'proyectos';
+      $('#miga-organo').textContent = i.nombre;
+      $('#detalle-nombre').textContent = i.completo;
+      $('#fuente-detalle').textContent = vistas?.cita || cita;
       pintar();
       volver.focus({ preventScroll: true });
-      if (estrecho.matches) $('#organos .controles').scrollIntoView({ block: 'start' });
+      // Al abrir, el desglose empieza a la vista
+      if (detalle.getBoundingClientRect().top < 0 || estrecho.matches) detalle.scrollIntoView({ block: 'start' });
     }
+    pestanas.forEach((p, n) => {
+      p.addEventListener('click', () => { vista = p.dataset.vista; pintar(); });
+      p.addEventListener('keydown', e => {
+        const paso = { ArrowRight: 1, ArrowLeft: -1 }[e.key];
+        if (!paso) return;
+        e.preventDefault();
+        const q = pestanas[(n + paso + pestanas.length) % pestanas.length];
+        q.focus(); q.click();
+      });
+    });
+    $('#miga-todo').addEventListener('click', () => cerrar());
     const cerrar = () => {
       const codigo = zoom.codigo;
       zoom = null; pedido++; pintar();

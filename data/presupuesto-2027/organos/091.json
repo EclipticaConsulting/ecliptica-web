@@ -1,0 +1,680 @@
+{
+ "codigo": "091",
+ "nombre": "Ministerio del Poder Popular para el Transporte",
+ "tipo": "Ministerio",
+ "poder": "Ejecutivo",
+ "vicepresidencia": "Vicepresidencia Sectorial de Obras Públicas y Servicios",
+ "ejercicio": 2027,
+ "moneda": "VES",
+ "unidad": "bolívares",
+ "total": 225713386031,
+ "porcentaje_del_presupuesto_nacional": 0.008689608426491505,
+ "fuentes_de_financiamiento": {
+  "ordinarios": 110610374052,
+  "endeudamiento": 24554444200,
+  "deuda": 0,
+  "gestion_fiscal": 0,
+  "otras_fuentes": 90548567779
+ },
+ "fuente": {
+  "documento": "Distribución General del Presupuesto de Egresos para el Ejercicio Económico Financiero 2027",
+  "tomo": "Tomo II",
+  "paginas": [
+   651,
+   691
+  ],
+  "pagina_total": 659
+ },
+ "verificacion": {
+  "suma_proyectos_y_acciones": 225713386031,
+  "diferencia_proyectos": 0,
+  "suma_partidas": 225713386031,
+  "diferencia_partidas": 0,
+  "cuadra": true
+ },
+ "partidas": [
+  {
+   "codigo": "401",
+   "nombre": "Gastos de personal",
+   "monto": 6978736518,
+   "porcentaje": 0.03091857616739454
+  },
+  {
+   "codigo": "402",
+   "nombre": "Materiales, suministros y mercancías",
+   "monto": 25272301914,
+   "porcentaje": 0.11196634084665694
+  },
+  {
+   "codigo": "403",
+   "nombre": "Servicios no personales",
+   "monto": 36041224589,
+   "porcentaje": 0.15967694793276468
+  },
+  {
+   "codigo": "404",
+   "nombre": "Activos reales",
+   "monto": 35994845417,
+   "porcentaje": 0.15947146976943752
+  },
+  {
+   "codigo": "407",
+   "nombre": "Transferencias y donaciones",
+   "monto": 121165686926,
+   "porcentaje": 0.5368121450686085
+  },
+  {
+   "codigo": "411",
+   "nombre": "Disminución de pasivos",
+   "monto": 260590667,
+   "porcentaje": 0.001154520215137838
+  }
+ ],
+ "proyectos_y_acciones": [
+  {
+   "tipo": "Proyecto",
+   "codigo": "0910022000",
+   "numero_proyecto": "2177",
+   "nombre": "MANTENIMIENTO Y RECUPERACIÓN DE LA INFRAESTRUCTURA VIAL EN EL MARCO DEL PLAN NACIONAL DE ATENCIÓN INTEGRAL A LA VIALIDAD 2027",
+   "ejecutor": "DIRECCIÓN GENERAL DE INFRAESTRUCTURA Y VIALIDAD",
+   "monto": 40594020684,
+   "porcentaje_del_organo": 0.17984764394268013,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 40594020684
+   },
+   "partidas": {
+    "403": 5599175267,
+    "404": 34994845417
+   },
+   "pagina_total": 660,
+   "acciones_especificas": [
+    {
+     "codigo": "0910022001",
+     "nombre": "REHABILITACIÓN INTEGRAL DE CARRETERAS, ASFALTADO, OBRAS DE DRENAJES, FALLAS DE BORDES, PUENTES, TÚNELES Y DISTRIBUIDORES, EN EL MARCO DEL PLAN",
+     "monto": 38564319649,
+     "pagina_total": 662
+    },
+    {
+     "codigo": "0910022002",
+     "nombre": "INSPECCIÓN DE LOS TRABAJOS DE REHABILITACIÓN INTEGRAL DE CARRETERAS, ASFALTADO, OBRAS DE DRENAJES, FALLAS DE BORDES, PUENTES, TÚNELES Y",
+     "monto": 2029701035,
+     "pagina_total": 663
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "0919999000",
+   "numero_proyecto": null,
+   "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DE LOS ENTES DESCENTRALIZADOS",
+   "ejecutor": "OFICINA DE GESTIÓN ADMINISTRATIVA",
+   "monto": 41951881636,
+   "porcentaje_del_organo": 0.18586350758230277,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 24554444200,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 17397437436
+   },
+   "partidas": {
+    "407": 41951881636
+   },
+   "pagina_total": 664,
+   "acciones_especificas": [
+    {
+     "codigo": "0919999001",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE C.A. METRO DE CARACAS (CAMETRO)",
+     "monto": 41951881636,
+     "pagina_total": 666
+    }
+   ]
+  },
+  {
+   "tipo": "Acción centralizada",
+   "codigo": "0910001000",
+   "numero_proyecto": null,
+   "nombre": "DIRECCIÓN Y COORDINACIÓN DE LOS GASTOS DE LOS TRABAJADORES Y TRABAJADORAS",
+   "ejecutor": null,
+   "monto": 6978736518,
+   "porcentaje_del_organo": 0.03091857616739454,
+   "fuentes": {
+    "ordinarios": 6978736518,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 0
+   },
+   "partidas": {
+    "401": 6978736518
+   },
+   "pagina_total": 671,
+   "acciones_especificas": [
+    {
+     "codigo": "0910001001",
+     "nombre": "ASIGNACIÓN Y CONTROL DE LOS RECURSOS PARA GASTOS DE LOS TRABAJADORES Y TRABAJADORAS",
+     "monto": 6978736518,
+     "pagina_total": 678
+    }
+   ]
+  },
+  {
+   "tipo": "Acción centralizada",
+   "codigo": "0910002000",
+   "numero_proyecto": null,
+   "nombre": "GESTIÓN ADMINISTRATIVA",
+   "ejecutor": null,
+   "monto": 123391017158,
+   "porcentaje_del_organo": 0.5466712423562384,
+   "fuentes": {
+    "ordinarios": 90833907499,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 32557109659
+   },
+   "partidas": {
+    "402": 25272301914,
+    "403": 30442049322,
+    "404": 1000000000,
+    "407": 66416075255,
+    "411": 260590667
+   },
+   "pagina_total": 681,
+   "acciones_especificas": [
+    {
+     "codigo": "0910002001",
+     "nombre": "APOYO INSTITUCIONAL A LAS ACCIONES ESPECÍFICAS DE LOS PROYECTOS DEL ORGANISMO",
+     "monto": 56974941903,
+     "pagina_total": 686
+    },
+    {
+     "codigo": "0910002002",
+     "nombre": "APOYO INSTITUCIONAL AL SECTOR PRIVADO Y AL SECTOR EXTERNO",
+     "monto": 1580676259,
+     "pagina_total": 687
+    },
+    {
+     "codigo": "0910002003",
+     "nombre": "APOYO INSTITUCIONAL AL SECTOR PÚBLICO",
+     "monto": 64835398996,
+     "pagina_total": 688
+    }
+   ]
+  },
+  {
+   "tipo": "Acción centralizada",
+   "codigo": "0910003000",
+   "numero_proyecto": null,
+   "nombre": "PREVISIÓN Y PROTECCIÓN SOCIAL",
+   "ejecutor": null,
+   "monto": 12797730035,
+   "porcentaje_del_organo": 0.05669902995138414,
+   "fuentes": {
+    "ordinarios": 12797730035,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 0
+   },
+   "partidas": {
+    "407": 12797730035
+   },
+   "pagina_total": 689,
+   "acciones_especificas": [
+    {
+     "codigo": "0910003001",
+     "nombre": "ASIGNACIÓN Y CONTROL DE LOS RECURSOS PARA GASTOS DE LOS PENSIONADOS, PENSIONADAS, JUBILADOS Y",
+     "monto": 12797730035,
+     "pagina_total": 691
+    }
+   ]
+  }
+ ],
+ "transferencias": {
+  "partida_407_total": 121165686926,
+  "con_receptor_nombrado": 108367956891,
+  "con_receptor_en_otras_partidas": 0,
+  "sin_receptor_nombrado": 12797730035,
+  "sin_receptor_detalle": [
+   {
+    "proyecto_o_accion": "0910003000",
+    "partida": "407.01.01.01",
+    "denominacion": "Pensiones del personal empleado, obrero y militar",
+    "monto": 11177890,
+    "pagina": 689
+   },
+   {
+    "proyecto_o_accion": "0910003000",
+    "partida": "407.01.01.02",
+    "denominacion": "Jubilaciones del personal empleado, obrero y militar",
+    "monto": 30761870,
+    "pagina": 689
+   },
+   {
+    "proyecto_o_accion": "0910003000",
+    "partida": "407.01.01.09",
+    "denominacion": "Aguinaldos al personal pensionado",
+    "monto": 14903853,
+    "pagina": 689
+   },
+   {
+    "proyecto_o_accion": "0910003000",
+    "partida": "407.01.01.10",
+    "denominacion": "Aportes a caja de ahorro del personal pensionado",
+    "monto": 284295,
+    "pagina": 689
+   },
+   {
+    "proyecto_o_accion": "0910003000",
+    "partida": "407.01.01.11",
+    "denominacion": "Aportes a los servicios de salud, accidentes personales y gastos funerarios al",
+    "monto": 341046581,
+    "pagina": 689
+   },
+   {
+    "proyecto_o_accion": "0910003000",
+    "partida": "407.01.01.12",
+    "denominacion": "Otras subvenciones socio - económicas del personal pensionado",
+    "monto": 2584155048,
+    "pagina": 689
+   },
+   {
+    "proyecto_o_accion": "0910003000",
+    "partida": "407.01.01.13",
+    "denominacion": "Aguinaldos al personal jubilado",
+    "monto": 40845516,
+    "pagina": 689
+   },
+   {
+    "proyecto_o_accion": "0910003000",
+    "partida": "407.01.01.14",
+    "denominacion": "Aportes a caja de ahorro del personal jubilado",
+    "monto": 1094165,
+    "pagina": 689
+   },
+   {
+    "proyecto_o_accion": "0910003000",
+    "partida": "407.01.01.15",
+    "denominacion": "Aportes a los servicios de salud, accidentes personales y gastos funerarios del",
+    "monto": 859821663,
+    "pagina": 689
+   },
+   {
+    "proyecto_o_accion": "0910003000",
+    "partida": "407.01.01.16",
+    "denominacion": "Otras subvenciones socio - económicas del personal jubilado",
+    "monto": 8913639154,
+    "pagina": 689
+   }
+  ],
+  "n_receptores": 23,
+  "n_por_tipo": {
+   "Ente descentralizado": 21,
+   "Sector privado": 2
+  }
+ },
+ "receptores": [
+  {
+   "codigo": "A0621",
+   "tipo": "Ente descentralizado",
+   "nombre": "C.A. Metro de Caracas (CAMETRO)",
+   "monto": 75168099435,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0919999000",
+     "partida": "407.01.03.07",
+     "monto": 17397437436,
+     "pagina": 665
+    },
+    {
+     "proyecto_o_accion": "0919999000",
+     "partida": "407.03.03.05",
+     "monto": 24554444200,
+     "pagina": 665
+    },
+    {
+     "proyecto_o_accion": "0910002000",
+     "partida": "407.01.03.07",
+     "monto": 33216217799,
+     "pagina": 682
+    }
+   ],
+   "porcentaje_del_organo": 0.33302455276035886
+  },
+  {
+   "codigo": "A0659",
+   "tipo": "Ente descentralizado",
+   "nombre": "Instituto de Ferrocarriles del Estado (IFE)",
+   "monto": 9545415655,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0910002000",
+     "partida": "407.01.03.02",
+     "monto": 9545415655,
+     "pagina": 682
+    }
+   ],
+   "porcentaje_del_organo": 0.042289984758320937
+  },
+  {
+   "codigo": "A0660",
+   "tipo": "Ente descentralizado",
+   "nombre": "Instituto Postal Telegráfico de Venezuela (IPOSTEL)",
+   "monto": 9034384711,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0910002000",
+     "partida": "407.01.03.02",
+     "monto": 9034384711,
+     "pagina": 682
+    }
+   ],
+   "porcentaje_del_organo": 0.04002591458957244
+  },
+  {
+   "codigo": "A0330",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fundación Fondo Nacional de Transporte Urbano (FONTUR)",
+   "monto": 1883176312,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0910002000",
+     "partida": "407.01.03.02",
+     "monto": 1883176312,
+     "pagina": 682
+    }
+   ],
+   "porcentaje_del_organo": 0.008343219447965573
+  },
+  {
+   "codigo": "A0651",
+   "tipo": "Ente descentralizado",
+   "nombre": "C.A. Metro de Valencia (VALMETRO)",
+   "monto": 1547108975,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0910002000",
+     "partida": "407.01.03.07",
+     "monto": 1547108975,
+     "pagina": 682
+    }
+   ],
+   "porcentaje_del_organo": 0.006854307589836592
+  },
+  {
+   "codigo": "A0212",
+   "tipo": "Ente descentralizado",
+   "nombre": "C.A. Metro los Teques (METROTEQUES)",
+   "monto": 1405839671,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0910002000",
+     "partida": "407.01.03.07",
+     "monto": 1405839671,
+     "pagina": 682
+    }
+   ],
+   "porcentaje_del_organo": 0.006228428431829553
+  },
+  {
+   "codigo": "A0775",
+   "tipo": "Ente descentralizado",
+   "nombre": "Servicio Autónomo de Vialidad Agrícola",
+   "monto": 1273046681,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0910002000",
+     "partida": "407.01.03.02",
+     "monto": 1273046681,
+     "pagina": 682
+    }
+   ],
+   "porcentaje_del_organo": 0.005640102713381637
+  },
+  {
+   "codigo": "A1533",
+   "tipo": "Ente descentralizado",
+   "nombre": "Bolivariana de Aeropuertos, S.A. (BAER)",
+   "monto": 1267588576,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0910002000",
+     "partida": "407.01.03.07",
+     "monto": 1267588576,
+     "pagina": 682
+    }
+   ],
+   "porcentaje_del_organo": 0.005615921139147265
+  },
+  {
+   "codigo": "S2360",
+   "tipo": "Sector privado",
+   "nombre": "Aeropostal Alas de Venezuela, C.A.",
+   "monto": 925750563,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0910002000",
+     "partida": "407.01.01.80",
+     "monto": 925750563,
+     "pagina": 682
+    }
+   ],
+   "porcentaje_del_organo": 0.004101442893036283
+  },
+  {
+   "codigo": "A1265",
+   "tipo": "Ente descentralizado",
+   "nombre": "Sistema Integral de Transporte Superficial, S.A.",
+   "monto": 872083864,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0910002000",
+     "partida": "407.01.03.07",
+     "monto": 872083864,
+     "pagina": 682
+    }
+   ],
+   "porcentaje_del_organo": 0.0038636780889912572
+  },
+  {
+   "codigo": "A0752",
+   "tipo": "Ente descentralizado",
+   "nombre": "Empresa Nacional de Mantenimiento Vial, S.A.",
+   "monto": 799997165,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0910002000",
+     "partida": "407.01.03.07",
+     "monto": 799997165,
+     "pagina": 682
+    }
+   ],
+   "porcentaje_del_organo": 0.0035443053647253625
+  },
+  {
+   "codigo": "A1538",
+   "tipo": "Ente descentralizado",
+   "nombre": "Trolebús Mérida, C.A. (TROMERCA)",
+   "monto": 670833741,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0910002000",
+     "partida": "407.01.03.07",
+     "monto": 670833741,
+     "pagina": 683
+    }
+   ],
+   "porcentaje_del_organo": 0.0029720600660692147
+  },
+  {
+   "codigo": "S2353",
+   "tipo": "Sector privado",
+   "nombre": "Consolidada de Ferrys, C.A. (CONFERRY)",
+   "monto": 654925696,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0910002000",
+     "partida": "407.01.01.80",
+     "monto": 654925696,
+     "pagina": 682
+    }
+   ],
+   "porcentaje_del_organo": 0.0029015811047646547
+  },
+  {
+   "codigo": "A0644",
+   "tipo": "Ente descentralizado",
+   "nombre": "Diques y Astilleros Nacionales, C.A. (DIANCA)",
+   "monto": 636666993,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0910002000",
+     "partida": "407.01.03.07",
+     "monto": 636666993,
+     "pagina": 682
+    }
+   ],
+   "porcentaje_del_organo": 0.0028206877943542023
+  },
+  {
+   "codigo": "A1396",
+   "tipo": "Ente descentralizado",
+   "nombre": "Corporación Metrobús Venezuela, C.A.",
+   "monto": 559339319,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0910002000",
+     "partida": "407.01.03.07",
+     "monto": 559339319,
+     "pagina": 682
+    }
+   ],
+   "porcentaje_del_organo": 0.0024780954680427283
+  },
+  {
+   "codigo": "A1288",
+   "tipo": "Ente descentralizado",
+   "nombre": "Insumos Ferroviarios, C.A.",
+   "monto": 469583619,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0910002000",
+     "partida": "407.01.03.07",
+     "monto": 469583619,
+     "pagina": 682
+    }
+   ],
+   "porcentaje_del_organo": 0.0020804420475775695
+  },
+  {
+   "codigo": "A0148",
+   "tipo": "Ente descentralizado",
+   "nombre": "Empresa Socialista Metro de Maracaibo, C.A. (METROMARA)",
+   "monto": 436783230,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0910002000",
+     "partida": "407.01.03.07",
+     "monto": 436783230,
+     "pagina": 682
+    }
+   ],
+   "porcentaje_del_organo": 0.0019351232892319962
+  },
+  {
+   "codigo": "A0661",
+   "tipo": "Ente descentralizado",
+   "nombre": "Instituto Nacional de Canalizaciones (INC)",
+   "monto": 335416871,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0910002000",
+     "partida": "407.01.03.02",
+     "monto": 335416871,
+     "pagina": 682
+    }
+   ],
+   "porcentaje_del_organo": 0.001486030035249806
+  },
+  {
+   "codigo": "A0597",
+   "tipo": "Ente descentralizado",
+   "nombre": "Planta de Autobuses Yutong Venezuela, S.A.",
+   "monto": 288458508,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0910002000",
+     "partida": "407.01.03.07",
+     "monto": 288458508,
+     "pagina": 682
+    }
+   ],
+   "porcentaje_del_organo": 0.0012779858256186118
+  },
+  {
+   "codigo": "A0769",
+   "tipo": "Ente descentralizado",
+   "nombre": "TRANS TÁCHIRA C.A.",
+   "monto": 220244412,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0910002000",
+     "partida": "407.01.03.07",
+     "monto": 220244412,
+     "pagina": 682
+    }
+   ],
+   "porcentaje_del_organo": 0.0009757702716388789
+  },
+  {
+   "codigo": "A1283",
+   "tipo": "Ente descentralizado",
+   "nombre": "Empresa para la Infraestructura Ferroviaria Latinoamericana, S.A. (FERROLASA)",
+   "monto": 174791810,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0910002000",
+     "partida": "407.01.03.07",
+     "monto": 174791810,
+     "pagina": 682
+    }
+   ],
+   "porcentaje_del_organo": 0.0007743971816363327
+  },
+  {
+   "codigo": "A0768",
+   "tipo": "Ente descentralizado",
+   "nombre": "EPS Sistema Socialista de Transporte José Antonio Anzoátegui S.A. (Tranzoategui)",
+   "monto": 150937592,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0910002000",
+     "partida": "407.01.03.07",
+     "monto": 150937592,
+     "pagina": 682
+    }
+   ],
+   "porcentaje_del_organo": 0.0006687135160839326
+  },
+  {
+   "codigo": "A0256",
+   "tipo": "Ente descentralizado",
+   "nombre": "Corporación Venezolana de Navegación, S.A. (VENAVEGA)",
+   "monto": 47483492,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0910002000",
+     "partida": "407.01.03.07",
+     "monto": 47483492,
+     "pagina": 682
+    }
+   ],
+   "porcentaje_del_organo": 0.00021037073979067642
+  }
+ ]
+}

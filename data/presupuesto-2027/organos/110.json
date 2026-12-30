@@ -1,0 +1,1139 @@
+{
+ "codigo": "110",
+ "nombre": "Ministerio del Poder Popular de Industrias y Comercio Nacional",
+ "tipo": "Ministerio",
+ "poder": "Ejecutivo",
+ "vicepresidencia": "Vicepresidencia Sectorial de Economía",
+ "ejercicio": 2027,
+ "moneda": "VES",
+ "unidad": "bolívares",
+ "total": 143830720769,
+ "porcentaje_del_presupuesto_nacional": 0.0055372553004499,
+ "fuentes_de_financiamiento": {
+  "ordinarios": 67096349788,
+  "endeudamiento": 0,
+  "deuda": 0,
+  "gestion_fiscal": 0,
+  "otras_fuentes": 76734370981
+ },
+ "fuente": {
+  "documento": "Distribución General del Presupuesto de Egresos para el Ejercicio Económico Financiero 2027",
+  "tomo": "Tomo II",
+  "paginas": [
+   1277,
+   1383
+  ],
+  "pagina_total": 1288
+ },
+ "verificacion": {
+  "suma_proyectos_y_acciones": 143830720769,
+  "diferencia_proyectos": 0,
+  "suma_partidas": 143830720769,
+  "diferencia_partidas": 0,
+  "cuadra": true
+ },
+ "partidas": [
+  {
+   "codigo": "401",
+   "nombre": "Gastos de personal",
+   "monto": 9712154013,
+   "porcentaje": 0.06752489288153016
+  },
+  {
+   "codigo": "402",
+   "nombre": "Materiales, suministros y mercancías",
+   "monto": 26942654305,
+   "porcentaje": 0.18732197239191603
+  },
+  {
+   "codigo": "403",
+   "nombre": "Servicios no personales",
+   "monto": 46082196398,
+   "porcentaje": 0.3203918895185857
+  },
+  {
+   "codigo": "404",
+   "nombre": "Activos reales",
+   "monto": 8837894632,
+   "porcentaje": 0.06144650172610997
+  },
+  {
+   "codigo": "407",
+   "nombre": "Transferencias y donaciones",
+   "monto": 52255821421,
+   "porcentaje": 0.36331474348185816
+  }
+ ],
+ "proyectos_y_acciones": [
+  {
+   "tipo": "Proyecto",
+   "codigo": "1100020000",
+   "numero_proyecto": "1976",
+   "nombre": "OPTIMIZACIÓN DE LA CAPACIDAD FÍSICA, PARQUE AUTOMOTOR Y LOGÍSTICA OPERATIVA",
+   "ejecutor": "OFICINA DE GESTIÓN ADMINISTRATIVA",
+   "monto": 6000000000,
+   "porcentaje_del_organo": 0.041715705573333865,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 6000000000
+   },
+   "partidas": {
+    "402": 632287086,
+    "403": 4146958788,
+    "404": 1220754126
+   },
+   "pagina_total": 1290,
+   "acciones_especificas": [
+    {
+     "codigo": "1100020001",
+     "nombre": "REHABILITACIÓN FÍSICA ACONDICIONAMIENTO Y ADECUACIÓN DE LA INFRAESTRUCTURA DE LA SEDE CENTRAL.",
+     "monto": 1110000000,
+     "pagina_total": 1293
+    },
+    {
+     "codigo": "1100020002",
+     "nombre": "ADECUACIÓN FÍSICA Y DOTACIÓN DE EQUIPAMIENTO PARA LAS UNIDADES TERRITORIALES ESTADALES (UTE).",
+     "monto": 1890000000,
+     "pagina_total": 1294
+    },
+    {
+     "codigo": "1100020003",
+     "nombre": "ADQUISICIÓN E INCORPORACIÓN DE FLOTA VEHICULAR PARA EL DESPLIEGUE TÉCNICO TERRITORIAL.",
+     "monto": 1680000000,
+     "pagina_total": 1295
+    },
+    {
+     "codigo": "1100020004",
+     "nombre": "DISPOSITIVO LOGÍSTICO E INFRAESTRUCTURA ITINERANTE PARA LA PROMOCIÓN, VITRINA Y COMERCIALIZACIÓN DE LA PRODUCCIÓN NACIONAL.",
+     "monto": 1320000000,
+     "pagina_total": 1296
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "1100021000",
+   "numero_proyecto": "2017",
+   "nombre": "PLAN ESTRATÉGICO DE ARTICULACIÓN SOCIOPRODUCTIVA, REGULACIÓN INDUSTRIAL,",
+   "ejecutor": "OFICINA DE GESTIÓN ADMINISTRATIVA",
+   "monto": 3000000000,
+   "porcentaje_del_organo": 0.020857852786666933,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 3000000000
+   },
+   "partidas": {
+    "402": 174324063,
+    "403": 2825675937
+   },
+   "pagina_total": 1297,
+   "acciones_especificas": [
+    {
+     "codigo": "1100021001",
+     "nombre": "SISTEMA INTEGRADO DE MOVILIDAD, VIÁTICOS Y LOGÍSTICA DE DESPLAZAMIENTO NACIONAL PARA EL CONTROL, FISCALIZACIÓN Y ARTICULACIÓN INSTITUCIONAL.",
+     "monto": 1000000000,
+     "pagina_total": 1299
+    },
+    {
+     "codigo": "1100021002",
+     "nombre": "PLATAFORMA DE ARTICULACIÓN INTERNACIONAL, GIRAS ESTRATÉGICAS Y COOPERACIÓN EN INTELIGENCIA ARTIFICIAL.",
+     "monto": 2000000000,
+     "pagina_total": 1300
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "1100022000",
+   "numero_proyecto": "2024",
+   "nombre": "CREACIÓN DEL CENTRO NACIONAL DE SOBERANÍA PRODUCTIVA PARA LA",
+   "ejecutor": "OFICINA DE GESTIÓN ADMINISTRATIVA",
+   "monto": 3000000000,
+   "porcentaje_del_organo": 0.020857852786666933,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 3000000000
+   },
+   "partidas": {
+    "402": 830000000,
+    "403": 1240000000,
+    "404": 930000000
+   },
+   "pagina_total": 1302,
+   "acciones_especificas": [
+    {
+     "codigo": "1100022001",
+     "nombre": "DIAGNÓSTICO GEORREFERENCIADO, MAPA ECONÓMICO, CENSO DEL MAPA DE CONOCIMIENTO CON INTELIGENCIA ARTIFICIAL Y FORMULACIÓN DE PLANES DE DESARROLLO",
+     "monto": 870000000,
+     "pagina_total": 1305
+    },
+    {
+     "codigo": "1100022002",
+     "nombre": "CREACIÓN DE UN SISTEMA UNIFICADO DE FORMACIÓN PARA LA SOBERANÍA PRODUCTIVA CON CAPACIDAD PARA HABILITAR 1.050 ESPACIOS DE APRENDIZAJE INTEGRALES",
+     "monto": 1590000000,
+     "pagina_total": 1307
+    },
+    {
+     "codigo": "1100022003",
+     "nombre": "ESTRUCTURACIÓN E INYECCIÓN DE INJERTOS FINANCIEROS, PORTAFOLIOS DE INVERSIÓN PRODUCTIVA, FORTALECIMIENTO DE BANCOS COMUNALES Y REDES DE",
+     "monto": 540000000,
+     "pagina_total": 1309
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "1100023000",
+   "numero_proyecto": "2040",
+   "nombre": "ECOSISTEMA NACIONAL DE INFRAESTRUCTURA TECNOLÓGICA, SERVICIOS DIGITALES E",
+   "ejecutor": "OFICINA DE GESTIÓN ADMINISTRATIVA",
+   "monto": 6090117892,
+   "porcentaje_del_organo": 0.042342260814927445,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 6090117892
+   },
+   "partidas": {
+    "402": 1891590617,
+    "403": 2235073267,
+    "404": 1963454008
+   },
+   "pagina_total": 1310,
+   "acciones_especificas": [
+    {
+     "codigo": "1100023001",
+     "nombre": "DISEÑAR, DESARROLLAR E INTEGRAR MÚLTIPLES PLATAFORMAS INFORMACIONALES Y DE COMERCIO DIGITAL CON CAPACIDADES DE ANALÍTICA AVANZADA,",
+     "monto": 1534100698,
+     "pagina_total": 1312
+    },
+    {
+     "codigo": "1100023002",
+     "nombre": "FORTALECER, ADECUAR Y MODERNIZAR LA INFRAESTRUCTURA TECNOLÓGICA, LOS CENTROS DE DATOS INSTITUCIONALES Y EL PARQUE INFORMÁTICO DE LAS OFICINAS",
+     "monto": 2147375568,
+     "pagina_total": 1313
+    },
+    {
+     "codigo": "1100023003",
+     "nombre": "DESARROLLO, DESPLIEGUE Y ESTANDARIZACIÓN DE NODOS, PROTOCOLOS SOBERANOS Y SISTEMAS DE INTEROPERABILIDAD DEL ESTADO PARA EL INTERCAMBIO SEGURO",
+     "monto": 2408641626,
+     "pagina_total": 1314
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "1100024000",
+   "numero_proyecto": "1948",
+   "nombre": "CONSOLIDACIÓN DEL ECOSISTEMA TECNOLÓGICO, INTEROPERABILIDAD INSTITUCIONAL Y",
+   "ejecutor": "SUPERINTENDENCIA NACIONAL PARA LA DEFENSA DE LOS DERECHOS SOCIOECONÓMICOS (SUNDDE)",
+   "monto": 2500000000,
+   "porcentaje_del_organo": 0.01738154398888911,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 2500000000
+   },
+   "partidas": {
+    "402": 533729424,
+    "403": 1278899780,
+    "404": 687370796
+   },
+   "pagina_total": 1317,
+   "acciones_especificas": [
+    {
+     "codigo": "1100024001",
+     "nombre": "DESARROLLO OPERATIVO DE UN ECOSISTEMA TECNOLÓGICO DE INTELIGENCIA DE MERCADO CON FISCALIZACIÓN GEOLOCALIZADA, FIRMA ELECTRÓNICA E",
+     "monto": 640188981,
+     "pagina_total": 1321
+    },
+    {
+     "codigo": "1100024002",
+     "nombre": "DISEÑO, DESARROLLO E IMPLEMENTACIÓN DEL SISTEMA INTEGRAL DE FORMACIÓN DE LA SUNDDE, A TRAVÉS DE MODALIDADES PRESENCIALES Y VIRTUALES, DIRIGIDO AL",
+     "monto": 164371011,
+     "pagina_total": 1323
+    },
+    {
+     "codigo": "1100024003",
+     "nombre": "CONSOLIDACIÓN DE PROCESOS ADMINISTRATIVOS EFICIENTES, INTEGRADOS A PLATAFORMAS AUTOMATIZADAS E INTEROPERABLES EN TIEMPO REAL, A FIN DE DAR",
+     "monto": 577105721,
+     "pagina_total": 1326
+    },
+    {
+     "codigo": "1100024004",
+     "nombre": "ACTUALIZACIÓN OPERATIVA, HARDWARE Y ESCALABILIDAD MODULAR DEL ECOSISTEMA TECNOLÓGICO Y COMUNICACIONAL (ETC) DE LA SUNDDE, PARA EL DESPLIEGUE",
+     "monto": 1118334287,
+     "pagina_total": 1328
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "1100025000",
+   "numero_proyecto": "2122",
+   "nombre": "TRANSFORMACIÓN DIGITAL DEL PROCEDIMIENTO NACIONAL DE INVESTIGACIONES DE",
+   "ejecutor": "COMISIÓN ANTIDUMPING Y SOBRE SUBSIDIOS (CASS)",
+   "monto": 170000000,
+   "porcentaje_del_organo": 0.0011819449912444594,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 170000000
+   },
+   "partidas": {
+    "402": 25588750,
+    "403": 133479250,
+    "404": 10932000
+   },
+   "pagina_total": 1330,
+   "acciones_especificas": [
+    {
+     "codigo": "1100025001",
+     "nombre": "DISEÑAR E IMPLEMENTAR EL SISTEMA ELECTRÓNICO PARA LA SUSTANCIACIÓN DE LOS PROCEDIMIENTOS RELATIVOS A DEFENSA COMERCIAL.",
+     "monto": 67496340,
+     "pagina_total": 1332
+    },
+    {
+     "codigo": "1100025002",
+     "nombre": "INVESTIGAR METODOLOGÍAS, INDICADORES Y FUENTES DE DATOS; Y ESTRUCTURAR EL PLAN DE PRODUCTOS AMPLIADO RELATIVO AL ANÁLISIS DEL ENTORNO COMERCIAL Y",
+     "monto": 73613600,
+     "pagina_total": 1333
+    },
+    {
+     "codigo": "1100025003",
+     "nombre": "ELABORACIÓN DE ESTUDIOS, INVESTIGACIONES Y DOCUMENTOS TÉCNICOS; PARTICIPACIÓN EN REUNIONES Y EJECUCIÓN DE LAS ACCIONES REQUERIDAS PARA ATENDER",
+     "monto": 28890060,
+     "pagina_total": 1334
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "1100026000",
+   "numero_proyecto": "1678",
+   "nombre": "CONSOLIDACIÓN DE LA INTELIGENCIA ECONÓMICA, TERRITORIALIZACIÓN Y",
+   "ejecutor": "SUPERINTENDENCIA ANTIMONOPOLIO",
+   "monto": 350000000,
+   "porcentaje_del_organo": 0.0024334161584444753,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 350000000
+   },
+   "partidas": {
+    "402": 128000000,
+    "403": 222000000
+   },
+   "pagina_total": 1336,
+   "acciones_especificas": [
+    {
+     "codigo": "1100026001",
+     "nombre": "TRANSFORMACIÓN DIGITAL, ARCHIVO Y ANALÍTICA ESTRATÉGICA, FUSIONANDO LA GESTIÓN DOCUMENTAL Y EL MONITOREO TECNOLÓGICO, GARANTIZANDO LA",
+     "monto": 138000000,
+     "pagina_total": 1339
+    },
+    {
+     "codigo": "1100026002",
+     "nombre": "ECOSISTEMA FORMATIVO Y PRODUCCIÓN MULTIMEDIA FUSIONANDO LA CONTINUIDAD DE LA REVISTA COMPECOM CON TODOS LOS ESFUERZOS DE FORMACIÓN VIRTUAL Y",
+     "monto": 106400000,
+     "pagina_total": 1341
+    },
+    {
+     "codigo": "1100026003",
+     "nombre": "PLAN DE DISTRIBUCIÓN, POSICIONAMIENTO DIGITAL Y TERRITORIALIZACIÓN FÍSICA, ENFOCADA EN LA DISTRIBUCIÓN DE LA INFORMACIÓN Y EL CONTACTO DIRECTO CON LAS",
+     "monto": 105600000,
+     "pagina_total": 1343
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "1109999000",
+   "numero_proyecto": null,
+   "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DE LOS ENTES",
+   "ejecutor": "OFICINA DE GESTIÓN ADMINISTRATIVA",
+   "monto": 23350000000,
+   "porcentaje_del_organo": 0.16234362085622428,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 23350000000
+   },
+   "partidas": {
+    "407": 23350000000
+   },
+   "pagina_total": 1344,
+   "acciones_especificas": [
+    {
+     "codigo": "1109999001",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE SERVICIO AUTÓNOMO DE LA PROPIEDAD INTELECTUAL (SAPI)",
+     "monto": 1000000000,
+     "pagina_total": 1346
+    },
+    {
+     "codigo": "1109999002",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE SERVICIO DESCONCENTRADO DE NORMALIZACIÓN, CALIDAD, METROLOGÍA Y REGLAMENTOS",
+     "monto": 4000000000,
+     "pagina_total": 1347
+    },
+    {
+     "codigo": "1109999003",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE CORPORACIÓN SOCIALISTA DEL SECTOR ELECTRODOMÉSTICOS, C.A.",
+     "monto": 200000000,
+     "pagina_total": 1348
+    },
+    {
+     "codigo": "1109999004",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE FONDO VENEZOLANO DE RECONVERSIÓN INDUSTRIAL Y TECNOLÓGICA (FONDOIN)",
+     "monto": 550000000,
+     "pagina_total": 1349
+    },
+    {
+     "codigo": "1109999005",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE INSTITUTO NACIONAL DE DESARROLLO PARA LA PEQUEÑA Y MEDIANA INDUSTRIA (INAPYMI)",
+     "monto": 5100000000,
+     "pagina_total": 1350
+    },
+    {
+     "codigo": "1109999006",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE CONGLOMERADO PRODUCTIVO, S.A.",
+     "monto": 3000000000,
+     "pagina_total": 1351
+    },
+    {
+     "codigo": "1109999007",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE CORPORACIÓN DE INDUSTRIAS INTERMEDIAS DE VENEZUELA, S.A. (CORPIVENSA)",
+     "monto": 3000000000,
+     "pagina_total": 1352
+    },
+    {
+     "codigo": "1109999008",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE CORPORACIÓN SOCIALISTA DEL SECTOR AUTOMOTOR, C.A. (CORSOAUTO)",
+     "monto": 6500000000,
+     "pagina_total": 1353
+    }
+   ]
+  },
+  {
+   "tipo": "Acción centralizada",
+   "codigo": "1100001000",
+   "numero_proyecto": null,
+   "nombre": "DIRECCIÓN Y COORDINACIÓN DE LOS GASTOS DE LOS TRABAJADORES Y",
+   "ejecutor": null,
+   "monto": 9723193938,
+   "porcentaje_del_organo": 0.06760164925833877,
+   "fuentes": {
+    "ordinarios": 9723193938,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 0
+   },
+   "partidas": {
+    "401": 9712154013,
+    "403": 11039925
+   },
+   "pagina_total": 1358,
+   "acciones_especificas": [
+    {
+     "codigo": "1100001001",
+     "nombre": "ASIGNACIÓN Y CONTROL DE LOS RECURSOS PARA GASTOS DE LOS TRABAJADORES Y TRABAJADORAS",
+     "monto": 9723193938,
+     "pagina_total": 1365
+    }
+   ]
+  },
+  {
+   "tipo": "Acción centralizada",
+   "codigo": "1100002000",
+   "numero_proyecto": null,
+   "nombre": "GESTIÓN ADMINISTRATIVA",
+   "ejecutor": null,
+   "monto": 88147632723,
+   "porcentaje_del_organo": 0.6128567822765063,
+   "fuentes": {
+    "ordinarios": 55873379634,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 32274253089
+   },
+   "partidas": {
+    "402": 22727134365,
+    "403": 33989069451,
+    "404": 4025383702,
+    "407": 27406045205
+   },
+   "pagina_total": 1370,
+   "acciones_especificas": [
+    {
+     "codigo": "1100002001",
+     "nombre": "APOYO INSTITUCIONAL A LAS ACCIONES ESPECÍFICAS DE LOS PROYECTOS DEL ORGANISMO",
+     "monto": 60741587518,
+     "pagina_total": 1378
+    },
+    {
+     "codigo": "1100002002",
+     "nombre": "APOYO INSTITUCIONAL AL SECTOR PRIVADO Y AL SECTOR EXTERNO",
+     "monto": 120000000,
+     "pagina_total": 1379
+    },
+    {
+     "codigo": "1100002003",
+     "nombre": "APOYO INSTITUCIONAL AL SECTOR PÚBLICO",
+     "monto": 27286045205,
+     "pagina_total": 1380
+    }
+   ]
+  },
+  {
+   "tipo": "Acción centralizada",
+   "codigo": "1100003000",
+   "numero_proyecto": null,
+   "nombre": "PREVISIÓN Y PROTECCIÓN SOCIAL",
+   "ejecutor": null,
+   "monto": 1499776216,
+   "porcentaje_del_organo": 0.010427370508757462,
+   "fuentes": {
+    "ordinarios": 1499776216,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 0
+   },
+   "partidas": {
+    "407": 1499776216
+   },
+   "pagina_total": 1381,
+   "acciones_especificas": [
+    {
+     "codigo": "1100003001",
+     "nombre": "ASIGNACIÓN Y CONTROL DE LOS RECURSOS PARA GASTOS DE LOS PENSIONADOS, PENSIONADAS, JUBILADOS Y",
+     "monto": 1499776216,
+     "pagina_total": 1383
+    }
+   ]
+  }
+ ],
+ "transferencias": {
+  "partida_407_total": 52255821421,
+  "con_receptor_nombrado": 50636045205,
+  "con_receptor_en_otras_partidas": 0,
+  "sin_receptor_nombrado": 1619776216,
+  "sin_receptor_detalle": [
+   {
+    "proyecto_o_accion": "1100002000",
+    "partida": "407.01.02.01",
+    "denominacion": "Donaciones corrientes a personas",
+    "monto": 120000000,
+    "pagina": 1370
+   },
+   {
+    "proyecto_o_accion": "1100003000",
+    "partida": "407.01.01.01",
+    "denominacion": "Pensiones del personal empleado, obrero y militar",
+    "monto": 31472610,
+    "pagina": 1381
+   },
+   {
+    "proyecto_o_accion": "1100003000",
+    "partida": "407.01.01.02",
+    "denominacion": "Jubilaciones del personal empleado, obrero y militar",
+    "monto": 31769376,
+    "pagina": 1381
+   },
+   {
+    "proyecto_o_accion": "1100003000",
+    "partida": "407.01.01.09",
+    "denominacion": "Aguinaldos al personal pensionado",
+    "monto": 3281931,
+    "pagina": 1381
+   },
+   {
+    "proyecto_o_accion": "1100003000",
+    "partida": "407.01.01.10",
+    "denominacion": "Aportes a caja de ahorro del personal pensionado",
+    "monto": 294614,
+    "pagina": 1381
+   },
+   {
+    "proyecto_o_accion": "1100003000",
+    "partida": "407.01.01.11",
+    "denominacion": "Aportes a los servicios de salud, accidentes personales y gastos funerarios al",
+    "monto": 139188543,
+    "pagina": 1381
+   },
+   {
+    "proyecto_o_accion": "1100003000",
+    "partida": "407.01.01.12",
+    "denominacion": "Otras subvenciones socio - económicas del personal pensionado",
+    "monto": 283442979,
+    "pagina": 1381
+   },
+   {
+    "proyecto_o_accion": "1100003000",
+    "partida": "407.01.01.13",
+    "denominacion": "Aguinaldos al personal jubilado",
+    "monto": 7330628,
+    "pagina": 1381
+   },
+   {
+    "proyecto_o_accion": "1100003000",
+    "partida": "407.01.01.14",
+    "denominacion": "Aportes a caja de ahorro del personal jubilado",
+    "monto": 582991,
+    "pagina": 1381
+   },
+   {
+    "proyecto_o_accion": "1100003000",
+    "partida": "407.01.01.15",
+    "denominacion": "Aportes a los servicios de salud, accidentes personales y gastos funerarios del",
+    "monto": 285212574,
+    "pagina": 1381
+   },
+   {
+    "proyecto_o_accion": "1100003000",
+    "partida": "407.01.01.16",
+    "denominacion": "Otras subvenciones socio - económicas del personal jubilado",
+    "monto": 713599970,
+    "pagina": 1381
+   },
+   {
+    "proyecto_o_accion": "1100003000",
+    "partida": "407.01.06.02",
+    "denominacion": "Jubilaciones del personal de alto nivel y de dirección",
+    "monto": 1420000,
+    "pagina": 1381
+   },
+   {
+    "proyecto_o_accion": "1100003000",
+    "partida": "407.01.06.07",
+    "denominacion": "Aguinaldos del personal jubilado de alto nivel y de dirección",
+    "monto": 1090000,
+    "pagina": 1381
+   },
+   {
+    "proyecto_o_accion": "1100003000",
+    "partida": "407.01.06.12",
+    "denominacion": "Aportes a caja de ahorro del personal jubilado de alto nivel y de dirección",
+    "monto": 20000,
+    "pagina": 1381
+   },
+   {
+    "proyecto_o_accion": "1100003000",
+    "partida": "407.01.06.99",
+    "denominacion": "Otras subvenciones del personal jubilado de alto nivel y de dirección",
+    "monto": 1070000,
+    "pagina": 1381
+   }
+  ],
+  "n_receptores": 29,
+  "n_por_tipo": {
+   "Ente descentralizado": 29
+  }
+ },
+ "receptores": [
+  {
+   "codigo": "A1284",
+   "tipo": "Ente descentralizado",
+   "nombre": "Corporación de Industrias Intermedias de Venezuela, S.A. (CORPIVENSA)",
+   "monto": 11303932962,
+   "detalle": [
+    {
+     "proyecto_o_accion": "1109999000",
+     "partida": "407.01.03.07",
+     "monto": 3000000000,
+     "pagina": 1345
+    },
+    {
+     "proyecto_o_accion": "1100002000",
+     "partida": "407.01.03.07",
+     "monto": 8303932962,
+     "pagina": 1371
+    }
+   ],
+   "porcentaje_del_organo": 0.07859192321058263
+  },
+  {
+   "codigo": "A0846",
+   "tipo": "Ente descentralizado",
+   "nombre": "Instituto Nacional de Desarrollo para la Pequeña y Mediana Industria (INAPYMI)",
+   "monto": 10640243012,
+   "detalle": [
+    {
+     "proyecto_o_accion": "1109999000",
+     "partida": "407.01.03.09",
+     "monto": 5100000000,
+     "pagina": 1345
+    },
+    {
+     "proyecto_o_accion": "1100002000",
+     "partida": "407.01.03.09",
+     "monto": 5540243012,
+     "pagina": 1372
+    }
+   ],
+   "porcentaje_del_organo": 0.07397754078621918
+  },
+  {
+   "codigo": "A0205",
+   "tipo": "Ente descentralizado",
+   "nombre": "Servicio Desconcentrado de Normalización, Calidad, Metrología y Reglamentos Técnicos (SENCAMER)",
+   "monto": 9003446157,
+   "detalle": [
+    {
+     "proyecto_o_accion": "1109999000",
+     "partida": "407.01.03.02",
+     "monto": 4000000000,
+     "pagina": 1345
+    },
+    {
+     "proyecto_o_accion": "1100002000",
+     "partida": "407.01.03.02",
+     "monto": 5003446157,
+     "pagina": 1371
+    }
+   ],
+   "porcentaje_del_organo": 0.06259751817179604
+  },
+  {
+   "codigo": "A0755",
+   "tipo": "Ente descentralizado",
+   "nombre": "Corporación Socialista del Sector Automotor, C.A. (Corsoauto)",
+   "monto": 6900000000,
+   "detalle": [
+    {
+     "proyecto_o_accion": "1109999000",
+     "partida": "407.01.03.07",
+     "monto": 6500000000,
+     "pagina": 1345
+    },
+    {
+     "proyecto_o_accion": "1100002000",
+     "partida": "407.01.03.07",
+     "monto": 400000000,
+     "pagina": 1371
+    }
+   ],
+   "porcentaje_del_organo": 0.047973061409333946
+  },
+  {
+   "codigo": "A0828",
+   "tipo": "Ente descentralizado",
+   "nombre": "Servicio Autónomo de la Propiedad Intelectual (SAPI)",
+   "monto": 3319105671,
+   "detalle": [
+    {
+     "proyecto_o_accion": "1109999000",
+     "partida": "407.01.03.02",
+     "monto": 1000000000,
+     "pagina": 1345
+    },
+    {
+     "proyecto_o_accion": "1100002000",
+     "partida": "407.01.03.02",
+     "monto": 2319105671,
+     "pagina": 1371
+    }
+   ],
+   "porcentaje_del_organo": 0.023076472489703122
+  },
+  {
+   "codigo": "A0529",
+   "tipo": "Ente descentralizado",
+   "nombre": "Conglomerado Productivo, S.A.",
+   "monto": 3130000000,
+   "detalle": [
+    {
+     "proyecto_o_accion": "1109999000",
+     "partida": "407.01.03.07",
+     "monto": 3000000000,
+     "pagina": 1345
+    },
+    {
+     "proyecto_o_accion": "1100002000",
+     "partida": "407.01.03.07",
+     "monto": 130000000,
+     "pagina": 1371
+    }
+   ],
+   "porcentaje_del_organo": 0.021761693074089164
+  },
+  {
+   "codigo": "A0927",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fondo Venezolano de Reconversión Industrial y Tecnológica (FONDOIN)",
+   "monto": 2727317403,
+   "detalle": [
+    {
+     "proyecto_o_accion": "1109999000",
+     "partida": "407.01.03.02",
+     "monto": 550000000,
+     "pagina": 1345
+    },
+    {
+     "proyecto_o_accion": "1100002000",
+     "partida": "407.01.03.02",
+     "monto": 2177317403,
+     "pagina": 1371
+    }
+   ],
+   "porcentaje_del_organo": 0.01896199496476292
+  },
+  {
+   "codigo": "A0725",
+   "tipo": "Ente descentralizado",
+   "nombre": "Corporación Socialista del Sector Electrodomésticos, C.A.",
+   "monto": 380000000,
+   "detalle": [
+    {
+     "proyecto_o_accion": "1109999000",
+     "partida": "407.01.03.07",
+     "monto": 200000000,
+     "pagina": 1345
+    },
+    {
+     "proyecto_o_accion": "1100002000",
+     "partida": "407.01.03.07",
+     "monto": 180000000,
+     "pagina": 1371
+    }
+   ],
+   "porcentaje_del_organo": 0.0026419946863111446
+  },
+  {
+   "codigo": "A0237",
+   "tipo": "Ente descentralizado",
+   "nombre": "Corporación Venezolana del Plástico, S.A. (COVEPLAST, S.A.)",
+   "monto": 380000000,
+   "detalle": [
+    {
+     "proyecto_o_accion": "1100002000",
+     "partida": "407.01.03.07",
+     "monto": 380000000,
+     "pagina": 1371
+    }
+   ],
+   "porcentaje_del_organo": 0.0026419946863111446
+  },
+  {
+   "codigo": "A1218",
+   "tipo": "Ente descentralizado",
+   "nombre": "Industria Venezolana Endógena de Papel, Sociedad Anónima (INVEPAL, S.A.)",
+   "monto": 360000000,
+   "detalle": [
+    {
+     "proyecto_o_accion": "1100002000",
+     "partida": "407.01.03.07",
+     "monto": 360000000,
+     "pagina": 1371
+    }
+   ],
+   "porcentaje_del_organo": 0.0025029423344000317
+  },
+  {
+   "codigo": "A0224",
+   "tipo": "Ente descentralizado",
+   "nombre": "Venezolana del Vidrio, C.A. (VENVIDRIO)",
+   "monto": 300000000,
+   "detalle": [
+    {
+     "proyecto_o_accion": "1100002000",
+     "partida": "407.01.03.07",
+     "monto": 300000000,
+     "pagina": 1371
+    }
+   ],
+   "porcentaje_del_organo": 0.002085785278666693
+  },
+  {
+   "codigo": "A0600",
+   "tipo": "Ente descentralizado",
+   "nombre": "Almacenadora Caracas, C.A.",
+   "monto": 250000000,
+   "detalle": [
+    {
+     "proyecto_o_accion": "1100002000",
+     "partida": "407.01.03.07",
+     "monto": 250000000,
+     "pagina": 1371
+    }
+   ],
+   "porcentaje_del_organo": 0.001738154398888911
+  },
+  {
+   "codigo": "A1547",
+   "tipo": "Ente descentralizado",
+   "nombre": "Venezolana de Industria Tecnológica, C.A. (VIT)",
+   "monto": 250000000,
+   "detalle": [
+    {
+     "proyecto_o_accion": "1100002000",
+     "partida": "407.01.03.07",
+     "monto": 250000000,
+     "pagina": 1372
+    }
+   ],
+   "porcentaje_del_organo": 0.001738154398888911
+  },
+  {
+   "codigo": "A0759",
+   "tipo": "Ente descentralizado",
+   "nombre": "Corporación Ecosocialista Ezequiel Zamora, S.A (CORPOEZ)",
+   "monto": 228000000,
+   "detalle": [
+    {
+     "proyecto_o_accion": "1100002000",
+     "partida": "407.01.03.07",
+     "monto": 228000000,
+     "pagina": 1371
+    }
+   ],
+   "porcentaje_del_organo": 0.0015851968117866868
+  },
+  {
+   "codigo": "A1558",
+   "tipo": "Ente descentralizado",
+   "nombre": "Empresa de Propiedad Social Algodones del Orinoco, C.A.",
+   "monto": 220000000,
+   "detalle": [
+    {
+     "proyecto_o_accion": "1100002000",
+     "partida": "407.01.03.07",
+     "monto": 220000000,
+     "pagina": 1372
+    }
+   ],
+   "porcentaje_del_organo": 0.0015295758710222416
+  },
+  {
+   "codigo": "A1503",
+   "tipo": "Ente descentralizado",
+   "nombre": "Venezolana de Telecomunicaciones, C.A.",
+   "monto": 210000000,
+   "detalle": [
+    {
+     "proyecto_o_accion": "1100002000",
+     "partida": "407.01.03.07",
+     "monto": 210000000,
+     "pagina": 1371
+    }
+   ],
+   "porcentaje_del_organo": 0.0014600496950666851
+  },
+  {
+   "codigo": "A1548",
+   "tipo": "Ente descentralizado",
+   "nombre": "Venirauto Industrias, C.A.",
+   "monto": 145000000,
+   "detalle": [
+    {
+     "proyecto_o_accion": "1100002000",
+     "partida": "407.01.03.07",
+     "monto": 145000000,
+     "pagina": 1372
+    }
+   ],
+   "porcentaje_del_organo": 0.0010081295513555684
+  },
+  {
+   "codigo": "A1219",
+   "tipo": "Ente descentralizado",
+   "nombre": "Industria Venezolana Endógena de Válvulas, Sociedad Anónima (INVEVAL, S.A.)",
+   "monto": 120000000,
+   "detalle": [
+    {
+     "proyecto_o_accion": "1100002000",
+     "partida": "407.01.03.07",
+     "monto": 120000000,
+     "pagina": 1371
+    }
+   ],
+   "porcentaje_del_organo": 0.0008343141114666773
+  },
+  {
+   "codigo": "A0289",
+   "tipo": "Ente descentralizado",
+   "nombre": "Empresa de Propiedad Social Maderas del Orinoco, C.A. (Maderas del Orinoco, C.A.)",
+   "monto": 118000000,
+   "detalle": [
+    {
+     "proyecto_o_accion": "1100002000",
+     "partida": "407.01.03.07",
+     "monto": 118000000,
+     "pagina": 1371
+    }
+   ],
+   "porcentaje_del_organo": 0.000820408876275566
+  },
+  {
+   "codigo": "A0275",
+   "tipo": "Ente descentralizado",
+   "nombre": "MAZ VEN, C.A.",
+   "monto": 110000000,
+   "detalle": [
+    {
+     "proyecto_o_accion": "1100002000",
+     "partida": "407.01.03.07",
+     "monto": 110000000,
+     "pagina": 1371
+    }
+   ],
+   "porcentaje_del_organo": 0.0007647879355111208
+  },
+  {
+   "codigo": "A0277",
+   "tipo": "Ente descentralizado",
+   "nombre": "VENEMINSK TRACTORES, C.A.",
+   "monto": 103000000,
+   "detalle": [
+    {
+     "proyecto_o_accion": "1100002000",
+     "partida": "407.01.03.07",
+     "monto": 103000000,
+     "pagina": 1371
+    }
+   ],
+   "porcentaje_del_organo": 0.0007161196123422314
+  },
+  {
+   "codigo": "A1543",
+   "tipo": "Ente descentralizado",
+   "nombre": "Centro de Producción de Rines de Aluminio, Rialca C.A.",
+   "monto": 102000000,
+   "detalle": [
+    {
+     "proyecto_o_accion": "1100002000",
+     "partida": "407.01.03.07",
+     "monto": 102000000,
+     "pagina": 1372
+    }
+   ],
+   "porcentaje_del_organo": 0.0007091669947466757
+  },
+  {
+   "codigo": "A1526",
+   "tipo": "Ente descentralizado",
+   "nombre": "Industria Electrónica Orinoquia, S.A.",
+   "monto": 78000000,
+   "detalle": [
+    {
+     "proyecto_o_accion": "1100002000",
+     "partida": "407.01.03.07",
+     "monto": 78000000,
+     "pagina": 1372
+    }
+   ],
+   "porcentaje_del_organo": 0.0005423041724533402
+  },
+  {
+   "codigo": "A0274",
+   "tipo": "Ente descentralizado",
+   "nombre": "Kariña, S.A.",
+   "monto": 65000000,
+   "detalle": [
+    {
+     "proyecto_o_accion": "1100002000",
+     "partida": "407.01.03.07",
+     "monto": 65000000,
+     "pagina": 1371
+    }
+   ],
+   "porcentaje_del_organo": 0.00045192014371111687
+  },
+  {
+   "codigo": "A0241",
+   "tipo": "Ente descentralizado",
+   "nombre": "Empresa de Propiedad Social Carpintería Cacique Tiuna, S.A.",
+   "monto": 60000000,
+   "detalle": [
+    {
+     "proyecto_o_accion": "1100002000",
+     "partida": "407.01.03.07",
+     "monto": 60000000,
+     "pagina": 1371
+    }
+   ],
+   "porcentaje_del_organo": 0.00041715705573333866
+  },
+  {
+   "codigo": "A1516",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fabrica Nacional de Bicicletas, C.A. (FANABI)",
+   "monto": 55000000,
+   "detalle": [
+    {
+     "proyecto_o_accion": "1100002000",
+     "partida": "407.01.03.07",
+     "monto": 55000000,
+     "pagina": 1371
+    }
+   ],
+   "porcentaje_del_organo": 0.0003823939677555604
+  },
+  {
+   "codigo": "A0826",
+   "tipo": "Ente descentralizado",
+   "nombre": "Zona Franca Industrial, Comercial y de Servicios de Paraguana, C.A. (ZONFIPCA)",
+   "monto": 40000000,
+   "detalle": [
+    {
+     "proyecto_o_accion": "1100002000",
+     "partida": "407.01.03.07",
+     "monto": 40000000,
+     "pagina": 1371
+    }
+   ],
+   "porcentaje_del_organo": 0.00027810470382222575
+  },
+  {
+   "codigo": "A0567",
+   "tipo": "Ente descentralizado",
+   "nombre": "Empresa Socialista de Maquinarias Barinas, S.A.",
+   "monto": 32000000,
+   "detalle": [
+    {
+     "proyecto_o_accion": "1100002000",
+     "partida": "407.01.03.07",
+     "monto": 32000000,
+     "pagina": 1371
+    }
+   ],
+   "porcentaje_del_organo": 0.0002224837630577806
+  },
+  {
+   "codigo": "A1234",
+   "tipo": "Ente descentralizado",
+   "nombre": "Empresa de Producción Social de Pulpa y Papel, C.A.",
+   "monto": 6000000,
+   "detalle": [
+    {
+     "proyecto_o_accion": "1100002000",
+     "partida": "407.01.03.07",
+     "monto": 6000000,
+     "pagina": 1371
+    }
+   ],
+   "porcentaje_del_organo": 4.1715705573333866e-05
+  }
+ ]
+}

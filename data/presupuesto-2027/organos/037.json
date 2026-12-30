@@ -1,0 +1,952 @@
+{
+ "codigo": "037",
+ "nombre": "Ministerio del Poder Popular del Despacho de la Presidencia y Seguimiento de la Gestión de Gobierno",
+ "tipo": "Ministerio",
+ "poder": "Ejecutivo",
+ "vicepresidencia": "Vicepresidencia Sectorial de Defensa y Soberanía (no figura en el presupuesto 2027)",
+ "ejercicio": 2027,
+ "moneda": "VES",
+ "unidad": "bolívares",
+ "total": 154672659586,
+ "porcentaje_del_presupuesto_nacional": 0.005954652799820049,
+ "fuentes_de_financiamiento": {
+  "ordinarios": 62717295318,
+  "endeudamiento": 48570280000,
+  "deuda": 0,
+  "gestion_fiscal": 0,
+  "otras_fuentes": 43385084268
+ },
+ "fuente": {
+  "documento": "Distribución General del Presupuesto de Egresos para el Ejercicio Económico Financiero 2027",
+  "tomo": "Tomo I",
+  "paginas": [
+   1261,
+   1350
+  ],
+  "pagina_total": 1269
+ },
+ "verificacion": {
+  "suma_proyectos_y_acciones": 154672659586,
+  "diferencia_proyectos": 0,
+  "suma_partidas": 154672659586,
+  "diferencia_partidas": 0,
+  "cuadra": true
+ },
+ "partidas": [
+  {
+   "codigo": "401",
+   "nombre": "Gastos de personal",
+   "monto": 839461947,
+   "porcentaje": 0.005427345396703729
+  },
+  {
+   "codigo": "402",
+   "nombre": "Materiales, suministros y mercancías",
+   "monto": 12172939864,
+   "porcentaje": 0.07870130310413191
+  },
+  {
+   "codigo": "403",
+   "nombre": "Servicios no personales",
+   "monto": 12701158937,
+   "porcentaje": 0.08211638030273857
+  },
+  {
+   "codigo": "404",
+   "nombre": "Activos reales",
+   "monto": 1828045609,
+   "porcentaje": 0.011818802456057743
+  },
+  {
+   "codigo": "406",
+   "nombre": "Gastos de defensa y seguridad del estado",
+   "monto": 1568683583,
+   "porcentaje": 0.01014195777843848
+  },
+  {
+   "codigo": "407",
+   "nombre": "Transferencias y donaciones",
+   "monto": 125562369646,
+   "porcentaje": 0.8117942109619296
+  }
+ ],
+ "proyectos_y_acciones": [
+  {
+   "tipo": "Proyecto",
+   "codigo": "0370031000",
+   "numero_proyecto": "1511",
+   "nombre": "FUNCIONAMIENTO, ADECUACIÓN, MANTENIMIENTO Y MODERNIZACIÓN DEL COMPLEJO",
+   "ejecutor": "OFICINA DE GESTIÓN ADMINISTRATIVA",
+   "monto": 3304356597,
+   "porcentaje_del_organo": 0.021363546769315976,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 3304356597
+   },
+   "partidas": {
+    "403": 2716064670,
+    "404": 588291927
+   },
+   "pagina_total": 1270,
+   "acciones_especificas": [
+    {
+     "codigo": "0370031001",
+     "nombre": "CONSTRUCCIONES, REPARACIÓN Y ADECUACIÓN DE LAS INSTALACIONES DE LOS EDIFICIOS DE PALACIO BLANCO, EDIFICIO BICENTENARIO Y EL EDIFICIO ADMINISTRACIÓN",
+     "monto": 1429079245,
+     "pagina_total": 1272
+    },
+    {
+     "codigo": "0370031002",
+     "nombre": "CONSTRUCCIÓN, REPARACIÓN Y ADECUACIÓN DE LAS INSTALACIONES DEL PALACIO DE MIRAFLORES",
+     "monto": 998828710,
+     "pagina_total": 1273
+    },
+    {
+     "codigo": "0370031003",
+     "nombre": "ADECUACIÓN Y REPARACIÓN DE LAS UNIDADES DE APOYO DEL COMPLEJO DE MIRAFLORES",
+     "monto": 456197932,
+     "pagina_total": 1274
+    },
+    {
+     "codigo": "0370031004",
+     "nombre": "REMODELACIÓN, REPARACIÓN Y ADECUACIÓN DE LAS INSTALACIONES PROTOCOLARES Y PRESIDENCIALES.",
+     "monto": 420250710,
+     "pagina_total": 1275
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "0370032000",
+   "numero_proyecto": "1558",
+   "nombre": "REFORZAMIENTO Y CONSOLIDACIÓN DEL PODER POPULAR MEDIANTE LA ATENCIÓN",
+   "ejecutor": "OFICINA DE GESTIÓN ADMINISTRATIVA",
+   "monto": 1550726097,
+   "porcentaje_del_organo": 0.010025857841655437,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 1550726097
+   },
+   "partidas": {
+    "407": 1550726097
+   },
+   "pagina_total": 1276,
+   "acciones_especificas": [
+    {
+     "codigo": "0370032001",
+     "nombre": "ASESORÍA, ATENCIÓN Y ARTICULACIÓN DE LAS PERSONAS QUE SE DIRIGEN A LAS INSTALACIONES DEL PALACIO DE MIRAFLORES Y ACTIVIDADES PRESIDENCIALES,",
+     "monto": 1240580877,
+     "pagina_total": 1278
+    },
+    {
+     "codigo": "0370032002",
+     "nombre": "APOYO, ASISTENCIA Y ABORDAJE DE LOS CIUDADANOS CONFORMADOS EN GRUPOS Y ORGANIZACIONES SOCIALES CON DIVERSAS PROBLEMÁTICAS COLECTIVAS.",
+     "monto": 310145220,
+     "pagina_total": 1279
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "0370033000",
+   "numero_proyecto": "1568",
+   "nombre": "PUESTA EN VIGOR DE LOS LINEAMIENTOS EMANADOS POR EL EJECUTIVO NACIONAL EN",
+   "ejecutor": "OFICINA DE GESTIÓN ADMINISTRATIVA",
+   "monto": 1050726101,
+   "porcentaje_del_organo": 0.006793224502716866,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 1050726101
+   },
+   "partidas": {
+    "402": 712530000,
+    "403": 338196101
+   },
+   "pagina_total": 1281,
+   "acciones_especificas": [
+    {
+     "codigo": "0370033001",
+     "nombre": "IMPLEMENTAR Y EJECUTAR UN SISTEMA DE SEGUIMIENTO DE INSTRUCCIONES PRESIDENCIALES QUE PERMITA EL DESPLIEGUE DE INSPECCIONES POR PARTE DEL CUERPO",
+     "monto": 262681524,
+     "pagina_total": 1284
+    },
+    {
+     "codigo": "0370033002",
+     "nombre": "LOGRAR LA EFICIENCIA DE LOS PROCESOS INFORMATIVOS A TRAVÉS DE HERRAMIENTAS TIC QUE FORTALEZCAN LOS MÉTODOS DE RECOLECCIÓN DE DATOS PARA LA",
+     "monto": 262681524,
+     "pagina_total": 1286
+    },
+    {
+     "codigo": "0370033003",
+     "nombre": "FORTALECER LA TRANSFORMACIÓN INTEGRAL DEL INSPECTOR SOCIALISTA MEDIANTE LA REALIZACIÓN DE CURSOS Y/O TALLERES DE MEJORAMIENTO, PROMOVIENDO LOS",
+     "monto": 262681538,
+     "pagina_total": 1288
+    },
+    {
+     "codigo": "0370033004",
+     "nombre": "DIRIGIR Y COORDINAR EL NODO CENTRAL DE INTEROPERABILIDAD DEL ESTADO PARA RECIBIR, VALIDAR Y SUMINISTRAR INFORMACIÓN FIDEDIGNA A LAS DIRECCIONES DE",
+     "monto": 262681515,
+     "pagina_total": 1290
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "0370034000",
+   "numero_proyecto": "1688",
+   "nombre": "FORTALECIMIENTO DE LA SEGURIDAD Y DEFENSA INTEGRAL DE LA NACIÓN.",
+   "ejecutor": "SECRETARÍA GENERAL DEL CONSEJO DE DEFENSA DE LA NACIÓN",
+   "monto": 677123257,
+   "porcentaje_del_organo": 0.004377782465319999,
+   "fuentes": {
+    "ordinarios": 45940545,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 631182712
+   },
+   "partidas": {
+    "401": 45575991,
+    "402": 113255000,
+    "403": 81642266,
+    "404": 76650000,
+    "406": 360000000
+   },
+   "pagina_total": 1295,
+   "acciones_especificas": [
+    {
+     "codigo": "0370034001",
+     "nombre": "PARTICIPAR EN LA EJECUCIÓN DEL PLAN DE LA PATRIA DE LAS 7 GRANDES TRANSFORMACIONES 2025-2031, A TRAVÉS DE LA OPORTUNA ELABORACIÓN DE ALERTAS Y",
+     "monto": 45940545,
+     "pagina_total": 1299
+    },
+    {
+     "codigo": "0370034002",
+     "nombre": "GARANTIZAR UNA ORGANIZACIÓN ADMINISTRATIVA Y FUNCIONAL PARA LOGRAR EL DESARROLLO ÓPTIMO DE LA SEGURIDAD Y DEFENSA INTEGRAL DE LA NACIÓN.",
+     "monto": 631182712,
+     "pagina_total": 1302
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "0370035000",
+   "numero_proyecto": "1927",
+   "nombre": "GESTIÓN DE CUSTODIA Y DEFENSA PRESIDENCIAL",
+   "ejecutor": "GUARDIA DE HONOR PRESIDENCIAL",
+   "monto": 1927541342,
+   "porcentaje_del_organo": 0.012462068908359736,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 1927541342
+   },
+   "partidas": {
+    "402": 641427279,
+    "403": 177196340,
+    "404": 45234140,
+    "406": 1063683583
+   },
+   "pagina_total": 1304,
+   "acciones_especificas": [
+    {
+     "codigo": "0370035001",
+     "nombre": "AMPLIACIÓN DE LOS PLANES PRESIDENCIALES",
+     "monto": 368436274,
+     "pagina_total": 1306
+    },
+    {
+     "codigo": "0370035002",
+     "nombre": "INCREMENTAR LA SEGURIDAD PRESIDENCIAL",
+     "monto": 231810497,
+     "pagina_total": 1307
+    },
+    {
+     "codigo": "0370035003",
+     "nombre": "ASEGURAMIENTO DE LAS INSTALACIONES PRESIDENCIALES",
+     "monto": 237681021,
+     "pagina_total": 1308
+    },
+    {
+     "codigo": "0370035004",
+     "nombre": "FUNCIONAMIENTO DEL GRUPO AÉREO PRESIDENCIAL N° 4",
+     "monto": 350000000,
+     "pagina_total": 1309
+    },
+    {
+     "codigo": "0370035005",
+     "nombre": "GARANTIZAR LA SEGURIDAD DE LAS ALTAS PERSONALIDADES DEL ESTADO Y DEL GOBIERNO EXTRANGERO",
+     "monto": 222426993,
+     "pagina_total": 1310
+    },
+    {
+     "codigo": "0370035006",
+     "nombre": "BRIGADA DE OPERACIONES ESTRATÉGICAS Y TÁCTICAS",
+     "monto": 251032418,
+     "pagina_total": 1312
+    },
+    {
+     "codigo": "0370035007",
+     "nombre": "COORDINACIÓN CÍVICO MILITAR PRESIDENCIAL",
+     "monto": 266154139,
+     "pagina_total": 1314
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "0379999000",
+   "numero_proyecto": null,
+   "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DE LOS ENTES",
+   "ejecutor": "DIRECCIÓN DE ADMINISTRACIÓN",
+   "monto": 61584064973,
+   "porcentaje_del_organo": 0.3981574063434169,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 48570280000,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 13013784973
+   },
+   "partidas": {
+    "407": 61584064973
+   },
+   "pagina_total": 1315,
+   "acciones_especificas": [
+    {
+     "codigo": "0379999001",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE CONSEJO NACIONAL PARA LAS PERSONAS CON DISCAPACIDAD (CONAPDIS)",
+     "monto": 550726097,
+     "pagina_total": 1317
+    },
+    {
+     "codigo": "0379999002",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE FUNDACIÓN \"PUEBLO SOBERANO\"",
+     "monto": 3926804365,
+     "pagina_total": 1318
+    },
+    {
+     "codigo": "0379999003",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE FUNDACIÓN MUSICAL SIMÓN BOLÍVAR (FUNDAMUSICAL BOLÍVAR)",
+     "monto": 49396369148,
+     "pagina_total": 1319
+    },
+    {
+     "codigo": "0379999004",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE FUNDACIÓN TEATRO TERESA CARREÑO",
+     "monto": 550726097,
+     "pagina_total": 1320
+    },
+    {
+     "codigo": "0379999005",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE FUNDACIÓN MISIÓN NEGRA HIPÓLITA",
+     "monto": 1652178291,
+     "pagina_total": 1321
+    },
+    {
+     "codigo": "0379999006",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE FUNDACIÓN NACIONAL EL NIÑO SIMÓN",
+     "monto": 826089148,
+     "pagina_total": 1322
+    },
+    {
+     "codigo": "0379999007",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE FUNDACIÓN CENTRO NACIONAL DE ESTUDIOS HISTÓRICOS (CNEH)",
+     "monto": 550726097,
+     "pagina_total": 1323
+    },
+    {
+     "codigo": "0379999008",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE FUNDACIÓN MISIÓN JOSÉ GREGORIO HERNÁNDEZ",
+     "monto": 1376815245,
+     "pagina_total": 1324
+    },
+    {
+     "codigo": "0379999009",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE FUNDACIÓN CENTRO DE ESTUDIOS SIMÓN BOLÍVAR",
+     "monto": 550726097,
+     "pagina_total": 1325
+    },
+    {
+     "codigo": "0379999010",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE INSTITUTO AUTÓNOMO CONSEJO NACIONAL DE DERECHOS DE NIÑOS, NIÑAS Y ADOLESCENTES",
+     "monto": 1652178291,
+     "pagina_total": 1326
+    },
+    {
+     "codigo": "0379999011",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE FUNDACIÓN ESTADIO MONUMENTAL DE CARACAS SIMÓN BOLÍVAR",
+     "monto": 550726097,
+     "pagina_total": 1327
+    }
+   ]
+  },
+  {
+   "tipo": "Acción centralizada",
+   "codigo": "0370001000",
+   "numero_proyecto": null,
+   "nombre": "DIRECCIÓN Y COORDINACIÓN DE LOS GASTOS DE LOS TRABAJADORES Y",
+   "ejecutor": null,
+   "monto": 794066916,
+   "porcentaje_del_organo": 0.005133854413090302,
+   "fuentes": {
+    "ordinarios": 794066916,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 0
+   },
+   "partidas": {
+    "401": 793885956,
+    "403": 180960
+   },
+   "pagina_total": 1331,
+   "acciones_especificas": [
+    {
+     "codigo": "0370001001",
+     "nombre": "ASIGNACIÓN Y CONTROL DE LOS RECURSOS PARA GASTOS DE LOS TRABAJADORES Y TRABAJADORAS",
+     "monto": 794066916,
+     "pagina_total": 1337
+    }
+   ]
+  },
+  {
+   "tipo": "Acción centralizada",
+   "codigo": "0370002000",
+   "numero_proyecto": null,
+   "nombre": "GESTIÓN ADMINISTRATIVA",
+   "ejecutor": null,
+   "monto": 83759096033,
+   "porcentaje_del_organo": 0.5415248968834654,
+   "fuentes": {
+    "ordinarios": 61852329587,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 21906766446
+   },
+   "partidas": {
+    "402": 10705727585,
+    "403": 9387878600,
+    "404": 1117869542,
+    "406": 145000000,
+    "407": 62402620306
+   },
+   "pagina_total": 1340,
+   "acciones_especificas": [
+    {
+     "codigo": "0370002001",
+     "nombre": "APOYO INSTITUCIONAL A LAS ACCIONES ESPECÍFICAS DE LOS PROYECTOS DEL ORGANISMO",
+     "monto": 21356475727,
+     "pagina_total": 1345
+    },
+    {
+     "codigo": "0370002002",
+     "nombre": "APOYO INSTITUCIONAL AL SECTOR PRIVADO Y AL SECTOR EXTERNO",
+     "monto": 3562669980,
+     "pagina_total": 1346
+    },
+    {
+     "codigo": "0370002003",
+     "nombre": "APOYO INSTITUCIONAL AL SECTOR PÚBLICO",
+     "monto": 58839950326,
+     "pagina_total": 1347
+    }
+   ]
+  },
+  {
+   "tipo": "Acción centralizada",
+   "codigo": "0370003000",
+   "numero_proyecto": null,
+   "nombre": "PREVISIÓN Y PROTECCIÓN SOCIAL",
+   "ejecutor": null,
+   "monto": 24958270,
+   "porcentaje_del_organo": 0.00016136187265935567,
+   "fuentes": {
+    "ordinarios": 24958270,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 0
+   },
+   "partidas": {
+    "407": 24958270
+   },
+   "pagina_total": 1348,
+   "acciones_especificas": [
+    {
+     "codigo": "0370003001",
+     "nombre": "ASIGNACIÓN Y CONTROL DE LOS RECURSOS PARA GASTOS DE LOS PENSIONADOS, PENSIONADAS, JUBILADOS Y",
+     "monto": 24958270,
+     "pagina_total": 1350
+    }
+   ]
+  }
+ ],
+ "transferencias": {
+  "partida_407_total": 125562369646,
+  "con_receptor_nombrado": 120424015299,
+  "con_receptor_en_otras_partidas": 0,
+  "sin_receptor_nombrado": 5138354347,
+  "sin_receptor_detalle": [
+   {
+    "proyecto_o_accion": "0370032000",
+    "partida": "407.01.02.01",
+    "denominacion": "Donaciones corrientes a personas",
+    "monto": 1550726097,
+    "pagina": 1276
+   },
+   {
+    "proyecto_o_accion": "0370002000",
+    "partida": "407.01.02.01",
+    "denominacion": "Donaciones corrientes a personas",
+    "monto": 3562669980,
+    "pagina": 1340
+   },
+   {
+    "proyecto_o_accion": "0370003000",
+    "partida": "407.01.01.01",
+    "denominacion": "Pensiones del personal empleado, obrero y militar",
+    "monto": 1148723,
+    "pagina": 1348
+   },
+   {
+    "proyecto_o_accion": "0370003000",
+    "partida": "407.01.01.02",
+    "denominacion": "Jubilaciones del personal empleado, obrero y militar",
+    "monto": 3673359,
+    "pagina": 1348
+   },
+   {
+    "proyecto_o_accion": "0370003000",
+    "partida": "407.01.01.09",
+    "denominacion": "Aguinaldos al personal pensionado",
+    "monto": 580129,
+    "pagina": 1348
+   },
+   {
+    "proyecto_o_accion": "0370003000",
+    "partida": "407.01.01.10",
+    "denominacion": "Aportes a caja de ahorro del personal pensionado",
+    "monto": 172308,
+    "pagina": 1348
+   },
+   {
+    "proyecto_o_accion": "0370003000",
+    "partida": "407.01.01.11",
+    "denominacion": "Aportes a los servicios de salud, accidentes personales y gastos funerarios al",
+    "monto": 6039000,
+    "pagina": 1348
+   },
+   {
+    "proyecto_o_accion": "0370003000",
+    "partida": "407.01.01.12",
+    "denominacion": "Otras subvenciones socio - económicas del personal pensionado",
+    "monto": 3537,
+    "pagina": 1348
+   },
+   {
+    "proyecto_o_accion": "0370003000",
+    "partida": "407.01.01.13",
+    "denominacion": "Aguinaldos al personal jubilado",
+    "monto": 1843938,
+    "pagina": 1348
+   },
+   {
+    "proyecto_o_accion": "0370003000",
+    "partida": "407.01.01.14",
+    "denominacion": "Aportes a caja de ahorro del personal jubilado",
+    "monto": 1088628,
+    "pagina": 1348
+   },
+   {
+    "proyecto_o_accion": "0370003000",
+    "partida": "407.01.01.15",
+    "denominacion": "Aportes a los servicios de salud, accidentes personales y gastos funerarios del",
+    "monto": 10400461,
+    "pagina": 1348
+   },
+   {
+    "proyecto_o_accion": "0370003000",
+    "partida": "407.01.01.16",
+    "denominacion": "Otras subvenciones socio - económicas del personal jubilado",
+    "monto": 8187,
+    "pagina": 1348
+   }
+  ],
+  "n_receptores": 19,
+  "n_por_tipo": {
+   "Ente descentralizado": 19
+  }
+ },
+ "receptores": [
+  {
+   "codigo": "A0369",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fundación Musical Simón Bolívar (Fundamusical Bolívar)",
+   "monto": 67332963919,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0379999000",
+     "partida": "407.01.03.02",
+     "monto": 826089148,
+     "pagina": 1316
+    },
+    {
+     "proyecto_o_accion": "0379999000",
+     "partida": "407.03.03.02",
+     "monto": 48570280000,
+     "pagina": 1316
+    },
+    {
+     "proyecto_o_accion": "0370002000",
+     "partida": "407.01.03.02",
+     "monto": 17936594771,
+     "pagina": 1341
+    }
+   ],
+   "porcentaje_del_organo": 0.435325571430819
+  },
+  {
+   "codigo": "A0910",
+   "tipo": "Ente descentralizado",
+   "nombre": "Instituto Autónomo Consejo Nacional de Derechos de Niños, Niñas y Adolescentes (IDENNA)",
+   "monto": 9000931804,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0379999000",
+     "partida": "407.01.03.02",
+     "monto": 1652178291,
+     "pagina": 1316
+    },
+    {
+     "proyecto_o_accion": "0370002000",
+     "partida": "407.01.03.02",
+     "monto": 7348753513,
+     "pagina": 1341
+    }
+   ],
+   "porcentaje_del_organo": 0.05819342492779317
+  },
+  {
+   "codigo": "A0480",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fundación Misión Negra Hipólita",
+   "monto": 8041672883,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0379999000",
+     "partida": "407.01.03.02",
+     "monto": 1652178291,
+     "pagina": 1316
+    },
+    {
+     "proyecto_o_accion": "0370002000",
+     "partida": "407.01.03.02",
+     "monto": 6389494592,
+     "pagina": 1341
+    }
+   ],
+   "porcentaje_del_organo": 0.051991560140780574
+  },
+  {
+   "codigo": "A0216",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fundación \"Pueblo Soberano\"",
+   "monto": 7000850852,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0379999000",
+     "partida": "407.01.03.02",
+     "monto": 3926804365,
+     "pagina": 1316
+    },
+    {
+     "proyecto_o_accion": "0370002000",
+     "partida": "407.01.03.02",
+     "monto": 3074046487,
+     "pagina": 1341
+    }
+   ],
+   "porcentaje_del_organo": 0.04526236809232233
+  },
+  {
+   "codigo": "A0484",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fundación Nacional El Niño Simón",
+   "monto": 5799561910,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0379999000",
+     "partida": "407.01.03.02",
+     "monto": 826089148,
+     "pagina": 1316
+    },
+    {
+     "proyecto_o_accion": "0370002000",
+     "partida": "407.01.03.02",
+     "monto": 4973472762,
+     "pagina": 1341
+    }
+   ],
+   "porcentaje_del_organo": 0.03749571466297422
+  },
+  {
+   "codigo": "A0372",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fundación Teatro Teresa Carreño",
+   "monto": 4397799056,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0379999000",
+     "partida": "407.01.03.02",
+     "monto": 550726097,
+     "pagina": 1316
+    },
+    {
+     "proyecto_o_accion": "0370002000",
+     "partida": "407.01.03.02",
+     "monto": 3847072959,
+     "pagina": 1341
+    }
+   ],
+   "porcentaje_del_organo": 0.028432943920219896
+  },
+  {
+   "codigo": "A0540",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fundación Misión José Gregorio Hernández",
+   "monto": 3218702124,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0379999000",
+     "partida": "407.01.03.02",
+     "monto": 1376815245,
+     "pagina": 1316
+    },
+    {
+     "proyecto_o_accion": "0370002000",
+     "partida": "407.01.03.02",
+     "monto": 1841886879,
+     "pagina": 1341
+    }
+   ],
+   "porcentaje_del_organo": 0.020809767754787715
+  },
+  {
+   "codigo": "A0124",
+   "tipo": "Ente descentralizado",
+   "nombre": "Consejo Nacional para las Personas con Discapacidad (CONAPDIS)",
+   "monto": 2286181279,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0379999000",
+     "partida": "407.01.03.02",
+     "monto": 550726097,
+     "pagina": 1316
+    },
+    {
+     "proyecto_o_accion": "0370002000",
+     "partida": "407.01.03.02",
+     "monto": 1735455182,
+     "pagina": 1341
+    }
+   ],
+   "porcentaje_del_organo": 0.014780771760951415
+  },
+  {
+   "codigo": "A0486",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fundación Centro Nacional de Estudios Históricos (CNEH)",
+   "monto": 2204464241,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0379999000",
+     "partida": "407.01.03.02",
+     "monto": 550726097,
+     "pagina": 1316
+    },
+    {
+     "proyecto_o_accion": "0370002000",
+     "partida": "407.01.03.02",
+     "monto": 1653738144,
+     "pagina": 1341
+    }
+   ],
+   "porcentaje_del_organo": 0.014252449313928616
+  },
+  {
+   "codigo": "A0921",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fundación Estadio Monumental de Caracas Simón Bolívar",
+   "monto": 1995376861,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0379999000",
+     "partida": "407.01.03.02",
+     "monto": 550726097,
+     "pagina": 1316
+    },
+    {
+     "proyecto_o_accion": "0370002000",
+     "partida": "407.01.03.02",
+     "monto": 1444650764,
+     "pagina": 1341
+    }
+   ],
+   "porcentaje_del_organo": 0.012900643632435534
+  },
+  {
+   "codigo": "A0541",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fundación Gran Misión Barrio Nuevo Barrio Tricolor",
+   "monto": 1933175379,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0370002000",
+     "partida": "407.01.03.02",
+     "monto": 1933175379,
+     "pagina": 1341
+    }
+   ],
+   "porcentaje_del_organo": 0.012498494460329166
+  },
+  {
+   "codigo": "A1401",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fundación Venezuela Renace",
+   "monto": 1449130850,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0370002000",
+     "partida": "407.01.03.02",
+     "monto": 1449130850,
+     "pagina": 1341
+    }
+   ],
+   "porcentaje_del_organo": 0.009369017471340916
+  },
+  {
+   "codigo": "A0873",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fundación Centro de Estudios Simón Bolívar",
+   "monto": 1392440143,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0379999000",
+     "partida": "407.01.03.02",
+     "monto": 550726097,
+     "pagina": 1316
+    },
+    {
+     "proyecto_o_accion": "0370002000",
+     "partida": "407.01.03.02",
+     "monto": 841714046,
+     "pagina": 1341
+    }
+   ],
+   "porcentaje_del_organo": 0.009002496929496355
+  },
+  {
+   "codigo": "A1391",
+   "tipo": "Ente descentralizado",
+   "nombre": "Corporación Juntos Todo es Posible",
+   "monto": 1145705041,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0370002000",
+     "partida": "407.01.03.07",
+     "monto": 1145705041,
+     "pagina": 1341
+    }
+   ],
+   "porcentaje_del_organo": 0.007407288683511472
+  },
+  {
+   "codigo": "A0793",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fundación Misión Venezuela Bella",
+   "monto": 990825830,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0370002000",
+     "partida": "407.01.03.02",
+     "monto": 990825830,
+     "pagina": 1341
+    }
+   ],
+   "porcentaje_del_organo": 0.006405953273526586
+  },
+  {
+   "codigo": "A0590",
+   "tipo": "Ente descentralizado",
+   "nombre": "Empresa Socialista de Producción y Desarrollo Agropecuario Maisanta, S.A.",
+   "monto": 843718138,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0370002000",
+     "partida": "407.01.03.07",
+     "monto": 843718138,
+     "pagina": 1341
+    }
+   ],
+   "porcentaje_del_organo": 0.0054548628067708485
+  },
+  {
+   "codigo": "A0931",
+   "tipo": "Ente descentralizado",
+   "nombre": "Servicio Autónomo Fondo Nacional de Protección de Niños, Niñas y Adolescentes (FNPNNA)",
+   "monto": 642577920,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0370002000",
+     "partida": "407.01.03.02",
+     "monto": 642577920,
+     "pagina": 1341
+    }
+   ],
+   "porcentaje_del_organo": 0.004154437647351104
+  },
+  {
+   "codigo": "A1400",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fondo Venezuela Renace",
+   "monto": 642577920,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0370002000",
+     "partida": "407.01.03.02",
+     "monto": 642577920,
+     "pagina": 1341
+    }
+   ],
+   "porcentaje_del_organo": 0.004154437647351104
+  },
+  {
+   "codigo": "A0707",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fondo Negro Primero",
+   "monto": 105359149,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0370002000",
+     "partida": "407.01.03.02",
+     "monto": 105359149,
+     "pagina": 1341
+    }
+   ],
+   "porcentaje_del_organo": 0.0006811750006885926
+  }
+ ]
+}

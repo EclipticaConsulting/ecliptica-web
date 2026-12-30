@@ -1,0 +1,739 @@
+{
+ "codigo": "034",
+ "nombre": "Ministerio del Poder Popular para la Agricultura Productiva y Tierras",
+ "tipo": "Ministerio",
+ "poder": "Ejecutivo",
+ "vicepresidencia": "Vicepresidencia Sectorial de Economía",
+ "ejercicio": 2027,
+ "moneda": "VES",
+ "unidad": "bolívares",
+ "total": 136829180929,
+ "porcentaje_del_presupuesto_nacional": 0.00526770708861401,
+ "fuentes_de_financiamiento": {
+  "ordinarios": 67745730711,
+  "endeudamiento": 0,
+  "deuda": 0,
+  "gestion_fiscal": 0,
+  "otras_fuentes": 69083450218
+ },
+ "fuente": {
+  "documento": "Distribución General del Presupuesto de Egresos para el Ejercicio Económico Financiero 2027",
+  "tomo": "Tomo I",
+  "paginas": [
+   1113,
+   1160
+  ],
+  "pagina_total": 1121
+ },
+ "verificacion": {
+  "suma_proyectos_y_acciones": 136829180929,
+  "diferencia_proyectos": 0,
+  "suma_partidas": 136829180929,
+  "diferencia_partidas": 0,
+  "cuadra": true
+ },
+ "partidas": [
+  {
+   "codigo": "401",
+   "nombre": "Gastos de personal",
+   "monto": 8638238111,
+   "porcentaje": 0.06313154878477523
+  },
+  {
+   "codigo": "402",
+   "nombre": "Materiales, suministros y mercancías",
+   "monto": 24582413098,
+   "porcentaje": 0.17965767923989617
+  },
+  {
+   "codigo": "403",
+   "nombre": "Servicios no personales",
+   "monto": 32251630976,
+   "porcentaje": 0.23570725745069843
+  },
+  {
+   "codigo": "404",
+   "nombre": "Activos reales",
+   "monto": 8227974149,
+   "porcentaje": 0.06013318279870034
+  },
+  {
+   "codigo": "407",
+   "nombre": "Transferencias y donaciones",
+   "monto": 63128924595,
+   "porcentaje": 0.46137033172592984
+  }
+ ],
+ "proyectos_y_acciones": [
+  {
+   "tipo": "Proyecto",
+   "codigo": "0340022000",
+   "numero_proyecto": "1471",
+   "nombre": "ADECUACIÓN, MODERNIZACIÓN Y EQUIPAMIENTO DE LA INFRAESTRUCTURA FÍSICA Y",
+   "ejecutor": "OFICINA DE GESTIÓN ADMINISTRATIVA",
+   "monto": 9032872903,
+   "porcentaje_del_organo": 0.06601569081734922,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 9032872903
+   },
+   "partidas": {
+    "403": 4745272903,
+    "404": 4287600000
+   },
+   "pagina_total": 1122,
+   "acciones_especificas": [
+    {
+     "codigo": "0340022001",
+     "nombre": "ADECUACIÓN Y REPARACIÓN INTEGRAL DE OFICINAS Y SISTEMA ELÉCTRICO DE LA SEDE CENTRAL DEL MPPAPT.",
+     "monto": 1251256902,
+     "pagina_total": 1124
+    },
+    {
+     "codigo": "0340022002",
+     "nombre": "ADQUISICIÓN Y RENOVACIÓN DEL PARQUE AUTOMOTOR INSTITUCIONAL.",
+     "monto": 3693672000,
+     "pagina_total": 1125
+    },
+    {
+     "codigo": "0340022003",
+     "nombre": "MODERNIZACIÓN E INFRAESTRUCTURA TECNOLÓGICA.",
+     "monto": 1279944000,
+     "pagina_total": 1126
+    },
+    {
+     "codigo": "0340022004",
+     "nombre": "REPARACIÓN Y MANTENIMIENTO DE PREESCOLARES DEL MPPAPT.",
+     "monto": 1296000000,
+     "pagina_total": 1127
+    },
+    {
+     "codigo": "0340022005",
+     "nombre": "REPOTENCIACIÓN Y REHABILITACIÓN DE LAS 24 UTAS A NIVEL NACIONAL.",
+     "monto": 1512000001,
+     "pagina_total": 1128
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "0349999000",
+   "numero_proyecto": null,
+   "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DE LOS ENTES",
+   "ejecutor": "OFICINA DE GESTIÓN ADMINISTRATIVA",
+   "monto": 29628099177,
+   "porcentaje_del_organo": 0.21653348339762318,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 29628099177
+   },
+   "partidas": {
+    "407": 29628099177
+   },
+   "pagina_total": 1129,
+   "acciones_especificas": [
+    {
+     "codigo": "0349999001",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE INSTITUTO NACIONAL DE INVESTIGACIONES AGRÍCOLAS (INIA)",
+     "monto": 13979977824,
+     "pagina_total": 1131
+    },
+    {
+     "codigo": "0349999002",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE FUNDACIÓN TIERRA FÉRTIL",
+     "monto": 368491620,
+     "pagina_total": 1132
+    },
+    {
+     "codigo": "0349999003",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE FUNDACIÓN PARA LA UNIFICACIÓN TÉCNICA DE LA INVESTIGACIÓN, CAPACITACIÓN Y",
+     "monto": 1486305840,
+     "pagina_total": 1133
+    },
+    {
+     "codigo": "0349999004",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE INSTITUTO NACIONAL DE DESARROLLO RURAL (INDER)",
+     "monto": 1112456583,
+     "pagina_total": 1134
+    },
+    {
+     "codigo": "0349999005",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE INSTITUTO NACIONAL DE TIERRAS (INTI)",
+     "monto": 12656500442,
+     "pagina_total": 1135
+    },
+    {
+     "codigo": "0349999006",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE INSTITUTO NACIONAL DE SALUD AGRÍCOLA INTEGRAL (INSAI)",
+     "monto": 24366868,
+     "pagina_total": 1136
+    }
+   ]
+  },
+  {
+   "tipo": "Acción centralizada",
+   "codigo": "0340001000",
+   "numero_proyecto": null,
+   "nombre": "DIRECCIÓN Y COORDINACIÓN DE LOS GASTOS DE LOS TRABAJADORES Y",
+   "ejecutor": null,
+   "monto": 8638250911,
+   "porcentaje_del_organo": 0.06313164233207204,
+   "fuentes": {
+    "ordinarios": 8638250911,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 0
+   },
+   "partidas": {
+    "401": 8638238111,
+    "403": 12800
+   },
+   "pagina_total": 1139,
+   "acciones_especificas": [
+    {
+     "codigo": "0340001001",
+     "nombre": "ASIGNACIÓN Y CONTROL DE LOS RECURSOS PARA GASTOS DE LOS TRABAJADORES Y TRABAJADORAS",
+     "monto": 8638250911,
+     "pagina_total": 1144
+    }
+   ]
+  },
+  {
+   "tipo": "Acción centralizada",
+   "codigo": "0340002000",
+   "numero_proyecto": null,
+   "nombre": "GESTIÓN ADMINISTRATIVA",
+   "ejecutor": null,
+   "monto": 87127767075,
+   "porcentaje_del_organo": 0.6367630536370029,
+   "fuentes": {
+    "ordinarios": 56705288937,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 30422478138
+   },
+   "partidas": {
+    "402": 24582413098,
+    "403": 27506345273,
+    "404": 3940374149,
+    "407": 31098634555
+   },
+   "pagina_total": 1149,
+   "acciones_especificas": [
+    {
+     "codigo": "0340002001",
+     "nombre": "APOYO INSTITUCIONAL A LAS ACCIONES ESPECÍFICAS DE LOS PROYECTOS DEL ORGANISMO",
+     "monto": 56029132520,
+     "pagina_total": 1156
+    },
+    {
+     "codigo": "0340002003",
+     "nombre": "APOYO INSTITUCIONAL AL SECTOR PÚBLICO",
+     "monto": 31098634555,
+     "pagina_total": 1157
+    }
+   ]
+  },
+  {
+   "tipo": "Acción centralizada",
+   "codigo": "0340003000",
+   "numero_proyecto": null,
+   "nombre": "PREVISIÓN Y PROTECCIÓN SOCIAL",
+   "ejecutor": null,
+   "monto": 2402190863,
+   "porcentaje_del_organo": 0.017556129815952674,
+   "fuentes": {
+    "ordinarios": 2402190863,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 0
+   },
+   "partidas": {
+    "407": 2402190863
+   },
+   "pagina_total": 1158,
+   "acciones_especificas": [
+    {
+     "codigo": "0340003001",
+     "nombre": "ASIGNACIÓN Y CONTROL DE LOS RECURSOS PARA GASTOS DE LOS PENSIONADOS, PENSIONADAS, JUBILADOS Y",
+     "monto": 2402190863,
+     "pagina_total": 1160
+    }
+   ]
+  }
+ ],
+ "transferencias": {
+  "partida_407_total": 63128924595,
+  "con_receptor_nombrado": 60726733732,
+  "con_receptor_en_otras_partidas": 0,
+  "sin_receptor_nombrado": 2402190863,
+  "sin_receptor_detalle": [
+   {
+    "proyecto_o_accion": "0340003000",
+    "partida": "407.01.01.01",
+    "denominacion": "Pensiones del personal empleado, obrero y militar",
+    "monto": 16488216,
+    "pagina": 1158
+   },
+   {
+    "proyecto_o_accion": "0340003000",
+    "partida": "407.01.01.02",
+    "denominacion": "Jubilaciones del personal empleado, obrero y militar",
+    "monto": 23981560,
+    "pagina": 1158
+   },
+   {
+    "proyecto_o_accion": "0340003000",
+    "partida": "407.01.01.09",
+    "denominacion": "Aguinaldos al personal pensionado",
+    "monto": 2402738,
+    "pagina": 1158
+   },
+   {
+    "proyecto_o_accion": "0340003000",
+    "partida": "407.01.01.10",
+    "denominacion": "Aportes a caja de ahorro del personal pensionado",
+    "monto": 171243,
+    "pagina": 1158
+   },
+   {
+    "proyecto_o_accion": "0340003000",
+    "partida": "407.01.01.11",
+    "denominacion": "Aportes a los servicios de salud, accidentes personales y gastos funerarios al",
+    "monto": 872008050,
+    "pagina": 1158
+   },
+   {
+    "proyecto_o_accion": "0340003000",
+    "partida": "407.01.01.12",
+    "denominacion": "Otras subvenciones socio - económicas del personal pensionado",
+    "monto": 186574842,
+    "pagina": 1158
+   },
+   {
+    "proyecto_o_accion": "0340003000",
+    "partida": "407.01.01.13",
+    "denominacion": "Aguinaldos al personal jubilado",
+    "monto": 5140520,
+    "pagina": 1158
+   },
+   {
+    "proyecto_o_accion": "0340003000",
+    "partida": "407.01.01.14",
+    "denominacion": "Aportes a caja de ahorro del personal jubilado",
+    "monto": 980064,
+    "pagina": 1158
+   },
+   {
+    "proyecto_o_accion": "0340003000",
+    "partida": "407.01.01.15",
+    "denominacion": "Aportes a los servicios de salud, accidentes personales y gastos funerarios del",
+    "monto": 872008050,
+    "pagina": 1158
+   },
+   {
+    "proyecto_o_accion": "0340003000",
+    "partida": "407.01.01.16",
+    "denominacion": "Otras subvenciones socio - económicas del personal jubilado",
+    "monto": 422435580,
+    "pagina": 1158
+   }
+  ],
+  "n_receptores": 23,
+  "n_por_tipo": {
+   "Ente descentralizado": 23
+  }
+ },
+ "receptores": [
+  {
+   "codigo": "A0022",
+   "tipo": "Ente descentralizado",
+   "nombre": "Instituto Nacional de Investigaciones Agrícolas (INIA)",
+   "monto": 23265638342,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0349999000",
+     "partida": "407.01.03.02",
+     "monto": 13979977824,
+     "pagina": 1130
+    },
+    {
+     "proyecto_o_accion": "0340002000",
+     "partida": "407.01.03.02",
+     "monto": 9285660518,
+     "pagina": 1150
+    }
+   ],
+   "porcentaje_del_organo": 0.17003418557385377
+  },
+  {
+   "codigo": "A0935",
+   "tipo": "Ente descentralizado",
+   "nombre": "Instituto Nacional de Tierras (INTI)",
+   "monto": 21109475611,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0349999000",
+     "partida": "407.01.03.02",
+     "monto": 12656500442,
+     "pagina": 1130
+    },
+    {
+     "proyecto_o_accion": "0340002000",
+     "partida": "407.01.03.02",
+     "monto": 8452975169,
+     "pagina": 1150
+    }
+   ],
+   "porcentaje_del_organo": 0.15427612346779745
+  },
+  {
+   "codigo": "A1302",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fondo para el Desarrollo Agrario Socialista (FONDAS)",
+   "monto": 5084240083,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0340002000",
+     "partida": "407.01.03.09",
+     "monto": 5084240083,
+     "pagina": 1151
+    }
+   ],
+   "porcentaje_del_organo": 0.037157571568291324
+  },
+  {
+   "codigo": "A0933",
+   "tipo": "Ente descentralizado",
+   "nombre": "Instituto Nacional de Desarrollo Rural (INDER)",
+   "monto": 4250511021,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0349999000",
+     "partida": "407.01.03.02",
+     "monto": 1112456583,
+     "pagina": 1130
+    },
+    {
+     "proyecto_o_accion": "0340002000",
+     "partida": "407.01.03.02",
+     "monto": 3138054438,
+     "pagina": 1150
+    }
+   ],
+   "porcentaje_del_organo": 0.031064360629371665
+  },
+  {
+   "codigo": "A0426",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fundación Tierra Fértil",
+   "monto": 1781076668,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0349999000",
+     "partida": "407.01.03.02",
+     "monto": 368491620,
+     "pagina": 1130
+    },
+    {
+     "proyecto_o_accion": "0340002000",
+     "partida": "407.01.03.02",
+     "monto": 1412585048,
+     "pagina": 1150
+    }
+   ],
+   "porcentaje_del_organo": 0.01301678966363317
+  },
+  {
+   "codigo": "A0797",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fundación para la Unificación Técnica de la Investigación, Capacitación y Extensionismo en el Fortalecimiento del Sector Agroalimentario Nacional (Uticex)",
+   "monto": 1528464832,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0349999000",
+     "partida": "407.01.03.02",
+     "monto": 1486305840,
+     "pagina": 1130
+    },
+    {
+     "proyecto_o_accion": "0340002000",
+     "partida": "407.01.03.02",
+     "monto": 42158992,
+     "pagina": 1150
+    }
+   ],
+   "porcentaje_del_organo": 0.011170605726223802
+  },
+  {
+   "codigo": "A1330",
+   "tipo": "Ente descentralizado",
+   "nombre": "Instituto Nacional de Salud Agrícola Integral (INSAI)",
+   "monto": 1250980389,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0349999000",
+     "partida": "407.01.03.02",
+     "monto": 24366868,
+     "pagina": 1130
+    },
+    {
+     "proyecto_o_accion": "0340002000",
+     "partida": "407.01.03.02",
+     "monto": 1226613521,
+     "pagina": 1150
+    }
+   ],
+   "porcentaje_del_organo": 0.009142643261521295
+  },
+  {
+   "codigo": "A0414",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fundación Frente Bolivariano de Luchadores Sociales",
+   "monto": 517411851,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0340002000",
+     "partida": "407.01.03.02",
+     "monto": 517411851,
+     "pagina": 1150
+    }
+   ],
+   "porcentaje_del_organo": 0.003781443749696072
+  },
+  {
+   "codigo": "A0721",
+   "tipo": "Ente descentralizado",
+   "nombre": "Banco Agrícola de Venezuela, C.A., Banco Universal",
+   "monto": 409427028,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0340002000",
+     "partida": "407.01.03.08",
+     "monto": 409427028,
+     "pagina": 1150
+    }
+   ],
+   "porcentaje_del_organo": 0.0029922493522229715
+  },
+  {
+   "codigo": "A1223",
+   "tipo": "Ente descentralizado",
+   "nombre": "CVA Azúcar, S.A.",
+   "monto": 402950521,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0340002000",
+     "partida": "407.01.03.07",
+     "monto": 402950521,
+     "pagina": 1150
+    }
+   ],
+   "porcentaje_del_organo": 0.0029449165613955482
+  },
+  {
+   "codigo": "A1293",
+   "tipo": "Ente descentralizado",
+   "nombre": "CVA Compañía de Mecanizado Agrícola y Transporte Pedro Camejo, S.A.",
+   "monto": 367102890,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0340002000",
+     "partida": "407.01.03.07",
+     "monto": 367102890,
+     "pagina": 1150
+    }
+   ],
+   "porcentaje_del_organo": 0.0026829283600731915
+  },
+  {
+   "codigo": "A1551",
+   "tipo": "Ente descentralizado",
+   "nombre": "Empresa Socialista de Riego Río Tiznados, S.A.",
+   "monto": 123718772,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0340002000",
+     "partida": "407.01.03.07",
+     "monto": 123718772,
+     "pagina": 1150
+    }
+   ],
+   "porcentaje_del_organo": 0.0009041841159905581
+  },
+  {
+   "codigo": "A0845",
+   "tipo": "Ente descentralizado",
+   "nombre": "Complejo Agroindustrial Azucarero Ezequiel Zamora, S.A. (CAAEZ)",
+   "monto": 108361427,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0340002000",
+     "partida": "407.01.03.07",
+     "monto": 108361427,
+     "pagina": 1150
+    }
+   ],
+   "porcentaje_del_organo": 0.000791946763579826
+  },
+  {
+   "codigo": "A1552",
+   "tipo": "Ente descentralizado",
+   "nombre": "Empresa Socialista de Riego Río Guárico, S.A.",
+   "monto": 103278840,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0340002000",
+     "partida": "407.01.03.07",
+     "monto": 103278840,
+     "pagina": 1150
+    }
+   ],
+   "porcentaje_del_organo": 0.000754801273374507
+  },
+  {
+   "codigo": "A0262",
+   "tipo": "Ente descentralizado",
+   "nombre": "Empresa Integral de Producción Agraria Socialista Valle de Quibor, S.A.",
+   "monto": 102376001,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0340002000",
+     "partida": "407.01.03.07",
+     "monto": 102376001,
+     "pagina": 1150
+    }
+   ],
+   "porcentaje_del_organo": 0.0007482029805697837
+  },
+  {
+   "codigo": "A0820",
+   "tipo": "Ente descentralizado",
+   "nombre": "Empresa Regional Sistema Hidráulico Planicie de Maracaibo (PLANIMARA), S.A.",
+   "monto": 59279044,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0340002000",
+     "partida": "407.01.03.07",
+     "monto": 59279044,
+     "pagina": 1150
+    }
+   ],
+   "porcentaje_del_organo": 0.00043323393151611136
+  },
+  {
+   "codigo": "A1553",
+   "tipo": "Ente descentralizado",
+   "nombre": "Empresa Socialista de Riego Las Majaguas, S.A.",
+   "monto": 59152778,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0340002000",
+     "partida": "407.01.03.07",
+     "monto": 59152778,
+     "pagina": 1150
+    }
+   ],
+   "porcentaje_del_organo": 0.00043231113128342185
+  },
+  {
+   "codigo": "A0245",
+   "tipo": "Ente descentralizado",
+   "nombre": "Empresa de Propiedad Social Valle Los Tacariguas, S.A.",
+   "monto": 54659596,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0340002000",
+     "partida": "407.01.03.07",
+     "monto": 54659596,
+     "pagina": 1150
+    }
+   ],
+   "porcentaje_del_organo": 0.0003994732383026001
+  },
+  {
+   "codigo": "A0489",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fundación Fondo Nacional para la Producción Lechera",
+   "monto": 47772911,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0340002000",
+     "partida": "407.01.03.02",
+     "monto": 47772911,
+     "pagina": 1150
+    }
+   ],
+   "porcentaje_del_organo": 0.0003491427097322839
+  },
+  {
+   "codigo": "A0264",
+   "tipo": "Ente descentralizado",
+   "nombre": "Empresa Integral de Producción Agraria Socialista José Inacio de Abreu E Lima, S.A.",
+   "monto": 35618081,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0340002000",
+     "partida": "407.01.03.07",
+     "monto": 35618081,
+     "pagina": 1150
+    }
+   ],
+   "porcentaje_del_organo": 0.0002603105621050385
+  },
+  {
+   "codigo": "A0204",
+   "tipo": "Ente descentralizado",
+   "nombre": "Oficina Coordinadora de los Servicios Agropecuarios del Ministerio del Poder Popular para la Agricultura y Tierras (O.C.S.A.)",
+   "monto": 35351339,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0340002000",
+     "partida": "407.01.03.02",
+     "monto": 35351339,
+     "pagina": 1150
+    }
+   ],
+   "porcentaje_del_organo": 0.0002583611095234403
+  },
+  {
+   "codigo": "A1297",
+   "tipo": "Ente descentralizado",
+   "nombre": "Empresa Mixta Socialista Maderas del Alba, S.A.",
+   "monto": 27114932,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0340002000",
+     "partida": "407.01.03.07",
+     "monto": 27114932,
+     "pagina": 1150
+    }
+   ],
+   "porcentaje_del_organo": 0.00019816629622353588
+  },
+  {
+   "codigo": "A0266",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fondo Especial Ezequiel Zamora",
+   "monto": 2770775,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0340002000",
+     "partida": "407.01.03.09",
+     "monto": 2770775,
+     "pagina": 1151
+    }
+   ],
+   "porcentaje_del_organo": 2.0249883695772044e-05
+  }
+ ]
+}

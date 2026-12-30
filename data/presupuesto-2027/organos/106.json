@@ -1,0 +1,247 @@
+{
+ "codigo": "106",
+ "nombre": "Ministerio del Poder Popular para los Adultos y Adultas Mayores, Abuelos y Abuelas de la Patria",
+ "tipo": "Ministerio",
+ "poder": "Ejecutivo",
+ "vicepresidencia": null,
+ "ejercicio": 2027,
+ "moneda": "VES",
+ "unidad": "bolívares",
+ "total": 56698130908,
+ "porcentaje_del_presupuesto_nacional": 0.0021827883794043514,
+ "fuentes_de_financiamiento": {
+  "ordinarios": 23577420710,
+  "endeudamiento": 0,
+  "deuda": 0,
+  "gestion_fiscal": 0,
+  "otras_fuentes": 33120710198
+ },
+ "fuente": {
+  "documento": "Distribución General del Presupuesto de Egresos para el Ejercicio Económico Financiero 2027",
+  "tomo": "Tomo II",
+  "paginas": [
+   1122,
+   1151
+  ],
+  "pagina_total": 1127
+ },
+ "verificacion": {
+  "suma_proyectos_y_acciones": 56698130908,
+  "diferencia_proyectos": 0,
+  "suma_partidas": 56698130908,
+  "diferencia_partidas": 0,
+  "cuadra": true
+ },
+ "partidas": [
+  {
+   "codigo": "401",
+   "nombre": "Gastos de personal",
+   "monto": 934259172,
+   "porcentaje": 0.016477777257171942
+  },
+  {
+   "codigo": "402",
+   "nombre": "Materiales, suministros y mercancías",
+   "monto": 15634850645,
+   "porcentaje": 0.27575601513865694
+  },
+  {
+   "codigo": "403",
+   "nombre": "Servicios no personales",
+   "monto": 3649872886,
+   "porcentaje": 0.06437377789265025
+  },
+  {
+   "codigo": "404",
+   "nombre": "Activos reales",
+   "monto": 5298004740,
+   "porcentaje": 0.09344231732429933
+  },
+  {
+   "codigo": "407",
+   "nombre": "Transferencias y donaciones",
+   "monto": 31181143465,
+   "porcentaje": 0.5499501123872216
+  }
+ ],
+ "proyectos_y_acciones": [
+  {
+   "tipo": "Proyecto",
+   "codigo": "1060022000",
+   "numero_proyecto": "1486",
+   "nombre": "PROGRAMA DE FORTALECIMIENTO A LA INFRAESTRUCTURA FÍSICA Y DOTACIÓN DE LAS",
+   "ejecutor": "OFICINA DE GESTION ADMINISTRATIVA",
+   "monto": 11487668207,
+   "porcentaje_del_organo": 0.20261105653800507,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 11487668207
+   },
+   "partidas": {
+    "402": 3791601639,
+    "403": 2774761058,
+    "404": 4921305510
+   },
+   "pagina_total": 1129,
+   "acciones_especificas": [
+    {
+     "codigo": "1060022001",
+     "nombre": "FORTALECIMIENTO Y ADECUACIÓN DE LA PLANTA FÍSICA DE LAS CASAS DE ABUELOS",
+     "monto": 6351320491,
+     "pagina_total": 1132
+    },
+    {
+     "codigo": "1060022002",
+     "nombre": "DOTACIÓN Y EQUIPAMIENTO DE LAS CASA DE ABUELOS A NIVEL NACIONAL",
+     "monto": 5136347716,
+     "pagina_total": 1134
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "1069999000",
+   "numero_proyecto": null,
+   "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DE LOS ENTES",
+   "ejecutor": "OFICINA DE GESTION ADMINISTRATIVA",
+   "monto": 9990649615,
+   "porcentaje_del_organo": 0.17620774186032892,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 9990649615
+   },
+   "partidas": {
+    "407": 9990649615
+   },
+   "pagina_total": 1135,
+   "acciones_especificas": [
+    {
+     "codigo": "1069999001",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE INSTITUTO NACIONAL DE SERVICIOS SOCIALES (INASS)",
+     "monto": 9990649615,
+     "pagina_total": 1137
+    }
+   ]
+  },
+  {
+   "tipo": "Acción centralizada",
+   "codigo": "1060001000",
+   "numero_proyecto": null,
+   "nombre": "DIRECCIÓN Y COORDINACIÓN DE LOS GASTOS DE LOS TRABAJADORES Y",
+   "ejecutor": null,
+   "monto": 934260324,
+   "porcentaje_del_organo": 0.016477797575302038,
+   "fuentes": {
+    "ordinarios": 934260324,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 0
+   },
+   "partidas": {
+    "401": 934259172,
+    "403": 1152
+   },
+   "pagina_total": 1139,
+   "acciones_especificas": [
+    {
+     "codigo": "1060001001",
+     "nombre": "ASIGNACIÓN Y CONTROL DE LOS RECURSOS PARA GASTOS DE LOS TRABAJADORES Y TRABAJADORAS",
+     "monto": 934260324,
+     "pagina_total": 1142
+    }
+   ]
+  },
+  {
+   "tipo": "Acción centralizada",
+   "codigo": "1060002000",
+   "numero_proyecto": null,
+   "nombre": "GESTIÓN ADMINISTRATIVA",
+   "ejecutor": null,
+   "monto": 34285552762,
+   "porcentaje_del_organo": 0.604703404026364,
+   "fuentes": {
+    "ordinarios": 22643160386,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 11642392376
+   },
+   "partidas": {
+    "402": 11843249006,
+    "403": 875110676,
+    "404": 376699230,
+    "407": 21190493850
+   },
+   "pagina_total": 1145,
+   "acciones_especificas": [
+    {
+     "codigo": "1060002001",
+     "nombre": "APOYO INSTITUCIONAL A LAS ACCIONES ESPECÍFICAS DE LOS PROYECTOS DEL ORGANISMO",
+     "monto": 13095058912,
+     "pagina_total": 1149
+    },
+    {
+     "codigo": "1060002002",
+     "nombre": "APOYO INSTITUCIONAL AL SECTOR PRIVADO Y AL SECTOR EXTERNO",
+     "monto": 140000000,
+     "pagina_total": 1150
+    },
+    {
+     "codigo": "1060002003",
+     "nombre": "APOYO INSTITUCIONAL AL SECTOR PÚBLICO",
+     "monto": 21050493850,
+     "pagina_total": 1151
+    }
+   ]
+  }
+ ],
+ "transferencias": {
+  "partida_407_total": 31181143465,
+  "con_receptor_nombrado": 31041143465,
+  "con_receptor_en_otras_partidas": 0,
+  "sin_receptor_nombrado": 140000000,
+  "sin_receptor_detalle": [
+   {
+    "proyecto_o_accion": "1060002000",
+    "partida": "407.01.02.01",
+    "denominacion": "Donaciones corrientes a personas",
+    "monto": 140000000,
+    "pagina": 1145
+   }
+  ],
+  "n_receptores": 1,
+  "n_por_tipo": {
+   "Ente descentralizado": 1
+  }
+ },
+ "receptores": [
+  {
+   "codigo": "A0950",
+   "tipo": "Ente descentralizado",
+   "nombre": "Instituto Nacional de Servicios Sociales (INASS)",
+   "monto": 31041143465,
+   "detalle": [
+    {
+     "proyecto_o_accion": "1069999000",
+     "partida": "407.01.03.02",
+     "monto": 9990649615,
+     "pagina": 1136
+    },
+    {
+     "proyecto_o_accion": "1060002000",
+     "partida": "407.01.03.02",
+     "monto": 21050493850,
+     "pagina": 1146
+    }
+   ],
+   "porcentaje_del_organo": 0.5474808951880309
+  }
+ ]
+}
