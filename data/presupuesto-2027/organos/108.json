@@ -1,0 +1,432 @@
+{
+ "codigo": "108",
+ "nombre": "Ministerio del Poder Popular para la Juventud",
+ "tipo": "Ministerio",
+ "poder": "Ejecutivo",
+ "vicepresidencia": "Vicepresidencia Sectorial del Socialismo Social y Territorial",
+ "ejercicio": 2027,
+ "moneda": "VES",
+ "unidad": "bolívares",
+ "total": 54413611541,
+ "porcentaje_del_presupuesto_nacional": 0.0020948379964384083,
+ "fuentes_de_financiamiento": {
+  "ordinarios": 20990207608,
+  "endeudamiento": 0,
+  "deuda": 0,
+  "gestion_fiscal": 0,
+  "otras_fuentes": 33423403933
+ },
+ "fuente": {
+  "documento": "Distribución General del Presupuesto de Egresos para el Ejercicio Económico Financiero 2027",
+  "tomo": "Tomo II",
+  "paginas": [
+   1219,
+   1276
+  ],
+  "pagina_total": 1224
+ },
+ "verificacion": {
+  "suma_proyectos_y_acciones": 54413611541,
+  "diferencia_proyectos": 0,
+  "suma_partidas": 54413611541,
+  "diferencia_partidas": 0,
+  "cuadra": true
+ },
+ "partidas": [
+  {
+   "codigo": "401",
+   "nombre": "Gastos de personal",
+   "monto": 1427427036,
+   "porcentaje": 0.02623290378225402
+  },
+  {
+   "codigo": "402",
+   "nombre": "Materiales, suministros y mercancías",
+   "monto": 11746573267,
+   "porcentaje": 0.21587564093497266
+  },
+  {
+   "codigo": "403",
+   "nombre": "Servicios no personales",
+   "monto": 10142294883,
+   "porcentaje": 0.18639260647784614
+  },
+  {
+   "codigo": "404",
+   "nombre": "Activos reales",
+   "monto": 775574292,
+   "porcentaje": 0.014253314015292187
+  },
+  {
+   "codigo": "407",
+   "nombre": "Transferencias y donaciones",
+   "monto": 30321742063,
+   "porcentaje": 0.557245534789635
+  }
+ ],
+ "proyectos_y_acciones": [
+  {
+   "tipo": "Proyecto",
+   "codigo": "1080026000",
+   "numero_proyecto": "1434",
+   "nombre": "FORTALECIMIENTO SOCIOPRODUCTIVO E INSERCIÓN LABORAL DE LA JUVENTUD TRABAJADORA A NIVEL NACIONAL",
+   "ejecutor": "VICEMINISTERIO PARA LA JUVENTUD PRODUCTIVA Y TRABAJADORA",
+   "monto": 2147831783,
+   "porcentaje_del_organo": 0.03947232543794,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 2147831783
+   },
+   "partidas": {
+    "402": 857641384,
+    "403": 1290190399
+   },
+   "pagina_total": 1226,
+   "acciones_especificas": [
+    {
+     "codigo": "1080026001",
+     "nombre": "IMPLEMENTAR PROGRAMAS DE CAPACITACIÓN INTEGRAL Y MODELOS DE NEGOCIOS, MEDIANTE LA ARTICULACIÓN CON INSTITUCIONES (INCES, SAPI, SENCAMER, COFAE).",
+     "monto": 644349535,
+     "pagina_total": 1228
+    },
+    {
+     "codigo": "1080026002",
+     "nombre": "EJECUTAR PLANES DE INTERMEDIACIÓN E INSERCIÓN LABORAL DE JÓVENES FORMADOS EN LA RED DE EMPRESAS PÚBLICAS, PRIVADAS, DE PROPIEDAD SOCIAL DIRECTA",
+     "monto": 859132713,
+     "pagina_total": 1230
+    },
+    {
+     "codigo": "1080026003",
+     "nombre": "SOPORTE Y ACOMPAÑAMIENTO TÉCNICO A EMPRENDIMIENTOS JUVENILES, GARANTIZANDO LA TUTORÍA TÉCNICA Y EL SEGUIMIENTO CONTINUO, ASEGURANDO LA",
+     "monto": 644349535,
+     "pagina_total": 1232
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "1080027000",
+   "numero_proyecto": "1591",
+   "nombre": "FORTALECIMIENTO E INNOVACIÓN DEL OBSERVATORIO D.E.R. PARA EL SEGUIMIENTO ESTRATÉGICO DE POLÍTICAS PÚBLICAS DE LA JUVENTUD",
+   "ejecutor": "DIRECCION GENERAL DEL DESPACHO",
+   "monto": 2147831782,
+   "porcentaje_del_organo": 0.03947232541956225,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 2147831782
+   },
+   "partidas": {
+    "402": 620734753,
+    "403": 852866311,
+    "404": 651974292,
+    "407": 22256426
+   },
+   "pagina_total": 1234,
+   "acciones_especificas": [
+    {
+     "codigo": "1080027001",
+     "nombre": "DESARROLLO E INNOVACIÓN DE LA PLATAFORMA TECNOLÓGICA E INTELIGENCIA PREDICTIVA DEL OBSERVATORIO D.E.R. (MOTOR DANI AI, TABLEROS TERRITORIALES Y",
+     "monto": 1073915891,
+     "pagina_total": 1236
+    },
+    {
+     "codigo": "1080027002",
+     "nombre": "DESARROLLO DE INVESTIGACIONES SOCIOECONÓMICAS, EVALUACIONES DE POLÍTICAS PÚBLICAS Y DIAGNÓSTICOS DE LA JUVENTUD VENEZOLANA.",
+     "monto": 1073915891,
+     "pagina_total": 1238
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "1080028000",
+   "numero_proyecto": "1615",
+   "nombre": "FORTALECIMIENTO DEL SISTEMA NACIONAL DE RECREACIÓN, CULTURA Y DEPORTE COMUNITARIO E INNOVADOR PARA EL BUEN VIVIR DE LA JUVENTUD VENEZOLANA.",
+   "ejecutor": "VICEMINISTERIO PARA LA PROTECCION SOCIAL Y EL DESARROLLO DE LA JUVENTUD",
+   "monto": 2147831783,
+   "porcentaje_del_organo": 0.03947232543794,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 2147831783
+   },
+   "partidas": {
+    "402": 817590265,
+    "403": 1330241518
+   },
+   "pagina_total": 1240,
+   "acciones_especificas": [
+    {
+     "codigo": "1080028001",
+     "nombre": "DESPLIEGUE DE LOS PLANES NACIONALES DE RECREACIÓN PARA PERÍODOS VACACIONALES Y DE ASUETO",
+     "monto": 859132713,
+     "pagina_total": 1243
+    },
+    {
+     "codigo": "1080028002",
+     "nombre": "ACTIVACIÓN PERMANENTE DE AGENDAS COMUNITARIAS CULTURALES, DEPORTIVAS Y DE INNOVACIÓN JUVENIL (\"ACTIVA TU CANCHA\", MUESTRAS URBANAS Y",
+     "monto": 644349535,
+     "pagina_total": 1245
+    },
+    {
+     "codigo": "1080028003",
+     "nombre": "FORMACIÓN, DOTACIÓN Y CERTIFICACIÓN DE LOS MOVIMIENTOS DE RECREADORES Y PROMOTORES COMUNITARIOS.",
+     "monto": 644349535,
+     "pagina_total": 1247
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "1080030000",
+   "numero_proyecto": "2232",
+   "nombre": "CONSOLIDACIÓN DE LOS MECANISMOS DE PARTICIPACIÓN PROTAGÓNICA Y COMUNICACIÓN DE LA JUVENTUD A NIVEL NACIONAL.",
+   "ejecutor": "VICEMINISTERIO PARA LA ORGANIZACION Y PARTICIPACION PROTAGONICA DE LA JUVENTUD",
+   "monto": 2147831781,
+   "porcentaje_del_organo": 0.03947232540118449,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 2147831781
+   },
+   "partidas": {
+    "402": 863075822,
+    "403": 1284755959
+   },
+   "pagina_total": 1249,
+   "acciones_especificas": [
+    {
+     "codigo": "1080030001",
+     "nombre": "DIAGNÓSTICO NACIONAL, CARACTERIZACIÓN Y GEORREFERENCIACIÓN DE LA JUVENTUD ORGANIZADA EN EL TERRITORIO.",
+     "monto": 644349535,
+     "pagina_total": 1251
+    },
+    {
+     "codigo": "1080030002",
+     "nombre": "FORMACIÓN Y DESARROLLO INTEGRAL DE LA JUVENTUD VENEZOLANA",
+     "monto": 644349535,
+     "pagina_total": 1253
+    },
+    {
+     "codigo": "1080030003",
+     "nombre": "REALIZACIÓN DE EVENTOS NACIONALES.",
+     "monto": 859132711,
+     "pagina_total": 1255
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "1089999000",
+   "numero_proyecto": null,
+   "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DE LOS ENTES DESCENTRALIZADOS",
+   "ejecutor": "OFICINA DE GESTIÓN ADMINISTRATIVA",
+   "monto": 12886990693,
+   "porcentaje_del_organo": 0.23683395253575124,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 12886990693
+   },
+   "partidas": {
+    "407": 12886990693
+   },
+   "pagina_total": 1256,
+   "acciones_especificas": [
+    {
+     "codigo": "1089999001",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE INSTITUTO NACIONAL DEL PODER POPULAR DE LA JUVENTUD",
+     "monto": 6443495347,
+     "pagina_total": 1258
+    },
+    {
+     "codigo": "1089999002",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE FUNDACIÓN GRAN MISIÓN SABER Y TRABAJO",
+     "monto": 3221747673,
+     "pagina_total": 1259
+    },
+    {
+     "codigo": "1089999003",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE CORPORACIÓN VENEZOLANA DE LA JUVENTUD PRODUCTORA, S.A. (CORPOJUVENTUD, S.A.)",
+     "monto": 3221747673,
+     "pagina_total": 1260
+    }
+   ]
+  },
+  {
+   "tipo": "Acción centralizada",
+   "codigo": "1080001000",
+   "numero_proyecto": null,
+   "nombre": "DIRECCIÓN Y COORDINACIÓN DE LOS GASTOS DE LOS TRABAJADORES Y TRABAJADORAS",
+   "ejecutor": null,
+   "monto": 1427429711,
+   "porcentaje_del_organo": 0.026232952942747585,
+   "fuentes": {
+    "ordinarios": 1427429711,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 0
+   },
+   "partidas": {
+    "401": 1427427036,
+    "403": 2675
+   },
+   "pagina_total": 1263,
+   "acciones_especificas": [
+    {
+     "codigo": "1080001001",
+     "nombre": "ASIGNACIÓN Y CONTROL DE LOS RECURSOS PARA GASTOS DE LOS TRABAJADORES Y TRABAJADORAS",
+     "monto": 1427429711,
+     "pagina_total": 1267
+    }
+   ]
+  },
+  {
+   "tipo": "Acción centralizada",
+   "codigo": "1080002000",
+   "numero_proyecto": null,
+   "nombre": "GESTIÓN ADMINISTRATIVA",
+   "ejecutor": null,
+   "monto": 31507864008,
+   "porcentaje_del_organo": 0.5790437928248744,
+   "fuentes": {
+    "ordinarios": 19562777897,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 11945086111
+   },
+   "partidas": {
+    "402": 8587531043,
+    "403": 5384238021,
+    "404": 123600000,
+    "407": 17412494944
+   },
+   "pagina_total": 1270,
+   "acciones_especificas": [
+    {
+     "codigo": "1080002001",
+     "nombre": "APOYO INSTITUCIONAL A LAS ACCIONES ESPECÍFICAS DE LOS PROYECTOS DEL ORGANISMO",
+     "monto": 14095369064,
+     "pagina_total": 1274
+    },
+    {
+     "codigo": "1080002002",
+     "nombre": "APOYO INSTITUCIONAL AL SECTOR PRIVADO Y AL SECTOR EXTERNO",
+     "monto": 238734223,
+     "pagina_total": 1275
+    },
+    {
+     "codigo": "1080002003",
+     "nombre": "APOYO INSTITUCIONAL AL SECTOR PÚBLICO",
+     "monto": 17173760721,
+     "pagina_total": 1276
+    }
+   ]
+  }
+ ],
+ "transferencias": {
+  "partida_407_total": 30321742063,
+  "con_receptor_nombrado": 30060751414,
+  "con_receptor_en_otras_partidas": 0,
+  "sin_receptor_nombrado": 260990649,
+  "sin_receptor_detalle": [
+   {
+    "proyecto_o_accion": "1080027000",
+    "partida": "407.01.02.01",
+    "denominacion": "Donaciones corrientes a personas",
+    "monto": 22256426,
+    "pagina": 1234
+   },
+   {
+    "proyecto_o_accion": "1080002000",
+    "partida": "407.01.02.01",
+    "denominacion": "Donaciones corrientes a personas",
+    "monto": 238734223,
+    "pagina": 1270
+   }
+  ],
+  "n_receptores": 3,
+  "n_por_tipo": {
+   "Ente descentralizado": 3
+  }
+ },
+ "receptores": [
+  {
+   "codigo": "A0938",
+   "tipo": "Ente descentralizado",
+   "nombre": "Instituto Nacional del Poder Popular de la Juventud",
+   "monto": 19128249581,
+   "detalle": [
+    {
+     "proyecto_o_accion": "1089999000",
+     "partida": "407.01.03.02",
+     "monto": 6443495347,
+     "pagina": 1257
+    },
+    {
+     "proyecto_o_accion": "1080002000",
+     "partida": "407.01.03.02",
+     "monto": 12684754234,
+     "pagina": 1271
+    }
+   ],
+   "porcentaje_del_organo": 0.3515342767973983
+  },
+  {
+   "codigo": "A0487",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fundación Gran Misión Saber y Trabajo",
+   "monto": 5774806430,
+   "detalle": [
+    {
+     "proyecto_o_accion": "1089999000",
+     "partida": "407.01.03.02",
+     "monto": 3221747673,
+     "pagina": 1257
+    },
+    {
+     "proyecto_o_accion": "1080002000",
+     "partida": "407.01.03.02",
+     "monto": 2553058757,
+     "pagina": 1271
+    }
+   ],
+   "porcentaje_del_organo": 0.10612797545424371
+  },
+  {
+   "codigo": "A0524",
+   "tipo": "Ente descentralizado",
+   "nombre": "Corporación Venezolana de la Juventud Productora, S.A. (CORPOJUVENTUD, S.A.)",
+   "monto": 5157695403,
+   "detalle": [
+    {
+     "proyecto_o_accion": "1089999000",
+     "partida": "407.01.03.07",
+     "monto": 3221747673,
+     "pagina": 1257
+    },
+    {
+     "proyecto_o_accion": "1080002000",
+     "partida": "407.01.03.07",
+     "monto": 1935947730,
+     "pagina": 1271
+    }
+   ],
+   "porcentaje_del_organo": 0.09478686043681807
+  }
+ ]
+}

@@ -1,0 +1,456 @@
+{
+ "codigo": "058",
+ "nombre": "Ministerio del Poder Popular para la Mujer y la Igualdad de Género",
+ "tipo": "Ministerio",
+ "poder": "Ejecutivo",
+ "vicepresidencia": "Vicepresidencia Sectorial del Socialismo Social y Territorial",
+ "ejercicio": 2027,
+ "moneda": "VES",
+ "unidad": "bolívares",
+ "total": 53004635771,
+ "porcentaje_del_presupuesto_nacional": 0.002040594657401206,
+ "fuentes_de_financiamiento": {
+  "ordinarios": 20370624603,
+  "endeudamiento": 0,
+  "deuda": 0,
+  "gestion_fiscal": 0,
+  "otras_fuentes": 32634011168
+ },
+ "fuente": {
+  "documento": "Distribución General del Presupuesto de Egresos para el Ejercicio Económico Financiero 2027",
+  "tomo": "Tomo I",
+  "paginas": [
+   1854,
+   1907
+  ],
+  "pagina_total": 1863
+ },
+ "verificacion": {
+  "suma_proyectos_y_acciones": 53004635771,
+  "diferencia_proyectos": 0,
+  "suma_partidas": 53004635771,
+  "diferencia_partidas": 0,
+  "cuadra": true
+ },
+ "partidas": [
+  {
+   "codigo": "401",
+   "nombre": "Gastos de personal",
+   "monto": 938542095,
+   "porcentaje": 0.017706792648379956
+  },
+  {
+   "codigo": "402",
+   "nombre": "Materiales, suministros y mercancías",
+   "monto": 17110856096,
+   "porcentaje": 0.32281810538092076
+  },
+  {
+   "codigo": "403",
+   "nombre": "Servicios no personales",
+   "monto": 19101700575,
+   "porcentaje": 0.3603779234994944
+  },
+  {
+   "codigo": "404",
+   "nombre": "Activos reales",
+   "monto": 2635707091,
+   "porcentaje": 0.04972597307124697
+  },
+  {
+   "codigo": "405",
+   "nombre": "Activos financieros",
+   "monto": 250000000,
+   "porcentaje": 0.004716568586191106
+  },
+  {
+   "codigo": "407",
+   "nombre": "Transferencias y donaciones",
+   "monto": 12967829914,
+   "porcentaje": 0.24465463681376684
+  }
+ ],
+ "proyectos_y_acciones": [
+  {
+   "tipo": "Proyecto",
+   "codigo": "0580029000",
+   "numero_proyecto": "1450",
+   "nombre": "CONSOLIDACIÓN DE LA ESCUELA INTERNACIONAL DE EMPODERAMIENTO Y LIDERAZGO NORA CASTAÑEDA DE GÉNERO 1450 0580029000 CONSOLIDACIÓN DE LA ESCUELA INTERNACIONAL DE EMPODERAMIENTO Y LIDERAZGO NORA CASTAÑEDA",
+   "ejecutor": "OFICINA DE GESTIÓN ADMINISTRATIVA",
+   "monto": 5138791975,
+   "porcentaje_del_organo": 0.09694985920102381,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 5138791975
+   },
+   "partidas": {
+    "402": 763233448,
+    "403": 4334908527,
+    "404": 40650000
+   },
+   "pagina_total": 1864,
+   "acciones_especificas": [
+    {
+     "codigo": "0580029001",
+     "nombre": "REALIZACIÓN DE JORNADAS DE ALTA FORMACIÓN EN DIRECCIÓN POLÍTICA Y PLANIFICACIÓN COMUNAL",
+     "monto": 1298269769,
+     "pagina_total": 1865
+    },
+    {
+     "codigo": "0580029002",
+     "nombre": "PUESTA EN MARCHA DE ESCUELAS ITINERANTES DE LIDERAZGO COMUNITARIO Y RELEVO GENERACIONAL.",
+     "monto": 2510215307,
+     "pagina_total": 1866
+    },
+    {
+     "codigo": "0580029003",
+     "nombre": "REALIZACIÓN DE ENCUENTROS DE LIDERAZGO COMUNAL E INTERCAMBIO DE EXPERIENCIAS DE GOBIERNO.",
+     "monto": 1330306899,
+     "pagina_total": 1867
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "0580030000",
+   "numero_proyecto": "1337",
+   "nombre": "DESARROLLO DE LAS CAPACIDADES PRODUCTIVAS DE LAS MUJERES EN LAS COMUNAS Y CIRCUITOS DE GÉNERO 1337 0580030000 DESARROLLO DE LAS CAPACIDADES PRODUCTIVAS DE LAS MUJERES EN LAS COMUNAS Y CIRCUITOS",
+   "ejecutor": "OFICINA DE GESTIÓN ADMINISTRATIVA",
+   "monto": 3000000000,
+   "porcentaje_del_organo": 0.056598823034293276,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 3000000000
+   },
+   "partidas": {
+    "402": 1018530000,
+    "403": 96955000,
+    "404": 1975000,
+    "407": 1882540000
+   },
+   "pagina_total": 1868,
+   "acciones_especificas": [
+    {
+     "codigo": "0580030001",
+     "nombre": "REALIZACIÓN DE JORNADAS DE CAPTACIÓN Y POSTULACIÓN DE PROYECTOS PARA FINANCIAMIENTO BANCARIO",
+     "monto": 893821500,
+     "pagina_total": 1870
+    },
+    {
+     "codigo": "0580030002",
+     "nombre": "REALIZACIÓN DE MESAS DE ARTICULACIÓN CON LOS ENTES DEL ESTADO REGULADORES DE LAS ACTIVIDADES ECONÓMICAS PARA IMPULSAR LA FORMALIZACIÓN DE LOS",
+     "monto": 940155200,
+     "pagina_total": 1872
+    },
+    {
+     "codigo": "0580030003",
+     "nombre": "REALIZACIÓN DE FERIAS DE COMERCIALIZACIÓN EN LOS ESPACIOS DE LAS COMUNAS Y CIRCUITOS COMUNALES.",
+     "monto": 1021568300,
+     "pagina_total": 1874
+    },
+    {
+     "codigo": "0580030004",
+     "nombre": "REALIZACIÓN DE TALLERES DE FORMACIÓN Y CAPACITACIÓN A LAS MUJERES EN ACTIVIDADES PRODUCTIVAS QUE SE ADAPTAN A SUS PRÁCTICAS COMERCIALES, IDENTIDAD",
+     "monto": 144455000,
+     "pagina_total": 1875
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "0580031000",
+   "numero_proyecto": "1487",
+   "nombre": "RED DIGITAL Y TERRITORIAL PARA LA EXPANSIÓN DEL SISTEMA NACIONAL DE FORMACIÓN E DE GÉNERO 1487 0580031000 RED DIGITAL Y TERRITORIAL PARA LA EXPANSIÓN DEL SISTEMA NACIONAL DE FORMACIÓN E",
+   "ejecutor": "OFICINA DE GESTIÓN ADMINISTRATIVA",
+   "monto": 9307347037,
+   "porcentaje_del_organo": 0.17559496262197227,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 9307347037
+   },
+   "partidas": {
+    "402": 2296401733,
+    "403": 6398521870,
+    "404": 612423434
+   },
+   "pagina_total": 1876,
+   "acciones_especificas": [
+    {
+     "codigo": "0580031001",
+     "nombre": "DESPLIEGUE DEL SISTEMA NACIONAL DE ACTIVIDADES FORMATIVAS TERRITORIALES",
+     "monto": 5119040870,
+     "pagina_total": 1877
+    },
+    {
+     "codigo": "0580031002",
+     "nombre": "SISTEMATIZACIÓN Y PRODUCCIÓN DE CONTENIDOS MULTIMEDIA POPULARES Y DIGITALES",
+     "monto": 1675322465,
+     "pagina_total": 1878
+    },
+    {
+     "codigo": "0580031003",
+     "nombre": "DESARROLLO DE MESAS INTERINSTITUCIONALES PARA LA RECTIFICACIÓN DE POLÍTICAS FORMATIVAS E INVESTIGATIVAS INCORPORANDO EL ENFOQUE DE IGUALDAD DE GÉNERO Y",
+     "monto": 651514292,
+     "pagina_total": 1879
+    },
+    {
+     "codigo": "0580031004",
+     "nombre": "FORTALECIMIENTO TECNOLÓGICO, AUTOMATIZACIÓN E INFRAESTRUCTURA DEL AULA VIRTUAL \"ARGELIA LAYA\"",
+     "monto": 1861469410,
+     "pagina_total": 1880
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "0589999000",
+   "numero_proyecto": null,
+   "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DE LOS ENTES DESCENTRALIZADOS DE GÉNERO 0589999000 APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DE LOS ENTES DESCENTRALIZADOS",
+   "ejecutor": "OFICINA DE GESTIÓN ADMINISTRATIVA",
+   "monto": 4032178810,
+   "porcentaje_del_organo": 0.07607219163660575,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 4032178810
+   },
+   "partidas": {
+    "407": 4032178810
+   },
+   "pagina_total": 1881,
+   "acciones_especificas": [
+    {
+     "codigo": "0589999001",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE INSTITUTO NACIONAL DE LA MUJER (INAMUJER)",
+     "monto": 4032178810,
+     "pagina_total": 1883
+    }
+   ]
+  },
+  {
+   "tipo": "Acción centralizada",
+   "codigo": "0580001000",
+   "numero_proyecto": null,
+   "nombre": "DIRECCIÓN Y COORDINACIÓN DE LOS GASTOS DE LOS TRABAJADORES Y TRABAJADORAS",
+   "ejecutor": null,
+   "monto": 938557455,
+   "porcentaje_del_organo": 0.017707082434353892,
+   "fuentes": {
+    "ordinarios": 938557455,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 0
+   },
+   "partidas": {
+    "401": 938542095,
+    "403": 15360
+   },
+   "pagina_total": 1886,
+   "acciones_especificas": [
+    {
+     "codigo": "0580001001",
+     "nombre": "ASIGNACIÓN Y CONTROL DE LOS RECURSOS PARA GASTOS DE LOS TRABAJADORES Y TRABAJADORAS",
+     "monto": 938557455,
+     "pagina_total": 1890
+    }
+   ]
+  },
+  {
+   "tipo": "Acción centralizada",
+   "codigo": "0580002000",
+   "numero_proyecto": null,
+   "nombre": "GESTIÓN ADMINISTRATIVA",
+   "ejecutor": null,
+   "monto": 30587665664,
+   "porcentaje_del_organo": 0.5770752919829549,
+   "fuentes": {
+    "ordinarios": 19431972318,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 11155693346
+   },
+   "partidas": {
+    "402": 13032690915,
+    "403": 8271299818,
+    "404": 1980658657,
+    "405": 250000000,
+    "407": 7053016274
+   },
+   "pagina_total": 1896,
+   "acciones_especificas": [
+    {
+     "codigo": "0580002001",
+     "nombre": "APOYO INSTITUCIONAL A LAS ACCIONES ESPECÍFICAS DE LOS PROYECTOS DEL ORGANISMO",
+     "monto": 23284649390,
+     "pagina_total": 1903
+    },
+    {
+     "codigo": "0580002002",
+     "nombre": "APOYO INSTITUCIONAL AL SECTOR PRIVADO Y AL SECTOR EXTERNO",
+     "monto": 52500000,
+     "pagina_total": 1904
+    },
+    {
+     "codigo": "0580002003",
+     "nombre": "APOYO INSTITUCIONAL AL SECTOR PÚBLICO",
+     "monto": 7250516274,
+     "pagina_total": 1905
+    }
+   ]
+  },
+  {
+   "tipo": "Acción centralizada",
+   "codigo": "0580003000",
+   "numero_proyecto": null,
+   "nombre": "PREVISIÓN Y PROTECCIÓN SOCIAL",
+   "ejecutor": null,
+   "monto": 94830,
+   "porcentaje_del_organo": 1.7890887961140104e-06,
+   "fuentes": {
+    "ordinarios": 94830,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 0
+   },
+   "partidas": {
+    "407": 94830
+   },
+   "pagina_total": 1906,
+   "acciones_especificas": [
+    {
+     "codigo": "0580003001",
+     "nombre": "ASIGNACIÓN Y CONTROL DE LOS RECURSOS PARA GASTOS DE LOS PENSIONADOS, PENSIONADAS, JUBILADOS Y JUBILADAS",
+     "monto": 94830,
+     "pagina_total": 1907
+    }
+   ]
+  }
+ ],
+ "transferencias": {
+  "partida_407_total": 12967829914,
+  "con_receptor_nombrado": 11032695084,
+  "con_receptor_en_otras_partidas": 250000000,
+  "sin_receptor_nombrado": 1935134830,
+  "sin_receptor_detalle": [
+   {
+    "proyecto_o_accion": "0580030000",
+    "partida": "407.01.02.01",
+    "denominacion": "Donaciones corrientes a personas",
+    "monto": 1882540000,
+    "pagina": 1868
+   },
+   {
+    "proyecto_o_accion": "0580002000",
+    "partida": "407.01.02.01",
+    "denominacion": "Donaciones corrientes a personas",
+    "monto": 52500000,
+    "pagina": 1895
+   },
+   {
+    "proyecto_o_accion": "0580003000",
+    "partida": "407.01.01.01",
+    "denominacion": "Pensiones del personal empleado, obrero y militar",
+    "monto": 8919,
+    "pagina": 1906
+   },
+   {
+    "proyecto_o_accion": "0580003000",
+    "partida": "407.01.01.02",
+    "denominacion": "Jubilaciones del personal empleado, obrero y militar",
+    "monto": 75313,
+    "pagina": 1906
+   },
+   {
+    "proyecto_o_accion": "0580003000",
+    "partida": "407.01.01.09",
+    "denominacion": "Aguinaldos al personal pensionado",
+    "monto": 2230,
+    "pagina": 1906
+   },
+   {
+    "proyecto_o_accion": "0580003000",
+    "partida": "407.01.01.13",
+    "denominacion": "Aguinaldos al personal jubilado",
+    "monto": 8368,
+    "pagina": 1906
+   }
+  ],
+  "n_receptores": 3,
+  "n_por_tipo": {
+   "Ente descentralizado": 3
+  }
+ },
+ "receptores": [
+  {
+   "codigo": "A0936",
+   "tipo": "Ente descentralizado",
+   "nombre": "Instituto Nacional de la Mujer (INAMUJER)",
+   "monto": 5486386290,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0589999000",
+     "partida": "407.01.03.02",
+     "monto": 4032178810,
+     "pagina": 1882
+    },
+    {
+     "proyecto_o_accion": "0580002000",
+     "partida": "407.01.03.02",
+     "monto": 1454207480,
+     "pagina": 1897
+    }
+   ],
+   "porcentaje_del_organo": 0.10350766890849428
+  },
+  {
+   "codigo": "A0718",
+   "tipo": "Ente descentralizado",
+   "nombre": "Banco de Desarrollo de la Mujer, C.A. (BANMUJER)",
+   "monto": 4065737493,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0580002000",
+     "partida": "405.01.02.05",
+     "monto": 250000000,
+     "pagina": 1897
+    },
+    {
+     "proyecto_o_accion": "0580002000",
+     "partida": "407.01.03.08",
+     "monto": 3815737493,
+     "pagina": 1897
+    }
+   ],
+   "porcentaje_del_organo": 0.07670531895673273
+  },
+  {
+   "codigo": "A0774",
+   "tipo": "Ente descentralizado",
+   "nombre": "Escuela Feminista del Sur \"Argelia Laya\" (FEMSUR)",
+   "monto": 1730571301,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0580002000",
+     "partida": "407.01.03.02",
+     "monto": 1730571301,
+     "pagina": 1897
+    }
+   ],
+   "porcentaje_del_organo": 0.032649432937841893
+  }
+ ]
+}

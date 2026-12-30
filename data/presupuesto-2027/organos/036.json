@@ -1,0 +1,1223 @@
+{
+ "codigo": "036",
+ "nombre": "Ministerio del Poder Popular para la Comunicación e Información",
+ "tipo": "Ministerio",
+ "poder": "Ejecutivo",
+ "vicepresidencia": "Vicepresidencia Sectorial de Comunicación y Cultura",
+ "ejercicio": 2027,
+ "moneda": "VES",
+ "unidad": "bolívares",
+ "total": 85604066386,
+ "porcentaje_del_presupuesto_nacional": 0.003295621184414643,
+ "fuentes_de_financiamiento": {
+  "ordinarios": 43412776622,
+  "endeudamiento": 0,
+  "deuda": 0,
+  "gestion_fiscal": 0,
+  "otras_fuentes": 42191289764
+ },
+ "fuente": {
+  "documento": "Distribución General del Presupuesto de Egresos para el Ejercicio Económico Financiero 2027",
+  "tomo": "Tomo I",
+  "paginas": [
+   1161,
+   1260
+  ],
+  "pagina_total": 1170
+ },
+ "verificacion": {
+  "suma_proyectos_y_acciones": 85604066386,
+  "diferencia_proyectos": 0,
+  "suma_partidas": 85604066386,
+  "diferencia_partidas": 0,
+  "cuadra": true
+ },
+ "partidas": [
+  {
+   "codigo": "401",
+   "nombre": "Gastos de personal",
+   "monto": 1739051629,
+   "porcentaje": 0.020315058646377702
+  },
+  {
+   "codigo": "402",
+   "nombre": "Materiales, suministros y mercancías",
+   "monto": 16028569648,
+   "porcentaje": 0.18724075064057202
+  },
+  {
+   "codigo": "403",
+   "nombre": "Servicios no personales",
+   "monto": 13009028250,
+   "porcentaje": 0.15196740995153873
+  },
+  {
+   "codigo": "404",
+   "nombre": "Activos reales",
+   "monto": 5966870763,
+   "porcentaje": 0.06970312293454138
+  },
+  {
+   "codigo": "407",
+   "nombre": "Transferencias y donaciones",
+   "monto": 48860546096,
+   "porcentaje": 0.5707736578269701
+  }
+ ],
+ "proyectos_y_acciones": [
+  {
+   "tipo": "Proyecto",
+   "codigo": "0360029000",
+   "numero_proyecto": "1485",
+   "nombre": "PLAN NACIONAL DE FORMACIÓN TECNOLÓGICA PARA COMUNICADORES DEL SISTEMA",
+   "ejecutor": "DESPACHO DEL VICEMINISTERIO DE COMUNICACION E INFORMACION",
+   "monto": 604670278,
+   "porcentaje_del_organo": 0.007063569565415995,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 604670278
+   },
+   "partidas": {
+    "402": 48978261,
+    "403": 348104683,
+    "404": 207587334
+   },
+   "pagina_total": 1171,
+   "acciones_especificas": [
+    {
+     "codigo": "0360029001",
+     "nombre": "MODERNIZACIÓN DEL DISCURSO, USO DE HERRAMIENTAS Y FORMATOS MULTIMEDIA EN MEDIOS PÚBLICOS E INSTITUCIONES. DISEÑO DE CURRÍCULA ACADÉMICA",
+     "monto": 181400638,
+     "pagina_total": 1173
+    },
+    {
+     "codigo": "0360029002",
+     "nombre": "FORMACIÓN EN MODERNIZACIÓN DEL DISCURSO Y FORMATOS MULTIMEDIA EN MEDIOS PÚBLICOS E INSTITUCIONES.",
+     "monto": 302334398,
+     "pagina_total": 1174
+    },
+    {
+     "codigo": "0360029003",
+     "nombre": "DISEÑO DE UN MÉTODO DE SEGUIMIENTO Y CONTROL PARA LA SOBERANÍA INFORMATIVA Y EL POSICIONAMIENTO EFECTIVO DE LA GESTIÓN DEL ESTADO EN ENTORNOS",
+     "monto": 120935242,
+     "pagina_total": 1175
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "0360030000",
+   "numero_proyecto": "1550",
+   "nombre": "MODERNIZACIÓN Y SOPORTE DE PLATAFORMAS COMUNICACIONALES PARA LA GARANTÍA",
+   "ejecutor": "DESPACHO DEL VICEMINISTRO O DE LA VICEMINISTRA DE SOPORTE DE PLATAFORMA COMUNICACIONAL",
+   "monto": 3185990246,
+   "porcentaje_del_organo": 0.037217744208948564,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 3185990246
+   },
+   "partidas": {
+    "402": 291788983,
+    "403": 941721931,
+    "404": 1952479332
+   },
+   "pagina_total": 1177,
+   "acciones_especificas": [
+    {
+     "codigo": "0360030001",
+     "nombre": "AMPLIACIÓN DE COBERTURA (EQUIPAMIENTO NACIONAL Y REGIONAL)",
+     "monto": 477898536,
+     "pagina_total": 1179
+    },
+    {
+     "codigo": "0360030002",
+     "nombre": "PLATAFORMA PARA EL SISTEMA INTEGRAL DE COMUNICACIÓN DIGITAL",
+     "monto": 318599025,
+     "pagina_total": 1180
+    },
+    {
+     "codigo": "0360030003",
+     "nombre": "LABORATORIOS DE SOPORTE COMUNICACIONAL",
+     "monto": 2389492685,
+     "pagina_total": 1182
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "0360031000",
+   "numero_proyecto": "1609",
+   "nombre": "PLAN NACIONAL DE ACTUALIZACIÓN, FORMACIÓN, AUTOMATIZACIÓN Y SOSTENIMIENTO",
+   "ejecutor": "DESPACHO DEL VICEMINISTERIO DE COMUNICACION E INFORMACION",
+   "monto": 302332918,
+   "porcentaje_del_organo": 0.003531758837678821,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 302332918
+   },
+   "partidas": {
+    "403": 124381991,
+    "404": 177950927
+   },
+   "pagina_total": 1183,
+   "acciones_especificas": [
+    {
+     "codigo": "0360031001",
+     "nombre": "DIAGNÓSTICO INTEGRAL DE LA INFRAESTRUCTURA DIGITAL Y APROBACIÓN DEL PLAN DE ACTUALIZACIÓN 2027-2028.",
+     "monto": 60466480,
+     "pagina_total": 1185
+    },
+    {
+     "codigo": "0360031002",
+     "nombre": "RENOVACIÓN E INSTALACIÓN DE LA INFRAESTRUCTURA TECNOLÓGICA DE PRODUCCIÓN DIGITAL.",
+     "monto": 136049398,
+     "pagina_total": 1186
+    },
+    {
+     "codigo": "0360031003",
+     "nombre": "AUTOMATIZACIÓN DE FLUJOS DE TRABAJO, IMPLEMENTACIÓN DE SISTEMAS DE RESPALDO Y SEGURIDAD INFORMÁTICA.",
+     "monto": 105817040,
+     "pagina_total": 1187
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "0360032000",
+   "numero_proyecto": "1617",
+   "nombre": "MONITOR MIPPCI SISTEMA DE MONITOREO Y OBSERVACIÓN DEL SISTEMA NACIONAL DE",
+   "ejecutor": "DESPACHO DEL VICEMINISTERIO DE COMUNICACION E INFORMACION",
+   "monto": 302334397,
+   "porcentaje_del_organo": 0.0035317761148954585,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 302334397
+   },
+   "partidas": {
+    "402": 13907376,
+    "403": 179575238,
+    "404": 108851783
+   },
+   "pagina_total": 1188,
+   "acciones_especificas": [
+    {
+     "codigo": "0360032001",
+     "nombre": "DISEÑO Y DESPLIEGUE DE LA PLATAFORMA TECNOLÓGICA AUTOMATIZADA DEL SISTEMA \"MONITOR MIPPCI\" PARA LA CAPTURA Y PROCESAMIENTO DE DATOS",
+     "monto": 151167199,
+     "pagina_total": 1190
+    },
+    {
+     "codigo": "0360032002",
+     "nombre": "NOMBRE: MONITOREO Y ANÁLISIS DE CONTENIDO (SEGUIMIENTO CONTINUO, EVALUACIÓN DE MATRICES DE OPINIÓN Y CONTROL DE CALIDAD).",
+     "monto": 90700319,
+     "pagina_total": 1191
+    },
+    {
+     "codigo": "0360032003",
+     "nombre": "CAPACITACIÓN Y DESPLIEGUE DE OBSERVADORES (FORMAR Y DESPLEGAR AL EQUIPO TÉCNICO DE OBSERVADORES Y ANALISTAS DE MEDIOS).",
+     "monto": 60466879,
+     "pagina_total": 1192
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "0360033000",
+   "numero_proyecto": "1876",
+   "nombre": "PLATAFORMA INTEGRAL DE ESTRATEGIA Y COMUNICACIÓN TRANSMEDIA",
+   "ejecutor": "DESPACHO DEL VICEMINISTRO O DE LA VICEMINISTRA DE PLANIFICACIÓN Y ESTRATEGIA COMUNICACIONAL",
+   "monto": 1019934183,
+   "porcentaje_del_organo": 0.011914552965287683,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 1019934183
+   },
+   "partidas": {
+    "402": 200732692,
+    "403": 292063949,
+    "404": 527137542
+   },
+   "pagina_total": 1193,
+   "acciones_especificas": [
+    {
+     "codigo": "0360033001",
+     "nombre": "MODERNIZACIÓN DE LA PLATAFORMA DE INVESTIGACIÓN SOCIAL, ATENCIÓN Y ANÁLISIS DE AUDIENCIAS. CONTEMPLA LA INSTALACIÓN DE NUEVO EQUIPAMIENTO,",
+     "monto": 203986436,
+     "pagina_total": 1195
+    },
+    {
+     "codigo": "0360033002",
+     "nombre": "DESARROLLO DEL LABORATORIO DE HERRAMIENTAS DIGITALES Y ARCHIVO.",
+     "monto": 509967092,
+     "pagina_total": 1196
+    },
+    {
+     "codigo": "0360033003",
+     "nombre": "DISEÑO, PRODUCCIÓN Y DIFUSIÓN DE CONTENIDOS ESTRATÉGICOS.",
+     "monto": 305980655,
+     "pagina_total": 1197
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "0360034000",
+   "numero_proyecto": "1921",
+   "nombre": "RECUPERACIÓN DE LAS ÁREAS DE INFRAESTRUCTURA, ASÍ COMO DE LA FLOTA",
+   "ejecutor": "OFICINA DE GESTIÓN ADMINISTRATIVA",
+   "monto": 3638232526,
+   "porcentaje_del_organo": 0.04250069745045441,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 3638232526
+   },
+   "partidas": {
+    "402": 1213899811,
+    "403": 1204135503,
+    "404": 1220197212
+   },
+   "pagina_total": 1200,
+   "acciones_especificas": [
+    {
+     "codigo": "0360034001",
+     "nombre": "REFORZAR E IMPULSAR LA OPERATIVIDAD DE LA FLOTA VEHICULAR DEL MIPPCI",
+     "monto": 1572481482,
+     "pagina_total": 1203
+    },
+    {
+     "codigo": "0360034002",
+     "nombre": "OPTIMIZAR LA VIDA UTIL Y OPERATIVA DE TODA LA INFRAESTRUCTURA, INSTALACIONES Y EQUIPOS DE MIPPCI",
+     "monto": 2065751044,
+     "pagina_total": 1206
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "0360035000",
+   "numero_proyecto": "1924",
+   "nombre": "RUTA DE LA COMUNICACIÓN POPULAR",
+   "ejecutor": "DESPACHO DEL VICEMINISTRO O DE LA VICEMINISTRA DE GESTIÓN COMUNICACIONAL",
+   "monto": 1154588847,
+   "porcentaje_del_organo": 0.01348754674566284,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 1154588847
+   },
+   "partidas": {
+    "402": 317511936,
+    "403": 317511939,
+    "404": 519564972
+   },
+   "pagina_total": 1207,
+   "acciones_especificas": [
+    {
+     "codigo": "0360035001",
+     "nombre": "DOTACIÓN Y FORTALECIMIENTO TÉCNICO",
+     "monto": 519564972,
+     "pagina_total": 1209
+    },
+    {
+     "codigo": "0360035002",
+     "nombre": "FORMACIÓN E INTERCAMBIO DE SABERES",
+     "monto": 404106120,
+     "pagina_total": 1210
+    },
+    {
+     "codigo": "0360035003",
+     "nombre": "ASESORÍA JURÍDICA Y LEGALIZACIÓN",
+     "monto": 230917755,
+     "pagina_total": 1211
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "0369999000",
+   "numero_proyecto": null,
+   "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DE LOS ENTES",
+   "ejecutor": "OFICINA DE GESTIÓN ADMINISTRATIVA",
+   "monto": 11270234427,
+   "porcentaje_del_organo": 0.13165536291443247,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 11270234427
+   },
+   "partidas": {
+    "407": 11270234427
+   },
+   "pagina_total": 1212,
+   "acciones_especificas": [
+    {
+     "codigo": "0369999001",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE INSTITUTO AUTÓNOMO COMISIÓN NACIONAL DE TELECOMUNICACIONES (CONATEL)",
+     "monto": 222091172,
+     "pagina_total": 1215
+    },
+    {
+     "codigo": "0369999002",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE SERVICIO AUTÓNOMO IMPRENTA NACIONAL Y GACETA OFICIAL",
+     "monto": 121870358,
+     "pagina_total": 1216
+    },
+    {
+     "codigo": "0369999003",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE FUNDACIÓN POLIEDRO DE CARACAS",
+     "monto": 123776771,
+     "pagina_total": 1217
+    },
+    {
+     "codigo": "0369999004",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE FUNDACIÓN VILLA DEL CINE",
+     "monto": 137974316,
+     "pagina_total": 1218
+    },
+    {
+     "codigo": "0369999005",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE FUNDACIÓN DISTRIBUIDORA NACIONAL DE CINE, AMAZONIA FILMS",
+     "monto": 262246536,
+     "pagina_total": 1219
+    },
+    {
+     "codigo": "0369999006",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE FUNDACIÓN TELEVISORA VENEZOLANA SOCIAL (TEVES)",
+     "monto": 886134543,
+     "pagina_total": 1220
+    },
+    {
+     "codigo": "0369999007",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE FUNDACIÓN ÁVILA TV",
+     "monto": 154798688,
+     "pagina_total": 1221
+    },
+    {
+     "codigo": "0369999008",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE FUNDACIÓN RADIO MIRAFLORES",
+     "monto": 499722154,
+     "pagina_total": 1222
+    },
+    {
+     "codigo": "0369999009",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE COMPLEJO EDITORIAL ALFREDO MANEIRO, S.A. (CEAM)",
+     "monto": 34000732,
+     "pagina_total": 1223
+    },
+    {
+     "codigo": "0369999010",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE LA NUEVA TELEVISIÓN DEL SUR VENEZUELA, C.A. \"TELESUR VENEZUELA\"",
+     "monto": 142032960,
+     "pagina_total": 1224
+    },
+    {
+     "codigo": "0369999011",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE AGENCIA VENEZOLANA DE PUBLICIDAD AVP, S.A.",
+     "monto": 132125000,
+     "pagina_total": 1225
+    },
+    {
+     "codigo": "0369999012",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE COMPLEJO EDITORIAL BATALLA DE CARABOBO, S.A.",
+     "monto": 140413720,
+     "pagina_total": 1226
+    },
+    {
+     "codigo": "0369999013",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE C.A. VENEZOLANA DE TELEVISIÓN (VTV)",
+     "monto": 4800025375,
+     "pagina_total": 1227
+    },
+    {
+     "codigo": "0369999014",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE CORPORACIÓN VENEZOLANA DE TELECOMUNICACIONES, S.A. (COVETEL)",
+     "monto": 363353578,
+     "pagina_total": 1228
+    },
+    {
+     "codigo": "0369999015",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE LA NUEVA TELEVISION DEL SUR, C.A. (T.V. SUR)",
+     "monto": 1203057575,
+     "pagina_total": 1229
+    },
+    {
+     "codigo": "0369999016",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE RED DE TRANSMISIONES DE VENEZUELA, C.A. (RED TV)",
+     "monto": 208946502,
+     "pagina_total": 1230
+    },
+    {
+     "codigo": "0369999017",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE RADIO MUNDIAL, C.A.",
+     "monto": 572273633,
+     "pagina_total": 1231
+    },
+    {
+     "codigo": "0369999018",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE RADIO ZULIA, C.A.",
+     "monto": 298788536,
+     "pagina_total": 1232
+    },
+    {
+     "codigo": "0369999019",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE RADIO MARGARITA, C.A.",
+     "monto": 276747674,
+     "pagina_total": 1233
+    },
+    {
+     "codigo": "0369999020",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE RADIODIFUSORA LOS ANDES, C.A.",
+     "monto": 298788536,
+     "pagina_total": 1234
+    },
+    {
+     "codigo": "0369999021",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE RADIO NACIONAL DE VENEZUELA, C.A.",
+     "monto": 235585822,
+     "pagina_total": 1235
+    },
+    {
+     "codigo": "0369999022",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE AGENCIA VENEZOLANA DE NOTICIAS, C.A.",
+     "monto": 94684240,
+     "pagina_total": 1236
+    },
+    {
+     "codigo": "0369999023",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE LA RADIO DEL SUR, C.A.",
+     "monto": 60796006,
+     "pagina_total": 1237
+    }
+   ]
+  },
+  {
+   "tipo": "Acción centralizada",
+   "codigo": "0360001000",
+   "numero_proyecto": null,
+   "nombre": "DIRECCIÓN Y COORDINACIÓN DE LOS GASTOS DE LOS TRABAJADORES Y",
+   "ejecutor": null,
+   "monto": 1795800781,
+   "porcentaje_del_organo": 0.020977984537586078,
+   "fuentes": {
+    "ordinarios": 1795800781,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 0
+   },
+   "partidas": {
+    "401": 1739051629,
+    "403": 56749152
+   },
+   "pagina_total": 1241,
+   "acciones_especificas": [
+    {
+     "codigo": "0360001001",
+     "nombre": "ASIGNACIÓN Y CONTROL DE LOS RECURSOS PARA GASTOS DE LOS TRABAJADORES Y TRABAJADORAS",
+     "monto": 1795800781,
+     "pagina_total": 1247
+    }
+   ]
+  },
+  {
+   "tipo": "Acción centralizada",
+   "codigo": "0360002000",
+   "numero_proyecto": null,
+   "nombre": "GESTIÓN ADMINISTRATIVA",
+   "ejecutor": null,
+   "monto": 62153808573,
+   "porcentaje_del_organo": 0.7260614033536713,
+   "fuentes": {
+    "ordinarios": 41440836631,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 20712971942
+   },
+   "partidas": {
+    "402": 13941750589,
+    "403": 9544783864,
+    "404": 1253101661,
+    "407": 37414172459
+   },
+   "pagina_total": 1250,
+   "acciones_especificas": [
+    {
+     "codigo": "0360002001",
+     "nombre": "APOYO INSTITUCIONAL A LAS ACCIONES ESPECÍFICAS DE LOS PROYECTOS DEL ORGANISMO",
+     "monto": 24739636114,
+     "pagina_total": 1255
+    },
+    {
+     "codigo": "0360002002",
+     "nombre": "APOYO INSTITUCIONAL AL SECTOR PRIVADO Y AL SECTOR EXTERNO",
+     "monto": 899657860,
+     "pagina_total": 1256
+    },
+    {
+     "codigo": "0360002003",
+     "nombre": "APOYO INSTITUCIONAL AL SECTOR PÚBLICO",
+     "monto": 36514514599,
+     "pagina_total": 1257
+    }
+   ]
+  },
+  {
+   "tipo": "Acción centralizada",
+   "codigo": "0360003000",
+   "numero_proyecto": null,
+   "nombre": "PREVISIÓN Y PROTECCIÓN SOCIAL",
+   "ejecutor": null,
+   "monto": 176139210,
+   "porcentaje_del_organo": 0.002057603305966391,
+   "fuentes": {
+    "ordinarios": 176139210,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 0
+   },
+   "partidas": {
+    "407": 176139210
+   },
+   "pagina_total": 1258,
+   "acciones_especificas": [
+    {
+     "codigo": "0360003001",
+     "nombre": "ASIGNACIÓN Y CONTROL DE LOS RECURSOS PARA GASTOS DE LOS PENSIONADOS, PENSIONADAS, JUBILADOS Y",
+     "monto": 176139210,
+     "pagina_total": 1260
+    }
+   ]
+  }
+ ],
+ "transferencias": {
+  "partida_407_total": 48860546096,
+  "con_receptor_nombrado": 48684406886,
+  "con_receptor_en_otras_partidas": 0,
+  "sin_receptor_nombrado": 176139210,
+  "sin_receptor_detalle": [
+   {
+    "proyecto_o_accion": "0360003000",
+    "partida": "407.01.01.01",
+    "denominacion": "Pensiones del personal empleado, obrero y militar",
+    "monto": 143388,
+    "pagina": 1258
+   },
+   {
+    "proyecto_o_accion": "0360003000",
+    "partida": "407.01.01.02",
+    "denominacion": "Jubilaciones del personal empleado, obrero y militar",
+    "monto": 280960,
+    "pagina": 1258
+   },
+   {
+    "proyecto_o_accion": "0360003000",
+    "partida": "407.01.01.09",
+    "denominacion": "Aguinaldos al personal pensionado",
+    "monto": 22619869,
+    "pagina": 1258
+   },
+   {
+    "proyecto_o_accion": "0360003000",
+    "partida": "407.01.01.10",
+    "denominacion": "Aportes a caja de ahorro del personal pensionado",
+    "monto": 107400,
+    "pagina": 1258
+   },
+   {
+    "proyecto_o_accion": "0360003000",
+    "partida": "407.01.01.11",
+    "denominacion": "Aportes a los servicios de salud, accidentes personales y gastos funerarios al",
+    "monto": 2080200,
+    "pagina": 1258
+   },
+   {
+    "proyecto_o_accion": "0360003000",
+    "partida": "407.01.01.12",
+    "denominacion": "Otras subvenciones socio - económicas del personal pensionado",
+    "monto": 27983760,
+    "pagina": 1258
+   },
+   {
+    "proyecto_o_accion": "0360003000",
+    "partida": "407.01.01.13",
+    "denominacion": "Aguinaldos al personal jubilado",
+    "monto": 42841261,
+    "pagina": 1258
+   },
+   {
+    "proyecto_o_accion": "0360003000",
+    "partida": "407.01.01.14",
+    "denominacion": "Aportes a caja de ahorro del personal jubilado",
+    "monto": 139056,
+    "pagina": 1258
+   },
+   {
+    "proyecto_o_accion": "0360003000",
+    "partida": "407.01.01.15",
+    "denominacion": "Aportes a los servicios de salud, accidentes personales y gastos funerarios del",
+    "monto": 3731436,
+    "pagina": 1258
+   },
+   {
+    "proyecto_o_accion": "0360003000",
+    "partida": "407.01.01.16",
+    "denominacion": "Otras subvenciones socio - económicas del personal jubilado",
+    "monto": 76211880,
+    "pagina": 1258
+   }
+  ],
+  "n_receptores": 26,
+  "n_por_tipo": {
+   "Ente descentralizado": 25,
+   "Sector privado": 1
+  }
+ },
+ "receptores": [
+  {
+   "codigo": "A0608",
+   "tipo": "Ente descentralizado",
+   "nombre": "C.A. Venezolana de Televisión (VTV)",
+   "monto": 15220746475,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0369999000",
+     "partida": "407.01.03.07",
+     "monto": 4800025375,
+     "pagina": 1213
+    },
+    {
+     "proyecto_o_accion": "0360002000",
+     "partida": "407.01.03.07",
+     "monto": 10420721100,
+     "pagina": 1251
+    }
+   ],
+   "porcentaje_del_organo": 0.1778040123277281
+  },
+  {
+   "codigo": "A1214",
+   "tipo": "Ente descentralizado",
+   "nombre": "La Nueva Television del Sur, C.A. (T.V. SUR)",
+   "monto": 4757711672,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0369999000",
+     "partida": "407.01.03.07",
+     "monto": 1203057575,
+     "pagina": 1213
+    },
+    {
+     "proyecto_o_accion": "0360002000",
+     "partida": "407.01.03.07",
+     "monto": 3554654097,
+     "pagina": 1251
+    }
+   ],
+   "porcentaje_del_organo": 0.055578103621232805
+  },
+  {
+   "codigo": "A0010",
+   "tipo": "Ente descentralizado",
+   "nombre": "Instituto Autónomo Comisión Nacional de Telecomunicaciones (CONATEL)",
+   "monto": 3566269843,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0369999000",
+     "partida": "407.01.03.02",
+     "monto": 222091172,
+     "pagina": 1213
+    },
+    {
+     "proyecto_o_accion": "0360002000",
+     "partida": "407.01.03.02",
+     "monto": 3344178671,
+     "pagina": 1251
+    }
+   ],
+   "porcentaje_del_organo": 0.041660051835846444
+  },
+  {
+   "codigo": "A0468",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fundación Televisora Venezolana Social (TEVES)",
+   "monto": 2791152788,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0369999000",
+     "partida": "407.01.03.02",
+     "monto": 886134543,
+     "pagina": 1213
+    },
+    {
+     "proyecto_o_accion": "0360002000",
+     "partida": "407.01.03.02",
+     "monto": 1905018245,
+     "pagina": 1251
+    }
+   ],
+   "porcentaje_del_organo": 0.03260537619105995
+  },
+  {
+   "codigo": "A1207",
+   "tipo": "Ente descentralizado",
+   "nombre": "Corporación Venezolana de Telecomunicaciones, S.A. (COVETEL)",
+   "monto": 2272269078,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0369999000",
+     "partida": "407.01.03.07",
+     "monto": 363353578,
+     "pagina": 1213
+    },
+    {
+     "proyecto_o_accion": "0360002000",
+     "partida": "407.01.03.07",
+     "monto": 1908915500,
+     "pagina": 1251
+    }
+   ],
+   "porcentaje_del_organo": 0.02654393855256875
+  },
+  {
+   "codigo": "A0490",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fundación Ávila TV",
+   "monto": 1878275383,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0369999000",
+     "partida": "407.01.03.02",
+     "monto": 154798688,
+     "pagina": 1213
+    },
+    {
+     "proyecto_o_accion": "0360002000",
+     "partida": "407.01.03.02",
+     "monto": 1723476695,
+     "pagina": 1251
+    }
+   ],
+   "porcentaje_del_organo": 0.021941427110840846
+  },
+  {
+   "codigo": "A1539",
+   "tipo": "Ente descentralizado",
+   "nombre": "Radio Nacional de Venezuela, C.A.",
+   "monto": 1787342077,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0369999000",
+     "partida": "407.01.03.07",
+     "monto": 235585822,
+     "pagina": 1213
+    },
+    {
+     "proyecto_o_accion": "0360002000",
+     "partida": "407.01.03.07",
+     "monto": 1551756255,
+     "pagina": 1252
+    }
+   ],
+   "porcentaje_del_organo": 0.020879172596084856
+  },
+  {
+   "codigo": "A1225",
+   "tipo": "Ente descentralizado",
+   "nombre": "Red de Transmisiones de Venezuela, C.A. (RED TV)",
+   "monto": 1596126492,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0369999000",
+     "partida": "407.01.03.07",
+     "monto": 208946502,
+     "pagina": 1213
+    },
+    {
+     "proyecto_o_accion": "0360002000",
+     "partida": "407.01.03.07",
+     "monto": 1387179990,
+     "pagina": 1251
+    }
+   ],
+   "porcentaje_del_organo": 0.01864545178032613
+  },
+  {
+   "codigo": "A1528",
+   "tipo": "Ente descentralizado",
+   "nombre": "Radio Mundial, C.A.",
+   "monto": 1339819978,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0369999000",
+     "partida": "407.01.03.07",
+     "monto": 572273633,
+     "pagina": 1213
+    },
+    {
+     "proyecto_o_accion": "0360002000",
+     "partida": "407.01.03.07",
+     "monto": 767546345,
+     "pagina": 1251
+    }
+   ],
+   "porcentaje_del_organo": 0.015651359036597343
+  },
+  {
+   "codigo": "A0451",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fundación Villa del Cine",
+   "monto": 1184071381,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0369999000",
+     "partida": "407.01.03.02",
+     "monto": 137974316,
+     "pagina": 1213
+    },
+    {
+     "proyecto_o_accion": "0360002000",
+     "partida": "407.01.03.02",
+     "monto": 1046097065,
+     "pagina": 1251
+    }
+   ],
+   "porcentaje_del_organo": 0.013831952511004166
+  },
+  {
+   "codigo": "A0079",
+   "tipo": "Ente descentralizado",
+   "nombre": "Servicio Autónomo Imprenta Nacional y Gaceta Oficial",
+   "monto": 1124230389,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0369999000",
+     "partida": "407.01.03.02",
+     "monto": 121870358,
+     "pagina": 1213
+    },
+    {
+     "proyecto_o_accion": "0360002000",
+     "partida": "407.01.03.02",
+     "monto": 1002360031,
+     "pagina": 1251
+    }
+   ],
+   "porcentaje_del_organo": 0.013132908709391178
+  },
+  {
+   "codigo": "A0777",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fundación Radio Miraflores",
+   "monto": 1093956780,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0369999000",
+     "partida": "407.01.03.02",
+     "monto": 499722154,
+     "pagina": 1213
+    },
+    {
+     "proyecto_o_accion": "0360002000",
+     "partida": "407.01.03.02",
+     "monto": 594234626,
+     "pagina": 1251
+    }
+   ],
+   "porcentaje_del_organo": 0.012779261852669532
+  },
+  {
+   "codigo": "A1540",
+   "tipo": "Ente descentralizado",
+   "nombre": "Agencia Venezolana de Noticias, C.A.",
+   "monto": 982333575,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0369999000",
+     "partida": "407.01.03.07",
+     "monto": 94684240,
+     "pagina": 1213
+    },
+    {
+     "proyecto_o_accion": "0360002000",
+     "partida": "407.01.03.07",
+     "monto": 887649335,
+     "pagina": 1252
+    }
+   ],
+   "porcentaje_del_organo": 0.011475314391848264
+  },
+  {
+   "codigo": "S2364",
+   "tipo": "Sector privado",
+   "nombre": "Fundación Audiovisual Nacional de Televisión ANTV Señal del Pueblo Legislador (ANTV Señal del Pueblo Legislador)",
+   "monto": 899657860,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0360002000",
+     "partida": "407.01.02.02",
+     "monto": 899657860,
+     "pagina": 1251
+    }
+   ],
+   "porcentaje_del_organo": 0.010509522479263126
+  },
+  {
+   "codigo": "A0454",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fundación Distribuidora Nacional de Cine, Amazonia Films",
+   "monto": 834238070,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0369999000",
+     "partida": "407.01.03.02",
+     "monto": 262246536,
+     "pagina": 1213
+    },
+    {
+     "proyecto_o_accion": "0360002000",
+     "partida": "407.01.03.02",
+     "monto": 571991534,
+     "pagina": 1251
+    }
+   ],
+   "porcentaje_del_organo": 0.00974530889967669
+  },
+  {
+   "codigo": "A0580",
+   "tipo": "Ente descentralizado",
+   "nombre": "Complejo Editorial Batalla de Carabobo, S.A.",
+   "monto": 831834770,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0369999000",
+     "partida": "407.01.03.07",
+     "monto": 140413720,
+     "pagina": 1213
+    },
+    {
+     "proyecto_o_accion": "0360002000",
+     "partida": "407.01.03.07",
+     "monto": 691421050,
+     "pagina": 1251
+    }
+   ],
+   "porcentaje_del_organo": 0.009717234298767393
+  },
+  {
+   "codigo": "A1531",
+   "tipo": "Ente descentralizado",
+   "nombre": "Radiodifusora Los Andes, C.A.",
+   "monto": 823887429,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0369999000",
+     "partida": "407.01.03.07",
+     "monto": 298788536,
+     "pagina": 1213
+    },
+    {
+     "proyecto_o_accion": "0360002000",
+     "partida": "407.01.03.07",
+     "monto": 525098893,
+     "pagina": 1251
+    }
+   ],
+   "porcentaje_del_organo": 0.00962439594031647
+  },
+  {
+   "codigo": "A1529",
+   "tipo": "Ente descentralizado",
+   "nombre": "Radio Zulia, C.A.",
+   "monto": 819578899,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0369999000",
+     "partida": "407.01.03.07",
+     "monto": 298788536,
+     "pagina": 1213
+    },
+    {
+     "proyecto_o_accion": "0360002000",
+     "partida": "407.01.03.07",
+     "monto": 520790363,
+     "pagina": 1251
+    }
+   ],
+   "porcentaje_del_organo": 0.00957406503686882
+  },
+  {
+   "codigo": "A0413",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fundación Poliedro de Caracas",
+   "monto": 809675515,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0369999000",
+     "partida": "407.01.03.02",
+     "monto": 123776771,
+     "pagina": 1213
+    },
+    {
+     "proyecto_o_accion": "0360002000",
+     "partida": "407.01.03.02",
+     "monto": 685898744,
+     "pagina": 1251
+    }
+   ],
+   "porcentaje_del_organo": 0.009458376794264265
+  },
+  {
+   "codigo": "A1530",
+   "tipo": "Ente descentralizado",
+   "nombre": "Radio Margarita, C.A.",
+   "monto": 807544917,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0369999000",
+     "partida": "407.01.03.07",
+     "monto": 276747674,
+     "pagina": 1213
+    },
+    {
+     "proyecto_o_accion": "0360002000",
+     "partida": "407.01.03.07",
+     "monto": 530797243,
+     "pagina": 1251
+    }
+   ],
+   "porcentaje_del_organo": 0.009433487813051703
+  },
+  {
+   "codigo": "A0564",
+   "tipo": "Ente descentralizado",
+   "nombre": "Agencia Venezolana de Publicidad AVP, S.A.",
+   "monto": 776572218,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0369999000",
+     "partida": "407.01.03.07",
+     "monto": 132125000,
+     "pagina": 1213
+    },
+    {
+     "proyecto_o_accion": "0360002000",
+     "partida": "407.01.03.07",
+     "monto": 644447218,
+     "pagina": 1251
+    }
+   ],
+   "porcentaje_del_organo": 0.009071674405025733
+  },
+  {
+   "codigo": "A1546",
+   "tipo": "Ente descentralizado",
+   "nombre": "La Radio del Sur, C.A.",
+   "monto": 656824328,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0369999000",
+     "partida": "407.01.03.07",
+     "monto": 60796006,
+     "pagina": 1214
+    },
+    {
+     "proyecto_o_accion": "0360002000",
+     "partida": "407.01.03.07",
+     "monto": 596028322,
+     "pagina": 1252
+    }
+   ],
+   "porcentaje_del_organo": 0.007672816908466622
+  },
+  {
+   "codigo": "A0520",
+   "tipo": "Ente descentralizado",
+   "nombre": "Complejo Editorial Alfredo Maneiro, S.A. (CEAM)",
+   "monto": 646615306,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0369999000",
+     "partida": "407.01.03.07",
+     "monto": 34000732,
+     "pagina": 1213
+    },
+    {
+     "proyecto_o_accion": "0360002000",
+     "partida": "407.01.03.07",
+     "monto": 612614574,
+     "pagina": 1251
+    }
+   ],
+   "porcentaje_del_organo": 0.0075535582980874585
+  },
+  {
+   "codigo": "A1601",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fundación El Correo del Orinoco",
+   "monto": 568657306,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0360002000",
+     "partida": "407.01.03.02",
+     "monto": 568657306,
+     "pagina": 1251
+    }
+   ],
+   "porcentaje_del_organo": 0.006642877260477901
+  },
+  {
+   "codigo": "A0474",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fundación Premio Nacional de Periodismo",
+   "monto": 472981397,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0360002000",
+     "partida": "407.01.03.02",
+     "monto": 472981397,
+     "pagina": 1251
+    }
+   ],
+   "porcentaje_del_organo": 0.005525221136893949
+  },
+  {
+   "codigo": "A0552",
+   "tipo": "Ente descentralizado",
+   "nombre": "La Nueva Televisión del Sur Venezuela, C.A. \"Telesur Venezuela\"",
+   "monto": 142032960,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0369999000",
+     "partida": "407.01.03.07",
+     "monto": 142032960,
+     "pagina": 1213
+    }
+   ],
+   "porcentaje_del_organo": 0.001659184732645231
+  }
+ ]
+}

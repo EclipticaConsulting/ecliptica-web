@@ -1,0 +1,569 @@
+{
+ "codigo": "080",
+ "nombre": "Ministerio del Poder Popular de Pesca y Acuicultura",
+ "tipo": "Ministerio",
+ "poder": "Ejecutivo",
+ "vicepresidencia": "Vicepresidencia Sectorial de Economía",
+ "ejercicio": 2027,
+ "moneda": "VES",
+ "unidad": "bolívares",
+ "total": 57224097195,
+ "porcentaje_del_presupuesto_nacional": 0.0022030372497081176,
+ "fuentes_de_financiamiento": {
+  "ordinarios": 22901158302,
+  "endeudamiento": 0,
+  "deuda": 0,
+  "gestion_fiscal": 0,
+  "otras_fuentes": 34322938893
+ },
+ "fuente": {
+  "documento": "Distribución General del Presupuesto de Egresos para el Ejercicio Económico Financiero 2027",
+  "tomo": "Tomo II",
+  "paginas": [
+   427,
+   485
+  ],
+  "pagina_total": 434
+ },
+ "verificacion": {
+  "suma_proyectos_y_acciones": 57224097195,
+  "diferencia_proyectos": 0,
+  "suma_partidas": 57224097195,
+  "diferencia_partidas": 0,
+  "cuadra": true
+ },
+ "partidas": [
+  {
+   "codigo": "401",
+   "nombre": "Gastos de personal",
+   "monto": 2199413948,
+   "porcentaje": 0.03843510087201822
+  },
+  {
+   "codigo": "402",
+   "nombre": "Materiales, suministros y mercancías",
+   "monto": 10858448778,
+   "porcentaje": 0.1897530814859018
+  },
+  {
+   "codigo": "403",
+   "nombre": "Servicios no personales",
+   "monto": 13326687563,
+   "porcentaje": 0.2328859382016503
+  },
+  {
+   "codigo": "404",
+   "nombre": "Activos reales",
+   "monto": 2250000000,
+   "porcentaje": 0.039319099999651816
+  },
+  {
+   "codigo": "407",
+   "nombre": "Transferencias y donaciones",
+   "monto": 28589446906,
+   "porcentaje": 0.4996050319252223
+  },
+  {
+   "codigo": "408",
+   "nombre": "Otros gastos",
+   "monto": 100000,
+   "porcentaje": 1.7475155555400807e-06
+  }
+ ],
+ "proyectos_y_acciones": [
+  {
+   "tipo": "Proyecto",
+   "codigo": "0800028000",
+   "numero_proyecto": "1622",
+   "nombre": "MONITOREAR EL SEGUIMIENTO DE POLÍTICAS, PLANES Y PROGRAMAS DEL MINISTERIO DE PESCA Y ACUICULTURA A TRAVES DE LOS CONPPA Y SUS ENTES ADSCRITOS.",
+   "ejecutor": "DIRECCION GENERAL DE COORDINACION TERRITORIAL",
+   "monto": 1512720000,
+   "porcentaje_del_organo": 0.02643501731176591,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 1512720000
+   },
+   "partidas": {
+    "402": 757160000,
+    "403": 755560000
+   },
+   "pagina_total": 435,
+   "acciones_especificas": [
+    {
+     "codigo": "0800028001",
+     "nombre": "SUPERVISAR EL REGISTRO Y ACOMPAÑAMIENTO DE LOS CONPPA MEDIANTE EL SEGUIMIENTO CONTINUO A SUS ESTRUCTURAS ORGANIZATIVAS, PARA VERIFICAR LA",
+     "monto": 192560000,
+     "pagina_total": 437
+    },
+    {
+     "codigo": "0800028002",
+     "nombre": "DESPLEGAR JORNADAS DE ABORDAJE TERRITORIAL EN LAS COMUNIDADES PESQUERAS Y ACUÍCOLAS, PARA CONSTATAR DE FORMA DIRECTA LAS CONDICIONES SOCIO-",
+     "monto": 124000000,
+     "pagina_total": 438
+    },
+    {
+     "codigo": "0800028003",
+     "nombre": "IMPULSAR LOS PROGRAMAS (PESCA CONTINENTAL Y SUBMARINA),(PESCA TU PLÁSTICO, MICROMISIONES PULPO Y TAHALÍ, Y PLAN ACUICULTURA) (TEJIENDO REDES, MARCA",
+     "monto": 1196160000,
+     "pagina_total": 439
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "0800029000",
+   "numero_proyecto": "1630",
+   "nombre": "FORTALECER LAS INFRAESTRUCTURAS FÍSICAS, TECNOLÓGICAS Y DE CONECTIVIDAD OPERATIVA DE LOS ESPACIOS FÍSICOS DEL MINISTERIO DEL PODER POPULAR DE PESCA Y ACUICULTURA EN EL TERRITORIO NACIONAL.",
+   "ejecutor": "DIRECCIÓN GENERAL DEL DESPACHO",
+   "monto": 5017698682,
+   "porcentaje_del_organo": 0.08768506499807961,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 5017698682
+   },
+   "partidas": {
+    "402": 1703144000,
+    "403": 2214054682,
+    "404": 670000000,
+    "407": 430500000
+   },
+   "pagina_total": 441,
+   "acciones_especificas": [
+    {
+     "codigo": "0800029001",
+     "nombre": "REHABILITAR Y ADECUAR LA INFRAESTRUCTURA FÍSICA DE LA SEDE CENTRAL Y LAS SEDES ESTADALES DEL MINISTERIO DEL PODER POPULAR DE PESCA Y ACUICULTURA.",
+     "monto": 3091098682,
+     "pagina_total": 444
+    },
+    {
+     "codigo": "0800029002",
+     "nombre": "MODERNIZAR LA INFRAESTRUCTURA TECNOLÓGICA Y LA CONECTIVIDAD OPERATIVA DEL MINISTERIO DEL PODER POPULAR DE PESCA Y ACUICULTURA EN LA SEDE CENTRAL",
+     "monto": 1926600000,
+     "pagina_total": 446
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "0800030000",
+   "numero_proyecto": "1663",
+   "nombre": "FORTALECER LAS LÍNEAS ESTRATÉGICAS PARA LA CONSOLIDACIÓN DE LAS CADENAS PRODUCTIVAS PESQUERAS Y ACUÍCOLAS DE LA VENEZUELA AZUL. II ETAPA",
+   "ejecutor": "DESPACHO DEL VICEMINISTRO DE PROCESAMIENTO Y DISTRIBUCIÓN PESQUERA Y ACUÍCOLA",
+   "monto": 630000000,
+   "porcentaje_del_organo": 0.011009347999902509,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 630000000
+   },
+   "partidas": {
+    "402": 122616000,
+    "403": 507384000
+   },
+   "pagina_total": 447,
+   "acciones_especificas": [
+    {
+     "codigo": "0800030001",
+     "nombre": "IMPLEMENTAR EL OBSERVATORIO NACIONAL DE RENTABILIDAD DEL MODELO PRODUCTIVO DE ESPECIES PESQUERAS Y ACUÍCOLAS, MEDIANTE UN CONJUNTO DE MÉTODOS",
+     "monto": 129920000,
+     "pagina_total": 449
+    },
+    {
+     "codigo": "0800030002",
+     "nombre": "FORTALECER LOS PLANES DE COMERCIALIZACIÓN PARA LA ACCESIBILIDAD DE LOS PRODUCTOS PESQUEROS Y ACUICOLAS ENMARCADOS EN EL PROGRAMA VENEZUELA",
+     "monto": 78184000,
+     "pagina_total": 450
+    },
+    {
+     "codigo": "0800030003",
+     "nombre": "ESTABLECER ESTRATEGIAS COMERCIALES QUE PERMITA EL INCREMENTO EXPORTABLE CON ENFOQUE INTERNACIONAL A TRAVÉS DE LA FERIAS Y LAS ALIANZAS",
+     "monto": 421896000,
+     "pagina_total": 451
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "0800031000",
+   "numero_proyecto": "1666",
+   "nombre": "REORGANIZAR LA ECOSISTÉMICA DEL ORDENAMIENTO TÉCNICO, TERRITORIAL Y GEOESPACIAL PARA LA SOSTENIBILIDAD PESQUERA Y PRODUCCIÓN ACUÍCOLA.",
+   "ejecutor": "DESPACHO DEL VICEMINISTRO DE ORGANIZACIÓN DEL PROCESO PRODUCTIVO PESQUERO Y ACUICOLA",
+   "monto": 437800000,
+   "porcentaje_del_organo": 0.007650623102154474,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 437800000
+   },
+   "partidas": {
+    "402": 165280000,
+    "403": 272520000
+   },
+   "pagina_total": 452,
+   "acciones_especificas": [
+    {
+     "codigo": "0800031001",
+     "nombre": "PRIORIZAR LA FORMULACIÓN E INSTRUMENTACIÓN DE MARCOS DE ORDENAMIENTO TÉCNICO-PESQUERO Y ACUÍCOLA PARA ESPECIES PRIORITARIAS, ADAPTANDO",
+     "monto": 33640000,
+     "pagina_total": 454
+    },
+    {
+     "codigo": "0800031002",
+     "nombre": "CONSOLIDAR LA GOBERNANZA PESQUERA Y ACUÍCOLA MEDIANTE EL FORTALECIMIENTO DE CAPACIDADES TÉCNICAS, ORGANIZATIVAS Y TECNOLÓGICAS EN LOS",
+     "monto": 128760000,
+     "pagina_total": 455
+    },
+    {
+     "codigo": "0800031003",
+     "nombre": "REALIZAR LAS LABORES DE PROCURA, IMPORTACIÓN, NACIONALIZACIÓN E INSTALACIÓN DE EQUIPOS ESPECIALIZADOS PARA EL LEVANTAMIENTO DE INFORMACIÓN",
+     "monto": 31320000,
+     "pagina_total": 456
+    },
+    {
+     "codigo": "0800031004",
+     "nombre": "EJECUTAR SALIDAS DE CAMPO MENSUALES EN LAS 12 REGIONES ACUÍCOLAS OFICIALES DEL PAÍS PARA EL LEVANTAMIENTO DE INFORMACIÓN Y GENERACIÓN DE",
+     "monto": 244080000,
+     "pagina_total": 457
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "0809999000",
+   "numero_proyecto": null,
+   "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DE LOS ENTES DESCENTRALIZADOS",
+   "ejecutor": "OFICINA DE GESTIÓN ADMINISTRATIVA",
+   "monto": 13880099140,
+   "porcentaje_del_organo": 0.24255689159588498,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 13880099140
+   },
+   "partidas": {
+    "407": 13880099140
+   },
+   "pagina_total": 458,
+   "acciones_especificas": [
+    {
+     "codigo": "0809999001",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE CORPORACIÓN DE SERVICIOS PESQUEROS Y ACUÍCOLAS DE VENEZUELA, S.A.",
+     "monto": 2109856809,
+     "pagina_total": 460
+    },
+    {
+     "codigo": "0809999002",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE FONDO PESQUERO Y ACUÍCOLA DE VENEZUELA",
+     "monto": 4629857000,
+     "pagina_total": 461
+    },
+    {
+     "codigo": "0809999003",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE CENTRO NACIONAL DE INVESTIGACIÓN DE PESCA Y ACUICULTURA (CENIPA)",
+     "monto": 3758722870,
+     "pagina_total": 462
+    },
+    {
+     "codigo": "0809999004",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE INSTITUTO SOCIALISTA DE LA PESCA Y ACUICULTURA (INSOPESCA)",
+     "monto": 1320000000,
+     "pagina_total": 463
+    },
+    {
+     "codigo": "0809999005",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE EMPRESA SOCIALISTA PESQUERA INDUSTRIAL DEL ALBA, S.A. (PESCALBA)",
+     "monto": 2061662461,
+     "pagina_total": 464
+    }
+   ]
+  },
+  {
+   "tipo": "Acción centralizada",
+   "codigo": "0800001000",
+   "numero_proyecto": null,
+   "nombre": "DIRECCIÓN Y COORDINACIÓN DE LOS GASTOS DE LOS TRABAJADORES Y TRABAJADORAS",
+   "ejecutor": null,
+   "monto": 2200000000,
+   "porcentaje_del_organo": 0.03844534222188178,
+   "fuentes": {
+    "ordinarios": 2200000000,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 0
+   },
+   "partidas": {
+    "401": 2199413948,
+    "403": 586052
+   },
+   "pagina_total": 468,
+   "acciones_especificas": [
+    {
+     "codigo": "0800001001",
+     "nombre": "ASIGNACIÓN Y CONTROL DE LOS RECURSOS PARA GASTOS DE LOS TRABAJADORES Y TRABAJADORAS",
+     "monto": 2200000000,
+     "pagina_total": 473
+    }
+   ]
+  },
+  {
+   "tipo": "Acción centralizada",
+   "codigo": "0800002000",
+   "numero_proyecto": null,
+   "nombre": "GESTIÓN ADMINISTRATIVA",
+   "ejecutor": null,
+   "monto": 33509609765,
+   "porcentaje_del_organo": 0.5855856432441529,
+   "fuentes": {
+    "ordinarios": 20664988694,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 12844621071
+   },
+   "partidas": {
+    "402": 8110248778,
+    "403": 9576582829,
+    "404": 1580000000,
+    "407": 14242678158,
+    "408": 100000
+   },
+   "pagina_total": 476,
+   "acciones_especificas": [
+    {
+     "codigo": "0800002001",
+     "nombre": "APOYO INSTITUCIONAL A LAS ACCIONES ESPECÍFICAS DE LOS PROYECTOS DEL ORGANISMO",
+     "monto": 19266931607,
+     "pagina_total": 480
+    },
+    {
+     "codigo": "0800002002",
+     "nombre": "APOYO INSTITUCIONAL AL SECTOR PRIVADO Y AL SECTOR EXTERNO",
+     "monto": 2170701149,
+     "pagina_total": 481
+    },
+    {
+     "codigo": "0800002003",
+     "nombre": "APOYO INSTITUCIONAL AL SECTOR PÚBLICO",
+     "monto": 12071977009,
+     "pagina_total": 482
+    }
+   ]
+  },
+  {
+   "tipo": "Acción centralizada",
+   "codigo": "0800003000",
+   "numero_proyecto": null,
+   "nombre": "PREVISIÓN Y PROTECCIÓN SOCIAL",
+   "ejecutor": null,
+   "monto": 36169608,
+   "porcentaje_del_organo": 0.0006320695261778695,
+   "fuentes": {
+    "ordinarios": 36169608,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 0
+   },
+   "partidas": {
+    "407": 36169608
+   },
+   "pagina_total": 483,
+   "acciones_especificas": [
+    {
+     "codigo": "0800003001",
+     "nombre": "ASIGNACIÓN Y CONTROL DE LOS RECURSOS PARA GASTOS DE LOS PENSIONADOS, PENSIONADAS, JUBILADOS Y",
+     "monto": 36169608,
+     "pagina_total": 485
+    }
+   ]
+  }
+ ],
+ "transferencias": {
+  "partida_407_total": 28589446906,
+  "con_receptor_nombrado": 25952076149,
+  "con_receptor_en_otras_partidas": 0,
+  "sin_receptor_nombrado": 2637370757,
+  "sin_receptor_detalle": [
+   {
+    "proyecto_o_accion": "0800029000",
+    "partida": "407.01.02.01",
+    "denominacion": "Donaciones corrientes a personas",
+    "monto": 430500000,
+    "pagina": 441
+   },
+   {
+    "proyecto_o_accion": "0800002000",
+    "partida": "407.01.02.01",
+    "denominacion": "Donaciones corrientes a personas",
+    "monto": 2170701149,
+    "pagina": 476
+   },
+   {
+    "proyecto_o_accion": "0800003000",
+    "partida": "407.01.01.01",
+    "denominacion": "Pensiones del personal empleado, obrero y militar",
+    "monto": 7800,
+    "pagina": 483
+   },
+   {
+    "proyecto_o_accion": "0800003000",
+    "partida": "407.01.01.02",
+    "denominacion": "Jubilaciones del personal empleado, obrero y militar",
+    "monto": 7800,
+    "pagina": 483
+   },
+   {
+    "proyecto_o_accion": "0800003000",
+    "partida": "407.01.01.11",
+    "denominacion": "Aportes a los servicios de salud, accidentes personales y gastos funerarios al",
+    "monto": 9038502,
+    "pagina": 483
+   },
+   {
+    "proyecto_o_accion": "0800003000",
+    "partida": "407.01.01.12",
+    "denominacion": "Otras subvenciones socio - económicas del personal pensionado",
+    "monto": 9038502,
+    "pagina": 483
+   },
+   {
+    "proyecto_o_accion": "0800003000",
+    "partida": "407.01.01.15",
+    "denominacion": "Aportes a los servicios de salud, accidentes personales y gastos funerarios del",
+    "monto": 9038502,
+    "pagina": 483
+   },
+   {
+    "proyecto_o_accion": "0800003000",
+    "partida": "407.01.01.16",
+    "denominacion": "Otras subvenciones socio - económicas del personal jubilado",
+    "monto": 9038502,
+    "pagina": 483
+   }
+  ],
+  "n_receptores": 5,
+  "n_por_tipo": {
+   "Ente descentralizado": 5
+  }
+ },
+ "receptores": [
+  {
+   "codigo": "A0734",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fondo Pesquero y Acuícola de Venezuela",
+   "monto": 7277270844,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0809999000",
+     "partida": "407.01.03.02",
+     "monto": 4629857000,
+     "pagina": 459
+    },
+    {
+     "proyecto_o_accion": "0800002000",
+     "partida": "407.01.03.02",
+     "monto": 2647413844,
+     "pagina": 477
+    }
+   ],
+   "porcentaje_del_organo": 0.1271714400176829
+  },
+  {
+   "codigo": "A0795",
+   "tipo": "Ente descentralizado",
+   "nombre": "Centro Nacional de Investigación de Pesca y Acuicultura (Cenipa)",
+   "monto": 5834338963,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0809999000",
+     "partida": "407.01.03.02",
+     "monto": 3758722870,
+     "pagina": 459
+    },
+    {
+     "proyecto_o_accion": "0800002000",
+     "partida": "407.01.03.02",
+     "monto": 2075616093,
+     "pagina": 477
+    }
+   ],
+   "porcentaje_del_organo": 0.10195598094136084
+  },
+  {
+   "codigo": "A0844",
+   "tipo": "Ente descentralizado",
+   "nombre": "Instituto Socialista de la Pesca y Acuicultura (INSOPESCA)",
+   "monto": 4450988377,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0809999000",
+     "partida": "407.01.03.02",
+     "monto": 1320000000,
+     "pagina": 459
+    },
+    {
+     "proyecto_o_accion": "0800002000",
+     "partida": "407.01.03.02",
+     "monto": 3130988377,
+     "pagina": 477
+    }
+   ],
+   "porcentaje_del_organo": 0.07778171426335598
+  },
+  {
+   "codigo": "A0732",
+   "tipo": "Ente descentralizado",
+   "nombre": "Corporación de Servicios Pesqueros y Acuícolas de Venezuela, S.A.",
+   "monto": 4267491969,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0809999000",
+     "partida": "407.01.03.07",
+     "monto": 2109856809,
+     "pagina": 459
+    },
+    {
+     "proyecto_o_accion": "0800002000",
+     "partida": "407.01.03.07",
+     "monto": 2157635160,
+     "pagina": 477
+    }
+   ],
+   "porcentaje_del_organo": 0.07457508598969868
+  },
+  {
+   "codigo": "A1525",
+   "tipo": "Ente descentralizado",
+   "nombre": "Empresa Socialista Pesquera Industrial del Alba, S.A. (PESCALBA)",
+   "monto": 4121985996,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0809999000",
+     "partida": "407.01.03.07",
+     "monto": 2061662461,
+     "pagina": 459
+    },
+    {
+     "proyecto_o_accion": "0800002000",
+     "partida": "407.01.03.07",
+     "monto": 2060323535,
+     "pagina": 477
+    }
+   ],
+   "porcentaje_del_organo": 0.07203234647728372
+  }
+ ]
+}

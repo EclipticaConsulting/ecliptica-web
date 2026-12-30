@@ -1,0 +1,307 @@
+{
+ "codigo": "084",
+ "nombre": "Vicepresidencia Sectorial del Socialismo Social y Territorial",
+ "tipo": "Vicepresidencia sectorial",
+ "poder": "Ejecutivo",
+ "vicepresidencia": null,
+ "ejercicio": 2027,
+ "moneda": "VES",
+ "unidad": "bolívares",
+ "total": 29687458390,
+ "porcentaje_del_presupuesto_nacional": 0.0011429202012477426,
+ "fuentes_de_financiamiento": {
+  "ordinarios": 15936802391,
+  "endeudamiento": 0,
+  "deuda": 0,
+  "gestion_fiscal": 0,
+  "otras_fuentes": 13750655999
+ },
+ "fuente": {
+  "documento": "Distribución General del Presupuesto de Egresos para el Ejercicio Económico Financiero 2027",
+  "tomo": "Tomo II",
+  "paginas": [
+   516,
+   545
+  ],
+  "pagina_total": 521
+ },
+ "verificacion": {
+  "suma_proyectos_y_acciones": 29687458390,
+  "diferencia_proyectos": 0,
+  "suma_partidas": 29687458390,
+  "diferencia_partidas": 0,
+  "cuadra": true
+ },
+ "partidas": [
+  {
+   "codigo": "401",
+   "nombre": "Gastos de personal",
+   "monto": 13189389,
+   "porcentaje": 0.0004442747784850032
+  },
+  {
+   "codigo": "402",
+   "nombre": "Materiales, suministros y mercancías",
+   "monto": 2443064442,
+   "porcentaje": 0.08229281233528998
+  },
+  {
+   "codigo": "403",
+   "nombre": "Servicios no personales",
+   "monto": 5249141520,
+   "porcentaje": 0.17681343586381698
+  },
+  {
+   "codigo": "404",
+   "nombre": "Activos reales",
+   "monto": 145000000,
+   "porcentaje": 0.004884217372034858
+  },
+  {
+   "codigo": "407",
+   "nombre": "Transferencias y donaciones",
+   "monto": 21837063039,
+   "porcentaje": 0.7355652596503732
+  }
+ ],
+ "proyectos_y_acciones": [
+  {
+   "tipo": "Proyecto",
+   "codigo": "0840023000",
+   "numero_proyecto": "1578",
+   "nombre": "POTENCIAR AL PODER POPULAR EN NUEVOS MÉTODOS PARA LA CONSTRUCCIÓN DEL",
+   "ejecutor": "OFICINA DE GESTIÓN INTERNA",
+   "monto": 1217820620,
+   "porcentaje_del_organo": 0.04102138364293974,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 1217820620
+   },
+   "partidas": {
+    "402": 322358456,
+    "403": 852151296,
+    "407": 43310868
+   },
+   "pagina_total": 522,
+   "acciones_especificas": [
+    {
+     "codigo": "0840023001",
+     "nombre": "FORMACIÓN Y CAPACITACIÓN DEL PODER POPULAR EN EL MARCO DE SOCIAL Y TERRITORIAL.",
+     "monto": 1174509752,
+     "pagina_total": 524
+    },
+    {
+     "codigo": "0840023002",
+     "nombre": "ACOMPAÑAMIENTO EN LA EJECUCIÓN DE LAS POLÍTICAS DE LAS TRANSFORMACIONES EN EL TERRITORIO.",
+     "monto": 43310868,
+     "pagina_total": 525
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "0849999000",
+   "numero_proyecto": null,
+   "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DE LOS ENTES",
+   "ejecutor": "OFICINA DE GESTIÓN INTERNA",
+   "monto": 2841581448,
+   "porcentaje_del_organo": 0.0957165618784384,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 2841581448
+   },
+   "partidas": {
+    "407": 2841581448
+   },
+   "pagina_total": 526,
+   "acciones_especificas": [
+    {
+     "codigo": "0849999001",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE FUNDACIÓN \"GRAN MISIÓN HOGARES DE LA PATRIA\"",
+     "monto": 426237217,
+     "pagina_total": 528
+    },
+    {
+     "codigo": "0849999002",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE FONDO NACIONAL DE MISIONES",
+     "monto": 1420790724,
+     "pagina_total": 529
+    },
+    {
+     "codigo": "0849999003",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE FUNDACIÓN BASES DE MISIONES SOCIALISTAS",
+     "monto": 994553507,
+     "pagina_total": 530
+    }
+   ]
+  },
+  {
+   "tipo": "Acción centralizada",
+   "codigo": "0840001000",
+   "numero_proyecto": null,
+   "nombre": "DIRECCIÓN Y COORDINACIÓN DE LOS GASTOS DE LOS TRABAJADORES Y TRABAJADORAS",
+   "ejecutor": null,
+   "monto": 13189389,
+   "porcentaje_del_organo": 0.0004442747784850032,
+   "fuentes": {
+    "ordinarios": 13189389,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 0
+   },
+   "partidas": {
+    "401": 13189389
+   },
+   "pagina_total": 533,
+   "acciones_especificas": [
+    {
+     "codigo": "0840001001",
+     "nombre": "ASIGNACIÓN Y CONTROL DE LOS RECURSOS PARA GASTOS DE LOS TRABAJADORES Y TRABAJADORAS",
+     "monto": 13189389,
+     "pagina_total": 537
+    }
+   ]
+  },
+  {
+   "tipo": "Acción centralizada",
+   "codigo": "0840002000",
+   "numero_proyecto": null,
+   "nombre": "GESTIÓN ADMINISTRATIVA",
+   "ejecutor": null,
+   "monto": 25614866933,
+   "porcentaje_del_organo": 0.8628177797001368,
+   "fuentes": {
+    "ordinarios": 15923613002,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 9691253931
+   },
+   "partidas": {
+    "402": 2120705986,
+    "403": 4396990224,
+    "404": 145000000,
+    "407": 18952170723
+   },
+   "pagina_total": 539,
+   "acciones_especificas": [
+    {
+     "codigo": "0840002001",
+     "nombre": "APOYO INSTITUCIONAL A LAS ACCIONES ESPECÍFICAS DE LOS PROYECTOS DEL ORGANISMO",
+     "monto": 6662696210,
+     "pagina_total": 543
+    },
+    {
+     "codigo": "0840002002",
+     "nombre": "APOYO INSTITUCIONAL AL SECTOR PRIVADO Y AL SECTOR EXTERNO",
+     "monto": 1012531296,
+     "pagina_total": 544
+    },
+    {
+     "codigo": "0840002003",
+     "nombre": "APOYO INSTITUCIONAL AL SECTOR PÚBLICO",
+     "monto": 17939639427,
+     "pagina_total": 545
+    }
+   ]
+  }
+ ],
+ "transferencias": {
+  "partida_407_total": 21837063039,
+  "con_receptor_nombrado": 20781220875,
+  "con_receptor_en_otras_partidas": 0,
+  "sin_receptor_nombrado": 1055842164,
+  "sin_receptor_detalle": [
+   {
+    "proyecto_o_accion": "0840023000",
+    "partida": "407.01.02.01",
+    "denominacion": "Donaciones corrientes a personas",
+    "monto": 43310868,
+    "pagina": 522
+   },
+   {
+    "proyecto_o_accion": "0840002000",
+    "partida": "407.01.02.01",
+    "denominacion": "Donaciones corrientes a personas",
+    "monto": 1012531296,
+    "pagina": 539
+   }
+  ],
+  "n_receptores": 3,
+  "n_por_tipo": {
+   "Ente descentralizado": 3
+  }
+ },
+ "receptores": [
+  {
+   "codigo": "A0727",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fondo Nacional de Misiones",
+   "monto": 10390610438,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0849999000",
+     "partida": "407.01.03.02",
+     "monto": 1420790724,
+     "pagina": 527
+    },
+    {
+     "proyecto_o_accion": "0840002000",
+     "partida": "407.01.03.02",
+     "monto": 8969819714,
+     "pagina": 540
+    }
+   ],
+   "porcentaje_del_organo": 0.3500000000505264
+  },
+  {
+   "codigo": "A0879",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fundación Bases de Misiones Socialistas",
+   "monto": 7269250666,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0849999000",
+     "partida": "407.01.03.02",
+     "monto": 994553507,
+     "pagina": 527
+    },
+    {
+     "proyecto_o_accion": "0840002000",
+     "partida": "407.01.03.02",
+     "monto": 6274697159,
+     "pagina": 540
+    }
+   ],
+   "porcentaje_del_organo": 0.24485931299691835
+  },
+  {
+   "codigo": "A0762",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fundación \"Gran Misión Hogares de la Patria\"",
+   "monto": 3121359771,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0849999000",
+     "partida": "407.01.03.02",
+     "monto": 426237217,
+     "pagina": 527
+    },
+    {
+     "proyecto_o_accion": "0840002000",
+     "partida": "407.01.03.02",
+     "monto": 2695122554,
+     "pagina": 540
+    }
+   ],
+   "porcentaje_del_organo": 0.10514068701992377
+  }
+ ]
+}

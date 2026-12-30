@@ -1,0 +1,469 @@
+{
+ "codigo": "045",
+ "nombre": "Ministerio del Poder Popular de Hidrocarburos",
+ "tipo": "Ministerio",
+ "poder": "Ejecutivo",
+ "vicepresidencia": "Vicepresidencia Sectorial de Economía",
+ "ejercicio": 2027,
+ "moneda": "VES",
+ "unidad": "bolívares",
+ "total": 60713978637,
+ "porcentaje_del_presupuesto_nacional": 0.0023373921664417425,
+ "fuentes_de_financiamiento": {
+  "ordinarios": 27224740086,
+  "endeudamiento": 0,
+  "deuda": 0,
+  "gestion_fiscal": 0,
+  "otras_fuentes": 33489238551
+ },
+ "fuente": {
+  "documento": "Distribución General del Presupuesto de Egresos para el Ejercicio Económico Financiero 2027",
+  "tomo": "Tomo I",
+  "paginas": [
+   1493,
+   1532
+  ],
+  "pagina_total": 1501
+ },
+ "verificacion": {
+  "suma_proyectos_y_acciones": 60713978637,
+  "diferencia_proyectos": 0,
+  "suma_partidas": 60713978637,
+  "diferencia_partidas": 0,
+  "cuadra": true
+ },
+ "partidas": [
+  {
+   "codigo": "401",
+   "nombre": "Gastos de personal",
+   "monto": 5283171076,
+   "porcentaje": 0.08701737548097956
+  },
+  {
+   "codigo": "402",
+   "nombre": "Materiales, suministros y mercancías",
+   "monto": 9038399015,
+   "porcentaje": 0.14886850142105273
+  },
+  {
+   "codigo": "403",
+   "nombre": "Servicios no personales",
+   "monto": 13401107984,
+   "porcentaje": 0.22072524787287068
+  },
+  {
+   "codigo": "404",
+   "nombre": "Activos reales",
+   "monto": 1858137931,
+   "porcentaje": 0.030604779537008027
+  },
+  {
+   "codigo": "407",
+   "nombre": "Transferencias y donaciones",
+   "monto": 31131662631,
+   "porcentaje": 0.5127593896807794
+  },
+  {
+   "codigo": "411",
+   "nombre": "Disminución de pasivos",
+   "monto": 1500000,
+   "porcentaje": 2.4706007309589783e-05
+  }
+ ],
+ "proyectos_y_acciones": [
+  {
+   "tipo": "Proyecto",
+   "codigo": "0459999000",
+   "numero_proyecto": null,
+   "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DE LOS ENTES DESCENTRALIZADOS",
+   "ejecutor": "OFICINA DE GESTIÓN ADMINISTRATIVA",
+   "monto": 21478317822,
+   "porcentaje_del_organo": 0.35376231807201636,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 21478317822
+   },
+   "partidas": {
+    "407": 21478317822
+   },
+   "pagina_total": 1502,
+   "acciones_especificas": [
+    {
+     "codigo": "0459999001",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE REGISTRO NACIONAL ÚNICO DE OPERADORES DE SUSTANCIAS QUÍMICAS CONTROLADAS",
+     "monto": 1095699355,
+     "pagina_total": 1504
+    },
+    {
+     "codigo": "0459999002",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE UNIVERSIDAD VENEZOLANA DE LOS HIDROCARBUROS (UVH)",
+     "monto": 3594783643,
+     "pagina_total": 1505
+    },
+    {
+     "codigo": "0459999003",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE FUNDACIÓN GUARDERÍA INFANTIL DEL MINISTERIO DE ENERGÍA Y MINAS \"LA ALQUITRANA\"",
+     "monto": 2961972680,
+     "pagina_total": 1506
+    },
+    {
+     "codigo": "0459999004",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE FUNDACIÓN ORO NEGRO",
+     "monto": 12758205894,
+     "pagina_total": 1507
+    },
+    {
+     "codigo": "0459999005",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE SERVICIO AUTÓNOMO DE METROLOGÍA DE HIDROCARBUROS",
+     "monto": 1067656250,
+     "pagina_total": 1508
+    }
+   ]
+  },
+  {
+   "tipo": "Acción centralizada",
+   "codigo": "0450001000",
+   "numero_proyecto": null,
+   "nombre": "DIRECCIÓN Y COORDINACIÓN DE LOS GASTOS DE LOS TRABAJADORES Y TRABAJADORAS",
+   "ejecutor": null,
+   "monto": 5428517926,
+   "porcentaje_del_organo": 0.08941133570666344,
+   "fuentes": {
+    "ordinarios": 5428517926,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 0
+   },
+   "partidas": {
+    "401": 5283171076,
+    "403": 145346850
+   },
+   "pagina_total": 1512,
+   "acciones_especificas": [
+    {
+     "codigo": "0450001001",
+     "nombre": "ASIGNACIÓN Y CONTROL DE LOS RECURSOS PARA GASTOS DE LOS TRABAJADORES Y TRABAJADORAS",
+     "monto": 5428517926,
+     "pagina_total": 1518
+    }
+   ]
+  },
+  {
+   "tipo": "Acción centralizada",
+   "codigo": "0450002000",
+   "numero_proyecto": null,
+   "nombre": "GESTIÓN ADMINISTRATIVA",
+   "ejecutor": null,
+   "monto": 33206966977,
+   "porcentaje_del_organo": 0.5469410459087124,
+   "fuentes": {
+    "ordinarios": 21196046248,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 12010920729
+   },
+   "partidas": {
+    "402": 9038399015,
+    "403": 13255761134,
+    "404": 1858137931,
+    "407": 9053168897,
+    "411": 1500000
+   },
+   "pagina_total": 1522,
+   "acciones_especificas": [
+    {
+     "codigo": "0450002001",
+     "nombre": "APOYO INSTITUCIONAL A LAS ACCIONES ESPECÍFICAS DE LOS PROYECTOS DEL ORGANISMO",
+     "monto": 24153798080,
+     "pagina_total": 1527
+    },
+    {
+     "codigo": "0450002002",
+     "nombre": "APOYO INSTITUCIONAL AL SECTOR PRIVADO Y AL SECTOR EXTERNO",
+     "monto": 100000000,
+     "pagina_total": 1528
+    },
+    {
+     "codigo": "0450002003",
+     "nombre": "APOYO INSTITUCIONAL AL SECTOR PÚBLICO",
+     "monto": 8953168897,
+     "pagina_total": 1529
+    }
+   ]
+  },
+  {
+   "tipo": "Acción centralizada",
+   "codigo": "0450003000",
+   "numero_proyecto": null,
+   "nombre": "PREVISIÓN Y PROTECCIÓN SOCIAL",
+   "ejecutor": null,
+   "monto": 600175912,
+   "porcentaje_del_organo": 0.00988530031260781,
+   "fuentes": {
+    "ordinarios": 600175912,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 0
+   },
+   "partidas": {
+    "407": 600175912
+   },
+   "pagina_total": 1530,
+   "acciones_especificas": [
+    {
+     "codigo": "0450003001",
+     "nombre": "ASIGNACIÓN Y CONTROL DE LOS RECURSOS PARA GASTOS DE LOS PENSIONADOS, PENSIONADAS, JUBILADOS Y",
+     "monto": 600175912,
+     "pagina_total": 1532
+    }
+   ]
+  }
+ ],
+ "transferencias": {
+  "partida_407_total": 31131662631,
+  "con_receptor_nombrado": 30431486719,
+  "con_receptor_en_otras_partidas": 0,
+  "sin_receptor_nombrado": 700175912,
+  "sin_receptor_detalle": [
+   {
+    "proyecto_o_accion": "0450002000",
+    "partida": "407.01.02.01",
+    "denominacion": "Donaciones corrientes a personas",
+    "monto": 100000000,
+    "pagina": 1522
+   },
+   {
+    "proyecto_o_accion": "0450003000",
+    "partida": "407.01.01.01",
+    "denominacion": "Pensiones del personal empleado, obrero y militar",
+    "monto": 1570750,
+    "pagina": 1530
+   },
+   {
+    "proyecto_o_accion": "0450003000",
+    "partida": "407.01.01.02",
+    "denominacion": "Jubilaciones del personal empleado, obrero y militar",
+    "monto": 3928547,
+    "pagina": 1530
+   },
+   {
+    "proyecto_o_accion": "0450003000",
+    "partida": "407.01.01.09",
+    "denominacion": "Aguinaldos al personal pensionado",
+    "monto": 617535,
+    "pagina": 1530
+   },
+   {
+    "proyecto_o_accion": "0450003000",
+    "partida": "407.01.01.10",
+    "denominacion": "Aportes a caja de ahorro del personal pensionado",
+    "monto": 129207,
+    "pagina": 1530
+   },
+   {
+    "proyecto_o_accion": "0450003000",
+    "partida": "407.01.01.11",
+    "denominacion": "Aportes a los servicios de salud, accidentes personales y gastos funerarios al",
+    "monto": 204706735,
+    "pagina": 1530
+   },
+   {
+    "proyecto_o_accion": "0450003000",
+    "partida": "407.01.01.12",
+    "denominacion": "Otras subvenciones socio - económicas del personal pensionado",
+    "monto": 459612,
+    "pagina": 1530
+   },
+   {
+    "proyecto_o_accion": "0450003000",
+    "partida": "407.01.01.13",
+    "denominacion": "Aguinaldos al personal jubilado",
+    "monto": 2098735,
+    "pagina": 1530
+   },
+   {
+    "proyecto_o_accion": "0450003000",
+    "partida": "407.01.01.14",
+    "denominacion": "Aportes a caja de ahorro del personal jubilado",
+    "monto": 456657,
+    "pagina": 1530
+   },
+   {
+    "proyecto_o_accion": "0450003000",
+    "partida": "407.01.01.15",
+    "denominacion": "Aportes a los servicios de salud, accidentes personales y gastos funerarios del",
+    "monto": 385000000,
+    "pagina": 1530
+   },
+   {
+    "proyecto_o_accion": "0450003000",
+    "partida": "407.01.01.16",
+    "denominacion": "Otras subvenciones socio - económicas del personal jubilado",
+    "monto": 1208134,
+    "pagina": 1530
+   }
+  ],
+  "n_receptores": 8,
+  "n_por_tipo": {
+   "Ente descentralizado": 8
+  }
+ },
+ "receptores": [
+  {
+   "codigo": "A0361",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fundación Oro Negro",
+   "monto": 15125108851,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0459999000",
+     "partida": "407.01.03.02",
+     "monto": 12758205894,
+     "pagina": 1503
+    },
+    {
+     "proyecto_o_accion": "0450002000",
+     "partida": "407.01.03.02",
+     "monto": 2366902957,
+     "pagina": 1523
+    }
+   ],
+   "porcentaje_del_organo": 0.24912069988743143
+  },
+  {
+   "codigo": "A0356",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fundación Guardería Infantil del Ministerio de Energía y Minas \"La Alquitrana\"",
+   "monto": 5499550785,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0459999000",
+     "partida": "407.01.03.02",
+     "monto": 2961972680,
+     "pagina": 1503
+    },
+    {
+     "proyecto_o_accion": "0450002000",
+     "partida": "407.01.03.02",
+     "monto": 2537578105,
+     "pagina": 1523
+    }
+   ],
+   "porcentaje_del_organo": 0.09058129459578015
+  },
+  {
+   "codigo": "A0235",
+   "tipo": "Ente descentralizado",
+   "nombre": "Universidad Venezolana de los Hidrocarburos (UVH)",
+   "monto": 4965886981,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0459999000",
+     "partida": "407.01.03.02",
+     "monto": 3594783643,
+     "pagina": 1503
+    },
+    {
+     "proyecto_o_accion": "0450002000",
+     "partida": "407.01.03.02",
+     "monto": 1371103338,
+     "pagina": 1523
+    }
+   ],
+   "porcentaje_del_organo": 0.08179149336745517
+  },
+  {
+   "codigo": "A0956",
+   "tipo": "Ente descentralizado",
+   "nombre": "Servicio Autónomo de Metrología de Hidrocarburos",
+   "monto": 1948691560,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0459999000",
+     "partida": "407.01.03.02",
+     "monto": 1067656250,
+     "pagina": 1503
+    },
+    {
+     "proyecto_o_accion": "0450002000",
+     "partida": "407.01.03.02",
+     "monto": 881035310,
+     "pagina": 1523
+    }
+   ],
+   "porcentaje_del_organo": 0.03209625861699728
+  },
+  {
+   "codigo": "A0233",
+   "tipo": "Ente descentralizado",
+   "nombre": "Registro Nacional Único de Operadores de Sustancias Químicas Controladas",
+   "monto": 1425599042,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0459999000",
+     "partida": "407.01.03.02",
+     "monto": 1095699355,
+     "pagina": 1503
+    },
+    {
+     "proyecto_o_accion": "0450002000",
+     "partida": "407.01.03.02",
+     "monto": 329899687,
+     "pagina": 1523
+    }
+   ],
+   "porcentaje_del_organo": 0.023480573568130797
+  },
+  {
+   "codigo": "A0601",
+   "tipo": "Ente descentralizado",
+   "nombre": "Desarrollos Urbanos, Sociedad Anónima. (DUCOLSA)",
+   "monto": 933672280,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0450002000",
+     "partida": "407.01.03.07",
+     "monto": 933672280,
+     "pagina": 1523
+    }
+   ],
+   "porcentaje_del_organo": 0.015378209449627573
+  },
+  {
+   "codigo": "A0900",
+   "tipo": "Ente descentralizado",
+   "nombre": "Ente Nacional del Gas (ENAGAS)",
+   "monto": 430982810,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0450002000",
+     "partida": "407.01.03.02",
+     "monto": 430982810,
+     "pagina": 1523
+    }
+   ],
+   "porcentaje_del_organo": 0.007098576302778364
+  },
+  {
+   "codigo": "A0917",
+   "tipo": "Ente descentralizado",
+   "nombre": "Servicio Autónomo Instituto de Estudios Petroleros",
+   "monto": 101994410,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0450002000",
+     "partida": "407.01.03.02",
+     "monto": 101994410,
+     "pagina": 1523
+    }
+   ],
+   "porcentaje_del_organo": 0.0016799164259981984
+  }
+ ]
+}

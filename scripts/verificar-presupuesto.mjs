@@ -41,8 +41,23 @@ comprobar('Ministerios de Economía', enVice('Vicepresidencia Sectorial de Econo
 comprobar('Situado = 20 % de los ingresos ordinarios', S.estadal_bs + S.municipal_bs, Math.floor(R.ordinarios.bs / 5));
 comprobar('Situado por estado = estadal', suma(S.estados.map(x => x.monto_bs)), S.estadal_bs);
 comprobar('Tasa igual a la de los datos', tasa.bs_por_usd, P.recursos_republica.tipo_de_cambio_referencia.bs_por_usd);
-for (const o of P.organos) {
-  let d; try { d = JSON.parse(leer(o.archivo)); } catch { continue; }
-  comprobar(`Proyectos y acciones de ${o.codigo} = su total`, suma(d.proyectos_y_acciones.map(p => p.monto)), o.total);
+// Desgloses: cada vista debe sumar el total del órgano
+const montos = l => suma(l.map(x => x.monto)), faltan = [];
+let revisados = 0;
+for (const f of filas) {
+  const c = f[col('codigo')], T = Number(f[col('total_bs')]);
+  let d; try { d = JSON.parse(leer(`organos/${c}.json`)); } catch { faltan.push(c); continue; }
+  const t = d.transferencias, nombrado = montos(d.receptores);
+  const malos = [
+    [d.codigo === c && d.total === T, 'total distinto de organos.csv'],
+    [montos(d.proyectos_y_acciones) === T, 'proyectos'],
+    [montos(d.partidas) === T, 'partidas'],
+    [d.proyectos_y_acciones.every(p => !p.acciones_especificas.length || montos(p.acciones_especificas) === p.monto), 'acciones específicas'],
+    [nombrado === t.con_receptor_nombrado + t.con_receptor_en_otras_partidas && d.receptores.length === t.n_receptores, 'receptores'],
+    [t.con_receptor_nombrado + t.sin_receptor_nombrado === t.partida_407_total && nombrado + t.sin_receptor_nombrado <= T, 'transferencias'],
+  ].filter(x => !x[0]).map(x => x[1]);
+  if (malos.length) { fallos++; console.log(`FALLO Desglose de ${c}: ${malos.join(', ')}`); }
+  revisados++;
 }
+console.log(`OK    Desgloses revisados: ${revisados} de ${filas.length}${faltan.length ? `. Sin archivo: ${faltan.join(', ')}` : ''}`);
 process.exit(fallos ? 1 : 0);

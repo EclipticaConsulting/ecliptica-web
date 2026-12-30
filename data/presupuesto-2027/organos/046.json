@@ -1,0 +1,1160 @@
+{
+ "codigo": "046",
+ "nombre": "Ministerio del Poder Popular para la Cultura",
+ "tipo": "Ministerio",
+ "poder": "Ejecutivo",
+ "vicepresidencia": "Vicepresidencia Sectorial de Comunicación y Cultura",
+ "ejercicio": 2027,
+ "moneda": "VES",
+ "unidad": "bolívares",
+ "total": 88491643109,
+ "porcentaje_del_presupuesto_nacional": 0.00340678832193158,
+ "fuentes_de_financiamiento": {
+  "ordinarios": 43947407258,
+  "endeudamiento": 0,
+  "deuda": 0,
+  "gestion_fiscal": 0,
+  "otras_fuentes": 44544235851
+ },
+ "fuente": {
+  "documento": "Distribución General del Presupuesto de Egresos para el Ejercicio Económico Financiero 2027",
+  "tomo": "Tomo I",
+  "paginas": [
+   1533,
+   1622
+  ],
+  "pagina_total": 1542
+ },
+ "verificacion": {
+  "suma_proyectos_y_acciones": 88491643109,
+  "diferencia_proyectos": 0,
+  "suma_partidas": 88491643109,
+  "diferencia_partidas": 0,
+  "cuadra": true
+ },
+ "partidas": [
+  {
+   "codigo": "401",
+   "nombre": "Gastos de personal",
+   "monto": 3984780489,
+   "porcentaje": 0.045030020338663254
+  },
+  {
+   "codigo": "402",
+   "nombre": "Materiales, suministros y mercancías",
+   "monto": 20071809842,
+   "porcentaje": 0.2268215295457499
+  },
+  {
+   "codigo": "403",
+   "nombre": "Servicios no personales",
+   "monto": 10763735480,
+   "porcentaje": 0.12163561554328603
+  },
+  {
+   "codigo": "404",
+   "nombre": "Activos reales",
+   "monto": 1354831423,
+   "porcentaje": 0.01531027535934868
+  },
+  {
+   "codigo": "407",
+   "nombre": "Transferencias y donaciones",
+   "monto": 52316485875,
+   "porcentaje": 0.5912025592129522
+  }
+ ],
+ "proyectos_y_acciones": [
+  {
+   "tipo": "Proyecto",
+   "codigo": "0460027000",
+   "numero_proyecto": "1685",
+   "nombre": "DEMOCRATIZACIÓN DE ARCHIVOS HISTÓRICOS",
+   "ejecutor": "ARCHIVO GENERAL DE LA NACIÓN",
+   "monto": 235962632,
+   "porcentaje_del_organo": 0.00266649622167544,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 235962632
+   },
+   "partidas": {
+    "402": 31585000,
+    "403": 167193632,
+    "404": 37184000
+   },
+   "pagina_total": 1544,
+   "acciones_especificas": [
+    {
+     "codigo": "0460027001",
+     "nombre": "ACTUALIZACIÓN TECNOLÓGICA, DIGITALIZACIÓN Y GESTIÓN DEL SISTEMA DOCUMENTAL",
+     "monto": 85988000,
+     "pagina_total": 1546
+    },
+    {
+     "codigo": "0460027002",
+     "nombre": "DIFUSIÓN, PUBLICACIÓN Y ARTICULACIÓN NACIONAL E INTERNACIONAL",
+     "monto": 125496000,
+     "pagina_total": 1547
+    },
+    {
+     "codigo": "0460027003",
+     "nombre": "FORMACIÓN Y PROMOCIÓN DE LA CONSERVACIÓN PARTICIPATIVA DE LA MEMORIA HISTÓRICA",
+     "monto": 24478632,
+     "pagina_total": 1548
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "0460028000",
+   "numero_proyecto": "1412",
+   "nombre": "CONSOLIDACIÓN TERRITORIAL DE LAS EXPRESIONES CULTURALES Y MEMORIAS LOCALES A TRAVÉS DE LOS GABINETES CULTURALES",
+   "ejecutor": "DESPACHO DEL MINISTRO",
+   "monto": 560397273,
+   "porcentaje_del_organo": 0.006332770568060625,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 560397273
+   },
+   "partidas": {
+    "402": 259436113,
+    "403": 257655959,
+    "404": 43305201
+   },
+   "pagina_total": 1550,
+   "acciones_especificas": [
+    {
+     "codigo": "0460028001",
+     "nombre": "TERRITORIALIZACIÓN DE LAS POLÍTICAS CULTURALES A TRAVÉS DE LOS GABINETES ESTADALES ENFOCADOS EN LA PARTICIPACIÓN PROTAGÓNICA DE LAS COMUNIDADES",
+     "monto": 216578734,
+     "pagina_total": 1553
+    },
+    {
+     "codigo": "0460028002",
+     "nombre": "RESCATE, COMPILACIÓN Y RECONOCIMIENTO DE LA HISTORIA LOCAL, TRADICIONES Y COSTUMBRES",
+     "monto": 194231593,
+     "pagina_total": 1555
+    },
+    {
+     "codigo": "0460028003",
+     "nombre": "FOMENTO Y SOCIALIZACIÓN DE LAS CULTURAS POPULARES EN ARTICULACIÓN CON GABINETES ESTADALES Y COMUNIDADES",
+     "monto": 149586946,
+     "pagina_total": 1557
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "0460029000",
+   "numero_proyecto": "1702",
+   "nombre": "REHABILITACIÓN, ACONDICIONAMIENTO Y MODERNIZACIÓN TECNOLÓGICA DE LA INFRAESTRUCTURA CULTURAL NACIONAL",
+   "ejecutor": "DESPACHO DEL MINISTRO",
+   "monto": 624188182,
+   "porcentaje_del_organo": 0.007053639870051381,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 624188182
+   },
+   "partidas": {
+    "402": 283224711,
+    "403": 264221249,
+    "404": 76742222
+   },
+   "pagina_total": 1559,
+   "acciones_especificas": [
+    {
+     "codigo": "0460029001",
+     "nombre": "REHABILITACIÓN, ACONDICIONAMIENTO Y MANTENIMIENTO DE LA INFRAESTRUCTURA FÍSICA DE LOS ESPACIOS CULTURALES",
+     "monto": 337793180,
+     "pagina_total": 1561
+    },
+    {
+     "codigo": "0460029002",
+     "nombre": "ADQUISICIÓN, ADECUACIÓN Y ACTUALIZACIÓN DEL EQUIPAMIENTO TECNOLÓGICO Y TÉCNICO ESPECIALIZADO",
+     "monto": 286395002,
+     "pagina_total": 1562
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "0460030000",
+   "numero_proyecto": "1928",
+   "nombre": "ARTE, CULTURA Y PATRIMONIO PARA UNA MEMORIA VIVA",
+   "ejecutor": "DESPACHO DEL MINISTRO",
+   "monto": 194267828,
+   "porcentaje_del_organo": 0.0021953240009422097,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 194267828
+   },
+   "partidas": {
+    "402": 18255025,
+    "403": 176012803
+   },
+   "pagina_total": 1563,
+   "acciones_especificas": [
+    {
+     "codigo": "0460030001",
+     "nombre": "DIPLOMADO NACIONAL EN GESTIÓN DE LAS CULTURAS, ARTES Y PATRIMONIOS DE VENEZUELA, CERTIFICADO POR UNEARTE, ENFOCADO EN CAPACITAR A 320 VOCEROS Y",
+     "monto": 96042908,
+     "pagina_total": 1565
+    },
+    {
+     "codigo": "0460030002",
+     "nombre": "RUTAS FORMATIVAS \"MEMORIA VIVA Y PATRIMONIO\"",
+     "monto": 59567220,
+     "pagina_total": 1566
+    },
+    {
+     "codigo": "0460030003",
+     "nombre": "LA GRAN MISIÓN VIVA VENEZUELA TRIBUTA EL ARTE NACIONAL",
+     "monto": 38657700,
+     "pagina_total": 1567
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "0469999000",
+   "numero_proyecto": null,
+   "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DE LOS ENTES DESCENTRALIZADOS",
+   "ejecutor": "OFICINA DE GESTIÓN ADMINISTRATIVA",
+   "monto": 19863501907,
+   "porcentaje_del_organo": 0.22446754528597732,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 19863501907
+   },
+   "partidas": {
+    "407": 19863501907
+   },
+   "pagina_total": 1568,
+   "acciones_especificas": [
+    {
+     "codigo": "0469999001",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE INSTITUTO AUTÓNOMO BIBLIOTECA NACIONAL Y DE SERVICIOS DE BIBLIOTECAS",
+     "monto": 296659079,
+     "pagina_total": 1571
+    },
+    {
+     "codigo": "0469999002",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE INSTITUTO DEL PATRIMONIO CULTURAL",
+     "monto": 740461062,
+     "pagina_total": 1572
+    },
+    {
+     "codigo": "0469999003",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE COMPAÑÍA NACIONAL DE TEATRO",
+     "monto": 755132202,
+     "pagina_total": 1573
+    },
+    {
+     "codigo": "0469999004",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE FUNDACIÓN COMPAÑÍA NACIONAL DE MÚSICA",
+     "monto": 389863267,
+     "pagina_total": 1574
+    },
+    {
+     "codigo": "0469999005",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE FUNDACIÓN BIBLIOTECA AYACUCHO",
+     "monto": 60000000,
+     "pagina_total": 1575
+    },
+    {
+     "codigo": "0469999006",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE FUNDACIÓN CENTRO DE ESTUDIOS LATINOAMERICANOS RÓMULO GALLEGOS",
+     "monto": 836850000,
+     "pagina_total": 1576
+    },
+    {
+     "codigo": "0469999007",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE FUNDACIÓN LIBRERÍAS DEL SUR",
+     "monto": 481329000,
+     "pagina_total": 1577
+    },
+    {
+     "codigo": "0469999008",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE FUNDACIÓN CASA DEL ARTISTA",
+     "monto": 348113916,
+     "pagina_total": 1578
+    },
+    {
+     "codigo": "0469999009",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE CENTRO DE LA DIVERSIDAD CULTURAL",
+     "monto": 550000000,
+     "pagina_total": 1579
+    },
+    {
+     "codigo": "0469999010",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE FUNDACIÓN CINEMATECA NACIONAL",
+     "monto": 1148450361,
+     "pagina_total": 1580
+    },
+    {
+     "codigo": "0469999011",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE FUNDACIÓN CENTRO NACIONAL DE LA FOTOGRAFÍA (CENAF)",
+     "monto": 61785996,
+     "pagina_total": 1581
+    },
+    {
+     "codigo": "0469999012",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE FUNDACIÓN MUSEOS NACIONALES",
+     "monto": 813667461,
+     "pagina_total": 1582
+    },
+    {
+     "codigo": "0469999013",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE FUNDACIÓN DISTRIBUIDORA VENEZOLANA DE LA CULTURA",
+     "monto": 490414400,
+     "pagina_total": 1583
+    },
+    {
+     "codigo": "0469999014",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE FUNDACIÓN COMPAÑÍA NACIONAL DE DANZA",
+     "monto": 43420102,
+     "pagina_total": 1584
+    },
+    {
+     "codigo": "0469999015",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE FUNDACIÓN MISIÓN CULTURA",
+     "monto": 1130000000,
+     "pagina_total": 1585
+    },
+    {
+     "codigo": "0469999016",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE FUNDACIÓN EDITORIAL EL PERRO Y LA RANA",
+     "monto": 411200000,
+     "pagina_total": 1586
+    },
+    {
+     "codigo": "0469999017",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE FUNDACIÓN RED DE ARTE",
+     "monto": 239000000,
+     "pagina_total": 1587
+    },
+    {
+     "codigo": "0469999018",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE FUNDACIÓN IMPRENTA DE LA CULTURA",
+     "monto": 22000000,
+     "pagina_total": 1588
+    },
+    {
+     "codigo": "0469999019",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE FUNDACIÓN CENTRO NACIONAL DEL DISCO (CENDIS)",
+     "monto": 244305961,
+     "pagina_total": 1589
+    },
+    {
+     "codigo": "0469999020",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE FUNDACIÓN MOVIMIENTO NACIONAL DE TEATRO PARA NIÑAS, NIÑOS Y JÓVENES, CÉSAR",
+     "monto": 353047385,
+     "pagina_total": 1590
+    },
+    {
+     "codigo": "0469999021",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE CENTRO NACIONAL DEL LIBRO (CNL)",
+     "monto": 1500000000,
+     "pagina_total": 1591
+    },
+    {
+     "codigo": "0469999022",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE FONDO NACIONAL PARA EL DESARROLLO Y LA PROTECCIÓN SOCIAL DEL TRABAJADOR Y LA",
+     "monto": 7638449755,
+     "pagina_total": 1592
+    },
+    {
+     "codigo": "0469999023",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE FUNDACIÓN \"CENTRO INTERNACIONAL DE ESTUDIOS PARA LA DESCOLONIZACIÓN LUIS ANTONIO",
+     "monto": 84957960,
+     "pagina_total": 1593
+    },
+    {
+     "codigo": "0469999024",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE INSTITUTO DE LAS ARTES ESCÉNICAS Y MUSICALES",
+     "monto": 160582400,
+     "pagina_total": 1594
+    },
+    {
+     "codigo": "0469999025",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE INSTITUTO DE LAS ARTES DE LA IMAGEN Y EL ESPACIO",
+     "monto": 216630244,
+     "pagina_total": 1595
+    },
+    {
+     "codigo": "0469999026",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE MONTE ÁVILA EDITORES LATINOAMERICANA, C.A.",
+     "monto": 847181356,
+     "pagina_total": 1596
+    }
+   ]
+  },
+  {
+   "tipo": "Acción centralizada",
+   "codigo": "0460001000",
+   "numero_proyecto": null,
+   "nombre": "DIRECCIÓN Y COORDINACIÓN DE LOS GASTOS DE LOS TRABAJADORES Y TRABAJADORAS",
+   "ejecutor": null,
+   "monto": 3984834753,
+   "porcentaje_del_organo": 0.04503063354910995,
+   "fuentes": {
+    "ordinarios": 3984834753,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 0
+   },
+   "partidas": {
+    "401": 3984780489,
+    "403": 54264
+   },
+   "pagina_total": 1601,
+   "acciones_especificas": [
+    {
+     "codigo": "0460001001",
+     "nombre": "ASIGNACIÓN Y CONTROL DE LOS RECURSOS PARA GASTOS DE LOS TRABAJADORES Y TRABAJADORAS",
+     "monto": 3984834753,
+     "pagina_total": 1607
+    }
+   ]
+  },
+  {
+   "tipo": "Acción centralizada",
+   "codigo": "0460002000",
+   "numero_proyecto": null,
+   "nombre": "GESTIÓN ADMINISTRATIVA",
+   "ejecutor": null,
+   "monto": 61474760159,
+   "porcentaje_del_organo": 0.6946956571173413,
+   "fuentes": {
+    "ordinarios": 38408842130,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 23065918029
+   },
+   "partidas": {
+    "402": 19479308993,
+    "403": 9898597573,
+    "404": 1197600000,
+    "407": 30899253593
+   },
+   "pagina_total": 1611,
+   "acciones_especificas": [
+    {
+     "codigo": "0460002001",
+     "nombre": "APOYO INSTITUCIONAL A LAS ACCIONES ESPECÍFICAS DE LOS PROYECTOS DEL ORGANISMO",
+     "monto": 30575506566,
+     "pagina_total": 1617
+    },
+    {
+     "codigo": "0460002002",
+     "nombre": "APOYO INSTITUCIONAL AL SECTOR PRIVADO Y AL SECTOR EXTERNO",
+     "monto": 12000000,
+     "pagina_total": 1618
+    },
+    {
+     "codigo": "0460002003",
+     "nombre": "APOYO INSTITUCIONAL AL SECTOR PÚBLICO",
+     "monto": 30887253593,
+     "pagina_total": 1619
+    }
+   ]
+  },
+  {
+   "tipo": "Acción centralizada",
+   "codigo": "0460003000",
+   "numero_proyecto": null,
+   "nombre": "PREVISIÓN Y PROTECCIÓN SOCIAL",
+   "ejecutor": null,
+   "monto": 1553730375,
+   "porcentaje_del_organo": 0.0175579333868418,
+   "fuentes": {
+    "ordinarios": 1553730375,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 0
+   },
+   "partidas": {
+    "407": 1553730375
+   },
+   "pagina_total": 1620,
+   "acciones_especificas": [
+    {
+     "codigo": "0460003001",
+     "nombre": "ASIGNACIÓN Y CONTROL DE LOS RECURSOS PARA GASTOS DE LOS PENSIONADOS, PENSIONADAS, JUBILADOS Y",
+     "monto": 1553730375,
+     "pagina_total": 1622
+    }
+   ]
+  }
+ ],
+ "transferencias": {
+  "partida_407_total": 52316485875,
+  "con_receptor_nombrado": 50750755500,
+  "con_receptor_en_otras_partidas": 0,
+  "sin_receptor_nombrado": 1565730375,
+  "sin_receptor_detalle": [
+   {
+    "proyecto_o_accion": "0460002000",
+    "partida": "407.01.02.01",
+    "denominacion": "Donaciones corrientes a personas",
+    "monto": 12000000,
+    "pagina": 1611
+   },
+   {
+    "proyecto_o_accion": "0460003000",
+    "partida": "407.01.01.01",
+    "denominacion": "Pensiones del personal empleado, obrero y militar",
+    "monto": 625296,
+    "pagina": 1620
+   },
+   {
+    "proyecto_o_accion": "0460003000",
+    "partida": "407.01.01.02",
+    "denominacion": "Jubilaciones del personal empleado, obrero y militar",
+    "monto": 2027544,
+    "pagina": 1620
+   },
+   {
+    "proyecto_o_accion": "0460003000",
+    "partida": "407.01.01.09",
+    "denominacion": "Aguinaldos al personal pensionado",
+    "monto": 215852,
+    "pagina": 1620
+   },
+   {
+    "proyecto_o_accion": "0460003000",
+    "partida": "407.01.01.10",
+    "denominacion": "Aportes a caja de ahorro del personal pensionado",
+    "monto": 35868,
+    "pagina": 1620
+   },
+   {
+    "proyecto_o_accion": "0460003000",
+    "partida": "407.01.01.11",
+    "denominacion": "Aportes a los servicios de salud, accidentes personales y gastos funerarios al",
+    "monto": 216000000,
+    "pagina": 1620
+   },
+   {
+    "proyecto_o_accion": "0460003000",
+    "partida": "407.01.01.12",
+    "denominacion": "Otras subvenciones socio - económicas del personal pensionado",
+    "monto": 99951456,
+    "pagina": 1620
+   },
+   {
+    "proyecto_o_accion": "0460003000",
+    "partida": "407.01.01.13",
+    "denominacion": "Aguinaldos al personal jubilado",
+    "monto": 700303,
+    "pagina": 1620
+   },
+   {
+    "proyecto_o_accion": "0460003000",
+    "partida": "407.01.01.14",
+    "denominacion": "Aportes a caja de ahorro del personal jubilado",
+    "monto": 157500,
+    "pagina": 1620
+   },
+   {
+    "proyecto_o_accion": "0460003000",
+    "partida": "407.01.01.15",
+    "denominacion": "Aportes a los servicios de salud, accidentes personales y gastos funerarios del",
+    "monto": 864000000,
+    "pagina": 1620
+   },
+   {
+    "proyecto_o_accion": "0460003000",
+    "partida": "407.01.01.16",
+    "denominacion": "Otras subvenciones socio - económicas del personal jubilado",
+    "monto": 370016556,
+    "pagina": 1620
+   }
+  ],
+  "n_receptores": 27,
+  "n_por_tipo": {
+   "Ente descentralizado": 27
+  }
+ },
+ "receptores": [
+  {
+   "codigo": "A0881",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fondo Nacional para el Desarrollo y la Protección Social del Trabajador y la Trabajadora Cultural",
+   "monto": 8196754522,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0469999000",
+     "partida": "407.01.03.02",
+     "monto": 7638449755,
+     "pagina": 1569
+    },
+    {
+     "proyecto_o_accion": "0460002000",
+     "partida": "407.01.03.02",
+     "monto": 558304767,
+     "pagina": 1612
+    }
+   ],
+   "porcentaje_del_organo": 0.09262744180152253
+  },
+  {
+   "codigo": "A0452",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fundación Misión Cultura",
+   "monto": 5876576715,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0469999000",
+     "partida": "407.01.03.02",
+     "monto": 1130000000,
+     "pagina": 1569
+    },
+    {
+     "proyecto_o_accion": "0460002000",
+     "partida": "407.01.03.02",
+     "monto": 4746576715,
+     "pagina": 1612
+    }
+   ],
+   "porcentaje_del_organo": 0.06640826758930783
+  },
+  {
+   "codigo": "A0424",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fundación Museos Nacionales",
+   "monto": 4155950776,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0469999000",
+     "partida": "407.01.03.02",
+     "monto": 813667461,
+     "pagina": 1569
+    },
+    {
+     "proyecto_o_accion": "0460002000",
+     "partida": "407.01.03.02",
+     "monto": 3342283315,
+     "pagina": 1612
+    }
+   ],
+   "porcentaje_del_organo": 0.04696433052871318
+  },
+  {
+   "codigo": "A0002",
+   "tipo": "Ente descentralizado",
+   "nombre": "Instituto Autónomo Biblioteca Nacional y de Servicios de Bibliotecas",
+   "monto": 3538095945,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0469999000",
+     "partida": "407.01.03.02",
+     "monto": 296659079,
+     "pagina": 1569
+    },
+    {
+     "proyecto_o_accion": "0460002000",
+     "partida": "407.01.03.02",
+     "monto": 3241436866,
+     "pagina": 1612
+    }
+   ],
+   "porcentaje_del_organo": 0.039982260705024246
+  },
+  {
+   "codigo": "A0390",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fundación Cinemateca Nacional",
+   "monto": 2342181381,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0469999000",
+     "partida": "407.01.03.02",
+     "monto": 1148450361,
+     "pagina": 1569
+    },
+    {
+     "proyecto_o_accion": "0460002000",
+     "partida": "407.01.03.02",
+     "monto": 1193731020,
+     "pagina": 1612
+    }
+   ],
+   "porcentaje_del_organo": 0.026467825646711147
+  },
+  {
+   "codigo": "A0829",
+   "tipo": "Ente descentralizado",
+   "nombre": "Centro Nacional del Libro (CNL)",
+   "monto": 2156281877,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0469999000",
+     "partida": "407.01.03.02",
+     "monto": 1500000000,
+     "pagina": 1569
+    },
+    {
+     "proyecto_o_accion": "0460002000",
+     "partida": "407.01.03.02",
+     "monto": 656281877,
+     "pagina": 1612
+    }
+   ],
+   "porcentaje_del_organo": 0.024367067908819248
+  },
+  {
+   "codigo": "A0373",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fundación Centro de Estudios Latinoamericanos Rómulo Gallegos",
+   "monto": 1974971082,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0469999000",
+     "partida": "407.01.03.02",
+     "monto": 836850000,
+     "pagina": 1569
+    },
+    {
+     "proyecto_o_accion": "0460002000",
+     "partida": "407.01.03.02",
+     "monto": 1138121082,
+     "pagina": 1612
+    }
+   ],
+   "porcentaje_del_organo": 0.02231816488668111
+  },
+  {
+   "codigo": "A0158",
+   "tipo": "Ente descentralizado",
+   "nombre": "Compañía Nacional de Teatro",
+   "monto": 1928508173,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0469999000",
+     "partida": "407.01.03.02",
+     "monto": 755132202,
+     "pagina": 1569
+    },
+    {
+     "proyecto_o_accion": "0460002000",
+     "partida": "407.01.03.02",
+     "monto": 1173375971,
+     "pagina": 1612
+    }
+   ],
+   "porcentaje_del_organo": 0.02179311068531693
+  },
+  {
+   "codigo": "A0150",
+   "tipo": "Ente descentralizado",
+   "nombre": "Instituto del Patrimonio Cultural",
+   "monto": 1635258019,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0469999000",
+     "partida": "407.01.03.02",
+     "monto": 740461062,
+     "pagina": 1569
+    },
+    {
+     "proyecto_o_accion": "0460002000",
+     "partida": "407.01.03.02",
+     "monto": 894796957,
+     "pagina": 1612
+    }
+   ],
+   "porcentaje_del_organo": 0.018479236700190586
+  },
+  {
+   "codigo": "A0161",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fundación Compañía Nacional de Música",
+   "monto": 1542673406,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0469999000",
+     "partida": "407.01.03.02",
+     "monto": 389863267,
+     "pagina": 1569
+    },
+    {
+     "proyecto_o_accion": "0460002000",
+     "partida": "407.01.03.02",
+     "monto": 1152810139,
+     "pagina": 1612
+    }
+   ],
+   "porcentaje_del_organo": 0.017432984085285937
+  },
+  {
+   "codigo": "A0838",
+   "tipo": "Ente descentralizado",
+   "nombre": "Monte Ávila Editores Latinoamericana, C.A.",
+   "monto": 1435792141,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0469999000",
+     "partida": "407.01.03.07",
+     "monto": 847181356,
+     "pagina": 1570
+    },
+    {
+     "proyecto_o_accion": "0460002000",
+     "partida": "407.01.03.07",
+     "monto": 588610785,
+     "pagina": 1613
+    }
+   ],
+   "porcentaje_del_organo": 0.01622517212423614
+  },
+  {
+   "codigo": "A0378",
+   "tipo": "Ente descentralizado",
+   "nombre": "Centro de la Diversidad Cultural",
+   "monto": 1414144207,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0469999000",
+     "partida": "407.01.03.02",
+     "monto": 550000000,
+     "pagina": 1569
+    },
+    {
+     "proyecto_o_accion": "0460002000",
+     "partida": "407.01.03.02",
+     "monto": 864144207,
+     "pagina": 1612
+    }
+   ],
+   "porcentaje_del_organo": 0.015980539600311424
+  },
+  {
+   "codigo": "A0374",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fundación Librerías del Sur",
+   "monto": 1395169376,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0469999000",
+     "partida": "407.01.03.02",
+     "monto": 481329000,
+     "pagina": 1569
+    },
+    {
+     "proyecto_o_accion": "0460002000",
+     "partida": "407.01.03.02",
+     "monto": 913840376,
+     "pagina": 1612
+    }
+   ],
+   "porcentaje_del_organo": 0.015766114482488405
+  },
+  {
+   "codigo": "A0462",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fundación Imprenta de la Cultura",
+   "monto": 1301038978,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0469999000",
+     "partida": "407.01.03.02",
+     "monto": 22000000,
+     "pagina": 1569
+    },
+    {
+     "proyecto_o_accion": "0460002000",
+     "partida": "407.01.03.02",
+     "monto": 1279038978,
+     "pagina": 1612
+    }
+   ],
+   "porcentaje_del_organo": 0.014702393720923896
+  },
+  {
+   "codigo": "A0375",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fundación Casa del Artista",
+   "monto": 1297904830,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0469999000",
+     "partida": "407.01.03.02",
+     "monto": 348113916,
+     "pagina": 1569
+    },
+    {
+     "proyecto_o_accion": "0460002000",
+     "partida": "407.01.03.02",
+     "monto": 949790914,
+     "pagina": 1612
+    }
+   ],
+   "porcentaje_del_organo": 0.014666976274825178
+  },
+  {
+   "codigo": "A0539",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fundación Movimiento Nacional de Teatro para Niñas, Niños y Jóvenes, César Rengifo",
+   "monto": 1192137918,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0469999000",
+     "partida": "407.01.03.02",
+     "monto": 353047385,
+     "pagina": 1569
+    },
+    {
+     "proyecto_o_accion": "0460002000",
+     "partida": "407.01.03.02",
+     "monto": 839090533,
+     "pagina": 1612
+    }
+   ],
+   "porcentaje_del_organo": 0.013471757062207315
+  },
+  {
+   "codigo": "A0948",
+   "tipo": "Ente descentralizado",
+   "nombre": "Instituto de las Artes Escénicas y Musicales",
+   "monto": 1087555034,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0469999000",
+     "partida": "407.01.03.02",
+     "monto": 160582400,
+     "pagina": 1570
+    },
+    {
+     "proyecto_o_accion": "0460002000",
+     "partida": "407.01.03.02",
+     "monto": 926972634,
+     "pagina": 1612
+    }
+   ],
+   "porcentaje_del_organo": 0.012289917960506156
+  },
+  {
+   "codigo": "A0469",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fundación Centro Nacional del Disco (CENDIS)",
+   "monto": 1084918649,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0469999000",
+     "partida": "407.01.03.02",
+     "monto": 244305961,
+     "pagina": 1569
+    },
+    {
+     "proyecto_o_accion": "0460002000",
+     "partida": "407.01.03.02",
+     "monto": 840612688,
+     "pagina": 1612
+    }
+   ],
+   "porcentaje_del_organo": 0.012260125486241072
+  },
+  {
+   "codigo": "A0453",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fundación Editorial El Perro y La Rana",
+   "monto": 1076985208,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0469999000",
+     "partida": "407.01.03.02",
+     "monto": 411200000,
+     "pagina": 1569
+    },
+    {
+     "proyecto_o_accion": "0460002000",
+     "partida": "407.01.03.02",
+     "monto": 665785208,
+     "pagina": 1612
+    }
+   ],
+   "porcentaje_del_organo": 0.012170473619451483
+  },
+  {
+   "codigo": "A0459",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fundación Red de Arte",
+   "monto": 1062505574,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0469999000",
+     "partida": "407.01.03.02",
+     "monto": 239000000,
+     "pagina": 1569
+    },
+    {
+     "proyecto_o_accion": "0460002000",
+     "partida": "407.01.03.02",
+     "monto": 823505574,
+     "pagina": 1612
+    }
+   ],
+   "porcentaje_del_organo": 0.012006846484828559
+  },
+  {
+   "codigo": "A0449",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fundación Distribuidora Venezolana de la Cultura",
+   "monto": 1034014691,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0469999000",
+     "partida": "407.01.03.02",
+     "monto": 490414400,
+     "pagina": 1569
+    },
+    {
+     "proyecto_o_accion": "0460002000",
+     "partida": "407.01.03.02",
+     "monto": 543600291,
+     "pagina": 1612
+    }
+   ],
+   "porcentaje_del_organo": 0.011684885201265248
+  },
+  {
+   "codigo": "A0450",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fundación Compañía Nacional de Danza",
+   "monto": 1014459303,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0469999000",
+     "partida": "407.01.03.02",
+     "monto": 43420102,
+     "pagina": 1569
+    },
+    {
+     "proyecto_o_accion": "0460002000",
+     "partida": "407.01.03.02",
+     "monto": 971039201,
+     "pagina": 1612
+    }
+   ],
+   "porcentaje_del_organo": 0.011463899497836591
+  },
+  {
+   "codigo": "A0949",
+   "tipo": "Ente descentralizado",
+   "nombre": "Instituto de las Artes de la Imagen y el Espacio",
+   "monto": 997568314,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0469999000",
+     "partida": "407.01.03.02",
+     "monto": 216630244,
+     "pagina": 1570
+    },
+    {
+     "proyecto_o_accion": "0460002000",
+     "partida": "407.01.03.02",
+     "monto": 780938070,
+     "pagina": 1613
+    }
+   ],
+   "porcentaje_del_organo": 0.011273022840939234
+  },
+  {
+   "codigo": "A0891",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fundación \"Centro Internacional de Estudios para la Descolonización Luis Antonio Bigott\"",
+   "monto": 626955578,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0469999000",
+     "partida": "407.01.03.02",
+     "monto": 84957960,
+     "pagina": 1569
+    },
+    {
+     "proyecto_o_accion": "0460002000",
+     "partida": "407.01.03.02",
+     "monto": 541997618,
+     "pagina": 1612
+    }
+   ],
+   "porcentaje_del_organo": 0.007084912834398888
+  },
+  {
+   "codigo": "A0417",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fundación Centro Nacional de la Fotografía (CENAF)",
+   "monto": 607228676,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0469999000",
+     "partida": "407.01.03.02",
+     "monto": 61785996,
+     "pagina": 1569
+    },
+    {
+     "proyecto_o_accion": "0460002000",
+     "partida": "407.01.03.02",
+     "monto": 545442680,
+     "pagina": 1612
+    }
+   ],
+   "porcentaje_del_organo": 0.006861988936650698
+  },
+  {
+   "codigo": "A0301",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fundación Biblioteca Ayacucho",
+   "monto": 582305130,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0469999000",
+     "partida": "407.01.03.02",
+     "monto": 60000000,
+     "pagina": 1569
+    },
+    {
+     "proyecto_o_accion": "0460002000",
+     "partida": "407.01.03.02",
+     "monto": 522305130,
+     "pagina": 1612
+    }
+   ],
+   "porcentaje_del_organo": 0.006580340352396247
+  },
+  {
+   "codigo": "A0821",
+   "tipo": "Ente descentralizado",
+   "nombre": "Centro Nacional Autónomo de Cinematografía (CNAC)",
+   "monto": 192819997,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0460002000",
+     "partida": "407.01.03.02",
+     "monto": 192819997,
+     "pagina": 1612
+    }
+   ],
+   "porcentaje_del_organo": 0.0021789627836663974
+  }
+ ]
+}

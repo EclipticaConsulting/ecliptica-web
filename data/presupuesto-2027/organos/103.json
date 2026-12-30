@@ -1,0 +1,216 @@
+{
+ "codigo": "103",
+ "nombre": "Vicepresidencia Sectorial de Comunicación y Cultura",
+ "tipo": "Vicepresidencia sectorial",
+ "poder": "Ejecutivo",
+ "vicepresidencia": null,
+ "ejercicio": 2027,
+ "moneda": "VES",
+ "unidad": "bolívares",
+ "total": 29687458390,
+ "porcentaje_del_presupuesto_nacional": 0.0011429202012477426,
+ "fuentes_de_financiamiento": {
+  "ordinarios": 15936802391,
+  "endeudamiento": 0,
+  "deuda": 0,
+  "gestion_fiscal": 0,
+  "otras_fuentes": 13750655999
+ },
+ "fuente": {
+  "documento": "Distribución General del Presupuesto de Egresos para el Ejercicio Económico Financiero 2027",
+  "tomo": "Tomo II",
+  "paginas": [
+   1029,
+   1060
+  ],
+  "pagina_total": 1033
+ },
+ "verificacion": {
+  "suma_proyectos_y_acciones": 29687458390,
+  "diferencia_proyectos": 0,
+  "suma_partidas": 29687458390,
+  "diferencia_partidas": 0,
+  "cuadra": true
+ },
+ "partidas": [
+  {
+   "codigo": "401",
+   "nombre": "Gastos de personal",
+   "monto": 43702195,
+   "porcentaje": 0.001472076000103827
+  },
+  {
+   "codigo": "402",
+   "nombre": "Materiales, suministros y mercancías",
+   "monto": 14687885895,
+   "porcentaje": 0.4947505341160328
+  },
+  {
+   "codigo": "403",
+   "nombre": "Servicios no personales",
+   "monto": 12127707575,
+   "porcentaje": 0.40851282772947406
+  },
+  {
+   "codigo": "404",
+   "nombre": "Activos reales",
+   "monto": 2828162725,
+   "porcentaje": 0.09526456215438926
+  }
+ ],
+ "proyectos_y_acciones": [
+  {
+   "tipo": "Proyecto",
+   "codigo": "1030024000",
+   "numero_proyecto": "1488",
+   "nombre": "ECOSISTEMA DE ARTICULACIÓN COMUNICACIONAL Y CULTURAL PARA LA SOBERANÍA COGNITIVA Y EL FORTALECIMIENTO DE LA IDENTIDAD NACIONAL",
+   "ejecutor": "OFICINA DE GESTIÓN INTERNA",
+   "monto": 2029701034,
+   "porcentaje_del_organo": 0.06836897276068907,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 2029701034
+   },
+   "partidas": {
+    "402": 373464992,
+    "403": 1331483877,
+    "404": 324752165
+   },
+   "pagina_total": 1035,
+   "acciones_especificas": [
+    {
+     "codigo": "1030024001",
+     "nombre": "CONTENIDOS NARRATIVOS",
+     "monto": 649504331,
+     "pagina_total": 1038
+    },
+    {
+     "codigo": "1030024002",
+     "nombre": "PLANES Y PROGRAMAS DE FORMACIÓN",
+     "monto": 994553507,
+     "pagina_total": 1039
+    },
+    {
+     "codigo": "1030024003",
+     "nombre": "COBERTURAS, DIFUSIONES Y REDES DE COLABORACIÓN",
+     "monto": 385643196,
+     "pagina_total": 1040
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "1030025000",
+   "numero_proyecto": "1484",
+   "nombre": "ECOSISTEMA DE INTELIGENCIA COMUNICACIONAL Y CULTURAL, INVESTIGACIÓN CUALITATIVA, GOBERNANZA DE DATOS Y PLANIFICACIÓN ESTRATÉGICA",
+   "ejecutor": "OFICINA DE GESTIÓN INTERNA",
+   "monto": 2029701034,
+   "porcentaje_del_organo": 0.06836897276068907,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 2029701034
+   },
+   "partidas": {
+    "402": 259801730,
+    "403": 1185345404,
+    "404": 584553900
+   },
+   "pagina_total": 1042,
+   "acciones_especificas": [
+    {
+     "codigo": "1030025001",
+     "nombre": "OBSERVATORIO DE LA VENEZOLANIDAD MULTIÉTNICA Y PLURICULTURAL.",
+     "monto": 730692372,
+     "pagina_total": 1045
+    },
+    {
+     "codigo": "1030025002",
+     "nombre": "SISTEMA DE INDICADORES S-CIC.",
+     "monto": 730692372,
+     "pagina_total": 1047
+    },
+    {
+     "codigo": "1030025003",
+     "nombre": "PUBLICACIONES DERIVADAS DE LAS INVESTIGACIONES.",
+     "monto": 568316290,
+     "pagina_total": 1048
+    }
+   ]
+  },
+  {
+   "tipo": "Acción centralizada",
+   "codigo": "1030001000",
+   "numero_proyecto": null,
+   "nombre": "DIRECCIÓN Y COORDINACIÓN DE LOS GASTOS DE LOS TRABAJADORES Y TRABAJADORAS",
+   "ejecutor": null,
+   "monto": 43964635,
+   "porcentaje_del_organo": 0.0014809160967046327,
+   "fuentes": {
+    "ordinarios": 43964635,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 0
+   },
+   "partidas": {
+    "401": 43702195,
+    "403": 262440
+   },
+   "pagina_total": 1050,
+   "acciones_especificas": [
+    {
+     "codigo": "1030001001",
+     "nombre": "ASIGNACIÓN Y CONTROL DE LOS RECURSOS PARA GASTOS DE LOS TRABAJADORES Y TRABAJADORAS",
+     "monto": 43964635,
+     "pagina_total": 1054
+    }
+   ]
+  },
+  {
+   "tipo": "Acción centralizada",
+   "codigo": "1030002000",
+   "numero_proyecto": null,
+   "nombre": "GESTIÓN ADMINISTRATIVA",
+   "ejecutor": null,
+   "monto": 25584091687,
+   "porcentaje_del_organo": 0.8617811383819173,
+   "fuentes": {
+    "ordinarios": 15892837756,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 9691253931
+   },
+   "partidas": {
+    "402": 14054619173,
+    "403": 9610615854,
+    "404": 1918856660
+   },
+   "pagina_total": 1056,
+   "acciones_especificas": [
+    {
+     "codigo": "1030002001",
+     "nombre": "APOYO INSTITUCIONAL A LAS ACCIONES ESPECÍFICAS DE LOS PROYECTOS DEL ORGANISMO",
+     "monto": 25584091687,
+     "pagina_total": 1060
+    }
+   ]
+  }
+ ],
+ "transferencias": {
+  "partida_407_total": 0,
+  "con_receptor_nombrado": 0,
+  "con_receptor_en_otras_partidas": 0,
+  "sin_receptor_nombrado": 0,
+  "sin_receptor_detalle": [],
+  "n_receptores": 0,
+  "n_por_tipo": {}
+ },
+ "receptores": []
+}

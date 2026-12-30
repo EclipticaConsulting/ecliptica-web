@@ -1,0 +1,208 @@
+{
+ "codigo": "087",
+ "nombre": "Vicepresidencia Sectorial de Economía",
+ "tipo": "Vicepresidencia sectorial",
+ "poder": "Ejecutivo",
+ "vicepresidencia": null,
+ "ejercicio": 2027,
+ "moneda": "VES",
+ "unidad": "bolívares",
+ "total": 29687458390,
+ "porcentaje_del_presupuesto_nacional": 0.0011429202012477426,
+ "fuentes_de_financiamiento": {
+  "ordinarios": 15936802391,
+  "endeudamiento": 0,
+  "deuda": 0,
+  "gestion_fiscal": 0,
+  "otras_fuentes": 13750655999
+ },
+ "fuente": {
+  "documento": "Distribución General del Presupuesto de Egresos para el Ejercicio Económico Financiero 2027",
+  "tomo": "Tomo II",
+  "paginas": [
+   605,
+   629
+  ],
+  "pagina_total": 611
+ },
+ "verificacion": {
+  "suma_proyectos_y_acciones": 29687458390,
+  "diferencia_proyectos": 0,
+  "suma_partidas": 29687458390,
+  "diferencia_partidas": 0,
+  "cuadra": true
+ },
+ "partidas": [
+  {
+   "codigo": "401",
+   "nombre": "Gastos de personal",
+   "monto": 17160147,
+   "porcentaje": 0.0005780268143729093
+  },
+  {
+   "codigo": "402",
+   "nombre": "Materiales, suministros y mercancías",
+   "monto": 10124500000,
+   "porcentaje": 0.34103626747011667
+  },
+  {
+   "codigo": "403",
+   "nombre": "Servicios no personales",
+   "monto": 10552205000,
+   "porcentaje": 0.35544319292602133
+  },
+  {
+   "codigo": "404",
+   "nombre": "Activos reales",
+   "monto": 8968093755,
+   "porcentaje": 0.30208358146350567
+  },
+  {
+   "codigo": "407",
+   "nombre": "Transferencias y donaciones",
+   "monto": 25499488,
+   "porcentaje": 0.0008589313259834097
+  }
+ ],
+ "proyectos_y_acciones": [
+  {
+   "tipo": "Acción centralizada",
+   "codigo": "0870001000",
+   "numero_proyecto": null,
+   "nombre": "DIRECCIÓN Y COORDINACIÓN DE LOS GASTOS DE LOS TRABAJADORES Y TRABAJADORAS",
+   "ejecutor": null,
+   "monto": 18465147,
+   "porcentaje_del_organo": 0.0006219847707212231,
+   "fuentes": {
+    "ordinarios": 18465147,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 0
+   },
+   "partidas": {
+    "401": 17160147,
+    "403": 1305000
+   },
+   "pagina_total": 614,
+   "acciones_especificas": [
+    {
+     "codigo": "0870001001",
+     "nombre": "ASIGNACIÓN Y CONTROL DE LOS RECURSOS PARA GASTOS DE LOS TRABAJADORES Y TRABAJADORAS",
+     "monto": 18465147,
+     "pagina_total": 617
+    }
+   ]
+  },
+  {
+   "tipo": "Acción centralizada",
+   "codigo": "0870002000",
+   "numero_proyecto": null,
+   "nombre": "GESTIÓN ADMINISTRATIVA",
+   "ejecutor": null,
+   "monto": 29668993243,
+   "porcentaje_del_organo": 0.9993780152292788,
+   "fuentes": {
+    "ordinarios": 15918337244,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 13750655999
+   },
+   "partidas": {
+    "402": 10124500000,
+    "403": 10550900000,
+    "404": 8968093755,
+    "407": 25499488
+   },
+   "pagina_total": 622,
+   "acciones_especificas": [
+    {
+     "codigo": "0870002001",
+     "nombre": "APOYO INSTITUCIONAL A LAS ACCIONES ESPECÍFICAS DE LOS PROYECTOS DEL ORGANISMO",
+     "monto": 29643493755,
+     "pagina_total": 628
+    },
+    {
+     "codigo": "0870002003",
+     "nombre": "APOYO INSTITUCIONAL AL SECTOR PÚBLICO",
+     "monto": 25499488,
+     "pagina_total": 629
+    }
+   ]
+  }
+ ],
+ "transferencias": {
+  "partida_407_total": 25499488,
+  "con_receptor_nombrado": 25499488,
+  "con_receptor_en_otras_partidas": 0,
+  "sin_receptor_nombrado": 0,
+  "sin_receptor_detalle": [],
+  "n_receptores": 4,
+  "n_por_tipo": {
+   "Ente descentralizado": 4
+  }
+ },
+ "receptores": [
+  {
+   "codigo": "A0547",
+   "tipo": "Ente descentralizado",
+   "nombre": "Corporación Venezolana de Comercio Exterior, S.A.",
+   "monto": 8792927,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0870002000",
+     "partida": "407.01.03.07",
+     "monto": 8792927,
+     "pagina": 623
+    }
+   ],
+   "porcentaje_del_organo": 0.00029618321934092655
+  },
+  {
+   "codigo": "A0771",
+   "tipo": "Ente descentralizado",
+   "nombre": "Superintendencia Nacional de Criptoactivos y Actividades Conexas SUNACRIP",
+   "monto": 5715403,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0870002000",
+     "partida": "407.01.03.02",
+     "monto": 5715403,
+     "pagina": 623
+    }
+   ],
+   "porcentaje_del_organo": 0.00019251910772951822
+  },
+  {
+   "codigo": "A1289",
+   "tipo": "Ente descentralizado",
+   "nombre": "Suministros Venezolanos Industriales, C.A. (SUVINCA)",
+   "monto": 5715403,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0870002000",
+     "partida": "407.01.03.07",
+     "monto": 5715403,
+     "pagina": 623
+    }
+   ],
+   "porcentaje_del_organo": 0.00019251910772951822
+  },
+  {
+   "codigo": "A1507",
+   "tipo": "Ente descentralizado",
+   "nombre": "Venezolana de Exportaciones e Importaciones, C.A. (VEXIMCA, C.A.)",
+   "monto": 5275755,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0870002000",
+     "partida": "407.01.03.07",
+     "monto": 5275755,
+     "pagina": 623
+    }
+   ],
+   "porcentaje_del_organo": 0.00017770989118344663
+  }
+ ]
+}

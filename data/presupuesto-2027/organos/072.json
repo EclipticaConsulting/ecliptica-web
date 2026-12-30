@@ -1,0 +1,2295 @@
+{
+ "codigo": "072",
+ "nombre": "Ministerio del Poder Popular para la Educación Universitaria",
+ "tipo": "Ministerio",
+ "poder": "Ejecutivo",
+ "vicepresidencia": "Vicepresidencia Sectorial de Ciencia, Tecnología, Educación y Salud",
+ "ejercicio": 2027,
+ "moneda": "VES",
+ "unidad": "bolívares",
+ "total": 585009829648,
+ "porcentaje_del_presupuesto_nacional": 0.02252195332620388,
+ "fuentes_de_financiamiento": {
+  "ordinarios": 348394813151,
+  "endeudamiento": 0,
+  "deuda": 0,
+  "gestion_fiscal": 0,
+  "otras_fuentes": 236615016497
+ },
+ "fuente": {
+  "documento": "Distribución General del Presupuesto de Egresos para el Ejercicio Económico Financiero 2027",
+  "tomo": "Tomo II",
+  "paginas": [
+   181,
+   320
+  ],
+  "pagina_total": 191
+ },
+ "verificacion": {
+  "suma_proyectos_y_acciones": 585009829648,
+  "diferencia_proyectos": 0,
+  "suma_partidas": 585009829648,
+  "diferencia_partidas": 0,
+  "cuadra": true
+ },
+ "partidas": [
+  {
+   "codigo": "401",
+   "nombre": "Gastos de personal",
+   "monto": 442732944,
+   "porcentaje": 0.0007567957349817389
+  },
+  {
+   "codigo": "402",
+   "nombre": "Materiales, suministros y mercancías",
+   "monto": 36068823342,
+   "porcentaje": 0.061655072298020336
+  },
+  {
+   "codigo": "403",
+   "nombre": "Servicios no personales",
+   "monto": 36608651510,
+   "porcentaje": 0.06257783998608604
+  },
+  {
+   "codigo": "404",
+   "nombre": "Activos reales",
+   "monto": 11163915276,
+   "porcentaje": 0.019083295203291405
+  },
+  {
+   "codigo": "407",
+   "nombre": "Transferencias y donaciones",
+   "monto": 500725706576,
+   "porcentaje": 0.8559269967776205
+  }
+ ],
+ "proyectos_y_acciones": [
+  {
+   "tipo": "Proyecto",
+   "codigo": "0720029000",
+   "numero_proyecto": "1335",
+   "nombre": "SISTEMA DE MONITOREO DE LA TRANSFORMACIÓN CURRICULAR Y MULTIMODALIDAD.",
+   "ejecutor": "DESPACHO PARA LA TRANSFORMACIÓN DE LA EDUCACIÓN UNIVERSITARIA",
+   "monto": 1091911454,
+   "porcentaje_del_organo": 0.0018664839437945895,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 1091911454
+   },
+   "partidas": {
+    "402": 393088128,
+    "403": 545955725,
+    "404": 152867601
+   },
+   "pagina_total": 193,
+   "acciones_especificas": [
+    {
+     "codigo": "0720029001",
+     "nombre": "SISTEMATIZACIÓN Y PROCESAMIENTO ANALÍTICO DE MODIFICACIONES CURRICULARES.",
+     "monto": 436764582,
+     "pagina_total": 196
+    },
+    {
+     "codigo": "0720029002",
+     "nombre": "LEVANTAMIENTO Y DIAGNÓSTICO TERRITORIAL DE CAPACIDADES MULTIMODALES.",
+     "monto": 218382291,
+     "pagina_total": 198
+    },
+    {
+     "codigo": "0720029003",
+     "nombre": "DISEÑO, EJECUCIÓN Y ACREDITACIÓN DEL PLAN DE ACTUALIZACIÓN DOCENTE.",
+     "monto": 436764581,
+     "pagina_total": 200
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "0720030000",
+   "numero_proyecto": "2207",
+   "nombre": "NODOS VIBRA PILOTO NODOS TERRITORIALES DE VIVIR BIEN ESTUDIANTIL Y",
+   "ejecutor": "DESPACHO PARA EL VIVIR BIEN ESTUDIANTIL Y LA COMUNIDAD DEL CONOCIMIENTO",
+   "monto": 2000000000,
+   "porcentaje_del_organo": 0.0034187459742401225,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 2000000000
+   },
+   "partidas": {
+    "402": 365924400,
+    "403": 1004736996,
+    "404": 411503000,
+    "407": 217835604
+   },
+   "pagina_total": 202,
+   "acciones_especificas": [
+    {
+     "codigo": "0720030001",
+     "nombre": "PLATAFORMA ÚNICA DE SERVICIOS Y BECAS PILOTO",
+     "monto": 781855800,
+     "pagina_total": 204
+    },
+    {
+     "codigo": "0720030002",
+     "nombre": "RECUPERACIÓN Y EQUIPAMIENTO DE COMEDORES UNIVERSITARIOS",
+     "monto": 409377200,
+     "pagina_total": 206
+    },
+    {
+     "codigo": "0720030003",
+     "nombre": "REACTIVACIÓN DE RUTAS DE TRANSPORTE ESTUDIANTIL",
+     "monto": 218245200,
+     "pagina_total": 207
+    },
+    {
+     "codigo": "0720030004",
+     "nombre": "SALUD INTEGRAL Y FORMACIÓN DE GESTORES ESTUDIANTILES Y COMUNALES",
+     "monto": 350150800,
+     "pagina_total": 208
+    },
+    {
+     "codigo": "0720030005",
+     "nombre": "INCUBADORAS SOCIALES, GESTIÓN Y AUDITORÍA PARTICIPATIVA",
+     "monto": 240371000,
+     "pagina_total": 209
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "0720031000",
+   "numero_proyecto": "2210",
+   "nombre": "PROGRAMA NACIONAL DE INTELIGENCIA EDUCATIVA Y DIAGNÓSTICO ESTRATÉGICO PARA",
+   "ejecutor": "DIRECCIÓN GENERAL DEL DESPACHO",
+   "monto": 2350000000,
+   "porcentaje_del_organo": 0.004017026519732144,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 2350000000
+   },
+   "partidas": {
+    "402": 892999999,
+    "403": 1151500005,
+    "404": 305499996
+   },
+   "pagina_total": 211,
+   "acciones_especificas": [
+    {
+     "codigo": "0720031001",
+     "nombre": "EJECUCIÓN DEL LEVANTAMIENTO METODOLÓGICO Y DIAGNÓSTICO NACIONAL DE CAMPO.",
+     "monto": 940000000,
+     "pagina_total": 214
+    },
+    {
+     "codigo": "0720031002",
+     "nombre": "ANÁLISIS ESTRATÉGICO, MAPEO DE NECESIDADES Y DISEÑO DE LA RED DE APOYO.",
+     "monto": 470000000,
+     "pagina_total": 216
+    },
+    {
+     "codigo": "0720031003",
+     "nombre": "DESARROLLO E INSTALACIÓN DE LA PLATAFORMA DIGITAL DE INTELIGENCIA EDUCATIVA Y RESULTADOS DEL SIAEU",
+     "monto": 940000000,
+     "pagina_total": 218
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "0720032000",
+   "numero_proyecto": "2212",
+   "nombre": "CREACIÓN DEL SISTEMA NACIONAL DEL SEGUIMIENTO PARA LA CALIDAD ACADÉMICA",
+   "ejecutor": "DESPACHO DE GESTIÓN UNIVERSITARIA",
+   "monto": 1900000000,
+   "porcentaje_del_organo": 0.0032478086755281165,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 1900000000
+   },
+   "partidas": {
+    "402": 245525631,
+    "403": 1469047019,
+    "404": 185427350
+   },
+   "pagina_total": 219,
+   "acciones_especificas": [
+    {
+     "codigo": "0720032001",
+     "nombre": "CREACIÓN EL BANCO DE DATOS DE LA SITUACIÓN DE LA INFRAESTRUCTURA DE LAS INSTITUCIONES DE EDUCACIÓN UNIVERSITARIA",
+     "monto": 683964368,
+     "pagina_total": 221
+    },
+    {
+     "codigo": "0720032002",
+     "nombre": "DISEÑO, CONCEPTUALIZACIÓN E IMPLEMENTACIÓN DE UNA PLATAFORMA PARA LA TRANSFORMACIÓN DIGITAL DE LA GESTIÓN DE DATOS ACADÉMICOS, ADMINISTRATIVOS Y",
+     "monto": 800994074,
+     "pagina_total": 222
+    },
+    {
+     "codigo": "0720032003",
+     "nombre": "DESARROLLAR UN CICLO DE FORMACIÓN REGIONAL, NACIONAL E INTERNACIONAL, PARA EL ADECUADO SEGUIMIENTO DE LA GESTIÓN TERRITORIAL DE LAS IUE.",
+     "monto": 310044580,
+     "pagina_total": 223
+    },
+    {
+     "codigo": "0720032004",
+     "nombre": "CONSTITUIR EL REGISTRO RED NACIONAL DE PREPARADORES.",
+     "monto": 104996978,
+     "pagina_total": 224
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "0729999000",
+   "numero_proyecto": null,
+   "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DE LOS ENTES",
+   "ejecutor": "OFICINA DE GESTIÓN ADMINISTRATIVA",
+   "monto": 153101122680,
+   "porcentaje_del_organo": 0.26170692340694657,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 153101122680
+   },
+   "partidas": {
+    "407": 153101122680
+   },
+   "pagina_total": 225,
+   "acciones_especificas": [
+    {
+     "codigo": "0729999001",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE SERVICIO AUTÓNOMO OFICINAS TÉCNICAS DEL CONSEJO NACIONAL DE UNIVERSIDADES (CNU)",
+     "monto": 125424258519,
+     "pagina_total": 229
+    },
+    {
+     "codigo": "0729999002",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE UNIVERSIDAD POLITÉCNICA TERRITORIAL AGRO INDUSTRIAL DEL ESTADO TÁCHIRA",
+     "monto": 58573285,
+     "pagina_total": 230
+    },
+    {
+     "codigo": "0729999003",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE UNIVERSIDAD POLITÉCNICA TERRITORIAL DE MARACAIBO",
+     "monto": 13460171,
+     "pagina_total": 231
+    },
+    {
+     "codigo": "0729999004",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE UNIVERSIDAD POLITÉCNICA TERRITORIAL DE PUERTO CABELLO",
+     "monto": 129108117,
+     "pagina_total": 232
+    },
+    {
+     "codigo": "0729999005",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE UNIVERSIDAD POLITÉCNICA TERRITORIAL DE VALENCIA",
+     "monto": 109755585,
+     "pagina_total": 233
+    },
+    {
+     "codigo": "0729999006",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE UNIVERSIDAD POLITÉCNICA TERRITORIAL DEL ESTADO TRUJILLO \"MARIO BRICEÑO IRAGORRY\"",
+     "monto": 148799131,
+     "pagina_total": 234
+    },
+    {
+     "codigo": "0729999007",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE UNIVERSIDAD POLITÉCNICA TERRITORIAL \"JOSÉ ANTONIO ANZOÁTEGUI\"",
+     "monto": 124549788,
+     "pagina_total": 235
+    },
+    {
+     "codigo": "0729999008",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE UNIVERSIDAD POLITÉCNICA TERRITORIAL DEL ZULIA",
+     "monto": 211941829,
+     "pagina_total": 236
+    },
+    {
+     "codigo": "0729999009",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE UNIVERSIDAD POLITÉCNICA TERRITORIAL DE CARACAS \" MARISCAL SUCRE \"",
+     "monto": 28413197,
+     "pagina_total": 237
+    },
+    {
+     "codigo": "0729999010",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE UNIVERSIDAD DEL ZULIA (LUZ)",
+     "monto": 212425971,
+     "pagina_total": 238
+    },
+    {
+     "codigo": "0729999011",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE UNIVERSIDAD NACIONAL EXPERIMENTAL POLITÉCNICA ANTONIO JOSÉ DE SUCRE (UNEXPO)",
+     "monto": 17817865,
+     "pagina_total": 239
+    },
+    {
+     "codigo": "0729999012",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE UNIVERSIDAD DE ORIENTE (UDO)",
+     "monto": 58123466,
+     "pagina_total": 240
+    },
+    {
+     "codigo": "0729999013",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE UNIVERSIDAD DE LOS ANDES (ULA)",
+     "monto": 474885782,
+     "pagina_total": 241
+    },
+    {
+     "codigo": "0729999014",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE UNIVERSIDAD NACIONAL EXPERIMENTAL DE LOS LLANOS CENTRALES RÓMULO GALLEGOS",
+     "monto": 519987345,
+     "pagina_total": 242
+    },
+    {
+     "codigo": "0729999015",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE UNIVERSIDAD NACIONAL EXPERIMENTAL RAFAEL MARÍA BARALT (UNERMB)",
+     "monto": 1782553915,
+     "pagina_total": 243
+    },
+    {
+     "codigo": "0729999016",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE UNIVERSIDAD NACIONAL EXPERIMENTAL SIMÓN BOLÍVAR (USB)",
+     "monto": 137930043,
+     "pagina_total": 244
+    },
+    {
+     "codigo": "0729999017",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE UNIVERSIDAD NACIONAL EXPERIMENTAL DE GUAYANA (UNEG)",
+     "monto": 142663025,
+     "pagina_total": 245
+    },
+    {
+     "codigo": "0729999018",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE UNIVERSIDAD CENTROCCIDENTAL LISANDRO ALVARADO (UCLA)",
+     "monto": 7779111161,
+     "pagina_total": 246
+    },
+    {
+     "codigo": "0729999019",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE UNIVERSIDAD NACIONAL EXPERIMENTAL DE LOS LLANOS OCCIDENTALES EZEQUIEL ZAMORA",
+     "monto": 72928430,
+     "pagina_total": 247
+    },
+    {
+     "codigo": "0729999020",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE UNIVERSIDAD NACIONAL EXPERIMENTAL DEL TÁCHIRA (UNET)",
+     "monto": 190503566,
+     "pagina_total": 248
+    },
+    {
+     "codigo": "0729999021",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE UNIVERSIDAD CENTRAL DE VENEZUELA (UCV)",
+     "monto": 490848140,
+     "pagina_total": 249
+    },
+    {
+     "codigo": "0729999022",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE UNIVERSIDAD DE CARABOBO (UC)",
+     "monto": 212952142,
+     "pagina_total": 250
+    },
+    {
+     "codigo": "0729999023",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE UNIVERSIDAD NACIONAL EXPERIMENTAL SIMÓN RODRÍGUEZ (UNESR)",
+     "monto": 4428070668,
+     "pagina_total": 251
+    },
+    {
+     "codigo": "0729999024",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE UNIVERSIDAD NACIONAL EXPERIMENTAL FRANCISCO DE MIRANDA (UNEFM)",
+     "monto": 49912761,
+     "pagina_total": 252
+    },
+    {
+     "codigo": "0729999025",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE UNIVERSIDAD NACIONAL EXPERIMENTAL DEL YARACUY (UNEY)",
+     "monto": 233355314,
+     "pagina_total": 253
+    },
+    {
+     "codigo": "0729999026",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE UNIVERSIDAD NACIONAL EXPERIMENTAL POLITÉCNICA DE LA FUERZA ARMADA NACIONAL",
+     "monto": 171311267,
+     "pagina_total": 254
+    },
+    {
+     "codigo": "0729999027",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE UNIVERSIDAD NACIONAL EXPERIMENTAL SUR DEL LAGO \"JESÚS MARÍA SEMPRÚM\" (UNESUR)",
+     "monto": 850585505,
+     "pagina_total": 255
+    },
+    {
+     "codigo": "0729999028",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE UNIVERSIDAD POLITÉCNICA TERRITORIAL DEL ESTADO PORTUGUESA \"JUAN DE JESÚS MONTILLA\"",
+     "monto": 26696726,
+     "pagina_total": 256
+    },
+    {
+     "codigo": "0729999029",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE UNIVERSIDAD POLITÉCNICA TERRITORIAL DEL ESTADO MÉRIDA \"KLÉBER RAMIREZ\"",
+     "monto": 698253735,
+     "pagina_total": 257
+    },
+    {
+     "codigo": "0729999030",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE UNIVERSIDAD POLITÉCNICA TERRITORIAL DEL OESTE DE SUCRE \"CLODOSBALDO RUSSIÁN\"",
+     "monto": 318605380,
+     "pagina_total": 258
+    },
+    {
+     "codigo": "0729999031",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE UNIVERSIDAD POLITÉCNICA TERRITORIAL DEL NORTE DE MONAGAS \"LUDOVICO SILVA\"",
+     "monto": 100159120,
+     "pagina_total": 259
+    },
+    {
+     "codigo": "0729999032",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE FUNDACIÓN PARA EL SERVICIO DE ASISTENCIA MÉDICA HOSPITALARIA PARA ESTUDIANTES DE",
+     "monto": 669122231,
+     "pagina_total": 260
+    },
+    {
+     "codigo": "0729999033",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE FUNDACIÓN GRAN MARISCAL DE AYACUCHO (FUNDAYACUCHO)",
+     "monto": 1669926497,
+     "pagina_total": 261
+    },
+    {
+     "codigo": "0729999034",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE FUNDACIÓN \"DR. SALVADOR ALLENDE\"",
+     "monto": 769495790,
+     "pagina_total": 262
+    },
+    {
+     "codigo": "0729999035",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE FUNDACIÓN INSTITUTO DE ALTOS ESTUDIOS DEL PENSAMIENTO DEL COMANDANTE SUPREMO",
+     "monto": 155633704,
+     "pagina_total": 263
+    },
+    {
+     "codigo": "0729999036",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE UNIVERSIDAD POLITÉCNICA TERRITORIAL DE LOS ALTOS MIRANDINOS \"CECILIO ACOSTA\"",
+     "monto": 299632814,
+     "pagina_total": 264
+    },
+    {
+     "codigo": "0729999037",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE UNIVERSIDAD CAMPESINA DE VENEZUELA \"ARGIMIRO GABALDÓN\"",
+     "monto": 15326240,
+     "pagina_total": 265
+    },
+    {
+     "codigo": "0729999038",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE UNIVERSIDAD TERRITORIAL DELTAICA \"FRANCISCO TAMAYO\"",
+     "monto": 29353004,
+     "pagina_total": 266
+    },
+    {
+     "codigo": "0729999039",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE UNIVERSIDAD POLITÉCNICA TERRITORIAL DE YARACUY \"ARÍSTIDES BASTIDAS\"",
+     "monto": 15506715,
+     "pagina_total": 267
+    },
+    {
+     "codigo": "0729999040",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE UNIVERSIDAD POLITÉCNICA TERRITORIAL DE FALCÓN ALONSO GAMERO",
+     "monto": 557441436,
+     "pagina_total": 268
+    },
+    {
+     "codigo": "0729999041",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE UNIVERSIDAD NACIONAL EXPERIMENTAL INDÍGENA DEL TAUCA",
+     "monto": 173991065,
+     "pagina_total": 269
+    },
+    {
+     "codigo": "0729999042",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE UNIVERSIDAD NACIONAL DEL TURISMO \"UNATUR\"",
+     "monto": 273340939,
+     "pagina_total": 270
+    },
+    {
+     "codigo": "0729999043",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE UNIVERSIDAD NACIONAL EXPERIMENTAL DE LA GRAN CARACAS (UNEXCA)",
+     "monto": 500982414,
+     "pagina_total": 271
+    },
+    {
+     "codigo": "0729999044",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE UNIVERSIDAD NACIONAL EXPERIMENTAL DE LARA MARTIN LUTHER KING",
+     "monto": 16953208,
+     "pagina_total": 272
+    },
+    {
+     "codigo": "0729999045",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE UNIVERSIDAD POPULAR DEL AMBIENTE \"FRUTO VIVAS\"",
+     "monto": 11496210,
+     "pagina_total": 273
+    },
+    {
+     "codigo": "0729999046",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE UNIVERSIDAD NACIONAL EXPERIMENTAL DE LAS TELECOMUNICACIONES E INFORMÁTICA \"UNETI\"",
+     "monto": 234075101,
+     "pagina_total": 274
+    },
+    {
+     "codigo": "0729999047",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE UNIVERSIDAD POLITÉCNICA TERRITORIAL DE LOS VALLES DEL TUY",
+     "monto": 85122301,
+     "pagina_total": 275
+    },
+    {
+     "codigo": "0729999048",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE UNIVERSIDAD NACIONAL EXPERIMENTAL DEL TRANSPORTE",
+     "monto": 739294102,
+     "pagina_total": 276
+    },
+    {
+     "codigo": "0729999049",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE UNIVERSIDAD POLITÉCNICA TERRITORIAL DE LOS LLANOS \"JUANA RAMÍREZ\"",
+     "monto": 55064336,
+     "pagina_total": 277
+    },
+    {
+     "codigo": "0729999050",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE UNIVERSIDAD INTERNACIONAL DE LAS COMUNICACIONES (LAUICOM)",
+     "monto": 305912977,
+     "pagina_total": 278
+    },
+    {
+     "codigo": "0729999051",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE UNIVERSIDAD POLITÉCNICA TERRITORIAL DEL ESTADO BOLIVAR",
+     "monto": 462681668,
+     "pagina_total": 279
+    },
+    {
+     "codigo": "0729999052",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE UNIVERSIDAD BOLIVARIANA DE VENEZUELA (UBV)",
+     "monto": 466211377,
+     "pagina_total": 280
+    },
+    {
+     "codigo": "0729999053",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE UNIVERSIDAD DEPORTIVA DEL SUR",
+     "monto": 91773893,
+     "pagina_total": 281
+    },
+    {
+     "codigo": "0729999054",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE INSTITUTO UNIVERSITARIO LATINOAMERICANO DE AGROECOLOGÍA PAULO FREIRE (IALA)",
+     "monto": 67771276,
+     "pagina_total": 282
+    },
+    {
+     "codigo": "0729999055",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE UNIVERSIDAD NACIONAL EXPERIMENTAL DE LAS ARTES (UNEARTE)",
+     "monto": 27015743,
+     "pagina_total": 283
+    },
+    {
+     "codigo": "0729999056",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE UNIVERSIDAD BOLIVARIANA DE TRABAJADORES \"JESÚS RIVERO\"",
+     "monto": 73419115,
+     "pagina_total": 284
+    },
+    {
+     "codigo": "0729999057",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE UNIVERSIDAD POLITÉCNICA TERRITORIAL DEL ALTO APURE PEDRO CAMEJO",
+     "monto": 61788646,
+     "pagina_total": 285
+    },
+    {
+     "codigo": "0729999058",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE UNIVERSIDAD POLITÉCNICA TERRITORIAL DEL ESTADO BARINAS JOSÉ FÉLIX RIBAS",
+     "monto": 14120744,
+     "pagina_total": 286
+    },
+    {
+     "codigo": "0729999059",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE UNIVERSIDAD POLITÉCNICA TERRITORIAL DE BARLOVENTO ARGELIA LAYA",
+     "monto": 6446657,
+     "pagina_total": 287
+    },
+    {
+     "codigo": "0729999060",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE UNIVERSIDAD POLITÉCNICA TERRITORIAL DEL ESTADO LARA ANDRÉS ELOY BLANCO",
+     "monto": 14361288,
+     "pagina_total": 288
+    },
+    {
+     "codigo": "0729999061",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE UNIVERSIDAD POLITÉCNICA TERRITORIAL DEL NORTE DEL TÁCHIRA MANUELA SÁENZ",
+     "monto": 15730045,
+     "pagina_total": 289
+    },
+    {
+     "codigo": "0729999062",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE UNIVERSIDAD POLITÉCNICA TERRITORIAL DEL ESTADO ARAGUA FEDERICO BRITO FIGUEROA",
+     "monto": 3590195,
+     "pagina_total": 290
+    }
+   ]
+  },
+  {
+   "tipo": "Acción centralizada",
+   "codigo": "0720001000",
+   "numero_proyecto": null,
+   "nombre": "DIRECCIÓN Y COORDINACIÓN DE LOS GASTOS DE LOS TRABAJADORES Y TRABAJADORAS",
+   "ejecutor": null,
+   "monto": 518132879,
+   "porcentaje_del_organo": 0.0008856823471013473,
+   "fuentes": {
+    "ordinarios": 518132879,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 0
+   },
+   "partidas": {
+    "401": 442732944,
+    "403": 75399935
+   },
+   "pagina_total": 295,
+   "acciones_especificas": [
+    {
+     "codigo": "0720001001",
+     "nombre": "ASIGNACIÓN Y CONTROL DE LOS RECURSOS PARA GASTOS DE LOS TRABAJADORES Y TRABAJADORAS",
+     "monto": 518132879,
+     "pagina_total": 302
+    }
+   ]
+  },
+  {
+   "tipo": "Acción centralizada",
+   "codigo": "0720002000",
+   "numero_proyecto": null,
+   "nombre": "GESTIÓN ADMINISTRATIVA",
+   "ejecutor": null,
+   "monto": 423864064607,
+   "porcentaje_del_organo": 0.7245417822501182,
+   "fuentes": {
+    "ordinarios": 347692082244,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 76171982363
+   },
+   "partidas": {
+    "402": 34171285184,
+    "403": 32362011830,
+    "404": 10108617329,
+    "407": 347222150264
+   },
+   "pagina_total": 307,
+   "acciones_especificas": [
+    {
+     "codigo": "0720002001",
+     "nombre": "APOYO INSTITUCIONAL A LAS ACCIONES ESPECÍFICAS DE LOS PROYECTOS DEL ORGANISMO",
+     "monto": 76641914343,
+     "pagina_total": 315
+    },
+    {
+     "codigo": "0720002002",
+     "nombre": "APOYO INSTITUCIONAL AL SECTOR PRIVADO Y AL SECTOR EXTERNO",
+     "monto": 160000000,
+     "pagina_total": 316
+    },
+    {
+     "codigo": "0720002003",
+     "nombre": "APOYO INSTITUCIONAL AL SECTOR PÚBLICO",
+     "monto": 347062150264,
+     "pagina_total": 317
+    }
+   ]
+  },
+  {
+   "tipo": "Acción centralizada",
+   "codigo": "0720003000",
+   "numero_proyecto": null,
+   "nombre": "PREVISIÓN Y PROTECCIÓN SOCIAL",
+   "ejecutor": null,
+   "monto": 184598028,
+   "porcentaje_del_organo": 0.00031554688253883275,
+   "fuentes": {
+    "ordinarios": 184598028,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 0
+   },
+   "partidas": {
+    "407": 184598028
+   },
+   "pagina_total": 318,
+   "acciones_especificas": [
+    {
+     "codigo": "0720003001",
+     "nombre": "ASIGNACIÓN Y CONTROL DE LOS RECURSOS PARA GASTOS DE LOS PENSIONADOS, PENSIONADAS, JUBILADOS Y",
+     "monto": 184598028,
+     "pagina_total": 320
+    }
+   ]
+  }
+ ],
+ "transferencias": {
+  "partida_407_total": 500725706576,
+  "con_receptor_nombrado": 500323272944,
+  "con_receptor_en_otras_partidas": 0,
+  "sin_receptor_nombrado": 402433632,
+  "sin_receptor_detalle": [
+   {
+    "proyecto_o_accion": "0720030000",
+    "partida": "407.01.02.01",
+    "denominacion": "Donaciones corrientes a personas",
+    "monto": 217835604,
+    "pagina": 202
+   },
+   {
+    "proyecto_o_accion": "0720003000",
+    "partida": "407.01.01.01",
+    "denominacion": "Pensiones del personal empleado, obrero y militar",
+    "monto": 112692,
+    "pagina": 318
+   },
+   {
+    "proyecto_o_accion": "0720003000",
+    "partida": "407.01.01.02",
+    "denominacion": "Jubilaciones del personal empleado, obrero y militar",
+    "monto": 727896,
+    "pagina": 318
+   },
+   {
+    "proyecto_o_accion": "0720003000",
+    "partida": "407.01.01.09",
+    "denominacion": "Aguinaldos al personal pensionado",
+    "monto": 978900,
+    "pagina": 318
+   },
+   {
+    "proyecto_o_accion": "0720003000",
+    "partida": "407.01.01.10",
+    "denominacion": "Aportes a caja de ahorro del personal pensionado",
+    "monto": 867120,
+    "pagina": 318
+   },
+   {
+    "proyecto_o_accion": "0720003000",
+    "partida": "407.01.01.12",
+    "denominacion": "Otras subvenciones socio - económicas del personal pensionado",
+    "monto": 38683800,
+    "pagina": 318
+   },
+   {
+    "proyecto_o_accion": "0720003000",
+    "partida": "407.01.01.13",
+    "denominacion": "Aguinaldos al personal jubilado",
+    "monto": 5225520,
+    "pagina": 318
+   },
+   {
+    "proyecto_o_accion": "0720003000",
+    "partida": "407.01.01.14",
+    "denominacion": "Aportes a caja de ahorro del personal jubilado",
+    "monto": 414156,
+    "pagina": 318
+   },
+   {
+    "proyecto_o_accion": "0720003000",
+    "partida": "407.01.01.16",
+    "denominacion": "Otras subvenciones socio - económicas del personal jubilado",
+    "monto": 137587944,
+    "pagina": 318
+   }
+  ],
+  "n_receptores": 73,
+  "n_por_tipo": {
+   "Ente descentralizado": 71,
+   "Sector privado": 2
+  }
+ },
+ "receptores": [
+  {
+   "codigo": "A0011",
+   "tipo": "Ente descentralizado",
+   "nombre": "Servicio Autónomo Oficinas Técnicas del Consejo Nacional de Universidades (CNU)",
+   "monto": 166199222965,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0729999000",
+     "partida": "407.01.03.02",
+     "monto": 125424258519,
+     "pagina": 226
+    },
+    {
+     "proyecto_o_accion": "0720002000",
+     "partida": "407.01.03.02",
+     "monto": 40774964446,
+     "pagina": 308
+    }
+   ],
+   "porcentaje_del_organo": 0.28409646221671514
+  },
+  {
+   "codigo": "A0093",
+   "tipo": "Ente descentralizado",
+   "nombre": "Universidad Central de Venezuela (UCV)",
+   "monto": 26569747357,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0729999000",
+     "partida": "407.01.03.02",
+     "monto": 490848140,
+     "pagina": 226
+    },
+    {
+     "proyecto_o_accion": "0720002000",
+     "partida": "407.01.03.02",
+     "monto": 26078899217,
+     "pagina": 309
+    }
+   ],
+   "porcentaje_del_organo": 0.04541760840666045
+  },
+  {
+   "codigo": "A0090",
+   "tipo": "Ente descentralizado",
+   "nombre": "Universidad Pedagógica Experimental Libertador (UPEL)",
+   "monto": 20801061573,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0720002000",
+     "partida": "407.01.03.02",
+     "monto": 20801061573,
+     "pagina": 308
+    }
+   ],
+   "porcentaje_del_organo": 0.03555677275630733
+  },
+  {
+   "codigo": "A0095",
+   "tipo": "Ente descentralizado",
+   "nombre": "Universidad Nacional Experimental Simón Rodríguez (UNESR)",
+   "monto": 18911955017,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0729999000",
+     "partida": "407.01.03.02",
+     "monto": 4428070668,
+     "pagina": 226
+    },
+    {
+     "proyecto_o_accion": "0720002000",
+     "partida": "407.01.03.02",
+     "monto": 14483884349,
+     "pagina": 309
+    }
+   ],
+   "porcentaje_del_organo": 0.03232758503968952
+  },
+  {
+   "codigo": "A0094",
+   "tipo": "Ente descentralizado",
+   "nombre": "Universidad de Carabobo (UC)",
+   "monto": 18427515908,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0729999000",
+     "partida": "407.01.03.02",
+     "monto": 212952142,
+     "pagina": 226
+    },
+    {
+     "proyecto_o_accion": "0720002000",
+     "partida": "407.01.03.02",
+     "monto": 18214563766,
+     "pagina": 309
+    }
+   ],
+   "porcentaje_del_organo": 0.03149949791286041
+  },
+  {
+   "codigo": "A0196",
+   "tipo": "Ente descentralizado",
+   "nombre": "Universidad Nacional Experimental Politécnica de la Fuerza Armada Nacional (UNEFA)",
+   "monto": 17387632871,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0729999000",
+     "partida": "407.01.03.02",
+     "monto": 171311267,
+     "pagina": 227
+    },
+    {
+     "proyecto_o_accion": "0720002000",
+     "partida": "407.01.03.02",
+     "monto": 17216321604,
+     "pagina": 309
+    }
+   ],
+   "porcentaje_del_organo": 0.02972194993964824
+  },
+  {
+   "codigo": "A0080",
+   "tipo": "Ente descentralizado",
+   "nombre": "Universidad del Zulia (LUZ)",
+   "monto": 17332248989,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0729999000",
+     "partida": "407.01.03.02",
+     "monto": 212425971,
+     "pagina": 226
+    },
+    {
+     "proyecto_o_accion": "0720002000",
+     "partida": "407.01.03.02",
+     "monto": 17119823018,
+     "pagina": 308
+    }
+   ],
+   "porcentaje_del_organo": 0.029627278227835594
+  },
+  {
+   "codigo": "A0083",
+   "tipo": "Ente descentralizado",
+   "nombre": "Universidad de Los Andes (ULA)",
+   "monto": 17125183432,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0729999000",
+     "partida": "407.01.03.02",
+     "monto": 474885782,
+     "pagina": 226
+    },
+    {
+     "proyecto_o_accion": "0720002000",
+     "partida": "407.01.03.02",
+     "monto": 16650297650,
+     "pagina": 308
+    }
+   ],
+   "porcentaje_del_organo": 0.029273325958136823
+  },
+  {
+   "codigo": "A0089",
+   "tipo": "Ente descentralizado",
+   "nombre": "Universidad Centroccidental Lisandro Alvarado (UCLA)",
+   "monto": 15246197051,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0729999000",
+     "partida": "407.01.03.02",
+     "monto": 7779111161,
+     "pagina": 226
+    },
+    {
+     "proyecto_o_accion": "0720002000",
+     "partida": "407.01.03.02",
+     "monto": 7467085890,
+     "pagina": 308
+    }
+   ],
+   "porcentaje_del_organo": 0.02606143739528894
+  },
+  {
+   "codigo": "A0082",
+   "tipo": "Ente descentralizado",
+   "nombre": "Universidad de Oriente (UDO)",
+   "monto": 13944691102,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0729999000",
+     "partida": "407.01.03.02",
+     "monto": 58123466,
+     "pagina": 226
+    },
+    {
+     "proyecto_o_accion": "0720002000",
+     "partida": "407.01.03.02",
+     "monto": 13886567636,
+     "pagina": 308
+    }
+   ],
+   "porcentaje_del_organo": 0.023836678283492282
+  },
+  {
+   "codigo": "A0091",
+   "tipo": "Ente descentralizado",
+   "nombre": "Universidad Nacional Experimental de Los Llanos Occidentales Ezequiel Zamora (UNELLEZ)",
+   "monto": 13004258133,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0729999000",
+     "partida": "407.01.03.02",
+     "monto": 72928430,
+     "pagina": 226
+    },
+    {
+     "proyecto_o_accion": "0720002000",
+     "partida": "407.01.03.02",
+     "monto": 12931329703,
+     "pagina": 308
+    }
+   ],
+   "porcentaje_del_organo": 0.022229127570086563
+  },
+  {
+   "codigo": "A0096",
+   "tipo": "Ente descentralizado",
+   "nombre": "Universidad Nacional Experimental Francisco de Miranda (UNEFM)",
+   "monto": 12407335222,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0729999000",
+     "partida": "407.01.03.02",
+     "monto": 49912761,
+     "pagina": 227
+    },
+    {
+     "proyecto_o_accion": "0720002000",
+     "partida": "407.01.03.02",
+     "monto": 12357422461,
+     "pagina": 309
+    }
+   ],
+   "porcentaje_del_organo": 0.021208763670630088
+  },
+  {
+   "codigo": "A0084",
+   "tipo": "Ente descentralizado",
+   "nombre": "Universidad Nacional Experimental de los Llanos Centrales Rómulo Gallegos (UNERG)",
+   "monto": 10866750306,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0729999000",
+     "partida": "407.01.03.02",
+     "monto": 519987345,
+     "pagina": 226
+    },
+    {
+     "proyecto_o_accion": "0720002000",
+     "partida": "407.01.03.02",
+     "monto": 10346762961,
+     "pagina": 308
+    }
+   ],
+   "porcentaje_del_organo": 0.01857532943085506
+  },
+  {
+   "codigo": "A0942",
+   "tipo": "Ente descentralizado",
+   "nombre": "Universidad Bolivariana de Venezuela (UBV)",
+   "monto": 8942805856,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0729999000",
+     "partida": "407.01.03.02",
+     "monto": 466211377,
+     "pagina": 228
+    },
+    {
+     "proyecto_o_accion": "0720002000",
+     "partida": "407.01.03.02",
+     "monto": 8476594479,
+     "pagina": 310
+    }
+   ],
+   "porcentaje_del_organo": 0.015286590759305498
+  },
+  {
+   "codigo": "A0087",
+   "tipo": "Ente descentralizado",
+   "nombre": "Universidad Nacional Abierta (UNA)",
+   "monto": 7762719535,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0720002000",
+     "partida": "407.01.03.02",
+     "monto": 7762719535,
+     "pagina": 308
+    }
+   ],
+   "porcentaje_del_organo": 0.013269383079718203
+  },
+  {
+   "codigo": "A0085",
+   "tipo": "Ente descentralizado",
+   "nombre": "Universidad Nacional Experimental Rafael María Baralt (UNERMB)",
+   "monto": 7340824938,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0729999000",
+     "partida": "407.01.03.02",
+     "monto": 1782553915,
+     "pagina": 226
+    },
+    {
+     "proyecto_o_accion": "0720002000",
+     "partida": "407.01.03.02",
+     "monto": 5558271023,
+     "pagina": 308
+    }
+   ],
+   "porcentaje_del_organo": 0.0125482078521945
+  },
+  {
+   "codigo": "A0081",
+   "tipo": "Ente descentralizado",
+   "nombre": "Universidad Nacional Experimental Politécnica Antonio José de Sucre (UNEXPO)",
+   "monto": 5347023429,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0729999000",
+     "partida": "407.01.03.02",
+     "monto": 17817865,
+     "pagina": 226
+    },
+    {
+     "proyecto_o_accion": "0720002000",
+     "partida": "407.01.03.02",
+     "monto": 5329205564,
+     "pagina": 308
+    }
+   ],
+   "porcentaje_del_organo": 0.009140057411030683
+  },
+  {
+   "codigo": "A0776",
+   "tipo": "Ente descentralizado",
+   "nombre": "Universidad Nacional Experimental de la Gran Caracas (UNEXCA)",
+   "monto": 5017676480,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0729999000",
+     "partida": "407.01.03.02",
+     "monto": 500982414,
+     "pagina": 227
+    },
+    {
+     "proyecto_o_accion": "0720002000",
+     "partida": "407.01.03.02",
+     "monto": 4516694066,
+     "pagina": 310
+    }
+   ],
+   "porcentaje_del_organo": 0.008577080633019676
+  },
+  {
+   "codigo": "A0086",
+   "tipo": "Ente descentralizado",
+   "nombre": "Universidad Nacional Experimental Simón Bolívar (USB)",
+   "monto": 4942243263,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0729999000",
+     "partida": "407.01.03.02",
+     "monto": 137930043,
+     "pagina": 226
+    },
+    {
+     "proyecto_o_accion": "0720002000",
+     "partida": "407.01.03.02",
+     "monto": 4804313220,
+     "pagina": 308
+    }
+   ],
+   "porcentaje_del_organo": 0.00844813712954831
+  },
+  {
+   "codigo": "A1322",
+   "tipo": "Ente descentralizado",
+   "nombre": "Universidad Nacional Experimental de las Artes (UNEARTE)",
+   "monto": 4857571837,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0729999000",
+     "partida": "407.01.03.02",
+     "monto": 27015743,
+     "pagina": 228
+    },
+    {
+     "proyecto_o_accion": "0720002000",
+     "partida": "407.01.03.02",
+     "monto": 4830556094,
+     "pagina": 310
+    }
+   ],
+   "porcentaje_del_organo": 0.008303402081162974
+  },
+  {
+   "codigo": "A0258",
+   "tipo": "Ente descentralizado",
+   "nombre": "Universidad Politécnica Territorial del Estado Mérida \"Kléber Ramirez\"",
+   "monto": 3774963857,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0729999000",
+     "partida": "407.01.03.02",
+     "monto": 698253735,
+     "pagina": 227
+    },
+    {
+     "proyecto_o_accion": "0720002000",
+     "partida": "407.01.03.02",
+     "monto": 3076710122,
+     "pagina": 309
+    }
+   ],
+   "porcentaje_del_organo": 0.006452821244510358
+  },
+  {
+   "codigo": "A0030",
+   "tipo": "Ente descentralizado",
+   "nombre": "Universidad Politécnica Territorial Agro Industrial del Estado Táchira",
+   "monto": 3754298686,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0729999000",
+     "partida": "407.01.03.02",
+     "monto": 58573285,
+     "pagina": 226
+    },
+    {
+     "proyecto_o_accion": "0720002000",
+     "partida": "407.01.03.02",
+     "monto": 3695725401,
+     "pagina": 308
+    }
+   ],
+   "porcentaje_del_organo": 0.006417496759428741
+  },
+  {
+   "codigo": "A0761",
+   "tipo": "Ente descentralizado",
+   "nombre": "Universidad Politécnica Territorial de Falcón Alonso Gamero",
+   "monto": 3725916284,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0729999000",
+     "partida": "407.01.03.02",
+     "monto": 557441436,
+     "pagina": 227
+    },
+    {
+     "proyecto_o_accion": "0720002000",
+     "partida": "407.01.03.02",
+     "monto": 3168474848,
+     "pagina": 309
+    }
+   ],
+   "porcentaje_del_organo": 0.006368980648140359
+  },
+  {
+   "codigo": "A0040",
+   "tipo": "Ente descentralizado",
+   "nombre": "Universidad Politécnica Territorial \"José Antonio Anzoátegui\"",
+   "monto": 3551921380,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0729999000",
+     "partida": "407.01.03.02",
+     "monto": 124549788,
+     "pagina": 226
+    },
+    {
+     "proyecto_o_accion": "0720002000",
+     "partida": "407.01.03.02",
+     "monto": 3427371592,
+     "pagina": 308
+    }
+   ],
+   "porcentaje_del_organo": 0.006071558459346211
+  },
+  {
+   "codigo": "A0088",
+   "tipo": "Ente descentralizado",
+   "nombre": "Universidad Nacional Experimental de Guayana (UNEG)",
+   "monto": 3485673268,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0729999000",
+     "partida": "407.01.03.02",
+     "monto": 142663025,
+     "pagina": 226
+    },
+    {
+     "proyecto_o_accion": "0720002000",
+     "partida": "407.01.03.02",
+     "monto": 3343010243,
+     "pagina": 308
+    }
+   ],
+   "porcentaje_del_organo": 0.005958315726245706
+  },
+  {
+   "codigo": "A0092",
+   "tipo": "Ente descentralizado",
+   "nombre": "Universidad Nacional Experimental del Táchira (UNET)",
+   "monto": 3351145100,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0729999000",
+     "partida": "407.01.03.02",
+     "monto": 190503566,
+     "pagina": 226
+    },
+    {
+     "proyecto_o_accion": "0720002000",
+     "partida": "407.01.03.02",
+     "monto": 3160641534,
+     "pagina": 309
+    }
+   ],
+   "porcentaje_del_organo": 0.0057283569098597565
+  },
+  {
+   "codigo": "A0208",
+   "tipo": "Ente descentralizado",
+   "nombre": "Universidad Nacional Experimental Sur del Lago \"Jesús María Semprúm\" (UNESUR)",
+   "monto": 3038555858,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0729999000",
+     "partida": "407.01.03.02",
+     "monto": 850585505,
+     "pagina": 227
+    },
+    {
+     "proyecto_o_accion": "0720002000",
+     "partida": "407.01.03.02",
+     "monto": 2187970353,
+     "pagina": 309
+    }
+   ],
+   "porcentaje_del_organo": 0.005194025303520621
+  },
+  {
+   "codigo": "A1367",
+   "tipo": "Ente descentralizado",
+   "nombre": "Universidad Politécnica Territorial del Estado Lara Andrés Eloy Blanco",
+   "monto": 2840102818,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0729999000",
+     "partida": "407.01.03.02",
+     "monto": 14361288,
+     "pagina": 228
+    },
+    {
+     "proyecto_o_accion": "0720002000",
+     "partida": "407.01.03.02",
+     "monto": 2825741530,
+     "pagina": 310
+    }
+   ],
+   "porcentaje_del_organo": 0.004854795037732764
+  },
+  {
+   "codigo": "A0260",
+   "tipo": "Ente descentralizado",
+   "nombre": "Universidad Politécnica Territorial de Paria \"Luis Mariano Rivera\"",
+   "monto": 2838540926,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0720002000",
+     "partida": "407.01.03.02",
+     "monto": 2838540926,
+     "pagina": 309
+    }
+   ],
+   "porcentaje_del_organo": 0.004852125181739165
+  },
+  {
+   "codigo": "A0042",
+   "tipo": "Ente descentralizado",
+   "nombre": "Universidad Politécnica Territorial del Zulia",
+   "monto": 2785360339,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0729999000",
+     "partida": "407.01.03.02",
+     "monto": 211941829,
+     "pagina": 226
+    },
+    {
+     "proyecto_o_accion": "0720002000",
+     "partida": "407.01.03.02",
+     "monto": 2573418510,
+     "pagina": 308
+    }
+   ],
+   "porcentaje_del_organo": 0.0047612197228821766
+  },
+  {
+   "codigo": "A0033",
+   "tipo": "Ente descentralizado",
+   "nombre": "Universidad Politécnica Territorial de Maracaibo",
+   "monto": 2760486375,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0729999000",
+     "partida": "407.01.03.02",
+     "monto": 13460171,
+     "pagina": 226
+    },
+    {
+     "proyecto_o_accion": "0720002000",
+     "partida": "407.01.03.02",
+     "monto": 2747026204,
+     "pagina": 308
+    }
+   ],
+   "porcentaje_del_organo": 0.00471870084073798
+  },
+  {
+   "codigo": "A0259",
+   "tipo": "Ente descentralizado",
+   "nombre": "Universidad Politécnica Territorial del Oeste de Sucre \"Clodosbaldo Russián\"",
+   "monto": 2752702426,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0729999000",
+     "partida": "407.01.03.02",
+     "monto": 318605380,
+     "pagina": 227
+    },
+    {
+     "proyecto_o_accion": "0720002000",
+     "partida": "407.01.03.02",
+     "monto": 2434097046,
+     "pagina": 309
+    }
+   ],
+   "porcentaje_del_organo": 0.00470539516858426
+  },
+  {
+   "codigo": "A0588",
+   "tipo": "Ente descentralizado",
+   "nombre": "Universidad Territorial Deltaica \"Francisco Tamayo\"",
+   "monto": 2407884069,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0729999000",
+     "partida": "407.01.03.02",
+     "monto": 29353004,
+     "pagina": 227
+    },
+    {
+     "proyecto_o_accion": "0720002000",
+     "partida": "407.01.03.02",
+     "monto": 2378531065,
+     "pagina": 309
+    }
+   ],
+   "porcentaje_del_organo": 0.004115971983665338
+  },
+  {
+   "codigo": "A0333",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fundación Gran Mariscal de Ayacucho (FUNDAYACUCHO)",
+   "monto": 2381522499,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0729999000",
+     "partida": "407.01.03.02",
+     "monto": 1669926497,
+     "pagina": 227
+    },
+    {
+     "proyecto_o_accion": "0720002000",
+     "partida": "407.01.03.02",
+     "monto": 711596002,
+     "pagina": 309
+    }
+   ],
+   "porcentaje_del_organo": 0.004070910228009263
+  },
+  {
+   "codigo": "A0466",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fundación \"Dr. Salvador Allende\"",
+   "monto": 2327742545,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0729999000",
+     "partida": "407.01.03.02",
+     "monto": 769495790,
+     "pagina": 227
+    },
+    {
+     "proyecto_o_accion": "0720002000",
+     "partida": "407.01.03.02",
+     "monto": 1558246755,
+     "pagina": 309
+    }
+   ],
+   "porcentaje_del_organo": 0.0039789802273931035
+  },
+  {
+   "codigo": "A0779",
+   "tipo": "Ente descentralizado",
+   "nombre": "Universidad Popular del Ambiente \"Fruto Vivas\"",
+   "monto": 2291406112,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0729999000",
+     "partida": "407.01.03.02",
+     "monto": 11496210,
+     "pagina": 227
+    },
+    {
+     "proyecto_o_accion": "0720002000",
+     "partida": "407.01.03.02",
+     "monto": 2279909902,
+     "pagina": 310
+    }
+   ],
+   "porcentaje_del_organo": 0.003916867710374606
+  },
+  {
+   "codigo": "A0866",
+   "tipo": "Ente descentralizado",
+   "nombre": "Universidad Nacional Experimental del Transporte",
+   "monto": 2244297093,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0729999000",
+     "partida": "407.01.03.02",
+     "monto": 739294102,
+     "pagina": 227
+    },
+    {
+     "proyecto_o_accion": "0720002000",
+     "partida": "407.01.03.02",
+     "monto": 1505002991,
+     "pagina": 310
+    }
+   ],
+   "porcentaje_del_organo": 0.00383634082584628
+  },
+  {
+   "codigo": "A0039",
+   "tipo": "Ente descentralizado",
+   "nombre": "Universidad Politécnica Territorial del Estado Trujillo \"Mario Briceño Iragorry\"",
+   "monto": 2203834362,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0729999000",
+     "partida": "407.01.03.02",
+     "monto": 148799131,
+     "pagina": 226
+    },
+    {
+     "proyecto_o_accion": "0720002000",
+     "partida": "407.01.03.02",
+     "monto": 2055035231,
+     "pagina": 308
+    }
+   ],
+   "porcentaje_del_organo": 0.0037671749264897745
+  },
+  {
+   "codigo": "A0731",
+   "tipo": "Ente descentralizado",
+   "nombre": "Universidad de las Ciencias de la Salud \"Hugo Chávez Frías\"",
+   "monto": 2171531751,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0720002000",
+     "partida": "407.01.03.02",
+     "monto": 2171531751,
+     "pagina": 309
+    }
+   ],
+   "porcentaje_del_organo": 0.0037119577158329273
+  },
+  {
+   "codigo": "A0307",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fundación para el Servicio de Asistencia Médica Hospitalaria para estudiantes de Educación Superior (FAMES)",
+   "monto": 2170509935,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0729999000",
+     "partida": "407.01.03.02",
+     "monto": 669122231,
+     "pagina": 227
+    },
+    {
+     "proyecto_o_accion": "0720002000",
+     "partida": "407.01.03.02",
+     "monto": 1501387704,
+     "pagina": 309
+    }
+   ],
+   "porcentaje_del_organo": 0.00371021105116472
+  },
+  {
+   "codigo": "A0565",
+   "tipo": "Ente descentralizado",
+   "nombre": "Universidad Politécnica Territorial de los Altos Mirandinos \"Cecilio Acosta\"",
+   "monto": 2151904382,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0729999000",
+     "partida": "407.01.03.02",
+     "monto": 299632814,
+     "pagina": 227
+    },
+    {
+     "proyecto_o_accion": "0720002000",
+     "partida": "407.01.03.02",
+     "monto": 1852271568,
+     "pagina": 309
+    }
+   ],
+   "porcentaje_del_organo": 0.0036784072214560894
+  },
+  {
+   "codigo": "A0272",
+   "tipo": "Ente descentralizado",
+   "nombre": "Universidad Politécnica Territorial del Norte de Monagas \"Ludovico Silva\"",
+   "monto": 1954724368,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0729999000",
+     "partida": "407.01.03.02",
+     "monto": 100159120,
+     "pagina": 227
+    },
+    {
+     "proyecto_o_accion": "0720002000",
+     "partida": "407.01.03.02",
+     "monto": 1854565248,
+     "pagina": 309
+    }
+   ],
+   "porcentaje_del_organo": 0.0033413530319245342
+  },
+  {
+   "codigo": "A0257",
+   "tipo": "Ente descentralizado",
+   "nombre": "Universidad Politécnica Territorial del Estado Portuguesa \"Juan de Jesús Montilla\"",
+   "monto": 1711309877,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0729999000",
+     "partida": "407.01.03.02",
+     "monto": 26696726,
+     "pagina": 227
+    },
+    {
+     "proyecto_o_accion": "0720002000",
+     "partida": "407.01.03.02",
+     "monto": 1684613151,
+     "pagina": 309
+    }
+   ],
+   "porcentaje_del_organo": 0.0029252668763355546
+  },
+  {
+   "codigo": "A0728",
+   "tipo": "Ente descentralizado",
+   "nombre": "Universidad Politécnica Territorial de Yaracuy \"Arístides Bastidas\"",
+   "monto": 1677709379,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0729999000",
+     "partida": "407.01.03.02",
+     "monto": 15506715,
+     "pagina": 227
+    },
+    {
+     "proyecto_o_accion": "0720002000",
+     "partida": "407.01.03.02",
+     "monto": 1662202664,
+     "pagina": 309
+    }
+   ],
+   "porcentaje_del_organo": 0.0028678310927005733
+  },
+  {
+   "codigo": "A0882",
+   "tipo": "Ente descentralizado",
+   "nombre": "Universidad Politécnica Territorial de los Llanos \"Juana Ramírez\"",
+   "monto": 1628134851,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0729999000",
+     "partida": "407.01.03.02",
+     "monto": 55064336,
+     "pagina": 227
+    },
+    {
+     "proyecto_o_accion": "0720002000",
+     "partida": "407.01.03.02",
+     "monto": 1573070515,
+     "pagina": 310
+    }
+   ],
+   "porcentaje_del_organo": 0.002783089733688146
+  },
+  {
+   "codigo": "A0772",
+   "tipo": "Ente descentralizado",
+   "nombre": "Universidad Nacional del Turismo \"UNATUR\"",
+   "monto": 1584161312,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0729999000",
+     "partida": "407.01.03.02",
+     "monto": 273340939,
+     "pagina": 227
+    },
+    {
+     "proyecto_o_accion": "0720002000",
+     "partida": "407.01.03.02",
+     "monto": 1310820373,
+     "pagina": 309
+    }
+   ],
+   "porcentaje_del_organo": 0.0027079225539734754
+  },
+  {
+   "codigo": "A0038",
+   "tipo": "Ente descentralizado",
+   "nombre": "Universidad Politécnica Territorial de Valencia",
+   "monto": 1420329941,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0729999000",
+     "partida": "407.01.03.02",
+     "monto": 109755585,
+     "pagina": 226
+    },
+    {
+     "proyecto_o_accion": "0720002000",
+     "partida": "407.01.03.02",
+     "monto": 1310574356,
+     "pagina": 308
+    }
+   ],
+   "porcentaje_del_organo": 0.0024278736339432305
+  },
+  {
+   "codigo": "A0036",
+   "tipo": "Ente descentralizado",
+   "nombre": "Universidad Politécnica Territorial de Puerto Cabello",
+   "monto": 1353041114,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0729999000",
+     "partida": "407.01.03.02",
+     "monto": 129108117,
+     "pagina": 226
+    },
+    {
+     "proyecto_o_accion": "0720002000",
+     "partida": "407.01.03.02",
+     "monto": 1223932997,
+     "pagina": 308
+    }
+   ],
+   "porcentaje_del_organo": 0.0023128519307344356
+  },
+  {
+   "codigo": "A0925",
+   "tipo": "Ente descentralizado",
+   "nombre": "Universidad Politécnica Territorial del Estado Bolivar",
+   "monto": 1325209716,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0729999000",
+     "partida": "407.01.03.02",
+     "monto": 462681668,
+     "pagina": 228
+    },
+    {
+     "proyecto_o_accion": "0720002000",
+     "partida": "407.01.03.02",
+     "monto": 862528048,
+     "pagina": 310
+    }
+   ],
+   "porcentaje_del_organo": 0.002265277690799448
+  },
+  {
+   "codigo": "A0787",
+   "tipo": "Ente descentralizado",
+   "nombre": "Universidad Politécnica Territorial de los Valles del Tuy",
+   "monto": 1311647372,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0729999000",
+     "partida": "407.01.03.02",
+     "monto": 85122301,
+     "pagina": 227
+    },
+    {
+     "proyecto_o_accion": "0720002000",
+     "partida": "407.01.03.02",
+     "monto": 1226525071,
+     "pagina": 310
+    }
+   ],
+   "porcentaje_del_organo": 0.0022420945863238185
+  },
+  {
+   "codigo": "A0912",
+   "tipo": "Ente descentralizado",
+   "nombre": "Universidad Nacional Experimental Marítima del Caribe (UNEMC)",
+   "monto": 1275130891,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0720002000",
+     "partida": "407.01.03.02",
+     "monto": 1275130891,
+     "pagina": 310
+    }
+   ],
+   "porcentaje_del_organo": 0.0021796743001177353
+  },
+  {
+   "codigo": "A0048",
+   "tipo": "Ente descentralizado",
+   "nombre": "Universidad Politécnica Territorial de Caracas \" Mariscal Sucre \"",
+   "monto": 1180369756,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0729999000",
+     "partida": "407.01.03.02",
+     "monto": 28413197,
+     "pagina": 226
+    },
+    {
+     "proyecto_o_accion": "0720002000",
+     "partida": "407.01.03.02",
+     "monto": 1151956559,
+     "pagina": 308
+    }
+   ],
+   "porcentaje_del_organo": 0.002017692175719898
+  },
+  {
+   "codigo": "A1369",
+   "tipo": "Ente descentralizado",
+   "nombre": "Universidad Politécnica Territorial del Estado Aragua Federico Brito Figueroa",
+   "monto": 1159764739,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0729999000",
+     "partida": "407.01.03.02",
+     "monto": 3590195,
+     "pagina": 228
+    },
+    {
+     "proyecto_o_accion": "0720002000",
+     "partida": "407.01.03.02",
+     "monto": 1156174544,
+     "pagina": 310
+    }
+   ],
+   "porcentaje_del_organo": 0.001982470516260948
+  },
+  {
+   "codigo": "A0186",
+   "tipo": "Ente descentralizado",
+   "nombre": "Universidad Nacional Experimental del Yaracuy (UNEY)",
+   "monto": 1062682264,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0729999000",
+     "partida": "407.01.03.02",
+     "monto": 233355314,
+     "pagina": 227
+    },
+    {
+     "proyecto_o_accion": "0720002000",
+     "partida": "407.01.03.02",
+     "monto": 829326950,
+     "pagina": 309
+    }
+   ],
+   "porcentaje_del_organo": 0.0018165203559731896
+  },
+  {
+   "codigo": "A0778",
+   "tipo": "Ente descentralizado",
+   "nombre": "Universidad Nacional Experimental de Lara Martin Luther King",
+   "monto": 978704506,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0729999000",
+     "partida": "407.01.03.02",
+     "monto": 16953208,
+     "pagina": 227
+    },
+    {
+     "proyecto_o_accion": "0720002000",
+     "partida": "407.01.03.02",
+     "monto": 961751298,
+     "pagina": 310
+    }
+   ],
+   "porcentaje_del_organo": 0.001672971044929084
+  },
+  {
+   "codigo": "A1365",
+   "tipo": "Ente descentralizado",
+   "nombre": "Universidad Politécnica Territorial del Estado Barinas José Félix Ribas",
+   "monto": 963502528,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0729999000",
+     "partida": "407.01.03.02",
+     "monto": 14120744,
+     "pagina": 228
+    },
+    {
+     "proyecto_o_accion": "0720002000",
+     "partida": "407.01.03.02",
+     "monto": 949381784,
+     "pagina": 310
+    }
+   ],
+   "porcentaje_del_organo": 0.0016469851943850906
+  },
+  {
+   "codigo": "A0952",
+   "tipo": "Ente descentralizado",
+   "nombre": "Universidad Deportiva del Sur",
+   "monto": 858282006,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0729999000",
+     "partida": "407.01.03.02",
+     "monto": 91773893,
+     "pagina": 228
+    },
+    {
+     "proyecto_o_accion": "0720002000",
+     "partida": "407.01.03.02",
+     "monto": 766508113,
+     "pagina": 310
+    }
+   ],
+   "porcentaje_del_organo": 0.0014671240763876184
+  },
+  {
+   "codigo": "A1366",
+   "tipo": "Ente descentralizado",
+   "nombre": "Universidad Politécnica Territorial de Barlovento Argelia Laya",
+   "monto": 855714758,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0729999000",
+     "partida": "407.01.03.02",
+     "monto": 6446657,
+     "pagina": 228
+    },
+    {
+     "proyecto_o_accion": "0720002000",
+     "partida": "407.01.03.02",
+     "monto": 849268101,
+     "pagina": 310
+    }
+   ],
+   "porcentaje_del_organo": 0.0014627356920051805
+  },
+  {
+   "codigo": "A1364",
+   "tipo": "Ente descentralizado",
+   "nombre": "Universidad Politécnica Territorial del Alto Apure Pedro Camejo",
+   "monto": 759595245,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0729999000",
+     "partida": "407.01.03.02",
+     "monto": 61788646,
+     "pagina": 228
+    },
+    {
+     "proyecto_o_accion": "0720002000",
+     "partida": "407.01.03.02",
+     "monto": 697806599,
+     "pagina": 310
+    }
+   ],
+   "porcentaje_del_organo": 0.001298431592947845
+  },
+  {
+   "codigo": "A0783",
+   "tipo": "Ente descentralizado",
+   "nombre": "Universidad Nacional Experimental de las Telecomunicaciones e Informática \"UNETI\"",
+   "monto": 757894587,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0729999000",
+     "partida": "407.01.03.02",
+     "monto": 234075101,
+     "pagina": 227
+    },
+    {
+     "proyecto_o_accion": "0720002000",
+     "partida": "407.01.03.02",
+     "monto": 523819486,
+     "pagina": 310
+    }
+   ],
+   "porcentaje_del_organo": 0.0012955245341023153
+  },
+  {
+   "codigo": "A1368",
+   "tipo": "Ente descentralizado",
+   "nombre": "Universidad Politécnica Territorial del Norte del Táchira Manuela Sáenz",
+   "monto": 736816496,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0729999000",
+     "partida": "407.01.03.02",
+     "monto": 15730045,
+     "pagina": 228
+    },
+    {
+     "proyecto_o_accion": "0720002000",
+     "partida": "407.01.03.02",
+     "monto": 721086451,
+     "pagina": 310
+    }
+   ],
+   "porcentaje_del_organo": 0.0012594942147268568
+  },
+  {
+   "codigo": "A0894",
+   "tipo": "Ente descentralizado",
+   "nombre": "Universidad Internacional de las Comunicaciones (LAUICOM)",
+   "monto": 624793706,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0729999000",
+     "partida": "407.01.03.02",
+     "monto": 305912977,
+     "pagina": 228
+    },
+    {
+     "proyecto_o_accion": "0720002000",
+     "partida": "407.01.03.02",
+     "monto": 318880729,
+     "pagina": 310
+    }
+   ],
+   "porcentaje_del_organo": 0.0010680054835590334
+  },
+  {
+   "codigo": "A0770",
+   "tipo": "Ente descentralizado",
+   "nombre": "Universidad Nacional Experimental Indígena del Tauca",
+   "monto": 617698862,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0729999000",
+     "partida": "407.01.03.02",
+     "monto": 173991065,
+     "pagina": 227
+    },
+    {
+     "proyecto_o_accion": "0720002000",
+     "partida": "407.01.03.02",
+     "monto": 443707797,
+     "pagina": 309
+    }
+   ],
+   "porcentaje_del_organo": 0.0010558777488776025
+  },
+  {
+   "codigo": "A0555",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fundación Instituto de Altos Estudios del Pensamiento del Comandante Supremo Hugo Rafael Chávez Frías",
+   "monto": 545370313,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0729999000",
+     "partida": "407.01.03.02",
+     "monto": 155633704,
+     "pagina": 227
+    },
+    {
+     "proyecto_o_accion": "0720002000",
+     "partida": "407.01.03.02",
+     "monto": 389736609,
+     "pagina": 309
+    }
+   ],
+   "porcentaje_del_organo": 0.0009322412810194128
+  },
+  {
+   "codigo": "A1315",
+   "tipo": "Ente descentralizado",
+   "nombre": "Instituto Universitario Latinoamericano de Agroecología Paulo Freire (IALA)",
+   "monto": 467494241,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0729999000",
+     "partida": "407.01.03.02",
+     "monto": 67771276,
+     "pagina": 228
+    },
+    {
+     "proyecto_o_accion": "0720002000",
+     "partida": "407.01.03.02",
+     "monto": 399722965,
+     "pagina": 310
+    }
+   ],
+   "porcentaje_del_organo": 0.0007991220271995959
+  },
+  {
+   "codigo": "A0577",
+   "tipo": "Ente descentralizado",
+   "nombre": "Universidad Campesina de Venezuela \"Argimiro Gabaldón\"",
+   "monto": 435048134,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0729999000",
+     "partida": "407.01.03.02",
+     "monto": 15326240,
+     "pagina": 227
+    },
+    {
+     "proyecto_o_accion": "0720002000",
+     "partida": "407.01.03.02",
+     "monto": 419721894,
+     "pagina": 309
+    }
+   ],
+   "porcentaje_del_organo": 0.0007436595283565888
+  },
+  {
+   "codigo": "A0415",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fundación Misión Sucre",
+   "monto": 402393898,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0720002000",
+     "partida": "407.01.03.02",
+     "monto": 402393898,
+     "pagina": 309
+    }
+   ],
+   "porcentaje_del_organo": 0.0006878412594231453
+  },
+  {
+   "codigo": "A0803",
+   "tipo": "Ente descentralizado",
+   "nombre": "Universidad Nacional de las Comunas (UNACOM)",
+   "monto": 326182130,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0720002000",
+     "partida": "407.01.03.02",
+     "monto": 326182130,
+     "pagina": 310
+    }
+   ],
+   "porcentaje_del_organo": 0.0005575669219032842
+  },
+  {
+   "codigo": "A1350",
+   "tipo": "Ente descentralizado",
+   "nombre": "Universidad Bolivariana de Trabajadores \"Jesús Rivero\"",
+   "monto": 277709126,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0729999000",
+     "partida": "407.01.03.02",
+     "monto": 73419115,
+     "pagina": 228
+    },
+    {
+     "proyecto_o_accion": "0720002000",
+     "partida": "407.01.03.02",
+     "monto": 204290011,
+     "pagina": 310
+    }
+   ],
+   "porcentaje_del_organo": 0.0004747084782611215
+  },
+  {
+   "codigo": "A0427",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fundación Centro Internacional Miranda",
+   "monto": 244358827,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0720002000",
+     "partida": "407.01.03.02",
+     "monto": 244358827,
+     "pagina": 309
+    }
+   ],
+   "porcentaje_del_organo": 0.0004177003780381443
+  },
+  {
+   "codigo": "A0869",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fundación Venezolana de Investigación, Desarrollo e Innovación para el Transporte (FUVIDIT)",
+   "monto": 222532672,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0720002000",
+     "partida": "407.01.03.02",
+     "monto": 222532672,
+     "pagina": 310
+    }
+   ],
+   "porcentaje_del_organo": 0.00038039133826844884
+  },
+  {
+   "codigo": "S0397",
+   "tipo": "Sector privado",
+   "nombre": "Fe y Alegría - Instituto Universitario Jesús Obrero",
+   "monto": 80000000,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0720002000",
+     "partida": "407.01.01.70",
+     "monto": 80000000,
+     "pagina": 308
+    }
+   ],
+   "porcentaje_del_organo": 0.00013674983896960492
+  },
+  {
+   "codigo": "S0622",
+   "tipo": "Sector privado",
+   "nombre": "Fundación La Salle de Ciencias Naturales",
+   "monto": 80000000,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0720002000",
+     "partida": "407.01.01.70",
+     "monto": 80000000,
+     "pagina": 308
+    }
+   ],
+   "porcentaje_del_organo": 0.00013674983896960492
+  }
+ ]
+}

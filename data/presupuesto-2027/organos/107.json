@@ -1,0 +1,583 @@
+{
+ "codigo": "107",
+ "nombre": "Ministerio del Poder Popular para el Deporte",
+ "tipo": "Ministerio",
+ "poder": "Ejecutivo",
+ "vicepresidencia": "Vicepresidencia Sectorial del Socialismo Social y Territorial",
+ "ejercicio": 2027,
+ "moneda": "VES",
+ "unidad": "bolívares",
+ "total": 58755709829,
+ "porcentaje_del_presupuesto_nacional": 0.0022620019140754287,
+ "fuentes_de_financiamiento": {
+  "ordinarios": 24538508029,
+  "endeudamiento": 0,
+  "deuda": 0,
+  "gestion_fiscal": 0,
+  "otras_fuentes": 34217201800
+ },
+ "fuente": {
+  "documento": "Distribución General del Presupuesto de Egresos para el Ejercicio Económico Financiero 2027",
+  "tomo": "Tomo II",
+  "paginas": [
+   1152,
+   1218
+  ],
+  "pagina_total": 1159
+ },
+ "verificacion": {
+  "suma_proyectos_y_acciones": 58755709829,
+  "diferencia_proyectos": 0,
+  "suma_partidas": 58755709829,
+  "diferencia_partidas": 0,
+  "cuadra": true
+ },
+ "partidas": [
+  {
+   "codigo": "401",
+   "nombre": "Gastos de personal",
+   "monto": 402996545,
+   "porcentaje": 0.006858849057782864
+  },
+  {
+   "codigo": "402",
+   "nombre": "Materiales, suministros y mercancías",
+   "monto": 3400437310,
+   "porcentaje": 0.05787415929271353
+  },
+  {
+   "codigo": "403",
+   "nombre": "Servicios no personales",
+   "monto": 5715628766,
+   "porcentaje": 0.09727784384929586
+  },
+  {
+   "codigo": "404",
+   "nombre": "Activos reales",
+   "monto": 48037208,
+   "porcentaje": 0.0008175751452889489
+  },
+  {
+   "codigo": "407",
+   "nombre": "Transferencias y donaciones",
+   "monto": 49188610000,
+   "porcentaje": 0.8371715726549188
+  }
+ ],
+ "proyectos_y_acciones": [
+  {
+   "tipo": "Proyecto",
+   "codigo": "1070027000",
+   "numero_proyecto": "1306",
+   "nombre": "FORMACIÓN E INNOVACIÓN PARA EL DESARROLLO PROFESIONAL Y TÉCNICO DEL ECOSISTEMA DEPORTIVO",
+   "ejecutor": "DESPACHO DEL VICEMINISTRO DE FORMACION E INNOVACION DE LA ACTIVIDAD FISICA Y EL DEPORTE",
+   "monto": 857154542,
+   "porcentaje_del_organo": 0.014588446714278908,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 857154542
+   },
+   "partidas": {
+    "402": 121146717,
+    "403": 736007825
+   },
+   "pagina_total": 1161,
+   "acciones_especificas": [
+    {
+     "codigo": "1070027001",
+     "nombre": "PLANIFICACIÓN Y CERTIFICACIÓN DE SABERES, CURSOS DE FORMACIÓN, CAPACITACIÓN Y ACTUALIZACIÓN EN MATERIA DE ACTIVIDAD FÍSICA, DEPORTE Y EDUCCIÓN FÍSICA",
+     "monto": 421655964,
+     "pagina_total": 1163
+    },
+    {
+     "codigo": "1070027002",
+     "nombre": "APLICACIÓN DE LAS CIENCIAS DEL DEPORTE A LOS PROCESOS DE PREPARACIÓN DE ATLETAS DE ALTO RENDIMIENTO Y EL DESARROLLO DE LA ACTIVIDAD FÍSICA Y",
+     "monto": 254451971,
+     "pagina_total": 1165
+    },
+    {
+     "codigo": "1070027003",
+     "nombre": "DESARROLLO Y ORGANIZACIÓN DE PROYECTOS RELACIONADAS A LA INVESTIGACIÓN CIENTÍFICA EN MATERIA DE ACTIVIDAD FÍSICA Y DEPORTE, CON MIRAS A LA",
+     "monto": 181046607,
+     "pagina_total": 1166
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "1070028000",
+   "numero_proyecto": "1379",
+   "nombre": "ATENCIÓN Y FORTALECIMIENTO DE LA RESERVA DEPORTIVA NACIONAL EN CATEGORÍAS MENORES",
+   "ejecutor": "DIRECCION GENERAL DE DESARROLLO DE TALENTO DEPORTIVO",
+   "monto": 3211128372,
+   "porcentaje_del_organo": 0.05465219263532897,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 3211128372
+   },
+   "partidas": {
+    "402": 1198138641,
+    "403": 1966489731,
+    "404": 46500000
+   },
+   "pagina_total": 1168,
+   "acciones_especificas": [
+    {
+     "codigo": "1070028001",
+     "nombre": "1. DESARROLLAR EL PROGRAMA DE ASISTENCIA Y DESARROLLO CONTINUO DEL TALENTO DEPORTIVO MATRICULADO EN LOS COMPLEJOS EDUCATIVOS DE TALENTO",
+     "monto": 567233457,
+     "pagina_total": 1170
+    },
+    {
+     "codigo": "1070028002",
+     "nombre": "2. COORDINAR LA PARTICIPACIÓN DE LOS ATLETAS DE LA SELECCIÓN DE VENEZUELA EN LOS JUEGOS SUDAMERICANOS ESCOLARES, Y JUEGOS CENTROAMAERICANOS",
+     "monto": 524185467,
+     "pagina_total": 1171
+    },
+    {
+     "codigo": "1070028003",
+     "nombre": "3. APOYAR, ASESORAR Y DOTAR A LOS 32 COMPLEJOS EDUCATIVOS DE TALENTO DEPORTIVO DEL PAÍS PARA LA ATENCIÓN Y EL DESARROLLO DE LOS ESTUDIANTES",
+     "monto": 875263040,
+     "pagina_total": 1172
+    },
+    {
+     "codigo": "1070028004",
+     "nombre": "4. SUPERVISAR, CONCENTRAR Y PREPARAR A LOS ATLETAS QUE PARTICIPAN EN LOS EVENTOS DEPORTIVOS INTERNACIONALES DE CATEGORÍAS MENORE",
+     "monto": 631776505,
+     "pagina_total": 1173
+    },
+    {
+     "codigo": "1070028005",
+     "nombre": "5. EVALUAR, CAPTAR Y SELECCIONAR A ESTUDIANTES-ATLETAS CON POTENCIALIDADES QUE PARTICIPA EN LOS JUEGOS ESTUDIANTES, JUEGOS COMUNALES Y JUEGOS",
+     "monto": 612669903,
+     "pagina_total": 1174
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "1070029000",
+   "numero_proyecto": "1516",
+   "nombre": "PLAN ESTRATÉGICO DE DEPORTE DE ALTO RENDIMIENTO, CON MIRAS A LOS PRÓXIMOS JUEGO OLÍMPICOS, PARALÍMPICOS MUNDIALES Y SORDOLIMPICOS 2028",
+   "ejecutor": "DESPACHO DEL VICEMINISTRO DE DEPORTE DE ALTO RENDIMIENTO",
+   "monto": 1864289315,
+   "porcentaje_del_organo": 0.03172950034006473,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 1864289315
+   },
+   "partidas": {
+    "402": 858519680,
+    "403": 1005769635
+   },
+   "pagina_total": 1176,
+   "acciones_especificas": [
+    {
+     "codigo": "1070029001",
+     "nombre": "DISEÑAR Y DESARROLLAR POLÍTICAS DE ATENCIÓN SOCIOECONÓMICA EN LAS ÁREAS DE SALUD, VIVIENDA Y BIENESTAR INTEGRAL PARA ATLETAS DE ALTO RENDIMIENTO Y",
+     "monto": 189744672,
+     "pagina_total": 1178
+    },
+    {
+     "codigo": "1070029002",
+     "nombre": "FORTALECER EL SISTEMA DE ATENCIÓN SOCIAL INTEGRAL PARA ATLETAS Y ENTRENADORES PERTENECIENTES A LOS CICLOS OLÍMPICO, NO OLÍMPICO, PARALÍMPICO,",
+     "monto": 257115552,
+     "pagina_total": 1179
+    },
+    {
+     "codigo": "1070029003",
+     "nombre": "DISEÑAR, ACTUALIZAR Y EMITIR LAS DIRECTRICES REGULATORIAS PARA LAS BASES DE PREPARACIÓN DE SELECCIONES DE ALTO RENDIMIENTO.",
+     "monto": 224789532,
+     "pagina_total": 1180
+    },
+    {
+     "codigo": "1070029004",
+     "nombre": "GESTIONAR Y EMITIR LAS RESOLUCIONES DE AVAL POLÍTICO E INSTITUCIONAL PARA LA PARTICIPACIÓN DE LAS DELEGACIONES EN EVENTOS INTERNACIONALES DEL CICLO",
+     "monto": 104802612,
+     "pagina_total": 1181
+    },
+    {
+     "codigo": "1070029005",
+     "nombre": "INSPECCIONAR, EVALUAR TÉCNICAMENTE Y FISCALIZAR LO EVENTOS DEPORTIVOS DE ALTA COMPETENCIA ORGANIZADOS CON SEDE EN VENEZUELA.",
+     "monto": 170413620,
+     "pagina_total": 1182
+    },
+    {
+     "codigo": "1070029006",
+     "nombre": "COORDINAR MESAS TÉCNICAS INTERINSTITUCIONALES CON ORGANISMOS PÚBLICOS ORIENTADAS AL DISEÑO Y EJECUCIÓN DEL PLAN DE GESTIÓN Y LOGÍSTICA PAÍS (LIMA",
+     "monto": 143703204,
+     "pagina_total": 1183
+    },
+    {
+     "codigo": "1070029007",
+     "nombre": "EMITIR LOS DICTÁMENES PARA EL REGISTRO, CERTIFICACIÓN Y REGULARIZACIÓN JURÍDICA DE LAS ORGANIZACIONES SOCIALES PROMOTORAS DEL DEPORTE DE ALTO",
+     "monto": 132180432,
+     "pagina_total": 1184
+    },
+    {
+     "codigo": "1070029008",
+     "nombre": "ESTABLECER CONVENIOS DE COOPERACIÓN TÉCNICA INTERNACIONAL ORIENTADOS AL FORTALECIMIENTO DEPORTIVO CON PAÍSES ESTRATÉGICOS Y ACCESO A SEDES DE",
+     "monto": 153673704,
+     "pagina_total": 1185
+    },
+    {
+     "codigo": "1070029009",
+     "nombre": "FORTALECIMIENTO DEL PROGRAMA NACIONAL ANTIDOPAJE EN EL MARCO DEL CUMPLIMIENTO DEL CÓDIGO NACIONAL.",
+     "monto": 487865987,
+     "pagina_total": 1186
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "1070030000",
+   "numero_proyecto": "1636",
+   "nombre": "PRÁCTICA SISTEMÁTICA DE LA ACTIVIDAD FÍSICA, EL DEPORTE Y LA RECREACIÓN COMO UN DERECHO SOCIAL PARA GARANTIZAR LA SALUD Y LA VIDA SANA.",
+   "ejecutor": "DESPACHO DEL VICEMINISTRO DE MASIFICACION DEPORTIVA",
+   "monto": 1121296000,
+   "porcentaje_del_organo": 0.01908403461150193,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 1121296000
+   },
+   "partidas": {
+    "402": 412700000,
+    "403": 708596000
+   },
+   "pagina_total": 1187,
+   "acciones_especificas": [
+    {
+     "codigo": "1070030001",
+     "nombre": "1. ARTICULACIÓN, ACOMPAÑAMIENTO, EVALUACIÓN Y ASEGURAMIENTO LOGÍSTICO DEL PROGRAMA DE LOS PROYECTOS COMUNALES A NIVEL NACIONAL.",
+     "monto": 134040000,
+     "pagina_total": 1189
+    },
+    {
+     "codigo": "1070030002",
+     "nombre": "2- APOYO LOGÍSTICO Y TÉCNICO PARA EVENTOS MASIVOS DEL ÁMBITO COMUNAL A NIVEL NACIONAL.",
+     "monto": 167940000,
+     "pagina_total": 1190
+    },
+    {
+     "codigo": "1070030003",
+     "nombre": "3 - ORGANIZACIÓN, APOYO TÉCNICO Y LOGÍSTICO PARA EL DESARROLLO DE EVENTOS DEPORTIVOS DIRIGIDOS A FOMENTAR LA ACTIVIDAD FÍSICA, ATENCIÓN AL ADULTO",
+     "monto": 119744000,
+     "pagina_total": 1191
+    },
+    {
+     "codigo": "1070030004",
+     "nombre": "4- ASEGURAR LA RECUPERACIÓN DE ESPACIOS FÍSICOS Y LA DISTRIBUCIÓN NACIONAL DE MATERIAL DEPORTIVO, PARA LA PRACTICA DE ACTIVIDAD FÍSICA Y DEPORTE.",
+     "monto": 171568000,
+     "pagina_total": 1192
+    },
+    {
+     "codigo": "1070030005",
+     "nombre": "5- ASISTENCIA TÉCNICA PARA LA EJECUCIÓN Y DESARROLLO DEL DEPORTE ESTUDIANTIL EN PROGRAMACIÓN PERMANENTE Y COMPETITIVA.",
+     "monto": 243948000,
+     "pagina_total": 1193
+    },
+    {
+     "codigo": "1070030006",
+     "nombre": "6 - ASISTENCIA TÉCNICA PARA LA EJECUCIÓN Y DESARROLLO DEL DEPORTE ESTUDIANTIL EN PROGRAMACIÓN PERMANENTE Y COMPETITIVA.",
+     "monto": 284056000,
+     "pagina_total": 1194
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "1079999000",
+   "numero_proyecto": null,
+   "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DE LOS ENTES DESCENTRALIZADOS",
+   "ejecutor": "OFICINA DE GESTION ADMINISTRATIVA",
+   "monto": 14424449593,
+   "porcentaje_del_organo": 0.2454986865954011,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 14424449593
+   },
+   "partidas": {
+    "407": 14424449593
+   },
+   "pagina_total": 1195,
+   "acciones_especificas": [
+    {
+     "codigo": "1079999001",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE INSTITUTO NACIONAL DE DEPORTES (IND)",
+     "monto": 14297849593,
+     "pagina_total": 1197
+    },
+    {
+     "codigo": "1079999002",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE FUNDACIÓN PARA LA ATENCIÓN INTEGRAL A LOS ATLETAS DE ALTO RENDIMIENTO EN SITUACIÓN",
+     "monto": 126600000,
+     "pagina_total": 1198
+    }
+   ]
+  },
+  {
+   "tipo": "Acción centralizada",
+   "codigo": "1070001000",
+   "numero_proyecto": null,
+   "nombre": "DIRECCIÓN Y COORDINACIÓN DE LOS GASTOS DE LOS TRABAJADORES Y TRABAJADORAS",
+   "ejecutor": null,
+   "monto": 403608947,
+   "porcentaje_del_organo": 0.006869271908630591,
+   "fuentes": {
+    "ordinarios": 403608947,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 0
+   },
+   "partidas": {
+    "401": 402996545,
+    "403": 612402
+   },
+   "pagina_total": 1201,
+   "acciones_especificas": [
+    {
+     "codigo": "1070001001",
+     "nombre": "ASIGNACIÓN Y CONTROL DE LOS RECURSOS PARA GASTOS DE LOS TRABAJADORES Y TRABAJADORAS",
+     "monto": 403608947,
+     "pagina_total": 1206
+    }
+   ]
+  },
+  {
+   "tipo": "Acción centralizada",
+   "codigo": "1070002000",
+   "numero_proyecto": null,
+   "nombre": "GESTIÓN ADMINISTRATIVA",
+   "ejecutor": null,
+   "monto": 36848068574,
+   "porcentaje_del_organo": 0.6271402163507339,
+   "fuentes": {
+    "ordinarios": 24109184596,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 12738883978
+   },
+   "partidas": {
+    "402": 809932272,
+    "403": 1298153173,
+    "404": 1537208,
+    "407": 34738445921
+   },
+   "pagina_total": 1209,
+   "acciones_especificas": [
+    {
+     "codigo": "1070002001",
+     "nombre": "APOYO INSTITUCIONAL A LAS ACCIONES ESPECÍFICAS DE LOS PROYECTOS DEL ORGANISMO",
+     "monto": 2109622653,
+     "pagina_total": 1213
+    },
+    {
+     "codigo": "1070002002",
+     "nombre": "APOYO INSTITUCIONAL AL SECTOR PRIVADO Y AL SECTOR EXTERNO",
+     "monto": 5625000,
+     "pagina_total": 1214
+    },
+    {
+     "codigo": "1070002003",
+     "nombre": "APOYO INSTITUCIONAL AL SECTOR PÚBLICO",
+     "monto": 34732820921,
+     "pagina_total": 1215
+    }
+   ]
+  },
+  {
+   "tipo": "Acción centralizada",
+   "codigo": "1070003000",
+   "numero_proyecto": null,
+   "nombre": "PREVISIÓN Y PROTECCIÓN SOCIAL",
+   "ejecutor": null,
+   "monto": 25714486,
+   "porcentaje_del_organo": 0.000437650844059893,
+   "fuentes": {
+    "ordinarios": 25714486,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 0
+   },
+   "partidas": {
+    "407": 25714486
+   },
+   "pagina_total": 1216,
+   "acciones_especificas": [
+    {
+     "codigo": "1070003001",
+     "nombre": "ASIGNACIÓN Y CONTROL DE LOS RECURSOS PARA GASTOS DE LOS PENSIONADOS, PENSIONADAS, JUBILADOS Y",
+     "monto": 25714486,
+     "pagina_total": 1218
+    }
+   ]
+  }
+ ],
+ "transferencias": {
+  "partida_407_total": 49188610000,
+  "con_receptor_nombrado": 49157270514,
+  "con_receptor_en_otras_partidas": 0,
+  "sin_receptor_nombrado": 31339486,
+  "sin_receptor_detalle": [
+   {
+    "proyecto_o_accion": "1070002000",
+    "partida": "407.01.02.01",
+    "denominacion": "Donaciones corrientes a personas",
+    "monto": 5625000,
+    "pagina": 1209
+   },
+   {
+    "proyecto_o_accion": "1070003000",
+    "partida": "407.01.01.01",
+    "denominacion": "Pensiones del personal empleado, obrero y militar",
+    "monto": 25903,
+    "pagina": 1216
+   },
+   {
+    "proyecto_o_accion": "1070003000",
+    "partida": "407.01.01.02",
+    "denominacion": "Jubilaciones del personal empleado, obrero y militar",
+    "monto": 193179,
+    "pagina": 1216
+   },
+   {
+    "proyecto_o_accion": "1070003000",
+    "partida": "407.01.01.09",
+    "denominacion": "Aguinaldos al personal pensionado",
+    "monto": 82404,
+    "pagina": 1216
+   },
+   {
+    "proyecto_o_accion": "1070003000",
+    "partida": "407.01.01.10",
+    "denominacion": "Aportes a caja de ahorro del personal pensionado",
+    "monto": 3626,
+    "pagina": 1216
+   },
+   {
+    "proyecto_o_accion": "1070003000",
+    "partida": "407.01.01.12",
+    "denominacion": "Otras subvenciones socio - económicas del personal pensionado",
+    "monto": 5922900,
+    "pagina": 1216
+   },
+   {
+    "proyecto_o_accion": "1070003000",
+    "partida": "407.01.01.13",
+    "denominacion": "Aguinaldos al personal jubilado",
+    "monto": 988871,
+    "pagina": 1216
+   },
+   {
+    "proyecto_o_accion": "1070003000",
+    "partida": "407.01.01.14",
+    "denominacion": "Aportes a caja de ahorro del personal jubilado",
+    "monto": 36410,
+    "pagina": 1216
+   },
+   {
+    "proyecto_o_accion": "1070003000",
+    "partida": "407.01.01.16",
+    "denominacion": "Otras subvenciones socio - económicas del personal jubilado",
+    "monto": 18461193,
+    "pagina": 1216
+   }
+  ],
+  "n_receptores": 4,
+  "n_por_tipo": {
+   "Ente descentralizado": 4
+  }
+ },
+ "receptores": [
+  {
+   "codigo": "A0049",
+   "tipo": "Ente descentralizado",
+   "nombre": "Instituto Nacional de Deportes (IND)",
+   "monto": 47244320514,
+   "detalle": [
+    {
+     "proyecto_o_accion": "1079999000",
+     "partida": "407.01.03.02",
+     "monto": 14297849593,
+     "pagina": 1196
+    },
+    {
+     "proyecto_o_accion": "1070002000",
+     "partida": "407.01.03.02",
+     "monto": 32946470921,
+     "pagina": 1210
+    }
+   ],
+   "porcentaje_del_organo": 0.8040804996058726
+  },
+  {
+   "codigo": "A0663",
+   "tipo": "Ente descentralizado",
+   "nombre": "Instituto Nacional de Hipódromos (INH)",
+   "monto": 1290000000,
+   "detalle": [
+    {
+     "proyecto_o_accion": "1070002000",
+     "partida": "407.01.03.02",
+     "monto": 1290000000,
+     "pagina": 1210
+    }
+   ],
+   "porcentaje_del_organo": 0.021955313002844465
+  },
+  {
+   "codigo": "A0479",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fundación para la Atención Integral a los Atletas de Alto Rendimiento en Situación de Retiro y Ex-Atletas Jóvenes, Adultos (as) y Adultos (as) Mayores (FUNDAEXAR)",
+   "monto": 472950000,
+   "detalle": [
+    {
+     "proyecto_o_accion": "1079999000",
+     "partida": "407.01.03.02",
+     "monto": 126600000,
+     "pagina": 1196
+    },
+    {
+     "proyecto_o_accion": "1070002000",
+     "partida": "407.01.03.02",
+     "monto": 346350000,
+     "pagina": 1210
+    }
+   ],
+   "porcentaje_del_organo": 0.008049430453252163
+  },
+  {
+   "codigo": "A0906",
+   "tipo": "Ente descentralizado",
+   "nombre": "Servicio Autónomo Superintendencia Nacional de Actividades Hípicas (SUNAHIP)",
+   "monto": 150000000,
+   "detalle": [
+    {
+     "proyecto_o_accion": "1070002000",
+     "partida": "407.01.03.02",
+     "monto": 150000000,
+     "pagina": 1210
+    }
+   ],
+   "porcentaje_del_organo": 0.0025529433724237748
+  }
+ ]
+}

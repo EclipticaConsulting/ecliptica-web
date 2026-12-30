@@ -1,0 +1,641 @@
+{
+ "codigo": "033",
+ "nombre": "Vicepresidencia de la República",
+ "tipo": "Vicepresidencia de la República",
+ "poder": "Ejecutivo",
+ "vicepresidencia": null,
+ "ejercicio": 2027,
+ "moneda": "VES",
+ "unidad": "bolívares",
+ "total": 149784994181,
+ "porcentaje_del_presupuesto_nacional": 0.005766485410920368,
+ "fuentes_de_financiamiento": {
+  "ordinarios": 35316406327,
+  "endeudamiento": 68200000000,
+  "deuda": 0,
+  "gestion_fiscal": 0,
+  "otras_fuentes": 46268587854
+ },
+ "fuente": {
+  "documento": "Distribución General del Presupuesto de Egresos para el Ejercicio Económico Financiero 2027",
+  "tomo": "Tomo I",
+  "paginas": [
+   1066,
+   1112
+  ],
+  "pagina_total": 1073
+ },
+ "verificacion": {
+  "suma_proyectos_y_acciones": 149784994181,
+  "diferencia_proyectos": 0,
+  "suma_partidas": 149784994181,
+  "diferencia_partidas": 0,
+  "cuadra": true
+ },
+ "partidas": [
+  {
+   "codigo": "401",
+   "nombre": "Gastos de personal",
+   "monto": 3570136699,
+   "porcentaje": 0.023835075860041435
+  },
+  {
+   "codigo": "402",
+   "nombre": "Materiales, suministros y mercancías",
+   "monto": 10627352517,
+   "porcentaje": 0.07095071555804797
+  },
+  {
+   "codigo": "403",
+   "nombre": "Servicios no personales",
+   "monto": 16267331051,
+   "porcentaje": 0.10860454440010578
+  },
+  {
+   "codigo": "404",
+   "nombre": "Activos reales",
+   "monto": 4891897972,
+   "porcentaje": 0.03265946631535491
+  },
+  {
+   "codigo": "407",
+   "nombre": "Transferencias y donaciones",
+   "monto": 114428275942,
+   "porcentaje": 0.7639501978664499
+  }
+ ],
+ "proyectos_y_acciones": [
+  {
+   "tipo": "Proyecto",
+   "codigo": "0330024000",
+   "numero_proyecto": "1430",
+   "nombre": "ADECUAR LA INFRAESTRUCTURA DEL CENTRO NACIONAL DE DEFENSA Y SEGURIDAD CIBERNÉTICA CNDC.",
+   "ejecutor": "CENTRO NACIONAL DE DEFENSA Y SEGURIDAD CIBERNÉTICA",
+   "monto": 4974220853,
+   "porcentaje_del_organo": 0.03320907331337315,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 4974220853
+   },
+   "partidas": {
+    "402": 596906503,
+    "403": 1740977299,
+    "404": 2636337051
+   },
+   "pagina_total": 1074,
+   "acciones_especificas": [
+    {
+     "codigo": "0330024001",
+     "nombre": "INSTALAR LA SALA DE DATOS DEL CNDC.",
+     "monto": 2487110426,
+     "pagina_total": 1076
+    },
+    {
+     "codigo": "0330024002",
+     "nombre": "ADECUAR EL ÁREA OPERACIONAL DEL CNDC.",
+     "monto": 1293297422,
+     "pagina_total": 1077
+    },
+    {
+     "codigo": "0330024003",
+     "nombre": "INSTALAR ÁREAS DE CLIMATIZACIÓN Y RESPALDO ELÉCTRICO",
+     "monto": 1193813005,
+     "pagina_total": 1078
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "0330025000",
+   "numero_proyecto": "1433",
+   "nombre": "FORTALECIMIENTO Y DESARROLLO DE LA DEFENSA Y SEGURIDAD DEL CIBERESPACIO DEL ESTADO.",
+   "ejecutor": "CENTRO NACIONAL DE DEFENSA Y SEGURIDAD CIBERNÉTICA",
+   "monto": 4591588479,
+   "porcentaje_del_organo": 0.03065452920772244,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 4591588479
+   },
+   "partidas": {
+    "402": 1124939276,
+    "403": 1400434387,
+    "404": 2066214816
+   },
+   "pagina_total": 1079,
+   "acciones_especificas": [
+    {
+     "codigo": "0330025001",
+     "nombre": "EQUIPAR DE MATERIAL TECNOLÓGICO ESPECIALIZADO EL PARA MONITOREO, DETECCIÓN TEMPRANA, ANÁLISIS Y RESPUESTA ANTE INCIDENTES CIBERNÉTICOS.",
+     "monto": 3214111936,
+     "pagina_total": 1081
+    },
+    {
+     "codigo": "0330025002",
+     "nombre": "FORMAR PROFESIONALES ESPECIALIZADOS EN ESTUDIOS DE 4TO NIVEL PARA EL FOMENTO Y DESARROLLO DE LAS CAPACIDADES NACIONALES.",
+     "monto": 918317696,
+     "pagina_total": 1082
+    },
+    {
+     "codigo": "0330025003",
+     "nombre": "CERTIFICAR SERVIDORES PÚBLICOS, ESTUDIANTES Y PROFESIONALES A NIVEL NACIONAL EN MATERIA DE CIBERSEGURIDAD.",
+     "monto": 459158847,
+     "pagina_total": 1083
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "0339999000",
+   "numero_proyecto": null,
+   "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DE LOS ENTES DESCENTRALIZADOS",
+   "ejecutor": "OFICINA DE GESTIÓN ADMINISTRATIVA",
+   "monto": 87629919728,
+   "porcentaje_del_organo": 0.5850380420758845,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 68200000000,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 19429919728
+   },
+   "partidas": {
+    "407": 87629919728
+   },
+   "pagina_total": 1084,
+   "acciones_especificas": [
+    {
+     "codigo": "0339999001",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE FUNDACIÓN PATRIA",
+     "monto": 12000000,
+     "pagina_total": 1086
+    },
+    {
+     "codigo": "0339999002",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE SERVICIO COORDINADO DE TRANSPORTE AÉREO DEL EJECUTIVO NACIONAL (SATA)",
+     "monto": 11550000000,
+     "pagina_total": 1087
+    },
+    {
+     "codigo": "0339999003",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE FUNDACIÓN INSTITUTO MARCA PAÍS",
+     "monto": 2421522844,
+     "pagina_total": 1088
+    },
+    {
+     "codigo": "0339999004",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE CORPORACIÓN BARRIO NUEVO BARRIO TRICOLOR, S.A.",
+     "monto": 3743202800,
+     "pagina_total": 1089
+    },
+    {
+     "codigo": "0339999005",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE CORPORACIÓN PARA LA PROTECCIÓN DEL PUEBLO DEL ESTADO MÉRIDA S.A. (CORPOMÉRIDA,",
+     "monto": 1642500000,
+     "pagina_total": 1090
+    },
+    {
+     "codigo": "0339999006",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE CORPORACIÓN DE DESARROLLO DE LA REGIÓN ZULIANA (CORPOZULIA)",
+     "monto": 60694084,
+     "pagina_total": 1091
+    },
+    {
+     "codigo": "0339999007",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE CORPORACIÓN DE DESARROLLO DE LA CUENCA DEL RÍO TUY \"FRANCISCO DE MIRANDA\", S.A.",
+     "monto": 68200000000,
+     "pagina_total": 1092
+    }
+   ]
+  },
+  {
+   "tipo": "Acción centralizada",
+   "codigo": "0330001000",
+   "numero_proyecto": null,
+   "nombre": "DIRECCIÓN Y COORDINACIÓN DE LOS GASTOS DE LOS TRABAJADORES Y TRABAJADORAS",
+   "ejecutor": null,
+   "monto": 3570187110,
+   "porcentaje_del_organo": 0.02383541241578439,
+   "fuentes": {
+    "ordinarios": 3570187110,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 0
+   },
+   "partidas": {
+    "401": 3570136699,
+    "403": 50411
+   },
+   "pagina_total": 1096,
+   "acciones_especificas": [
+    {
+     "codigo": "0330001001",
+     "nombre": "ASIGNACIÓN Y CONTROL DE LOS RECURSOS PARA GASTOS DE LOS TRABAJADORES Y TRABAJADORAS",
+     "monto": 3570187110,
+     "pagina_total": 1101
+    }
+   ]
+  },
+  {
+   "tipo": "Acción centralizada",
+   "codigo": "0330002000",
+   "numero_proyecto": null,
+   "nombre": "GESTIÓN ADMINISTRATIVA",
+   "ejecutor": null,
+   "monto": 48280221713,
+   "porcentaje_del_organo": 0.32233016382574503,
+   "fuentes": {
+    "ordinarios": 31007362919,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 17272858794
+   },
+   "partidas": {
+    "402": 8905506738,
+    "403": 13125868954,
+    "404": 189346105,
+    "407": 26059499916
+   },
+   "pagina_total": 1104,
+   "acciones_especificas": [
+    {
+     "codigo": "0330002001",
+     "nombre": "APOYO INSTITUCIONAL A LAS ACCIONES ESPECÍFICAS DE LOS PROYECTOS DEL ORGANISMO",
+     "monto": 22220721797,
+     "pagina_total": 1108
+    },
+    {
+     "codigo": "0330002003",
+     "nombre": "APOYO INSTITUCIONAL AL SECTOR PÚBLICO",
+     "monto": 26059499916,
+     "pagina_total": 1109
+    }
+   ]
+  },
+  {
+   "tipo": "Acción centralizada",
+   "codigo": "0330003000",
+   "numero_proyecto": null,
+   "nombre": "PREVISIÓN Y PROTECCIÓN SOCIAL",
+   "ejecutor": null,
+   "monto": 738856298,
+   "porcentaje_del_organo": 0.004932779161490416,
+   "fuentes": {
+    "ordinarios": 738856298,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 0
+   },
+   "partidas": {
+    "407": 738856298
+   },
+   "pagina_total": 1110,
+   "acciones_especificas": [
+    {
+     "codigo": "0330003001",
+     "nombre": "ASIGNACIÓN Y CONTROL DE LOS RECURSOS PARA GASTOS DE LOS PENSIONADOS, PENSIONADAS, JUBILADOS Y",
+     "monto": 738856298,
+     "pagina_total": 1112
+    }
+   ]
+  }
+ ],
+ "transferencias": {
+  "partida_407_total": 114428275942,
+  "con_receptor_nombrado": 113689419644,
+  "con_receptor_en_otras_partidas": 0,
+  "sin_receptor_nombrado": 738856298,
+  "sin_receptor_detalle": [
+   {
+    "proyecto_o_accion": "0330003000",
+    "partida": "407.01.01.01",
+    "denominacion": "Pensiones del personal empleado, obrero y militar",
+    "monto": 92840,
+    "pagina": 1110
+   },
+   {
+    "proyecto_o_accion": "0330003000",
+    "partida": "407.01.01.02",
+    "denominacion": "Jubilaciones del personal empleado, obrero y militar",
+    "monto": 366459,
+    "pagina": 1110
+   },
+   {
+    "proyecto_o_accion": "0330003000",
+    "partida": "407.01.01.09",
+    "denominacion": "Aguinaldos al personal pensionado",
+    "monto": 24444,
+    "pagina": 1110
+   },
+   {
+    "proyecto_o_accion": "0330003000",
+    "partida": "407.01.01.10",
+    "denominacion": "Aportes a caja de ahorro del personal pensionado",
+    "monto": 3652,
+    "pagina": 1110
+   },
+   {
+    "proyecto_o_accion": "0330003000",
+    "partida": "407.01.01.11",
+    "denominacion": "Aportes a los servicios de salud, accidentes personales y gastos funerarios al",
+    "monto": 179697114,
+    "pagina": 1110
+   },
+   {
+    "proyecto_o_accion": "0330003000",
+    "partida": "407.01.01.12",
+    "denominacion": "Otras subvenciones socio - económicas del personal pensionado",
+    "monto": 14200000,
+    "pagina": 1110
+   },
+   {
+    "proyecto_o_accion": "0330003000",
+    "partida": "407.01.01.13",
+    "denominacion": "Aguinaldos al personal jubilado",
+    "monto": 70123,
+    "pagina": 1110
+   },
+   {
+    "proyecto_o_accion": "0330003000",
+    "partida": "407.01.01.14",
+    "denominacion": "Aportes a caja de ahorro del personal jubilado",
+    "monto": 12424,
+    "pagina": 1110
+   },
+   {
+    "proyecto_o_accion": "0330003000",
+    "partida": "407.01.01.15",
+    "denominacion": "Aportes a los servicios de salud, accidentes personales y gastos funerarios del",
+    "monto": 505989242,
+    "pagina": 1110
+   },
+   {
+    "proyecto_o_accion": "0330003000",
+    "partida": "407.01.01.16",
+    "denominacion": "Otras subvenciones socio - económicas del personal jubilado",
+    "monto": 38400000,
+    "pagina": 1110
+   }
+  ],
+  "n_receptores": 14,
+  "n_por_tipo": {
+   "Ente descentralizado": 14
+  }
+ },
+ "receptores": [
+  {
+   "codigo": "A0296",
+   "tipo": "Ente descentralizado",
+   "nombre": "Corporación de Desarrollo de la Cuenca del Río Tuy \"Francisco de Miranda\", S.A. (CORPOMIRANDA, S.A.)",
+   "monto": 69502168618,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0339999000",
+     "partida": "407.03.03.05",
+     "monto": 68200000000,
+     "pagina": 1085
+    },
+    {
+     "proyecto_o_accion": "0330002000",
+     "partida": "407.01.03.07",
+     "monto": 1302168618,
+     "pagina": 1105
+    }
+   ],
+   "porcentaje_del_organo": 0.46401289393524736
+  },
+  {
+   "codigo": "A0830",
+   "tipo": "Ente descentralizado",
+   "nombre": "Servicio Coordinado de Transporte Aéreo del Ejecutivo Nacional (SATA)",
+   "monto": 12682507114,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0339999000",
+     "partida": "407.01.03.02",
+     "monto": 11550000000,
+     "pagina": 1085
+    },
+    {
+     "proyecto_o_accion": "0330002000",
+     "partida": "407.01.03.02",
+     "monto": 1132507114,
+     "pagina": 1105
+    }
+   ],
+   "porcentaje_del_organo": 0.08467141307008681
+  },
+  {
+   "codigo": "A0542",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fundación Misión Nevado",
+   "monto": 8471970604,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0330002000",
+     "partida": "407.01.03.02",
+     "monto": 8471970604,
+     "pagina": 1105
+    }
+   ],
+   "porcentaje_del_organo": 0.056560876810947305
+  },
+  {
+   "codigo": "A0576",
+   "tipo": "Ente descentralizado",
+   "nombre": "Corporación Barrio Nuevo Barrio Tricolor, S.A.",
+   "monto": 7246391874,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0339999000",
+     "partida": "407.01.03.07",
+     "monto": 3743202800,
+     "pagina": 1085
+    },
+    {
+     "proyecto_o_accion": "0330002000",
+     "partida": "407.01.03.07",
+     "monto": 3503189074,
+     "pagina": 1105
+    }
+   ],
+   "porcentaje_del_organo": 0.0483786237307822
+  },
+  {
+   "codigo": "A0019",
+   "tipo": "Ente descentralizado",
+   "nombre": "Corporación de Desarrollo de la Región Zuliana (CORPOZULIA)",
+   "monto": 3544491361,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0339999000",
+     "partida": "407.01.03.02",
+     "monto": 60694084,
+     "pagina": 1085
+    },
+    {
+     "proyecto_o_accion": "0330002000",
+     "partida": "407.01.03.02",
+     "monto": 3483797277,
+     "pagina": 1105
+    }
+   ],
+   "porcentaje_del_organo": 0.023663861526187605
+  },
+  {
+   "codigo": "A0860",
+   "tipo": "Ente descentralizado",
+   "nombre": "Corporación para la Protección del Pueblo del Estado Mérida S.A. (CORPOMÉRIDA, S.A.)",
+   "monto": 2678215190,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0339999000",
+     "partida": "407.01.03.07",
+     "monto": 1642500000,
+     "pagina": 1085
+    },
+    {
+     "proyecto_o_accion": "0330002000",
+     "partida": "407.01.03.07",
+     "monto": 1035715190,
+     "pagina": 1105
+    }
+   ],
+   "porcentaje_del_organo": 0.01788039719628822
+  },
+  {
+   "codigo": "A0884",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fundación Instituto Marca País",
+   "monto": 2421522844,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0339999000",
+     "partida": "407.01.03.02",
+     "monto": 2421522844,
+     "pagina": 1085
+    }
+   ],
+   "porcentaje_del_organo": 0.01616665846429072
+  },
+  {
+   "codigo": "A0872",
+   "tipo": "Ente descentralizado",
+   "nombre": "Centro Internacional de Inversión Productiva",
+   "monto": 1544594822,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0330002000",
+     "partida": "407.01.03.02",
+     "monto": 1544594822,
+     "pagina": 1105
+    }
+   ],
+   "porcentaje_del_organo": 0.010312079861174302
+  },
+  {
+   "codigo": "A0738",
+   "tipo": "Ente descentralizado",
+   "nombre": "Servicio de Bienes Recuperados (SBR)",
+   "monto": 1240360503,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0330002000",
+     "partida": "407.01.03.02",
+     "monto": 1240360503,
+     "pagina": 1105
+    }
+   ],
+   "porcentaje_del_organo": 0.008280939688131575
+  },
+  {
+   "codigo": "A0908",
+   "tipo": "Ente descentralizado",
+   "nombre": "Servicio Nacional de Contrataciones",
+   "monto": 1123758198,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0330002000",
+     "partida": "407.01.03.02",
+     "monto": 1123758198,
+     "pagina": 1105
+    }
+   ],
+   "porcentaje_del_organo": 0.007502475158773595
+  },
+  {
+   "codigo": "A0298",
+   "tipo": "Ente descentralizado",
+   "nombre": "Corporación Especial para el Desarrollo Integral del Estado Amazonas, S.A. (CORPOAMAZONAS,S.A.)",
+   "monto": 1025619510,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0330002000",
+     "partida": "407.01.03.07",
+     "monto": 1025619510,
+     "pagina": 1105
+    }
+   ],
+   "porcentaje_del_organo": 0.00684727809756859
+  },
+  {
+   "codigo": "A0898",
+   "tipo": "Ente descentralizado",
+   "nombre": "Superintendencia Nacional de las Zonas Económicas Especiales",
+   "monto": 822895010,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0330002000",
+     "partida": "407.01.03.02",
+     "monto": 822895010,
+     "pagina": 1105
+    }
+   ],
+   "porcentaje_del_organo": 0.00549384145253973
+  },
+  {
+   "codigo": "A0766",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fundación Patria",
+   "monto": 707842467,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0339999000",
+     "partida": "407.01.03.02",
+     "monto": 12000000,
+     "pagina": 1085
+    },
+    {
+     "proyecto_o_accion": "0330002000",
+     "partida": "407.01.03.02",
+     "monto": 695842467,
+     "pagina": 1105
+    }
+   ],
+   "porcentaje_del_organo": 0.004725723500343726
+  },
+  {
+   "codigo": "A0875",
+   "tipo": "Ente descentralizado",
+   "nombre": "Corporación para la Protección del Pueblo del Estado Anzoátegui (CORPOANZOATEGUI, S.A)",
+   "monto": 677081529,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0330002000",
+     "partida": "407.01.03.07",
+     "monto": 677081529,
+     "pagina": 1105
+    }
+   ],
+   "porcentaje_del_organo": 0.004520356212597742
+  }
+ ]
+}

@@ -1,0 +1,516 @@
+{
+ "codigo": "013",
+ "nombre": "Ministerio del Poder Popular para el Proceso Social de Trabajo",
+ "tipo": "Ministerio",
+ "poder": "Ejecutivo",
+ "vicepresidencia": "Vicepresidencia Sectorial del Socialismo Social y Territorial",
+ "ejercicio": 2027,
+ "moneda": "VES",
+ "unidad": "bolívares",
+ "total": 253061611902,
+ "porcentaje_del_presupuesto_nacional": 0.009742471874942878,
+ "fuentes_de_financiamiento": {
+  "ordinarios": 195797789116,
+  "endeudamiento": 0,
+  "deuda": 0,
+  "gestion_fiscal": 0,
+  "otras_fuentes": 57263822786
+ },
+ "fuente": {
+  "documento": "Distribución General del Presupuesto de Egresos para el Ejercicio Económico Financiero 2027",
+  "tomo": "Tomo I",
+  "paginas": [
+   628,
+   682
+  ],
+  "pagina_total": 638
+ },
+ "verificacion": {
+  "suma_proyectos_y_acciones": 253061611902,
+  "diferencia_proyectos": 0,
+  "suma_partidas": 253061611902,
+  "diferencia_partidas": 0,
+  "cuadra": true
+ },
+ "partidas": [
+  {
+   "codigo": "401",
+   "nombre": "Gastos de personal",
+   "monto": 32515069560,
+   "porcentaje": 0.12848677172178807
+  },
+  {
+   "codigo": "402",
+   "nombre": "Materiales, suministros y mercancías",
+   "monto": 45607778825,
+   "porcentaje": 0.18022401138684738
+  },
+  {
+   "codigo": "403",
+   "nombre": "Servicios no personales",
+   "monto": 50875517680,
+   "porcentaje": 0.20104004434976067
+  },
+  {
+   "codigo": "404",
+   "nombre": "Activos reales",
+   "monto": 4591621586,
+   "porcentaje": 0.01814428332882879
+  },
+  {
+   "codigo": "407",
+   "nombre": "Transferencias y donaciones",
+   "monto": 119471624251,
+   "porcentaje": 0.4721048892127751
+  }
+ ],
+ "proyectos_y_acciones": [
+  {
+   "tipo": "Proyecto",
+   "codigo": "0130024000",
+   "numero_proyecto": "2133",
+   "nombre": "FORTALECIMIENTO Y AMPLIACIÓN DE LA COBERTURA INTEGRAL DEL SISTEMA DE",
+   "ejecutor": "DESPACHO DEL VICEMINISTRO O DE LA VICEMINISTRA DE PREVISIÓN SOCIAL DEL TRABAJO",
+   "monto": 3105000000,
+   "porcentaje_del_organo": 0.012269739280734663,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 3105000000
+   },
+   "partidas": {
+    "402": 597989944,
+    "403": 2507010056
+   },
+   "pagina_total": 639,
+   "acciones_especificas": [
+    {
+     "codigo": "0130024001",
+     "nombre": "FUSIÓN Y MODERNIZACIÓN DE LOS CEET Y LAS DPS PARA GARANTIZAR LA ATENCIÓN INTEGRAL EN MATERIA DE PREVISIÓN SOCIAL",
+     "monto": 1242000000,
+     "pagina_total": 641
+    },
+    {
+     "codigo": "0130024002",
+     "nombre": "DISEÑO DE UN SISTEMA AUTOMATIZADO PARA LA INTERMEDIACIÓN LABORAL.",
+     "monto": 931500000,
+     "pagina_total": 642
+    },
+    {
+     "codigo": "0130024003",
+     "nombre": "PROGRAMA DE HABILITACIÓN Y REHABILITACIÓN DE PERSONAS PARA LA INSERCIÓN Y REINSERCIÓN LABORAL.",
+     "monto": 931500000,
+     "pagina_total": 643
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "0130025000",
+   "numero_proyecto": "2159",
+   "nombre": "FORTALECIMIENTO, MODERNIZACIÓN Y ADECUACIÓN TECNOLÓGICA E",
+   "ejecutor": "DIRECCIÓN GENERAL DE PARTICIPACIÓN EN EL PROCESO SOCIAL DE TRABAJO Y RELACIONES LABORALES",
+   "monto": 5440000000,
+   "porcentaje_del_organo": 0.02149674128412128,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 5440000000
+   },
+   "partidas": {
+    "402": 920795135,
+    "403": 3114306083,
+    "404": 1404898782
+   },
+   "pagina_total": 645,
+   "acciones_especificas": [
+    {
+     "codigo": "0130025001",
+     "nombre": "EQUIPAMIENTO TÉCNOLOGICO PARA LA AUTOMATIZACIÓN DE LOS PROCESOS DE LAS INSPECTORÍAS Y ASEGURAR LA INTEROPERATIVIDAD ENTRE LOS DIVERSOS ENTES EN",
+     "monto": 2176000000,
+     "pagina_total": 647
+    },
+    {
+     "codigo": "0130025002",
+     "nombre": "REMODELACIÓN DE LAS SEDES DE LAS INSPECTORÍAS PARA GARANTIZAR ESPACIOS SEGUROS, ACCESIBLES Y CÓMODOS.",
+     "monto": 2176000000,
+     "pagina_total": 648
+    },
+    {
+     "codigo": "0130025003",
+     "nombre": "EJECUCIÓN DE UN PROGRAMA DE FORMACIÓN Y CAPACITACIÓN INTEGRAL PARA LOS FUNCIONARIOS DE LAS INSPECTORÍAS.",
+     "monto": 1088000000,
+     "pagina_total": 649
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "0139999000",
+   "numero_proyecto": null,
+   "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DE LOS ENTES",
+   "ejecutor": "OFICINA DE GESTIÓN ADMINISTRATIVA",
+   "monto": 26161425930,
+   "porcentaje_del_organo": 0.10337967000752057,
+   "fuentes": {
+    "ordinarios": 13228108108,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 12933317822
+   },
+   "partidas": {
+    "407": 26161425930
+   },
+   "pagina_total": 650,
+   "acciones_especificas": [
+    {
+     "codigo": "0139999001",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE INSTITUTO NACIONAL DE CAPACITACIÓN Y EDUCACIÓN SOCIALISTA (INCES)",
+     "monto": 20922180,
+     "pagina_total": 652
+    },
+    {
+     "codigo": "0139999002",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE INSTITUTO NACIONAL DE CAPACITACIÓN Y RECREACIÓN DE LOS TRABAJADORES (INCRET)",
+     "monto": 1320000000,
+     "pagina_total": 653
+    },
+    {
+     "codigo": "0139999003",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE INSTITUTO VENEZOLANO DE LOS SEGUROS SOCIALES (IVSS)",
+     "monto": 23813345370,
+     "pagina_total": 654
+    },
+    {
+     "codigo": "0139999004",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE INSTITUTO NACIONAL DE PREVENCIÓN, SALUD Y SEGURIDAD LABORALES (INPSASEL)",
+     "monto": 1007158380,
+     "pagina_total": 655
+    }
+   ]
+  },
+  {
+   "tipo": "Acción centralizada",
+   "codigo": "0130001000",
+   "numero_proyecto": null,
+   "nombre": "DIRECCIÓN Y COORDINACIÓN DE LOS GASTOS DE LOS TRABAJADORES Y",
+   "ejecutor": null,
+   "monto": 39671515513,
+   "porcentaje_del_organo": 0.15676623259778766,
+   "fuentes": {
+    "ordinarios": 39671515513,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 0
+   },
+   "partidas": {
+    "401": 32515069560,
+    "403": 7156445953
+   },
+   "pagina_total": 660,
+   "acciones_especificas": [
+    {
+     "codigo": "0130001001",
+     "nombre": "ASIGNACIÓN Y CONTROL DE LOS RECURSOS PARA GASTOS DE LOS TRABAJADORES Y TRABAJADORAS",
+     "monto": 39671515513,
+     "pagina_total": 667
+    }
+   ]
+  },
+  {
+   "tipo": "Acción centralizada",
+   "codigo": "0130002000",
+   "numero_proyecto": null,
+   "nombre": "GESTIÓN ADMINISTRATIVA",
+   "ejecutor": null,
+   "monto": 173594301254,
+   "porcentaje_del_organo": 0.6859764305983544,
+   "fuentes": {
+    "ordinarios": 137808796290,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 35785504964
+   },
+   "partidas": {
+    "402": 44088993746,
+    "403": 38097755588,
+    "404": 3186722804,
+    "407": 88220829116
+   },
+   "pagina_total": 671,
+   "acciones_especificas": [
+    {
+     "codigo": "0130002001",
+     "nombre": "APOYO INSTITUCIONAL A LAS ACCIONES ESPECÍFICAS DE LOS PROYECTOS DEL ORGANISMO",
+     "monto": 85373472138,
+     "pagina_total": 677
+    },
+    {
+     "codigo": "0130002002",
+     "nombre": "APOYO INSTITUCIONAL AL SECTOR PRIVADO Y AL SECTOR EXTERNO",
+     "monto": 1930290272,
+     "pagina_total": 678
+    },
+    {
+     "codigo": "0130002003",
+     "nombre": "APOYO INSTITUCIONAL AL SECTOR PÚBLICO",
+     "monto": 86290538844,
+     "pagina_total": 679
+    }
+   ]
+  },
+  {
+   "tipo": "Acción centralizada",
+   "codigo": "0130003000",
+   "numero_proyecto": null,
+   "nombre": "PREVISIÓN Y PROTECCIÓN SOCIAL",
+   "ejecutor": null,
+   "monto": 5089369205,
+   "porcentaje_del_organo": 0.02011118623148143,
+   "fuentes": {
+    "ordinarios": 5089369205,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 0
+   },
+   "partidas": {
+    "407": 5089369205
+   },
+   "pagina_total": 680,
+   "acciones_especificas": [
+    {
+     "codigo": "0130003001",
+     "nombre": "ASIGNACIÓN Y CONTROL DE LOS RECURSOS PARA GASTOS DE LOS PENSIONADOS, PENSIONADAS, JUBILADOS Y",
+     "monto": 5089369205,
+     "pagina_total": 682
+    }
+   ]
+  }
+ ],
+ "transferencias": {
+  "partida_407_total": 119471624251,
+  "con_receptor_nombrado": 112452378774,
+  "con_receptor_en_otras_partidas": 0,
+  "sin_receptor_nombrado": 7019245477,
+  "sin_receptor_detalle": [
+   {
+    "proyecto_o_accion": "0130002000",
+    "partida": "407.02.02.01",
+    "denominacion": "Donaciones corrientes a personas",
+    "monto": 1929876272,
+    "pagina": 671
+   },
+   {
+    "proyecto_o_accion": "0130003000",
+    "partida": "407.01.01.01",
+    "denominacion": "Pensiones del personal empleado, obrero y militar",
+    "monto": 2015200,
+    "pagina": 680
+   },
+   {
+    "proyecto_o_accion": "0130003000",
+    "partida": "407.01.01.02",
+    "denominacion": "Jubilaciones del personal empleado, obrero y militar",
+    "monto": 2649664,
+    "pagina": 680
+   },
+   {
+    "proyecto_o_accion": "0130003000",
+    "partida": "407.01.01.09",
+    "denominacion": "Aguinaldos al personal pensionado",
+    "monto": 760000,
+    "pagina": 680
+   },
+   {
+    "proyecto_o_accion": "0130003000",
+    "partida": "407.01.01.10",
+    "denominacion": "Aportes a caja de ahorro del personal pensionado",
+    "monto": 135514,
+    "pagina": 680
+   },
+   {
+    "proyecto_o_accion": "0130003000",
+    "partida": "407.01.01.11",
+    "denominacion": "Aportes a los servicios de salud, accidentes personales y gastos funerarios al",
+    "monto": 1636043880,
+    "pagina": 680
+   },
+   {
+    "proyecto_o_accion": "0130003000",
+    "partida": "407.01.01.12",
+    "denominacion": "Otras subvenciones socio - económicas del personal pensionado",
+    "monto": 461018029,
+    "pagina": 680
+   },
+   {
+    "proyecto_o_accion": "0130003000",
+    "partida": "407.01.01.13",
+    "denominacion": "Aguinaldos al personal jubilado",
+    "monto": 1140000,
+    "pagina": 680
+   },
+   {
+    "proyecto_o_accion": "0130003000",
+    "partida": "407.01.01.14",
+    "denominacion": "Aportes a caja de ahorro del personal jubilado",
+    "monto": 217044,
+    "pagina": 680
+   },
+   {
+    "proyecto_o_accion": "0130003000",
+    "partida": "407.01.01.15",
+    "denominacion": "Aportes a los servicios de salud, accidentes personales y gastos funerarios del",
+    "monto": 2197342781,
+    "pagina": 680
+   },
+   {
+    "proyecto_o_accion": "0130003000",
+    "partida": "407.01.01.16",
+    "denominacion": "Otras subvenciones socio - económicas del personal jubilado",
+    "monto": 788047093,
+    "pagina": 680
+   }
+  ],
+  "n_receptores": 6,
+  "n_por_tipo": {
+   "Ente descentralizado": 5,
+   "Sector privado": 1
+  }
+ },
+ "receptores": [
+  {
+   "codigo": "A0055",
+   "tipo": "Ente descentralizado",
+   "nombre": "Instituto Venezolano de los Seguros Sociales (IVSS)",
+   "monto": 78105404447,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0139999000",
+     "partida": "407.01.03.04",
+     "monto": 10585237262,
+     "pagina": 651
+    },
+    {
+     "proyecto_o_accion": "0139999000",
+     "partida": "407.01.03.05",
+     "monto": 13228108108,
+     "pagina": 651
+    },
+    {
+     "proyecto_o_accion": "0130002000",
+     "partida": "407.01.03.04",
+     "monto": 54292059077,
+     "pagina": 672
+    }
+   ],
+   "porcentaje_del_organo": 0.3086418515236791
+  },
+  {
+   "codigo": "A0046",
+   "tipo": "Ente descentralizado",
+   "nombre": "Instituto Nacional de Capacitación y Educación Socialista (INCES)",
+   "monto": 13491112204,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0139999000",
+     "partida": "407.01.03.04",
+     "monto": 20922180,
+     "pagina": 651
+    },
+    {
+     "proyecto_o_accion": "0130002000",
+     "partida": "407.01.03.04",
+     "monto": 13470190024,
+     "pagina": 672
+    }
+   ],
+   "porcentaje_del_organo": 0.053311571449345445
+  },
+  {
+   "codigo": "A0176",
+   "tipo": "Ente descentralizado",
+   "nombre": "Instituto Nacional de Prevención, Salud y Seguridad Laborales (INPSASEL)",
+   "monto": 10342323738,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0139999000",
+     "partida": "407.01.03.03",
+     "monto": 1007158380,
+     "pagina": 651
+    },
+    {
+     "proyecto_o_accion": "0130002000",
+     "partida": "407.01.03.03",
+     "monto": 8855165358,
+     "pagina": 672
+    },
+    {
+     "proyecto_o_accion": "0130002000",
+     "partida": "407.01.03.04",
+     "monto": 480000000,
+     "pagina": 672
+    }
+   ],
+   "porcentaje_del_organo": 0.04086879736625222
+  },
+  {
+   "codigo": "A0051",
+   "tipo": "Ente descentralizado",
+   "nombre": "Instituto Nacional de Capacitación y Recreación de los Trabajadores (INCRET)",
+   "monto": 8926526055,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0139999000",
+     "partida": "407.01.03.04",
+     "monto": 1320000000,
+     "pagina": 651
+    },
+    {
+     "proyecto_o_accion": "0130002000",
+     "partida": "407.01.03.04",
+     "monto": 7606526055,
+     "pagina": 672
+    }
+   ],
+   "porcentaje_del_organo": 0.035274121538658595
+  },
+  {
+   "codigo": "A0250",
+   "tipo": "Ente descentralizado",
+   "nombre": "Tesorería de Seguridad Social",
+   "monto": 1586598330,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0130002000",
+     "partida": "407.01.03.04",
+     "monto": 1586598330,
+     "pagina": 672
+    }
+   ],
+   "porcentaje_del_organo": 0.006269612834895014
+  },
+  {
+   "codigo": "S1504",
+   "tipo": "Sector privado",
+   "nombre": "Asociación de Jubilados y Pensionados del Ministerio del Trabajo",
+   "monto": 414000,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0130002000",
+     "partida": "407.01.01.75",
+     "monto": 414000,
+     "pagina": 672
+    }
+   ],
+   "porcentaje_del_organo": 1.6359652374312885e-06
+  }
+ ]
+}

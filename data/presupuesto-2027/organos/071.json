@@ -1,0 +1,644 @@
+{
+ "codigo": "071",
+ "nombre": "Ministerio del Poder Popular de Planificación",
+ "tipo": "Ministerio",
+ "poder": "Ejecutivo",
+ "vicepresidencia": "Vicepresidencia Sectorial de Planificación",
+ "ejercicio": 2027,
+ "moneda": "VES",
+ "unidad": "bolívares",
+ "total": 83976036053,
+ "porcentaje_del_presupuesto_nacional": 0.0032329445911076005,
+ "fuentes_de_financiamiento": {
+  "ordinarios": 30461802227,
+  "endeudamiento": 16280000000,
+  "deuda": 0,
+  "gestion_fiscal": 0,
+  "otras_fuentes": 37234233826
+ },
+ "fuente": {
+  "documento": "Distribución General del Presupuesto de Egresos para el Ejercicio Económico Financiero 2027",
+  "tomo": "Tomo II",
+  "paginas": [
+   100,
+   180
+  ],
+  "pagina_total": 108
+ },
+ "verificacion": {
+  "suma_proyectos_y_acciones": 83976036053,
+  "diferencia_proyectos": 0,
+  "suma_partidas": 83976036053,
+  "diferencia_partidas": 0,
+  "cuadra": true
+ },
+ "partidas": [
+  {
+   "codigo": "401",
+   "nombre": "Gastos de personal",
+   "monto": 425999135,
+   "porcentaje": 0.005072865486662625
+  },
+  {
+   "codigo": "402",
+   "nombre": "Materiales, suministros y mercancías",
+   "monto": 9300280371,
+   "porcentaje": 0.11074921856433294
+  },
+  {
+   "codigo": "403",
+   "nombre": "Servicios no personales",
+   "monto": 16982577622,
+   "porcentaje": 0.20223123667425483
+  },
+  {
+   "codigo": "404",
+   "nombre": "Activos reales",
+   "monto": 5407552239,
+   "porcentaje": 0.06439399253838463
+  },
+  {
+   "codigo": "407",
+   "nombre": "Transferencias y donaciones",
+   "monto": 51859626686,
+   "porcentaje": 0.617552686736365
+  }
+ ],
+ "proyectos_y_acciones": [
+  {
+   "tipo": "Proyecto",
+   "codigo": "0710037000",
+   "numero_proyecto": "2184",
+   "nombre": "SISTEMAS DE PLANES DEL PLAN DE LA PATRIA SECTORIAL, INSTITUCIONAL Y ESPACIAL",
+   "ejecutor": "OFICINA DE GESTIÓN ADMINISTRATIVA",
+   "monto": 4059402068,
+   "porcentaje_del_organo": 0.048340005777814755,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 4059402068
+   },
+   "partidas": {
+    "402": 1118365267,
+    "403": 1422820420,
+    "404": 1518216381
+   },
+   "pagina_total": 110,
+   "acciones_especificas": [
+    {
+     "codigo": "0710037001",
+     "nombre": "NUEVA DOCTRINA DE PLANIFICACIÓN ESPACIAL",
+     "monto": 202970103,
+     "pagina_total": 113
+    },
+    {
+     "codigo": "0710037002",
+     "nombre": "MARCO TEORICO Y NORMATIVO",
+     "monto": 81188041,
+     "pagina_total": 115
+    },
+    {
+     "codigo": "0710037003",
+     "nombre": "SISTEMA DE INDICADORES TERRITORIALES DEL PLAN DE LA PATRIA, EN LA CONSTRUCCIÓN DEL SOCIALISMO",
+     "monto": 81188041,
+     "pagina_total": 117
+    },
+    {
+     "codigo": "0710037004",
+     "nombre": "INSTRUMENTOS Y HERRAMIENTAS DE IMPLEMENTACIÓN, METODOLOGÍAS Y SISTEMATIZACIÓN.",
+     "monto": 284158144,
+     "pagina_total": 119
+    },
+    {
+     "codigo": "0710037005",
+     "nombre": "SUBREGIONES DE DESARROLLO. CARTOGRAFÍA Y CARACTERIZACIÓN NACIONAL. EL ANCLAJE DE LA NUEVA ESPECIALIZACIÓN PRODUCTIVA DEL TERRITORIO, PARA",
+     "monto": 202970103,
+     "pagina_total": 121
+    },
+    {
+     "codigo": "0710037006",
+     "nombre": "FORMULACIÓN DE LOS PLANES SECTORIALES PRIORIZADOS: MATRICES PROGRAMÁTICAS Y DE DEMANDAS; INTERSECTORIALIDAD DE LAS MATRICES; DESARROLLO DEL",
+     "monto": 324752165,
+     "pagina_total": 123
+    },
+    {
+     "codigo": "0710037007",
+     "nombre": "PLAN NACIONAL DE PROCESOS Y MÉTODOS DE GESTIÓN INSTITUCIONAL PARA FORTALECER LA FUNCIÓN PÚBLICA EN EL MARCO DEL SISTEMA DE PLANES DEL PLAN DE LA",
+     "monto": 121782062,
+     "pagina_total": 125
+    },
+    {
+     "codigo": "0710037008",
+     "nombre": "PLATAFORMA DE ESTADO SISGO Y VITAE. FORTALECIMIENTO, DESARROLLO, CULTURA DE USO E INDICADORES ASOCIADOS. EMPLEO EN SEGUIMIENTO Y POLÍTICAS",
+     "monto": 1826730930,
+     "pagina_total": 127
+    },
+    {
+     "codigo": "0710037009",
+     "nombre": "SISTEMA DE INDICADORES DE GESTIÓN INSTITUCIONAL Y DE LA FUNCIÓN PÚBLICA; PARA LA MEDICIÓN, SEGUIMIENTO, EVALUACIÓN Y RETROALIMENTACIÓN DE LA GESTIÓN",
+     "monto": 324752165,
+     "pagina_total": 128
+    },
+    {
+     "codigo": "0710037010",
+     "nombre": "PROYECTOS ESTRUCTURANTES DEL PLAN DE LAS 7 GRANDES TRANSFORMACIONES INVERSIÓN PÚBLICA. SISTEMA DE INJERTOS ECONÓMICOS PRODUCTIVOS, NUEVAS",
+     "monto": 608910314,
+     "pagina_total": 130
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "0710038000",
+   "numero_proyecto": "2188",
+   "nombre": "SISTEMA URBANO REGIONAL MARCO PARA EL DESARROLLO NACIONAL",
+   "ejecutor": "OFICINA DE GESTIÓN ADMINISTRATIVA",
+   "monto": 3458009169,
+   "porcentaje_del_organo": 0.04117852343991967,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 3458009169
+   },
+   "partidas": {
+    "402": 452999200,
+    "403": 1588955211,
+    "404": 1416054758
+   },
+   "pagina_total": 132,
+   "acciones_especificas": [
+    {
+     "codigo": "0710038001",
+     "nombre": "PLAN NACIONAL DE MOVILIDAD",
+     "monto": 345800916,
+     "pagina_total": 135
+    },
+    {
+     "codigo": "0710038002",
+     "nombre": "MODELACIÓN Y SISTEMA DE MONITOREO DEL SISTEMA NACIONAL DE MOVILIDAD A TRAVÉS DEL SEGEN",
+     "monto": 1002822659,
+     "pagina_total": 136
+    },
+    {
+     "codigo": "0710038003",
+     "nombre": "EL MODELO DE CIUDAD REGIÓN. IMPLICACIONES FUNCIONALES Y DE MOVIMIENTO. EL CASO DE LAS ÁREAS METROPOLITANAS PRIORIZADAS.",
+     "monto": 172900458,
+     "pagina_total": 137
+    },
+    {
+     "codigo": "0710038004",
+     "nombre": "LINEAMIENTOS ESTRATÉGICOS NACIONALES PARA EL DESARROLLO DE LA CIUDAD HUMANA. ESPECIALIZACIÓN ECONÓMICA, EQUIPAMIENTO URBANO. RENTA DE LA TIERRA,",
+     "monto": 103740275,
+     "pagina_total": 138
+    },
+    {
+     "codigo": "0710038005",
+     "nombre": "VARIABLES DE DISEÑO Y REESPECIALIZACIÓN ECONÓMICA URBANA. DEMANDAS DE LOS NUEVOS SECTORES Y EJES DEDESARROLLO DE LA CIUDAD. LA CONTRADICCIÓN DE",
+     "monto": 103740275,
+     "pagina_total": 139
+    },
+    {
+     "codigo": "0710038006",
+     "nombre": "SISTEMA DE PLANES, SINCRONIA Y VISIÓN DE ESCALA DE LAS COMUNAS, EJES TERRITORIALES Y LA CIUDAD",
+     "monto": 345800916,
+     "pagina_total": 141
+    },
+    {
+     "codigo": "0710038007",
+     "nombre": "TERRITORIALIZACIÓN DE LA GESTIÓN INSTITUCIONAL DEL ESTADO, EN FUNCIÓN DE LA ADECUACIÓN DE LOS MARCOS NORMATIVOS, PROCESOS Y MÉTODOS DE TRABAJO A",
+     "monto": 345800916,
+     "pagina_total": 143
+    },
+    {
+     "codigo": "0710038008",
+     "nombre": "TERRITORIALIZACIÓN DE LAS MATRICES DE LA METODOLOGÍA DE CONSTRUCCIÓN DE PLANES SECTORIALES (MAQUINARIA Y EQUIPAMIENTO, TALENTO HUMANO Y",
+     "monto": 518701375,
+     "pagina_total": 145
+    },
+    {
+     "codigo": "0710038009",
+     "nombre": "RE ESPECIALIZACIÓN Y ESPACIALIZACIÓN ECONÓMICA DE LAS GRANDES CIUDADES, SECTORES URBANOS Y DINÁMICA INTERNA. IDENTIFICACIÓN DE ENCADENAMIENTOS",
+     "monto": 518701379,
+     "pagina_total": 147
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "0719999000",
+   "numero_proyecto": null,
+   "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DE LOS ENTES DESCENTRALIZADOS",
+   "ejecutor": "OFICINA DE GESTIÓN ADMINISTRATIVA",
+   "monto": 30240906585,
+   "porcentaje_del_organo": 0.36011352769632976,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 16280000000,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 13960906585
+   },
+   "partidas": {
+    "407": 30240906585
+   },
+   "pagina_total": 148,
+   "acciones_especificas": [
+    {
+     "codigo": "0719999001",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE CORPORACIÓN DE DESARROLLO DE LA REGIÓN CENTRAL (CORPOCENTRO)",
+     "monto": 128869908,
+     "pagina_total": 150
+    },
+    {
+     "codigo": "0719999002",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE CORPORACIÓN DE DESARROLLO DE LA REGIÓN DE LOS LLANOS (CORPOLLANOS)",
+     "monto": 128869908,
+     "pagina_total": 151
+    },
+    {
+     "codigo": "0719999003",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE CORPORACIÓN DE DESARROLLO DE LA REGIÓN DE LOS ANDES (CORPOANDES)",
+     "monto": 128869908,
+     "pagina_total": 152
+    },
+    {
+     "codigo": "0719999004",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE INSTITUTO NACIONAL DE ESTADÍSTICA (INE)",
+     "monto": 6486451983,
+     "pagina_total": 153
+    },
+    {
+     "codigo": "0719999005",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE CORPORACIÓN DE DESARROLLO JACINTO LARA (CORPOLARA)",
+     "monto": 128869906,
+     "pagina_total": 154
+    },
+    {
+     "codigo": "0719999006",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE FUNDACIÓN INSTITUTO VENEZOLANO DE PLANIFICACIÓN APLICADA",
+     "monto": 128869906,
+     "pagina_total": 155
+    },
+    {
+     "codigo": "0719999007",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE FUNDACIÓN ESCUELA VENEZOLANA DE PLANIFICACIÓN",
+     "monto": 730262805,
+     "pagina_total": 156
+    },
+    {
+     "codigo": "0719999008",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE INSTITUTO GEOGRÁFICO DE VENEZUELA \"SIMÓN BOLÍVAR\"",
+     "monto": 6099842261,
+     "pagina_total": 157
+    },
+    {
+     "codigo": "0719999009",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE INSTITUTO GEOGRÁFICO DE VENEZUELA \"SIMÓN BOLÍVAR\"",
+     "monto": 16280000000,
+     "pagina_total": 158
+    }
+   ]
+  },
+  {
+   "tipo": "Acción centralizada",
+   "codigo": "0710001000",
+   "numero_proyecto": null,
+   "nombre": "DIRECCIÓN Y COORDINACIÓN DE LOS GASTOS DE LOS TRABAJADORES Y TRABAJADORAS",
+   "ejecutor": null,
+   "monto": 445999135,
+   "porcentaje_del_organo": 0.00531102866916123,
+   "fuentes": {
+    "ordinarios": 445999135,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 0
+   },
+   "partidas": {
+    "401": 425999135,
+    "403": 20000000
+   },
+   "pagina_total": 162,
+   "acciones_especificas": [
+    {
+     "codigo": "0710001001",
+     "nombre": "ASIGNACIÓN Y CONTROL DE LOS RECURSOS PARA GASTOS DE LOS TRABAJADORES Y TRABAJADORAS",
+     "monto": 445999135,
+     "pagina_total": 167
+    }
+   ]
+  },
+  {
+   "tipo": "Acción centralizada",
+   "codigo": "0710002000",
+   "numero_proyecto": null,
+   "nombre": "GESTIÓN ADMINISTRATIVA",
+   "ejecutor": null,
+   "monto": 45745550482,
+   "porcentaje_del_organo": 0.5447452943971838,
+   "fuentes": {
+    "ordinarios": 29989634478,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 15755916004
+   },
+   "partidas": {
+    "402": 7728915904,
+    "403": 13950801991,
+    "404": 2473281100,
+    "407": 21592551487
+   },
+   "pagina_total": 170,
+   "acciones_especificas": [
+    {
+     "codigo": "0710002001",
+     "nombre": "APOYO INSTITUCIONAL A LAS ACCIONES ESPECÍFICAS DE LOS PROYECTOS DEL ORGANISMO",
+     "monto": 24152998995,
+     "pagina_total": 175
+    },
+    {
+     "codigo": "0710002002",
+     "nombre": "APOYO INSTITUCIONAL AL SECTOR PRIVADO Y AL SECTOR EXTERNO",
+     "monto": 803573345,
+     "pagina_total": 176
+    },
+    {
+     "codigo": "0710002003",
+     "nombre": "APOYO INSTITUCIONAL AL SECTOR PÚBLICO",
+     "monto": 20788978142,
+     "pagina_total": 177
+    }
+   ]
+  },
+  {
+   "tipo": "Acción centralizada",
+   "codigo": "0710003000",
+   "numero_proyecto": null,
+   "nombre": "PREVISIÓN Y PROTECCIÓN SOCIAL",
+   "ejecutor": null,
+   "monto": 26168614,
+   "porcentaje_del_organo": 0.00031162001959087637,
+   "fuentes": {
+    "ordinarios": 26168614,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 0
+   },
+   "partidas": {
+    "407": 26168614
+   },
+   "pagina_total": 178,
+   "acciones_especificas": [
+    {
+     "codigo": "0710003001",
+     "nombre": "ASIGNACIÓN Y CONTROL DE LOS RECURSOS PARA GASTOS DE LOS PENSIONADOS, PENSIONADAS, JUBILADOS Y",
+     "monto": 26168614,
+     "pagina_total": 180
+    }
+   ]
+  }
+ ],
+ "transferencias": {
+  "partida_407_total": 51859626686,
+  "con_receptor_nombrado": 51029884727,
+  "con_receptor_en_otras_partidas": 0,
+  "sin_receptor_nombrado": 829741959,
+  "sin_receptor_detalle": [
+   {
+    "proyecto_o_accion": "0710002000",
+    "partida": "407.02.02.01",
+    "denominacion": "Donaciones corrientes a personas",
+    "monto": 803573345,
+    "pagina": 170
+   },
+   {
+    "proyecto_o_accion": "0710003000",
+    "partida": "407.01.01.01",
+    "denominacion": "Pensiones del personal empleado, obrero y militar",
+    "monto": 12744,
+    "pagina": 178
+   },
+   {
+    "proyecto_o_accion": "0710003000",
+    "partida": "407.01.01.02",
+    "denominacion": "Jubilaciones del personal empleado, obrero y militar",
+    "monto": 63720,
+    "pagina": 178
+   },
+   {
+    "proyecto_o_accion": "0710003000",
+    "partida": "407.01.01.09",
+    "denominacion": "Aguinaldos al personal pensionado",
+    "monto": 4248,
+    "pagina": 178
+   },
+   {
+    "proyecto_o_accion": "0710003000",
+    "partida": "407.01.01.11",
+    "denominacion": "Aportes a los servicios de salud, accidentes personales y gastos funerarios al",
+    "monto": 6066662,
+    "pagina": 178
+   },
+   {
+    "proyecto_o_accion": "0710003000",
+    "partida": "407.01.01.13",
+    "denominacion": "Aguinaldos al personal jubilado",
+    "monto": 21240,
+    "pagina": 178
+   },
+   {
+    "proyecto_o_accion": "0710003000",
+    "partida": "407.01.01.15",
+    "denominacion": "Aportes a los servicios de salud, accidentes personales y gastos funerarios del",
+    "monto": 20000000,
+    "pagina": 178
+   }
+  ],
+  "n_receptores": 8,
+  "n_por_tipo": {
+   "Ente descentralizado": 8
+  }
+ },
+ "receptores": [
+  {
+   "codigo": "A0909",
+   "tipo": "Ente descentralizado",
+   "nombre": "Instituto Geográfico de Venezuela \"Simón Bolívar\"",
+   "monto": 26747408336,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0719999000",
+     "partida": "407.01.03.02",
+     "monto": 6099842261,
+     "pagina": 149
+    },
+    {
+     "proyecto_o_accion": "0719999000",
+     "partida": "407.03.03.02",
+     "monto": 16280000000,
+     "pagina": 149
+    },
+    {
+     "proyecto_o_accion": "0710002000",
+     "partida": "407.01.03.02",
+     "monto": 4367566075,
+     "pagina": 171
+    }
+   ],
+   "porcentaje_del_organo": 0.3185123946445727
+  },
+  {
+   "codigo": "A0198",
+   "tipo": "Ente descentralizado",
+   "nombre": "Instituto Nacional de Estadística (INE)",
+   "monto": 13141359887,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0719999000",
+     "partida": "407.01.03.02",
+     "monto": 6486451983,
+     "pagina": 149
+    },
+    {
+     "proyecto_o_accion": "0710002000",
+     "partida": "407.01.03.02",
+     "monto": 6654907904,
+     "pagina": 171
+    }
+   ],
+   "porcentaje_del_organo": 0.15648940465237085
+  },
+  {
+   "codigo": "A0455",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fundación Escuela Venezolana de Planificación",
+   "monto": 2651077835,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0719999000",
+     "partida": "407.01.03.02",
+     "monto": 730262805,
+     "pagina": 149
+    },
+    {
+     "proyecto_o_accion": "0710002000",
+     "partida": "407.01.03.02",
+     "monto": 1920815030,
+     "pagina": 171
+    }
+   ],
+   "porcentaje_del_organo": 0.03156945671175547
+  },
+  {
+   "codigo": "A0018",
+   "tipo": "Ente descentralizado",
+   "nombre": "Corporación de Desarrollo de la Región de los Andes (CORPOANDES)",
+   "monto": 2200804821,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0719999000",
+     "partida": "407.01.03.02",
+     "monto": 128869908,
+     "pagina": 149
+    },
+    {
+     "proyecto_o_accion": "0710002000",
+     "partida": "407.01.03.02",
+     "monto": 2071934913,
+     "pagina": 171
+    }
+   ],
+   "porcentaje_del_organo": 0.026207534011381543
+  },
+  {
+   "codigo": "A0261",
+   "tipo": "Ente descentralizado",
+   "nombre": "Corporación de Desarrollo Jacinto Lara (CORPOLARA)",
+   "monto": 1653858514,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0719999000",
+     "partida": "407.01.03.02",
+     "monto": 128869906,
+     "pagina": 149
+    },
+    {
+     "proyecto_o_accion": "0710002000",
+     "partida": "407.01.03.02",
+     "monto": 1524988608,
+     "pagina": 171
+    }
+   ],
+   "porcentaje_del_organo": 0.019694410354832614
+  },
+  {
+   "codigo": "A0015",
+   "tipo": "Ente descentralizado",
+   "nombre": "Corporación de Desarrollo de la Región Central (CORPOCENTRO)",
+   "monto": 1636259564,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0719999000",
+     "partida": "407.01.03.02",
+     "monto": 128869908,
+     "pagina": 149
+    },
+    {
+     "proyecto_o_accion": "0710002000",
+     "partida": "407.01.03.02",
+     "monto": 1507389656,
+     "pagina": 171
+    }
+   ],
+   "porcentaje_del_organo": 0.019484839257800923
+  },
+  {
+   "codigo": "A0016",
+   "tipo": "Ente descentralizado",
+   "nombre": "Corporación de Desarrollo de la Región de los Llanos (CORPOLLANOS)",
+   "monto": 1582184346,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0719999000",
+     "partida": "407.01.03.02",
+     "monto": 128869908,
+     "pagina": 149
+    },
+    {
+     "proyecto_o_accion": "0710002000",
+     "partida": "407.01.03.02",
+     "monto": 1453314438,
+     "pagina": 171
+    }
+   ],
+   "porcentaje_del_organo": 0.018840902957141633
+  },
+  {
+   "codigo": "A0325",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fundación Instituto Venezolano de Planificación Aplicada",
+   "monto": 1416931424,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0719999000",
+     "partida": "407.01.03.02",
+     "monto": 128869906,
+     "pagina": 149
+    },
+    {
+     "proyecto_o_accion": "0710002000",
+     "partida": "407.01.03.02",
+     "monto": 1288061518,
+     "pagina": 171
+    }
+   ],
+   "porcentaje_del_organo": 0.01687304486610595
+  }
+ ]
+}

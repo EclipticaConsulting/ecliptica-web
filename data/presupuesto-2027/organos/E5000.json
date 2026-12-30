@@ -1,0 +1,690 @@
+{
+ "codigo": "E5000",
+ "nombre": "Distrito Capital",
+ "tipo": "Entidad federal",
+ "poder": null,
+ "vicepresidencia": null,
+ "ejercicio": 2027,
+ "moneda": "VES",
+ "unidad": "bolívares",
+ "total": 115951767670,
+ "porcentaje_del_presupuesto_nacional": null,
+ "fuentes_de_financiamiento": {
+  "ingresos_propios": 200000000,
+  "situado_constitucional": 109566911410,
+  "cfg_fci": 0,
+  "otras_fuentes_ordinarias": 6184856260,
+  "otras_fuentes_extraordinarias": 0
+ },
+ "fuente": {
+  "documento": "Distribución General del Presupuesto de Egresos para el Ejercicio Económico Financiero 2027",
+  "tomo": "Tomo II",
+  "paginas": [
+   1384,
+   1430
+  ],
+  "pagina_total": 1395
+ },
+ "verificacion": {
+  "suma_proyectos_y_acciones": 115951767670,
+  "diferencia_proyectos": 0,
+  "suma_partidas": 115951767670,
+  "diferencia_partidas": 0,
+  "cuadra": true
+ },
+ "partidas": [
+  {
+   "codigo": "401",
+   "nombre": "Gastos de personal",
+   "monto": 1620000000,
+   "porcentaje": 0.01397132646231438
+  },
+  {
+   "codigo": "402",
+   "nombre": "Materiales, suministros y mercancías",
+   "monto": 24976349655,
+   "porcentaje": 0.21540292275735687
+  },
+  {
+   "codigo": "403",
+   "nombre": "Servicios no personales",
+   "monto": 9192881920,
+   "porcentaje": 0.07928194718137495
+  },
+  {
+   "codigo": "404",
+   "nombre": "Activos reales",
+   "monto": 2259140000,
+   "porcentaje": 0.019483445965477103
+  },
+  {
+   "codigo": "407",
+   "nombre": "Transferencias y donaciones",
+   "monto": 76733878418,
+   "porcentaje": 0.6617741148749492
+  },
+  {
+   "codigo": "411",
+   "nombre": "Disminución de pasivos",
+   "monto": 10000000,
+   "porcentaje": 8.624275594021222e-05
+  },
+  {
+   "codigo": "498",
+   "nombre": "Rectificaciones al presupuesto",
+   "monto": 1159517677,
+   "porcentaje": 0.010000000002587283
+  }
+ ],
+ "proyectos_y_acciones": [
+  {
+   "tipo": "Proyecto",
+   "codigo": "E50009999000",
+   "numero_proyecto": null,
+   "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DE LOS ENTES",
+   "ejecutor": "OFICINA DE ADMINISTRACIÓN Y SERVICIOS",
+   "monto": 4400000000,
+   "porcentaje_del_organo": 0.03794681261369338,
+   "fuentes": {
+    "ingresos_propios": 0,
+    "situado_constitucional": 4400000000,
+    "cfg_fci": 0,
+    "otras_fuentes_ordinarias": 0,
+    "otras_fuentes_extraordinarias": 0
+   },
+   "partidas": {
+    "407": 4400000000
+   },
+   "pagina_total": 1396,
+   "acciones_especificas": [
+    {
+     "codigo": "E50009999001",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE AGUAS CARACAS, S.A.",
+     "monto": 400000000,
+     "pagina_total": 1398
+    },
+    {
+     "codigo": "E50009999002",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE CORPORACIÓN DE SERVICIOS DEL DISTRITO CAPITAL, S.A.",
+     "monto": 4000000000,
+     "pagina_total": 1399
+    }
+   ]
+  },
+  {
+   "tipo": "Acción centralizada",
+   "codigo": "E50000001000",
+   "numero_proyecto": null,
+   "nombre": "DIRECCIÓN Y COORDINACIÓN DE LOS GASTOS DE LOS TRABAJADORES Y",
+   "ejecutor": null,
+   "monto": 1660000000,
+   "porcentaje_del_organo": 0.014316297486075229,
+   "fuentes": {
+    "ingresos_propios": 0,
+    "situado_constitucional": 1660000000,
+    "cfg_fci": 0,
+    "otras_fuentes_ordinarias": 0,
+    "otras_fuentes_extraordinarias": 0
+   },
+   "partidas": {
+    "401": 1620000000,
+    "403": 40000000
+   },
+   "pagina_total": 1404,
+   "acciones_especificas": [
+    {
+     "codigo": "E50000001001",
+     "nombre": "ASIGNACION Y CONTROL DE LOS RECURSOS PARA GASTOS DE LOS TRABAJADORES Y TRABAJADORAS",
+     "monto": 1660000000,
+     "pagina_total": 1411
+    }
+   ]
+  },
+  {
+   "tipo": "Acción centralizada",
+   "codigo": "E50000002000",
+   "numero_proyecto": null,
+   "nombre": "GESTION ADMINISTRATIVA",
+   "ejecutor": null,
+   "monto": 103842389016,
+   "porcentaje_del_organo": 0.8955653812155463,
+   "fuentes": {
+    "ingresos_propios": 200000000,
+    "situado_constitucional": 103506911410,
+    "cfg_fci": 0,
+    "otras_fuentes_ordinarias": 135477606,
+    "otras_fuentes_extraordinarias": 0
+   },
+   "partidas": {
+    "402": 24976349655,
+    "403": 9152881920,
+    "404": 2259140000,
+    "407": 66284499764,
+    "411": 10000000,
+    "498": 1159517677
+   },
+   "pagina_total": 1417,
+   "acciones_especificas": [
+    {
+     "codigo": "E50000002001",
+     "nombre": "APOYO INSTITUCIONAL A LAS ACCIONES ESPECIFICAS DE LOS PROYECTOS DEL ORGANISMO",
+     "monto": 91265889016,
+     "pagina_total": 1426
+    },
+    {
+     "codigo": "E50000002003",
+     "nombre": "APOYO INSTITUCIONAL AL SECTOR PÚBLICO",
+     "monto": 12576500000,
+     "pagina_total": 1427
+    }
+   ]
+  },
+  {
+   "tipo": "Acción centralizada",
+   "codigo": "E50000003000",
+   "numero_proyecto": null,
+   "nombre": "PREVISION Y PROTECCION SOCIAL",
+   "ejecutor": null,
+   "monto": 6049378654,
+   "porcentaje_del_organo": 0.052171508684685154,
+   "fuentes": {
+    "ingresos_propios": 0,
+    "situado_constitucional": 0,
+    "cfg_fci": 0,
+    "otras_fuentes_ordinarias": 6049378654,
+    "otras_fuentes_extraordinarias": 0
+   },
+   "partidas": {
+    "407": 6049378654
+   },
+   "pagina_total": 1428,
+   "acciones_especificas": [
+    {
+     "codigo": "E50000003001",
+     "nombre": "ASIGNACION Y CONTROL DE LOS RECURSOS PARA GASTOS DE LOS PENSIONADOS, PENSIONADAS, JUBILADOS Y",
+     "monto": 6049378654,
+     "pagina_total": 1430
+    }
+   ]
+  }
+ ],
+ "transferencias": {
+  "partida_407_total": 76733878418,
+  "con_receptor_nombrado": 16976500000,
+  "con_receptor_en_otras_partidas": 0,
+  "sin_receptor_nombrado": 59757378418,
+  "sin_receptor_detalle": [
+   {
+    "proyecto_o_accion": "E50000002000",
+    "partida": "407.01.01.07",
+    "denominacion": "Otras becas",
+    "monto": 53671982764,
+    "pagina": 1416
+   },
+   {
+    "proyecto_o_accion": "E50000002000",
+    "partida": "407.12.01.02",
+    "denominacion": "Donaciones corrientes de Organismos del Sector Público a Consejos",
+    "monto": 10000000,
+    "pagina": 1416
+   },
+   {
+    "proyecto_o_accion": "E50000002000",
+    "partida": "407.12.02.02",
+    "denominacion": "Donaciones de capital de Organismos del Sector Público a Consejos",
+    "monto": 26017000,
+    "pagina": 1417
+   },
+   {
+    "proyecto_o_accion": "E50000003000",
+    "partida": "407.01.01.01",
+    "denominacion": "Pensiones del personal empleado, obrero y militar",
+    "monto": 60000000,
+    "pagina": 1428
+   },
+   {
+    "proyecto_o_accion": "E50000003000",
+    "partida": "407.01.01.02",
+    "denominacion": "Jubilaciones del personal empleado, obrero y militar",
+    "monto": 60000000,
+    "pagina": 1428
+   },
+   {
+    "proyecto_o_accion": "E50000003000",
+    "partida": "407.01.01.09",
+    "denominacion": "Aguinaldos al personal pensionado",
+    "monto": 12000000,
+    "pagina": 1428
+   },
+   {
+    "proyecto_o_accion": "E50000003000",
+    "partida": "407.01.01.10",
+    "denominacion": "Aportes a caja de ahorro del personal pensionado",
+    "monto": 1200000,
+    "pagina": 1428
+   },
+   {
+    "proyecto_o_accion": "E50000003000",
+    "partida": "407.01.01.12",
+    "denominacion": "Otras subvenciones socio - económicas del personal pensionado",
+    "monto": 2962978654,
+    "pagina": 1428
+   },
+   {
+    "proyecto_o_accion": "E50000003000",
+    "partida": "407.01.01.13",
+    "denominacion": "Aguinaldos al personal jubilado",
+    "monto": 12000000,
+    "pagina": 1428
+   },
+   {
+    "proyecto_o_accion": "E50000003000",
+    "partida": "407.01.01.14",
+    "denominacion": "Aportes a caja de ahorro del personal jubilado",
+    "monto": 1200000,
+    "pagina": 1428
+   },
+   {
+    "proyecto_o_accion": "E50000003000",
+    "partida": "407.01.01.16",
+    "denominacion": "Otras subvenciones socio - económicas del personal jubilado",
+    "monto": 2940000000,
+    "pagina": 1428
+   }
+  ],
+  "n_receptores": 25,
+  "n_por_tipo": {
+   "Ente descentralizado": 25
+  }
+ },
+ "receptores": [
+  {
+   "codigo": "A1536",
+   "tipo": "Ente descentralizado",
+   "nombre": "Corporación de Servicios del Distrito Capital, S.A.",
+   "monto": 5150000000,
+   "detalle": [
+    {
+     "proyecto_o_accion": "E50009999000",
+     "partida": "407.01.03.07",
+     "monto": 4000000000,
+     "pagina": 1397
+    },
+    {
+     "proyecto_o_accion": "E50000002000",
+     "partida": "407.01.03.07",
+     "monto": 1150000000,
+     "pagina": 1419
+    }
+   ],
+   "porcentaje_del_organo": 0.0444150193092093
+  },
+  {
+   "codigo": "A0494",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fundación para el Desarrollo Endógeno Comunal Agroalimentario Fundeca Yerba Caracas",
+   "monto": 1940000000,
+   "detalle": [
+    {
+     "proyecto_o_accion": "E50000002000",
+     "partida": "407.01.03.02",
+     "monto": 1940000000,
+     "pagina": 1418
+    }
+   ],
+   "porcentaje_del_organo": 0.01673109465240117
+  },
+  {
+   "codigo": "A0495",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fundación Vivienda del Distrito Capital",
+   "monto": 1578000000,
+   "detalle": [
+    {
+     "proyecto_o_accion": "E50000002000",
+     "partida": "407.01.03.02",
+     "monto": 1578000000,
+     "pagina": 1418
+    }
+   ],
+   "porcentaje_del_organo": 0.01360910688736549
+  },
+  {
+   "codigo": "A0227",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fundación para los Niños, Niñas y Adolescentes del Distrito Capital",
+   "monto": 1472000000,
+   "detalle": [
+    {
+     "proyecto_o_accion": "E50000002000",
+     "partida": "407.01.03.02",
+     "monto": 1472000000,
+     "pagina": 1418
+    }
+   ],
+   "porcentaje_del_organo": 0.01269493367439924
+  },
+  {
+   "codigo": "A0868",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fundación Servicio Autoadministrado de Salud del Gobierno del Distrito Capital FUNDASALUD, DC",
+   "monto": 1022000000,
+   "detalle": [
+    {
+     "proyecto_o_accion": "E50000002000",
+     "partida": "407.01.03.02",
+     "monto": 1022000000,
+     "pagina": 1418
+    }
+   ],
+   "porcentaje_del_organo": 0.00881400965708969
+  },
+  {
+   "codigo": "A0521",
+   "tipo": "Ente descentralizado",
+   "nombre": "Corporación para la Construcción y Gestión de Urbanismos en el Distrito Capital, S.A. (CORPOCAPITAL, S.A.)",
+   "monto": 850000000,
+   "detalle": [
+    {
+     "proyecto_o_accion": "E50000002000",
+     "partida": "407.01.03.07",
+     "monto": 850000000,
+     "pagina": 1418
+    }
+   ],
+   "porcentaje_del_organo": 0.007330634254918039
+  },
+  {
+   "codigo": "A1354",
+   "tipo": "Ente descentralizado",
+   "nombre": "Cuerpo de Bomberos del Gobierno del Distrito Capital",
+   "monto": 845000000,
+   "detalle": [
+    {
+     "proyecto_o_accion": "E50000002000",
+     "partida": "407.01.03.02",
+     "monto": 845000000,
+     "pagina": 1418
+    }
+   ],
+   "porcentaje_del_organo": 0.007287512876947933
+  },
+  {
+   "codigo": "A1392",
+   "tipo": "Ente descentralizado",
+   "nombre": "Aguas Caracas, S.A.",
+   "monto": 665000000,
+   "detalle": [
+    {
+     "proyecto_o_accion": "E50009999000",
+     "partida": "407.01.03.07",
+     "monto": 400000000,
+     "pagina": 1397
+    },
+    {
+     "proyecto_o_accion": "E50000002000",
+     "partida": "407.01.03.07",
+     "monto": 265000000,
+     "pagina": 1419
+    }
+   ],
+   "porcentaje_del_organo": 0.005735143270024113
+  },
+  {
+   "codigo": "A0916",
+   "tipo": "Ente descentralizado",
+   "nombre": "Corporación de Eventos y Servicios Comunicacionales de Caracas, S.A.",
+   "monto": 402500000,
+   "detalle": [
+    {
+     "proyecto_o_accion": "E50000002000",
+     "partida": "407.01.03.07",
+     "monto": 402500000,
+     "pagina": 1418
+    }
+   ],
+   "porcentaje_del_organo": 0.0034712709265935417
+  },
+  {
+   "codigo": "A0880",
+   "tipo": "Ente descentralizado",
+   "nombre": "Gas Caracas, S.A.",
+   "monto": 362500000,
+   "detalle": [
+    {
+     "proyecto_o_accion": "E50000002000",
+     "partida": "407.01.03.07",
+     "monto": 362500000,
+     "pagina": 1418
+    }
+   ],
+   "porcentaje_del_organo": 0.003126299902832693
+  },
+  {
+   "codigo": "A1394",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fundación Sueños Dorados, DC",
+   "monto": 342000000,
+   "detalle": [
+    {
+     "proyecto_o_accion": "E50000002000",
+     "partida": "407.01.03.02",
+     "monto": 342000000,
+     "pagina": 1418
+    }
+   ],
+   "porcentaje_del_organo": 0.002949502253155258
+  },
+  {
+   "codigo": "A1380",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fundación para la Participación y Protección Integral de la Mujer en el Distrito Capital. (FUNPROMUJER, DC)",
+   "monto": 332500000,
+   "detalle": [
+    {
+     "proyecto_o_accion": "E50000002000",
+     "partida": "407.01.03.02",
+     "monto": 332500000,
+     "pagina": 1418
+    }
+   ],
+   "porcentaje_del_organo": 0.0028675716350120566
+  },
+  {
+   "codigo": "A0918",
+   "tipo": "Ente descentralizado",
+   "nombre": "Asfalto del Distrito Capital, S.A.",
+   "monto": 253500000,
+   "detalle": [
+    {
+     "proyecto_o_accion": "E50000002000",
+     "partida": "407.01.03.07",
+     "monto": 253500000,
+     "pagina": 1419
+    }
+   ],
+   "porcentaje_del_organo": 0.00218625386308438
+  },
+  {
+   "codigo": "A0895",
+   "tipo": "Ente descentralizado",
+   "nombre": "Concretos del Distrito Capital, S.A.",
+   "monto": 252500000,
+   "detalle": [
+    {
+     "proyecto_o_accion": "E50000002000",
+     "partida": "407.01.03.07",
+     "monto": 252500000,
+     "pagina": 1418
+    }
+   ],
+   "porcentaje_del_organo": 0.002177629587490359
+  },
+  {
+   "codigo": "A0915",
+   "tipo": "Ente descentralizado",
+   "nombre": "Corporación Caracas Recicla, S.A.",
+   "monto": 197500000,
+   "detalle": [
+    {
+     "proyecto_o_accion": "E50000002000",
+     "partida": "407.01.03.07",
+     "monto": 197500000,
+     "pagina": 1418
+    }
+   ],
+   "porcentaje_del_organo": 0.0017032944298191915
+  },
+  {
+   "codigo": "A1387",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fundación Generación Neurodiversa del Distrito Capital",
+   "monto": 191000000,
+   "detalle": [
+    {
+     "proyecto_o_accion": "E50000002000",
+     "partida": "407.01.03.02",
+     "monto": 191000000,
+     "pagina": 1418
+    }
+   ],
+   "porcentaje_del_organo": 0.0016472366384580534
+  },
+  {
+   "codigo": "A0493",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fundación Banda Marcial Caracas",
+   "monto": 187500000,
+   "detalle": [
+    {
+     "proyecto_o_accion": "E50000002000",
+     "partida": "407.01.03.02",
+     "monto": 187500000,
+     "pagina": 1418
+    }
+   ],
+   "porcentaje_del_organo": 0.001617051673878979
+  },
+  {
+   "codigo": "A1395",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fundación Caracas Joven DC",
+   "monto": 157500000,
+   "detalle": [
+    {
+     "proyecto_o_accion": "E50000002000",
+     "partida": "407.01.03.02",
+     "monto": 157500000,
+     "pagina": 1418
+    }
+   ],
+   "porcentaje_del_organo": 0.0013583234060583426
+  },
+  {
+   "codigo": "A1381",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fundación Animalista de Caracas",
+   "monto": 153500000,
+   "detalle": [
+    {
+     "proyecto_o_accion": "E50000002000",
+     "partida": "407.01.03.02",
+     "monto": 153500000,
+     "pagina": 1418
+    }
+   ],
+   "porcentaje_del_organo": 0.0013238263036822577
+  },
+  {
+   "codigo": "A0883",
+   "tipo": "Ente descentralizado",
+   "nombre": "Corporación de Turismo de Caracas, S.A (Corpotur Caracas).",
+   "monto": 153000000,
+   "detalle": [
+    {
+     "proyecto_o_accion": "E50000002000",
+     "partida": "407.01.03.07",
+     "monto": 153000000,
+     "pagina": 1418
+    }
+   ],
+   "porcentaje_del_organo": 0.001319514165885247
+  },
+  {
+   "codigo": "A0244",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fundación para la Identidad Caraqueña del Distrito Capital",
+   "monto": 125000000,
+   "detalle": [
+    {
+     "proyecto_o_accion": "E50000002000",
+     "partida": "407.01.03.02",
+     "monto": 125000000,
+     "pagina": 1418
+    }
+   ],
+   "porcentaje_del_organo": 0.0010780344492526527
+  },
+  {
+   "codigo": "A0893",
+   "tipo": "Ente descentralizado",
+   "nombre": "Ferremateriales del Distrito Capital, S.A.",
+   "monto": 123000000,
+   "detalle": [
+    {
+     "proyecto_o_accion": "E50000002000",
+     "partida": "407.01.03.07",
+     "monto": 123000000,
+     "pagina": 1418
+    }
+   ],
+   "porcentaje_del_organo": 0.0010607858980646104
+  },
+  {
+   "codigo": "A1353",
+   "tipo": "Ente descentralizado",
+   "nombre": "Servicio de Administración Tributaria del Distrito Capital (SATDC)",
+   "monto": 97500000,
+   "detalle": [
+    {
+     "proyecto_o_accion": "E50000002000",
+     "partida": "407.01.03.02",
+     "monto": 97500000,
+     "pagina": 1418
+    }
+   ],
+   "porcentaje_del_organo": 0.0008408668704170692
+  },
+  {
+   "codigo": "A1349",
+   "tipo": "Ente descentralizado",
+   "nombre": "Servicio Autónomo Lotería de Caracas",
+   "monto": 63500000,
+   "detalle": [
+    {
+     "proyecto_o_accion": "E50000002000",
+     "partida": "407.01.03.02",
+     "monto": 63500000,
+     "pagina": 1418
+    }
+   ],
+   "porcentaje_del_organo": 0.0005476415002203476
+  },
+  {
+   "codigo": "A0231",
+   "tipo": "Ente descentralizado",
+   "nombre": "Sistema Urbano de Procesamiento, Recolección y Aseo de Caracas (SUPRA-CARACAS), C.A.",
+   "monto": 60000000,
+   "detalle": [
+    {
+     "proyecto_o_accion": "E50000002000",
+     "partida": "407.01.03.07",
+     "monto": 60000000,
+     "pagina": 1418
+    }
+   ],
+   "porcentaje_del_organo": 0.0005174565356412733
+  }
+ ],
+ "nota": "Entidad con presupuesto propio dentro de la Distribución General; queda fuera del total de la República (Resumen Nacional). Parte de sus ingresos son transferencias de ministerios, por eso no se suma al total nacional."
+}

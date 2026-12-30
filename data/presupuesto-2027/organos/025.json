@@ -1,0 +1,479 @@
+{
+ "codigo": "025",
+ "nombre": "Procuraduría General de la República",
+ "tipo": "Otro órgano",
+ "poder": "Ejecutivo",
+ "vicepresidencia": null,
+ "ejercicio": 2027,
+ "moneda": "VES",
+ "unidad": "bolívares",
+ "total": 32400522827,
+ "porcentaje_del_presupuesto_nacional": 0.0012473688917216507,
+ "fuentes_de_financiamiento": {
+  "ordinarios": 16753492361,
+  "endeudamiento": 0,
+  "deuda": 0,
+  "gestion_fiscal": 0,
+  "otras_fuentes": 15647030466
+ },
+ "fuente": {
+  "documento": "Distribución General del Presupuesto de Egresos para el Ejercicio Económico Financiero 2027",
+  "tomo": "Tomo I",
+  "paginas": [
+   836,
+   882
+  ],
+  "pagina_total": 844
+ },
+ "verificacion": {
+  "suma_proyectos_y_acciones": 32400522827,
+  "diferencia_proyectos": 0,
+  "suma_partidas": 32400522827,
+  "diferencia_partidas": 0,
+  "cuadra": true
+ },
+ "partidas": [
+  {
+   "codigo": "401",
+   "nombre": "Gastos de personal",
+   "monto": 431360539,
+   "porcentaje": 0.013313382049518617
+  },
+  {
+   "codigo": "402",
+   "nombre": "Materiales, suministros y mercancías",
+   "monto": 2168654843,
+   "porcentaje": 0.06693271138183045
+  },
+  {
+   "codigo": "403",
+   "nombre": "Servicios no personales",
+   "monto": 12123771039,
+   "porcentaje": 0.37418442608885993
+  },
+  {
+   "codigo": "404",
+   "nombre": "Activos reales",
+   "monto": 7621697786,
+   "porcentaje": 0.23523379010565496
+  },
+  {
+   "codigo": "407",
+   "nombre": "Transferencias y donaciones",
+   "monto": 10055038620,
+   "porcentaje": 0.31033569037413605
+  }
+ ],
+ "proyectos_y_acciones": [
+  {
+   "tipo": "Proyecto",
+   "codigo": "0250025000",
+   "numero_proyecto": "2166",
+   "nombre": "REHABILITACIÓN, ADECUACIÓN INTEGRAL Y MODERNIZACIÓN DE LAS INSTALACIONES DEL EDIFICIO SEDE DE LA PROCURADURÍA GENERAL DE LA REPÚBLICA Y SUS ÁREAS PERIMETRALES",
+   "ejecutor": "OFICINA DE GESTIÓN ADMINISTRATIVA",
+   "monto": 2416373434,
+   "porcentaje_del_organo": 0.07457822353367669,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 2416373434
+   },
+   "partidas": {
+    "403": 333292889,
+    "404": 2083080545
+   },
+   "pagina_total": 845,
+   "acciones_especificas": [
+    {
+     "codigo": "0250025001",
+     "nombre": "INTERVENCIÓN Y ADECUACIÓN DE OBRAS CIVILES INTERNAS Y EXTERNAS DE LA PGR",
+     "monto": 879361914,
+     "pagina_total": 847
+    },
+    {
+     "codigo": "0250025002",
+     "nombre": "MODERNIZACIÓN Y RENOVACIÓN DE LA INFRAESTRUCTURA INTERIOR DE LA PGR",
+     "monto": 1537011520,
+     "pagina_total": 848
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "0250026000",
+   "numero_proyecto": "2163",
+   "nombre": "CATEGORIZACIÓN Y SANEAMIENTO QUÍMICO ESPECIALIZADO PARA LA PRESERVACIÓN DEL ACERVO BIBLIOGRÁFICO JURÍDICO DE LA PROCURADURÍA GENERAL DE LA REPÚBLICA",
+   "ejecutor": "OFICINA DE GESTIÓN ADMINISTRATIVA",
+   "monto": 500000000,
+   "porcentaje_del_organo": 0.015431849747292968,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 500000000
+   },
+   "partidas": {
+    "403": 500000000
+   },
+   "pagina_total": 849,
+   "acciones_especificas": [
+    {
+     "codigo": "0250026001",
+     "nombre": "CATEGORIZACIÓN Y CLASIFICACIÓN TÉCNICA DEL ACERVO BIBLIOGRÁFICO JURÍDICO DE LA PGR",
+     "monto": 198000000,
+     "pagina_total": 851
+    },
+    {
+     "codigo": "0250026002",
+     "nombre": "SANEAMIENTO Y TRATAMIENTO QUÍMICO ESPECIALIZADO DEL MATERIAL BIBLIOGRÁFICO DE LA PGR",
+     "monto": 302000000,
+     "pagina_total": 852
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "0250027000",
+   "numero_proyecto": "2153",
+   "nombre": "INSTITUTO DE ALTOS ESTUDIOS PARA ABOGADOS DE LA ADMINISTRACIÓN PÚBLICA NACIONAL Y LA DEFENSA DEL ESTADO",
+   "ejecutor": "OFICINA DE GESTIÓN ADMINISTRATIVA",
+   "monto": 2700000000,
+   "porcentaje_del_organo": 0.08333198863538203,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 2700000000
+   },
+   "partidas": {
+    "402": 90000000,
+    "403": 744482759,
+    "404": 1865517241
+   },
+   "pagina_total": 853,
+   "acciones_especificas": [
+    {
+     "codigo": "0250027001",
+     "nombre": "ADQUISICIÓN DE INMUEBLE PARA LA SEDE DEL INSTITUTO DE ALTOS ESTUDIOS PARA ABOGADOS DE LA ADMINISTRACIÓN PÚBLICA NACIONAL Y LA DEFENSA DEL ESTADO",
+     "monto": 1700000000,
+     "pagina_total": 855
+    },
+    {
+     "codigo": "0250027002",
+     "nombre": "PUESTA EN MARCHA INSTITUCIONAL, OPERATIVA Y ACADÉMICA DEL ADQUISICIÓN DE INMUEBLE PARA LA SEDE DEL INSTITUTO DE ALTOS ESTUDIOS PARA ABOGADOS DE LA",
+     "monto": 1000000000,
+     "pagina_total": 856
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "0250028000",
+   "numero_proyecto": "2151",
+   "nombre": "CENTRO DE CONTINGENCIA Y RESPALDO ALTERNO A PEQUEÑA ESCALA PARA EL RESGUARDO OFFSITE DE LA DATA MEDULAR DE LA PGR",
+   "ejecutor": "OFICINA DE GESTIÓN ADMINISTRATIVA",
+   "monto": 237500000,
+   "porcentaje_del_organo": 0.00733012862996416,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 237500000
+   },
+   "partidas": {
+    "402": 22000000,
+    "403": 195500000,
+    "404": 20000000
+   },
+   "pagina_total": 857,
+   "acciones_especificas": [
+    {
+     "codigo": "0250028001",
+     "nombre": "ACONDICIONAMIENTO DE INFRAESTRUCTURA Y ADECUACIÓN DEL SITIO ALTERNO",
+     "monto": 187500000,
+     "pagina_total": 859
+    },
+    {
+     "codigo": "0250028002",
+     "nombre": "ADQUISICIÓN, PROCURA E INSTALACIÓN DEL EQUIPAMIENTO TECNOLÓGICO ACTIVO Y DE ALMACENAMIENTO",
+     "monto": 50000000,
+     "pagina_total": 860
+    }
+   ]
+  },
+  {
+   "tipo": "Acción centralizada",
+   "codigo": "0250001000",
+   "numero_proyecto": null,
+   "nombre": "DIRECCIÓN Y COORDINACIÓN DE LOS GASTOS DE LOS TRABAJADORES Y TRABAJADORAS",
+   "ejecutor": null,
+   "monto": 431660539,
+   "porcentaje_del_organo": 0.013322641159366993,
+   "fuentes": {
+    "ordinarios": 431660539,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 0
+   },
+   "partidas": {
+    "401": 431360539,
+    "403": 300000
+   },
+   "pagina_total": 864,
+   "acciones_especificas": [
+    {
+     "codigo": "0250001001",
+     "nombre": "ASIGNACIÓN Y CONTROL DE LOS RECURSOS PARA GASTOS DE LOS TRABAJADORES Y TRABAJADORAS",
+     "monto": 431660539,
+     "pagina_total": 869
+    }
+   ]
+  },
+  {
+   "tipo": "Acción centralizada",
+   "codigo": "0250002000",
+   "numero_proyecto": null,
+   "nombre": "GESTIÓN ADMINISTRATIVA",
+   "ejecutor": null,
+   "monto": 25853107266,
+   "porcentaje_del_organo": 0.7979225336591202,
+   "fuentes": {
+    "ordinarios": 16059950234,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 9793157032
+   },
+   "partidas": {
+    "402": 2056654843,
+    "403": 10350195391,
+    "404": 3653100000,
+    "407": 9793157032
+   },
+   "pagina_total": 872,
+   "acciones_especificas": [
+    {
+     "codigo": "0250002001",
+     "nombre": "APOYO INSTITUCIONAL A LAS ACCIONES ESPECÍFICAS DE LOS PROYECTOS DEL ORGANISMO",
+     "monto": 16059950234,
+     "pagina_total": 877
+    },
+    {
+     "codigo": "0250002002",
+     "nombre": "APOYO INSTITUCIONAL AL SECTOR PRIVADO Y AL SECTOR EXTERNO",
+     "monto": 7983439524,
+     "pagina_total": 878
+    },
+    {
+     "codigo": "0250002003",
+     "nombre": "APOYO INSTITUCIONAL AL SECTOR PÚBLICO",
+     "monto": 1809717508,
+     "pagina_total": 879
+    }
+   ]
+  },
+  {
+   "tipo": "Acción centralizada",
+   "codigo": "0250003000",
+   "numero_proyecto": null,
+   "nombre": "PREVISIÓN Y PROTECCIÓN SOCIAL",
+   "ejecutor": null,
+   "monto": 261881588,
+   "porcentaje_del_organo": 0.008082634635196963,
+   "fuentes": {
+    "ordinarios": 261881588,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 0
+   },
+   "partidas": {
+    "407": 261881588
+   },
+   "pagina_total": 880,
+   "acciones_especificas": [
+    {
+     "codigo": "0250003001",
+     "nombre": "ASIGNACIÓN Y CONTROL DE LOS RECURSOS PARA GASTOS DE LOS PENSIONADOS, PENSIONADAS, JUBILADOS Y",
+     "monto": 261881588,
+     "pagina_total": 882
+    }
+   ]
+  }
+ ],
+ "transferencias": {
+  "partida_407_total": 10055038620,
+  "con_receptor_nombrado": 1809717508,
+  "con_receptor_en_otras_partidas": 0,
+  "sin_receptor_nombrado": 8245321112,
+  "sin_receptor_detalle": [
+   {
+    "proyecto_o_accion": "0250002000",
+    "partida": "407.01.02.01",
+    "denominacion": "Donaciones corrientes a personas",
+    "monto": 7983439524,
+    "pagina": 872
+   },
+   {
+    "proyecto_o_accion": "0250003000",
+    "partida": "407.01.01.01",
+    "denominacion": "Pensiones del personal empleado, obrero y militar",
+    "monto": 195860,
+    "pagina": 880
+   },
+   {
+    "proyecto_o_accion": "0250003000",
+    "partida": "407.01.01.02",
+    "denominacion": "Jubilaciones del personal empleado, obrero y militar",
+    "monto": 1186611,
+    "pagina": 880
+   },
+   {
+    "proyecto_o_accion": "0250003000",
+    "partida": "407.01.01.09",
+    "denominacion": "Aguinaldos al personal pensionado",
+    "monto": 272027,
+    "pagina": 880
+   },
+   {
+    "proyecto_o_accion": "0250003000",
+    "partida": "407.01.01.10",
+    "denominacion": "Aportes a caja de ahorro del personal pensionado",
+    "monto": 30520,
+    "pagina": 880
+   },
+   {
+    "proyecto_o_accion": "0250003000",
+    "partida": "407.01.01.11",
+    "denominacion": "Aportes a los servicios de salud, accidentes personales y gastos funerarios al",
+    "monto": 26469912,
+    "pagina": 880
+   },
+   {
+    "proyecto_o_accion": "0250003000",
+    "partida": "407.01.01.12",
+    "denominacion": "Otras subvenciones socio - económicas del personal pensionado",
+    "monto": 22212000,
+    "pagina": 880
+   },
+   {
+    "proyecto_o_accion": "0250003000",
+    "partida": "407.01.01.13",
+    "denominacion": "Aguinaldos al personal jubilado",
+    "monto": 1648070,
+    "pagina": 880
+   },
+   {
+    "proyecto_o_accion": "0250003000",
+    "partida": "407.01.01.14",
+    "denominacion": "Aportes a caja de ahorro del personal jubilado",
+    "monto": 350000,
+    "pagina": 880
+   },
+   {
+    "proyecto_o_accion": "0250003000",
+    "partida": "407.01.01.15",
+    "denominacion": "Aportes a los servicios de salud, accidentes personales y gastos funerarios del",
+    "monto": 114482368,
+    "pagina": 880
+   },
+   {
+    "proyecto_o_accion": "0250003000",
+    "partida": "407.01.01.16",
+    "denominacion": "Otras subvenciones socio - económicas del personal jubilado",
+    "monto": 92615000,
+    "pagina": 880
+   },
+   {
+    "proyecto_o_accion": "0250003000",
+    "partida": "407.01.05.01",
+    "denominacion": "Pensiones de altos funcionarios y altas funcionarias del poder público y de",
+    "monto": 8064,
+    "pagina": 880
+   },
+   {
+    "proyecto_o_accion": "0250003000",
+    "partida": "407.01.05.06",
+    "denominacion": "Aguinaldos de altos funcionarios y altas funcionarias del poder público y de",
+    "monto": 11200,
+    "pagina": 880
+   },
+   {
+    "proyecto_o_accion": "0250003000",
+    "partida": "407.01.05.11",
+    "denominacion": "Aportes a caja de ahorro de altos funcionarios y altas funcionarias del poder",
+    "monto": 1950,
+    "pagina": 880
+   },
+   {
+    "proyecto_o_accion": "0250003000",
+    "partida": "407.01.05.16",
+    "denominacion": "Aportes a los servicios de salud, accidentes personales y gastos funerarios de",
+    "monto": 659794,
+    "pagina": 880
+   },
+   {
+    "proyecto_o_accion": "0250003000",
+    "partida": "407.01.05.98",
+    "denominacion": "Otras subvenciones de altos funcionarios y altas funcionarias del poder público",
+    "monto": 529400,
+    "pagina": 880
+   },
+   {
+    "proyecto_o_accion": "0250003000",
+    "partida": "407.01.06.02",
+    "denominacion": "Jubilaciones del personal de alto nivel y de dirección",
+    "monto": 7352,
+    "pagina": 880
+   },
+   {
+    "proyecto_o_accion": "0250003000",
+    "partida": "407.01.06.07",
+    "denominacion": "Aguinaldos del personal jubilado de alto nivel y de dirección",
+    "monto": 10212,
+    "pagina": 880
+   },
+   {
+    "proyecto_o_accion": "0250003000",
+    "partida": "407.01.06.17",
+    "denominacion": "Aportes a los servicios de salud, accidentes personales y gastos funerarios del",
+    "monto": 661748,
+    "pagina": 880
+   },
+   {
+    "proyecto_o_accion": "0250003000",
+    "partida": "407.01.06.99",
+    "denominacion": "Otras subvenciones del personal jubilado de alto nivel y de dirección",
+    "monto": 529500,
+    "pagina": 880
+   }
+  ],
+  "n_receptores": 1,
+  "n_por_tipo": {
+   "Ente descentralizado": 1
+  }
+ },
+ "receptores": [
+  {
+   "codigo": "A0403",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fundación Procuraduría",
+   "monto": 1809717508,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0250002000",
+     "partida": "407.01.03.02",
+     "monto": 1809717508,
+     "pagina": 873
+    }
+   ],
+   "porcentaje_del_organo": 0.05585457733700292
+  }
+ ]
+}

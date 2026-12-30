@@ -1,0 +1,604 @@
+{
+ "codigo": "003",
+ "nombre": "Consejo Nacional Electoral",
+ "tipo": "Otro órgano",
+ "poder": "Electoral",
+ "vicepresidencia": null,
+ "ejercicio": 2027,
+ "moneda": "VES",
+ "unidad": "bolívares",
+ "total": 38000107844,
+ "porcentaje_del_presupuesto_nacional": 0.0014629440598771448,
+ "fuentes_de_financiamiento": {
+  "ordinarios": 25375029960,
+  "endeudamiento": 0,
+  "deuda": 0,
+  "gestion_fiscal": 0,
+  "otras_fuentes": 12625077884
+ },
+ "fuente": {
+  "documento": "Distribución General del Presupuesto de Egresos para el Ejercicio Económico Financiero 2027",
+  "tomo": "Tomo I",
+  "paginas": [
+   96,
+   166
+  ],
+  "pagina_total": 104
+ },
+ "verificacion": {
+  "suma_proyectos_y_acciones": 38000107844,
+  "diferencia_proyectos": 0,
+  "suma_partidas": 38000107844,
+  "diferencia_partidas": 0,
+  "cuadra": true
+ },
+ "partidas": [
+  {
+   "codigo": "401",
+   "nombre": "Gastos de personal",
+   "monto": 3600202627,
+   "porcentaje": 0.09474190551720899
+  },
+  {
+   "codigo": "402",
+   "nombre": "Materiales, suministros y mercancías",
+   "monto": 22949185194,
+   "porcentaje": 0.6039242122209805
+  },
+  {
+   "codigo": "403",
+   "nombre": "Servicios no personales",
+   "monto": 1479252686,
+   "porcentaje": 0.03892759178665241
+  },
+  {
+   "codigo": "404",
+   "nombre": "Activos reales",
+   "monto": 449052249,
+   "porcentaje": 0.011817130910350897
+  },
+  {
+   "codigo": "407",
+   "nombre": "Transferencias y donaciones",
+   "monto": 9522415088,
+   "porcentaje": 0.25058915956480726
+  }
+ ],
+ "proyectos_y_acciones": [
+  {
+   "tipo": "Proyecto",
+   "codigo": "0030030000",
+   "numero_proyecto": "1792",
+   "nombre": "ELECCIONES Y/O CONSULTAS 2027",
+   "ejecutor": "DIRECCIÓN GENERAL DE TECNOLOGÍA DE LA INFORMACIÓN",
+   "monto": 702464822,
+   "porcentaje_del_organo": 0.018485863905539288,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 702464822
+   },
+   "partidas": {
+    "401": 19996126,
+    "402": 83473567,
+    "403": 528912129,
+    "404": 70083000
+   },
+   "pagina_total": 107,
+   "acciones_especificas": [
+    {
+     "codigo": "0030030001",
+     "nombre": "GESTIONAR LA LOGÍSTICA PARA EL FUNCIONAMIENTO OPERATIVO DE LOS ORGANISMOS ELECTORALES SUBALTERNOS Y LAS ESTRATEGIAS DE INFORMACIÓN DIRIGIDAS A",
+     "monto": 63221834,
+     "pagina_total": 108
+    },
+    {
+     "codigo": "0030030002",
+     "nombre": "PROCESAR LA CONFORMACIÓN DE COTILLONES ELECTORALES",
+     "monto": 77271130,
+     "pagina_total": 111
+    },
+    {
+     "codigo": "0030030003",
+     "nombre": "OPTIMIZAR LOS CENTROS DE VOTACIÓN E INFRAESTRUCTURA ELECTORAL",
+     "monto": 49172538,
+     "pagina_total": 112
+    },
+    {
+     "codigo": "0030030004",
+     "nombre": "REALIZAR LA JORNADA ESPECIAL DE INSCRIPCIÓN Y ACTUALIZACIÓN DEL REGISTRO ELECTORAL EN EL AÑO 2027",
+     "monto": 63221834,
+     "pagina_total": 114
+    },
+    {
+     "codigo": "0030030005",
+     "nombre": "ALISTAR EQUIPOS TECNOLÓGICOS DE LA PLATAFORMA AUTOMATIZADA DEL VOTO",
+     "monto": 70246482,
+     "pagina_total": 115
+    },
+    {
+     "codigo": "0030030006",
+     "nombre": "ADMINISTRAR INTEGRALMENTE LA PLATAFORMA TECNOLÓGICA ELECTORAL, EL SOPORTE OPERATIVO, LA PRODUCCIÓN DE INSTRUMENTOS, LA CAPACITACIÓN TÉCNICA Y EL CICLO",
+     "monto": 168591557,
+     "pagina_total": 117
+    },
+    {
+     "codigo": "0030030007",
+     "nombre": "EJECUTAR EL PLAN DE VEEDURÍA INTERNACIONAL EN EL PROCESO ELECTORAL 2027",
+     "monto": 77271130,
+     "pagina_total": 118
+    },
+    {
+     "codigo": "0030030008",
+     "nombre": "EJECUTAR PLAN DE SEGURIDAD INTEGRAL VINCULADO A LA REALIZACIÓN DEL EVENTO ELECTORAL",
+     "monto": 14049296,
+     "pagina_total": 119
+    },
+    {
+     "codigo": "0030030009",
+     "nombre": "EJECUTAR LOS PLANES DESTINADOS A PROMOVER LA PARTICIPACIÓN POLÍTICA EN EVENTOS ELECTORALES Y/O CONSULTAS",
+     "monto": 98345076,
+     "pagina_total": 121
+    },
+    {
+     "codigo": "0030030010",
+     "nombre": "COORDINAR LAS CAMPAÑAS INFORMATIVAS Y DE POSICIONAMIENTO INSTITUCIONAL PARA EL EVENTO ELECTORAL 2027",
+     "monto": 21073945,
+     "pagina_total": 122
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "0030031000",
+   "numero_proyecto": "1791",
+   "nombre": "MANTENIMIENTO Y RECUPERACIÓN DE BIENES DE CAPITAL DEL",
+   "ejecutor": "DIRECCIÓN GENERAL DE INGIENERÍA Y MANTENIMIENTO",
+   "monto": 403917272,
+   "porcentaje_del_organo": 0.010629371728579876,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 403917272
+   },
+   "partidas": {
+    "403": 253218995,
+    "404": 150698277
+   },
+   "pagina_total": 123,
+   "acciones_especificas": [
+    {
+     "codigo": "0030031001",
+     "nombre": "EJECUTAR PROYECTOS DE SERVICIOS U OBRAS DE: CONSTRUCCIÓN, AMPLIACIÓN, ADECUACIÓN Y/O REPARACIONES PARA LAS OFICINAS REGIONALES ELECTORALES",
+     "monto": 57319429,
+     "pagina_total": 124
+    },
+    {
+     "codigo": "0030031002",
+     "nombre": "EJECUTAR PROYECTOS DE SERVICIOS U OBRAS DE: CONSTRUCCIÓN, AMPLIACIÓN, ADECUACIÓN Y/O REPARACIÓN PARA LOS INMUEBLES DE SEDES DEL PODER ELECTORAL A NIVEL",
+     "monto": 346597843,
+     "pagina_total": 125
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "0030032000",
+   "numero_proyecto": "1797",
+   "nombre": "OPTIMIZACIÓN Y FORTALECIMIENTO DEL SERVICIO PÚBLICO",
+   "ejecutor": "OFICINA NACIONAL DE REGISTRO CIVIL",
+   "monto": 245862687,
+   "porcentaje_del_organo": 0.006470052348517751,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 245862687
+   },
+   "partidas": {
+    "402": 20773173,
+    "403": 179006948,
+    "404": 46082566
+   },
+   "pagina_total": 127,
+   "acciones_especificas": [
+    {
+     "codigo": "0030032001",
+     "nombre": "DOTAR DE MATERIALES, SUMINISTROS, LIBROS Y SELLOS A LAS OFICINAS Y UNIDADES DE REGISTRO CIVIL A NIVEL NACIONAL",
+     "monto": 182262428,
+     "pagina_total": 129
+    },
+    {
+     "codigo": "0030032002",
+     "nombre": "COORDINAR JORNADAS EXTRAORDINARIAS DE INSCRIPCIÓN EN LAS COMUNIDADES MÁS VULNERABLES",
+     "monto": 10831774,
+     "pagina_total": 130
+    },
+    {
+     "codigo": "0030032003",
+     "nombre": "CAPACITAR A LOS REGISTRADORES CIVILES DE LAS OFICINAS Y UNIDADES DE REGISTRO CIVIL A NIVEL NACIONAL",
+     "monto": 8939005,
+     "pagina_total": 131
+    },
+    {
+     "codigo": "0030032004",
+     "nombre": "REVISIÓN SEMESTRAL DE LIBROS Y EVALUACIÓN DEL DESEMPEÑO DE LAS OFICINAS Y UNIDADES DE REGISTRO CIVIL A NIVEL NACIONAL",
+     "monto": 15426641,
+     "pagina_total": 132
+    },
+    {
+     "codigo": "0030032005",
+     "nombre": "DESARROLLAR ACCIONES PARA LA CREACIÓN DEL ARCHIVO DE LA ONRC",
+     "monto": 9635360,
+     "pagina_total": 133
+    },
+    {
+     "codigo": "0030032006",
+     "nombre": "OPTIMIZACIÓN DE LA INFRAESTRUCTURA TECNOLÓGICA DE LAS OFICINAS Y UNIDADES DE REGISTRO CIVIL",
+     "monto": 18767479,
+     "pagina_total": 134
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "0030033000",
+   "numero_proyecto": "1800",
+   "nombre": "MODERNIZACIÓN DE LOS PROCESOS DEL REGISTRO ELECTORAL",
+   "ejecutor": "OFICINA NACIONAL DE REGISTRO ELECTORAL",
+   "monto": 228301067,
+   "porcentaje_del_organo": 0.006007905765352911,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 228301067
+   },
+   "partidas": {
+    "402": 529989,
+    "403": 50344272,
+    "404": 177426806
+   },
+   "pagina_total": 136,
+   "acciones_especificas": [
+    {
+     "codigo": "0030033001",
+     "nombre": "IMPLANTAR EL SISTEMA AUTOMATIZADO VÍA WEB, PARA EL TRÁMITE DE RECLAMOS DE ELECTORAS Y ELECTORES AL REGISTRO ELECTORAL",
+     "monto": 8175911,
+     "pagina_total": 137
+    },
+    {
+     "codigo": "0030033002",
+     "nombre": "MODERNIZAR EL SISTEMA DE INSCRIPCIÓN Y ACTUALIZACIÓN DE LAS CIUDADANAS Y CIUDADANOS EN EL REGISTRO ELECTORAL",
+     "monto": 175465326,
+     "pagina_total": 138
+    },
+    {
+     "codigo": "0030033003",
+     "nombre": "IMPLEMENTAR EL SISTEMA DE SERVICIO DE CONSULTA DE LOS DATOS INHERENTES A LA CONDICIÓN O ESTATUS DE LAS ELECTORAS Y ELECTORES EN EL REGISTRO ELECTORAL",
+     "monto": 4866414,
+     "pagina_total": 139
+    },
+    {
+     "codigo": "0030033004",
+     "nombre": "CONFORMAR UNA HERRAMIENTA INFORMÁTICA PARA INTEROPERAR EL SISTEMA DE DATOS PÚBLICO DE REGISTRO ELECTORAL CON LOS SISTEMAS DE INFORMACIÓN DE LOS DEMÁS",
+     "monto": 7290235,
+     "pagina_total": 140
+    },
+    {
+     "codigo": "0030033005",
+     "nombre": "EJECUTAR SERVICIO DE ADECUACIÓN DE LOS ESPACIOS FÍSICOS, DOTAR MOBILIARIO Y EQUIPOS AL ARCHIVO NACIONAL DE ELECTORAS Y ELECTORES UBICADOS EN PLAZA CARACAS",
+     "monto": 16045041,
+     "pagina_total": 142
+    },
+    {
+     "codigo": "0030033006",
+     "nombre": "MODERNIZAR EL SISTEMA DE INFRAESTRUCTURA TECNOLÓGICA PARA LA CONSULTA Y RESPALDO DIGITAL DE LA INFORMACIÓN",
+     "monto": 8961247,
+     "pagina_total": 143
+    },
+    {
+     "codigo": "0030033007",
+     "nombre": "ADECUAR EL SISTEMA AUTOMATIZADO DE ATENCIÓN AL CIUDADANO PARA INTEROPERAR CON LOS DATOS DE OTRAS APLICACIONES QUE MODIFICAN EL ESTATUS DE LAS",
+     "monto": 7496893,
+     "pagina_total": 144
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "0039999000",
+   "numero_proyecto": null,
+   "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DE",
+   "ejecutor": "INSTITUTO DE ALTOS ESTUDIOS DEL PODER ELECTORAL",
+   "monto": 175616205,
+   "porcentaje_del_organo": 0.004621465963226965,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 175616205
+   },
+   "partidas": {
+    "407": 175616205
+   },
+   "pagina_total": 145,
+   "acciones_especificas": [
+    {
+     "codigo": "0039999001",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE FUNDACIÓN INSTITUTO DE ALTOS ESTUDIOS",
+     "monto": 175616205,
+     "pagina_total": 147
+    }
+   ]
+  },
+  {
+   "tipo": "Acción centralizada",
+   "codigo": "0030001000",
+   "numero_proyecto": null,
+   "nombre": "DIRECCIÓN Y COORDINACIÓN DE LOS GASTOS DE LOS TRABAJADORES Y TRABAJADORAS",
+   "ejecutor": null,
+   "monto": 3965685629,
+   "porcentaje_del_organo": 0.1043598519583191,
+   "fuentes": {
+    "ordinarios": 3965685629,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 0
+   },
+   "partidas": {
+    "401": 3580206501,
+    "403": 385479128
+   },
+   "pagina_total": 151,
+   "acciones_especificas": [
+    {
+     "codigo": "0030001001",
+     "nombre": "ASIGNACIÓN Y CONTROL DE LOS RECURSOS PARA GASTOS DE LOS TRABAJADORES Y TRABAJADORAS",
+     "monto": 3965685629,
+     "pagina_total": 155
+    }
+   ]
+  },
+  {
+   "tipo": "Acción centralizada",
+   "codigo": "0030002000",
+   "numero_proyecto": null,
+   "nombre": "GESTIÓN ADMINISTRATIVA",
+   "ejecutor": null,
+   "monto": 28806283509,
+   "porcentaje_del_organo": 0.7580579409736687,
+   "fuentes": {
+    "ordinarios": 17937367678,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 10868915831
+   },
+   "partidas": {
+    "402": 22844408465,
+    "403": 82291214,
+    "404": 4761600,
+    "407": 5874822230
+   },
+   "pagina_total": 158,
+   "acciones_especificas": [
+    {
+     "codigo": "0030002001",
+     "nombre": "APOYO INSTITUCIONAL A LAS ACCIONES ESPECÍFICAS DE LOS PROYECTOS DEL ORGANISMO",
+     "monto": 22931461279,
+     "pagina_total": 162
+    },
+    {
+     "codigo": "0030002002",
+     "nombre": "APOYO INSTITUCIONAL AL SECTOR PRIVADO Y AL SECTOR EXTERNO",
+     "monto": 22954415,
+     "pagina_total": 163
+    },
+    {
+     "codigo": "0030002003",
+     "nombre": "APOYO INSTITUCIONAL AL SECTOR PÚBLICO",
+     "monto": 5851867815,
+     "pagina_total": 164
+    }
+   ]
+  },
+  {
+   "tipo": "Acción centralizada",
+   "codigo": "0030003000",
+   "numero_proyecto": null,
+   "nombre": "PREVISIÓN Y PROTECCIÓN SOCIAL",
+   "ejecutor": null,
+   "monto": 3471976653,
+   "porcentaje_del_organo": 0.09136754735679534,
+   "fuentes": {
+    "ordinarios": 3471976653,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 0
+   },
+   "partidas": {
+    "407": 3471976653
+   },
+   "pagina_total": 165,
+   "acciones_especificas": [
+    {
+     "codigo": "0030003001",
+     "nombre": "ASIGNACIÓN Y CONTROL DE LOS RECURSOS PARA GASTOS DE LOS PENSIONADOS, PENSIONADAS, JUBILADOS Y JUBILADAS",
+     "monto": 3471976653,
+     "pagina_total": 166
+    }
+   ]
+  }
+ ],
+ "transferencias": {
+  "partida_407_total": 9522415088,
+  "con_receptor_nombrado": 6027484020,
+  "con_receptor_en_otras_partidas": 0,
+  "sin_receptor_nombrado": 3494931068,
+  "sin_receptor_detalle": [
+   {
+    "proyecto_o_accion": "0030002000",
+    "partida": "407.01.02.01",
+    "denominacion": "Donaciones corrientes a personas",
+    "monto": 22954415,
+    "pagina": 158
+   },
+   {
+    "proyecto_o_accion": "0030003000",
+    "partida": "407.01.01.01",
+    "denominacion": "Pensiones del personal empleado, obrero y militar",
+    "monto": 2094189,
+    "pagina": 165
+   },
+   {
+    "proyecto_o_accion": "0030003000",
+    "partida": "407.01.01.02",
+    "denominacion": "Jubilaciones del personal empleado, obrero y militar",
+    "monto": 24016780,
+    "pagina": 165
+   },
+   {
+    "proyecto_o_accion": "0030003000",
+    "partida": "407.01.01.09",
+    "denominacion": "Aguinaldos al personal pensionado",
+    "monto": 4599429,
+    "pagina": 165
+   },
+   {
+    "proyecto_o_accion": "0030003000",
+    "partida": "407.01.01.10",
+    "denominacion": "Aportes a caja de ahorro del personal pensionado",
+    "monto": 61314,
+    "pagina": 165
+   },
+   {
+    "proyecto_o_accion": "0030003000",
+    "partida": "407.01.01.11",
+    "denominacion": "Aportes a los servicios de salud, accidentes personales y gastos funerarios al personal",
+    "monto": 64200666,
+    "pagina": 165
+   },
+   {
+    "proyecto_o_accion": "0030003000",
+    "partida": "407.01.01.12",
+    "denominacion": "Otras subvenciones socio - económicas del personal pensionado",
+    "monto": 66441060,
+    "pagina": 165
+   },
+   {
+    "proyecto_o_accion": "0030003000",
+    "partida": "407.01.01.13",
+    "denominacion": "Aguinaldos al personal jubilado",
+    "monto": 46057505,
+    "pagina": 165
+   },
+   {
+    "proyecto_o_accion": "0030003000",
+    "partida": "407.01.01.14",
+    "denominacion": "Aportes a caja de ahorro del personal jubilado",
+    "monto": 3124251,
+    "pagina": 165
+   },
+   {
+    "proyecto_o_accion": "0030003000",
+    "partida": "407.01.01.15",
+    "denominacion": "Aportes a los servicios de salud, accidentes personales y gastos funerarios del personal",
+    "monto": 903346805,
+    "pagina": 165
+   },
+   {
+    "proyecto_o_accion": "0030003000",
+    "partida": "407.01.01.16",
+    "denominacion": "Otras subvenciones socio - económicas del personal jubilado",
+    "monto": 2328400379,
+    "pagina": 165
+   },
+   {
+    "proyecto_o_accion": "0030003000",
+    "partida": "407.01.05.02",
+    "denominacion": "Pensiones del personal de alto nivel y de dirección",
+    "monto": 30232,
+    "pagina": 165
+   },
+   {
+    "proyecto_o_accion": "0030003000",
+    "partida": "407.01.05.07",
+    "denominacion": "Aguinaldos del personal pensionado de alto nivel y de dirección",
+    "monto": 68403,
+    "pagina": 165
+   },
+   {
+    "proyecto_o_accion": "0030003000",
+    "partida": "407.01.06.02",
+    "denominacion": "Jubilaciones del personal de alto nivel y de dirección",
+    "monto": 364798,
+    "pagina": 165
+   },
+   {
+    "proyecto_o_accion": "0030003000",
+    "partida": "407.01.06.07",
+    "denominacion": "Aguinaldos del personal jubilado de alto nivel y de dirección",
+    "monto": 699528,
+    "pagina": 165
+   },
+   {
+    "proyecto_o_accion": "0030003000",
+    "partida": "407.01.06.12",
+    "denominacion": "Aportes a caja de ahorro del personal jubilado de alto nivel y de dirección",
+    "monto": 47424,
+    "pagina": 165
+   },
+   {
+    "proyecto_o_accion": "0030003000",
+    "partida": "407.01.06.17",
+    "denominacion": "Aportes a los servicios de salud, accidentes personales y gastos funerarios del personal",
+    "monto": 5599457,
+    "pagina": 165
+   },
+   {
+    "proyecto_o_accion": "0030003000",
+    "partida": "407.01.06.99",
+    "denominacion": "Otras subvenciones del personal jubilado de alto nivel y de dirección",
+    "monto": 22824433,
+    "pagina": 165
+   }
+  ],
+  "n_receptores": 1,
+  "n_por_tipo": {
+   "Ente descentralizado": 1
+  }
+ },
+ "receptores": [
+  {
+   "codigo": "A0248",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fundación Instituto de Altos Estudios del Poder Electoral",
+   "monto": 6027484020,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0039999000",
+     "partida": "407.01.03.02",
+     "monto": 175616205,
+     "pagina": 146
+    },
+    {
+     "proyecto_o_accion": "0030002000",
+     "partida": "407.01.03.02",
+     "monto": 5851867815,
+     "pagina": 159
+    }
+   ],
+   "porcentaje_del_organo": 0.15861755036970784
+  }
+ ]
+}

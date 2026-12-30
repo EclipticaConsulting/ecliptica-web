@@ -1,0 +1,694 @@
+{
+ "codigo": "102",
+ "nombre": "Ministerio del Poder Popular para el Turismo",
+ "tipo": "Ministerio",
+ "poder": "Ejecutivo",
+ "vicepresidencia": null,
+ "ejercicio": 2027,
+ "moneda": "VES",
+ "unidad": "bolívares",
+ "total": 63892350682,
+ "porcentaje_del_presupuesto_nacional": 0.0024597544640015505,
+ "fuentes_de_financiamiento": {
+  "ordinarios": 26792198805,
+  "endeudamiento": 0,
+  "deuda": 0,
+  "gestion_fiscal": 0,
+  "otras_fuentes": 37100151877
+ },
+ "fuente": {
+  "documento": "Distribución General del Presupuesto de Egresos para el Ejercicio Económico Financiero 2027",
+  "tomo": "Tomo II",
+  "paginas": [
+   968,
+   1028
+  ],
+  "pagina_total": 976
+ },
+ "verificacion": {
+  "suma_proyectos_y_acciones": 63892350682,
+  "diferencia_proyectos": 0,
+  "suma_partidas": 63892350682,
+  "diferencia_partidas": 0,
+  "cuadra": true
+ },
+ "partidas": [
+  {
+   "codigo": "401",
+   "nombre": "Gastos de personal",
+   "monto": 568450846,
+   "porcentaje": 0.00889700942182029
+  },
+  {
+   "codigo": "402",
+   "nombre": "Materiales, suministros y mercancías",
+   "monto": 6864832593,
+   "porcentaje": 0.10744373183524122
+  },
+  {
+   "codigo": "403",
+   "nombre": "Servicios no personales",
+   "monto": 15085913226,
+   "porcentaje": 0.23611454368120569
+  },
+  {
+   "codigo": "404",
+   "nombre": "Activos reales",
+   "monto": 15317454867,
+   "porcentaje": 0.23973847735289683
+  },
+  {
+   "codigo": "407",
+   "nombre": "Transferencias y donaciones",
+   "monto": 26055699150,
+   "porcentaje": 0.40780623770883595
+  }
+ ],
+ "proyectos_y_acciones": [
+  {
+   "tipo": "Proyecto",
+   "codigo": "1020027000",
+   "numero_proyecto": "2123",
+   "nombre": "CARTOGRAFÍA TURÍSTICA COMUNAL.",
+   "ejecutor": "DESPACHO DEL VICEMINISTRO (A) DE TURISMO NACIONAL",
+   "monto": 440748801,
+   "porcentaje_del_organo": 0.006898303103507028,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 440748801
+   },
+   "partidas": {
+    "402": 32615412,
+    "403": 408133389
+   },
+   "pagina_total": 977,
+   "acciones_especificas": [
+    {
+     "codigo": "1020027001",
+     "nombre": "ORGANIZACIÓN DE TALLERES PARTICIPATIVOS DE DIÁLOGOS Y CONCERTACIÓN, QUE INTEGREN A DIVERSOS ACTORES COMUNITARIOS (VECINOS, EMPRENDEDORES,",
+     "monto": 88149760,
+     "pagina_total": 979
+    },
+    {
+     "codigo": "1020027002",
+     "nombre": "DIAGNÓSTICOS Y RECORRIDOS PARTICIPATIVOS DE CAMPO (MAPEO COLECTIVO) PARA REGISTRAR Y GEORREFERENCIAR ATRACTIVOS TURÍSTICOS, EMPRENDIMIENTOS",
+     "monto": 176299521,
+     "pagina_total": 980
+    },
+    {
+     "codigo": "1020027003",
+     "nombre": "DISEÑO Y SISTEMATIZACIÓN DEL MAPA TURÍSTICO COMUNAL.",
+     "monto": 88149760,
+     "pagina_total": 981
+    },
+    {
+     "codigo": "1020027004",
+     "nombre": "SOCIALIZACIÓN Y VALIDACIÓN COMUNITARIA DEL MAPA TURÍSTICO COMUNAL.",
+     "monto": 88149760,
+     "pagina_total": 982
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "1020028000",
+   "numero_proyecto": "2084",
+   "nombre": "DESARROLLO DE DESTINOS TURÍSTICOS SOSTENIBLES EN VENEZUELA.",
+   "ejecutor": "DESPACHO DEL VICEMINISTRO (A) DE TURISMO NACIONAL",
+   "monto": 523203090,
+   "porcentaje_del_organo": 0.008188822048574256,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 523203090
+   },
+   "partidas": {
+    "402": 17051594,
+    "403": 506151496
+   },
+   "pagina_total": 983,
+   "acciones_especificas": [
+    {
+     "codigo": "1020028001",
+     "nombre": "ACTUALIZACIÓN Y SISTEMATIZACIÓN DEL INVENTARIO DEL PATRIMONIO TURÍSTICO A NIVEL NACIONAL, IDENTIFICANDO LOS RECURSOS DE ALTO VALOR PARA SU",
+     "monto": 209301238,
+     "pagina_total": 985
+    },
+    {
+     "codigo": "1020028002",
+     "nombre": "DISEÑO E IMPLEMENTACIÓN DE ESTRATEGIAS PARA LA GESTIÓN Y DESARROLLO DEL TURISMO.",
+     "monto": 156925926,
+     "pagina_total": 986
+    },
+    {
+     "codigo": "1020028003",
+     "nombre": "PLANIFICACIÓN Y PROMOCIÓN DE POLÍTICAS PÚBLICAS EN TORNO A LA SENSIBILIZACIÓN, CAPACITACIÓN, FORMACIÓN Y PROMOCIÓN QUE CONTRIBUYAN EN EL",
+     "monto": 156975926,
+     "pagina_total": 987
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "1020029000",
+   "numero_proyecto": "2197",
+   "nombre": "EQUIPAMIENTO TURÍSTICO EN CORREDORES TURÍSTICOS, PUEBLOS MÁGICOS Y ZONAS DE INTERÉS TURÍSTICO A NIVEL NACIONAL Y MODERNIZACIÓN DEL MINISTERIO DEL PODER POPULAR PARA EL TURISMO Y SUS ENTES ADSCRITOS.",
+   "ejecutor": "DESPACHO DEL VICEMINISTRO (A) DE PROYECTOS Y OBRAS TURÍSTICAS",
+   "monto": 10123904000,
+   "porcentaje_del_organo": 0.1584525204024485,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 10123904000
+   },
+   "partidas": {
+    "403": 1443904000,
+    "404": 8680000000
+   },
+   "pagina_total": 988,
+   "acciones_especificas": [
+    {
+     "codigo": "1020029001",
+     "nombre": "DOTACIÓN E INSTALACIÓN DE EQUIPAMIENTO TURÍSTICO EN CORREDORES TURÍSTICOS Y ZONAS DE INTERÉS TURÍSTICO A NIVEL NACIONAL.",
+     "monto": 4249952000,
+     "pagina_total": 990
+    },
+    {
+     "codigo": "1020029002",
+     "nombre": "ACONDICIONAMIENTO Y REHABILITACIÓN URBANA EN LOCALIDADES CON VALOR HISTÓRICO Y CULTURAL O ZONAS DE INTERÉS TURÍSTICO A NIVEL NACIONAL.",
+     "monto": 5711552000,
+     "pagina_total": 991
+    },
+    {
+     "codigo": "1020029003",
+     "nombre": "MODERNIZACIÓN Y EQUIPAMIENTO DEL MINTUR Y SUS ENTES ADSCRITOS A NIVEL DE INFRAESTRUCTURA Y TECNOLOGÍA.",
+     "monto": 162400000,
+     "pagina_total": 992
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "1020030000",
+   "numero_proyecto": "2201",
+   "nombre": "REALIZAR, ORGANIZAR Y EJECUTAR ENCUENTROS DE NEGOCIOS PARA LA PROMOCIÓN E INVERSIÓN EN EQUIPAMIENTO TURÍSTICO EN PUEBLOS MÁGICOS, CORREDORES TURÍSTICOS Y ZONAS DE INTERÉS TURÍSTICO A NIVEL NACIONAL.",
+   "ejecutor": "DESPACHO DEL VICEMINISTRO (A) DE PROYECTOS Y OBRAS TURÍSTICAS",
+   "monto": 1101017600,
+   "porcentaje_del_organo": 0.017232385226830963,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 1101017600
+   },
+   "partidas": {
+    "402": 318262900,
+    "403": 567712200,
+    "404": 215042500
+   },
+   "pagina_total": 993,
+   "acciones_especificas": [
+    {
+     "codigo": "1020030001",
+     "nombre": "REALIZAR ENCUENTROS DE NEGOCIOS CON LA PARTICIPACIÓN DE EMPRESAS NACIONALES E INTERNACIONALES CON EL FIN DE PROMOVER LA INVERSIÓN TURÍSTICA EN",
+     "monto": 550508800,
+     "pagina_total": 995
+    },
+    {
+     "codigo": "1020030002",
+     "nombre": "POSICIONAMIENTO DE OPORTUNIDADES DE INVERSIÓN EN EQUIPAMIENTO E INFRAESTRUCTURA A TRAVÉS DE LA PLATAFORMA VENEZUELA HUB EN PUEBLOS MÁGICOS,",
+     "monto": 378474800,
+     "pagina_total": 996
+    },
+    {
+     "codigo": "1020030003",
+     "nombre": "EJECUCIÓN DE FOROS DE INVERSIÓN TURÍSTICA PARA EL DESARROLLO Y FORTALECIMIENTO DE PUEBLOS MÁGICOS, CORREDORES TURÍSTICOS Y ZONAS DE INTERÉS",
+     "monto": 172034000,
+     "pagina_total": 997
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "1020031000",
+   "numero_proyecto": "2204",
+   "nombre": "PLANEACIÓN DE ESPACIOS TURÍSTICOS.",
+   "ejecutor": "DESPACHO DEL VICEMINISTRO (A) DE PROYECTOS Y OBRAS TURÍSTICAS",
+   "monto": 3640139599,
+   "porcentaje_del_organo": 0.056973011012185444,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 3640139599
+   },
+   "partidas": {
+    "403": 502927232,
+    "404": 3137212367
+   },
+   "pagina_total": 998,
+   "acciones_especificas": [
+    {
+     "codigo": "1020031001",
+     "nombre": "DESARROLLO DE PROPUESTAS O PLANES DE ACCIÓN EN CENTROS POBLADOS TURÍSTICOS PARA SU FORTALECIMIENTO, POSICIONAMIENTO Y REVALORIZACIÓN COMO",
+     "monto": 2140233449,
+     "pagina_total": 1000
+    },
+    {
+     "codigo": "1020031002",
+     "nombre": "ESTUDIOS Y PLANES DE LAS ZONAS DECLARADAS DE INTERÉS TURÍSTICO (ZIT) Y CORREDORES TURÍSTICOS.",
+     "monto": 1499906150,
+     "pagina_total": 1001
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "1029999000",
+   "numero_proyecto": null,
+   "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DE LOS ENTES DESCENTRALIZADOS",
+   "ejecutor": "OFICINA DE GESTIÓN ADMINISTRATIVA",
+   "monto": 5649304732,
+   "porcentaje_del_organo": 0.08841910920005552,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 5649304732
+   },
+   "partidas": {
+    "407": 5649304732
+   },
+   "pagina_total": 1002,
+   "acciones_especificas": [
+    {
+     "codigo": "1029999001",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE INSTITUTO NACIONAL DE TURISMO (INATUR)",
+     "monto": 2867425000,
+     "pagina_total": 1004
+    },
+    {
+     "codigo": "1029999002",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE VENEZOLANA DE TURISMO, VENETUR, S.A.",
+     "monto": 2781879732,
+     "pagina_total": 1005
+    }
+   ]
+  },
+  {
+   "tipo": "Acción centralizada",
+   "codigo": "1020001000",
+   "numero_proyecto": null,
+   "nombre": "DIRECCIÓN Y COORDINACIÓN DE LOS GASTOS DE LOS TRABAJADORES Y TRABAJADORAS",
+   "ejecutor": null,
+   "monto": 568460446,
+   "porcentaje_del_organo": 0.008897159674548473,
+   "fuentes": {
+    "ordinarios": 568460446,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 0
+   },
+   "partidas": {
+    "401": 568450846,
+    "403": 9600
+   },
+   "pagina_total": 1008,
+   "acciones_especificas": [
+    {
+     "codigo": "1020001001",
+     "nombre": "ASIGNACIÓN Y CONTROL DE LOS RECURSOS PARA GASTOS DE LOS TRABAJADORES Y TRABAJADORAS",
+     "monto": 568460446,
+     "pagina_total": 1013
+    }
+   ]
+  },
+  {
+   "tipo": "Acción centralizada",
+   "codigo": "1020002000",
+   "numero_proyecto": null,
+   "nombre": "GESTIÓN ADMINISTRATIVA",
+   "ejecutor": null,
+   "monto": 41712252414,
+   "porcentaje_del_organo": 0.6528520545692074,
+   "fuentes": {
+    "ordinarios": 26090418359,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 15621834055
+   },
+   "partidas": {
+    "402": 6496902687,
+    "403": 11657075309,
+    "404": 3285200000,
+    "407": 20273074418
+   },
+   "pagina_total": 1017,
+   "acciones_especificas": [
+    {
+     "codigo": "1020002001",
+     "nombre": "APOYO INSTITUCIONAL A LAS ACCIONES ESPECÍFICAS DE LOS PROYECTOS DEL ORGANISMO",
+     "monto": 21439177996,
+     "pagina_total": 1023
+    },
+    {
+     "codigo": "1020002002",
+     "nombre": "APOYO INSTITUCIONAL AL SECTOR PRIVADO Y AL SECTOR EXTERNO",
+     "monto": 189837652,
+     "pagina_total": 1024
+    },
+    {
+     "codigo": "1020002003",
+     "nombre": "APOYO INSTITUCIONAL AL SECTOR PÚBLICO",
+     "monto": 20083236766,
+     "pagina_total": 1025
+    }
+   ]
+  },
+  {
+   "tipo": "Acción centralizada",
+   "codigo": "1020003000",
+   "numero_proyecto": null,
+   "nombre": "PREVISIÓN Y PROTECCIÓN SOCIAL",
+   "ejecutor": null,
+   "monto": 133320000,
+   "porcentaje_del_organo": 0.0020866347626423993,
+   "fuentes": {
+    "ordinarios": 133320000,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 0
+   },
+   "partidas": {
+    "407": 133320000
+   },
+   "pagina_total": 1026,
+   "acciones_especificas": [
+    {
+     "codigo": "1020003001",
+     "nombre": "ASIGNACIÓN Y CONTROL DE LOS RECURSOS PARA GASTOS DE LOS PENSIONADOS, PENSIONADAS, JUBILADOS Y",
+     "monto": 133320000,
+     "pagina_total": 1028
+    }
+   ]
+  }
+ ],
+ "transferencias": {
+  "partida_407_total": 26055699150,
+  "con_receptor_nombrado": 25882541498,
+  "con_receptor_en_otras_partidas": 0,
+  "sin_receptor_nombrado": 173157652,
+  "sin_receptor_detalle": [
+   {
+    "proyecto_o_accion": "1020002000",
+    "partida": "407.01.02.01",
+    "denominacion": "Donaciones corrientes a personas",
+    "monto": 39837652,
+    "pagina": 1017
+   },
+   {
+    "proyecto_o_accion": "1020003000",
+    "partida": "407.01.01.01",
+    "denominacion": "Pensiones del personal empleado, obrero y militar",
+    "monto": 127890,
+    "pagina": 1026
+   },
+   {
+    "proyecto_o_accion": "1020003000",
+    "partida": "407.01.01.02",
+    "denominacion": "Jubilaciones del personal empleado, obrero y militar",
+    "monto": 241105,
+    "pagina": 1026
+   },
+   {
+    "proyecto_o_accion": "1020003000",
+    "partida": "407.01.01.09",
+    "denominacion": "Aguinaldos al personal pensionado",
+    "monto": 79000,
+    "pagina": 1026
+   },
+   {
+    "proyecto_o_accion": "1020003000",
+    "partida": "407.01.01.10",
+    "denominacion": "Aportes a caja de ahorro del personal pensionado",
+    "monto": 21800,
+    "pagina": 1026
+   },
+   {
+    "proyecto_o_accion": "1020003000",
+    "partida": "407.01.01.12",
+    "denominacion": "Otras subvenciones socio - económicas del personal pensionado",
+    "monto": 47855000,
+    "pagina": 1026
+   },
+   {
+    "proyecto_o_accion": "1020003000",
+    "partida": "407.01.01.13",
+    "denominacion": "Aguinaldos al personal jubilado",
+    "monto": 120000,
+    "pagina": 1026
+   },
+   {
+    "proyecto_o_accion": "1020003000",
+    "partida": "407.01.01.14",
+    "denominacion": "Aportes a caja de ahorro del personal jubilado",
+    "monto": 42000,
+    "pagina": 1026
+   },
+   {
+    "proyecto_o_accion": "1020003000",
+    "partida": "407.01.01.16",
+    "denominacion": "Otras subvenciones socio - económicas del personal jubilado",
+    "monto": 84833205,
+    "pagina": 1026
+   }
+  ],
+  "n_receptores": 13,
+  "n_por_tipo": {
+   "Ente descentralizado": 12,
+   "Organismo internacional": 1
+  }
+ },
+ "receptores": [
+  {
+   "codigo": "A1220",
+   "tipo": "Ente descentralizado",
+   "nombre": "Venezolana de Turismo, Venetur, S.A.",
+   "monto": 7258883734,
+   "detalle": [
+    {
+     "proyecto_o_accion": "1029999000",
+     "partida": "407.01.03.07",
+     "monto": 2781879732,
+     "pagina": 1003
+    },
+    {
+     "proyecto_o_accion": "1020002000",
+     "partida": "407.01.03.07",
+     "monto": 4477004002,
+     "pagina": 1018
+    }
+   ],
+   "porcentaje_del_organo": 0.11361115464554351
+  },
+  {
+   "codigo": "A1329",
+   "tipo": "Ente descentralizado",
+   "nombre": "Instituto Nacional de Turismo (INATUR)",
+   "monto": 7016326790,
+   "detalle": [
+    {
+     "proyecto_o_accion": "1029999000",
+     "partida": "407.01.03.02",
+     "monto": 2867425000,
+     "pagina": 1003
+    },
+    {
+     "proyecto_o_accion": "1020002000",
+     "partida": "407.01.03.02",
+     "monto": 4148901790,
+     "pagina": 1018
+    }
+   ],
+   "porcentaje_del_organo": 0.10981481687723639
+  },
+  {
+   "codigo": "A1517",
+   "tipo": "Ente descentralizado",
+   "nombre": "Venezolana de Teleféricos Ventel, C.A",
+   "monto": 4415961730,
+   "detalle": [
+    {
+     "proyecto_o_accion": "1020002000",
+     "partida": "407.01.03.07",
+     "monto": 4415961730,
+     "pagina": 1018
+    }
+   ],
+   "porcentaje_del_organo": 0.06911565598797231
+  },
+  {
+   "codigo": "A0535",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fundación Mundo de los Niños (FUMDANIÑOS)",
+   "monto": 1623277786,
+   "detalle": [
+    {
+     "proyecto_o_accion": "1020002000",
+     "partida": "407.01.03.02",
+     "monto": 1623277786,
+     "pagina": 1018
+    }
+   ],
+   "porcentaje_del_organo": 0.025406449577653683
+  },
+  {
+   "codigo": "A0536",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fundación Bosque Macuto",
+   "monto": 1577496082,
+   "detalle": [
+    {
+     "proyecto_o_accion": "1020002000",
+     "partida": "407.01.03.02",
+     "monto": 1577496082,
+     "pagina": 1018
+    }
+   ],
+   "porcentaje_del_organo": 0.024689905210271413
+  },
+  {
+   "codigo": "A0545",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fundación la Flor de Venezuela (FUNDAFLOR)",
+   "monto": 1554605230,
+   "detalle": [
+    {
+     "proyecto_o_accion": "1020002000",
+     "partida": "407.01.03.02",
+     "monto": 1554605230,
+     "pagina": 1018
+    }
+   ],
+   "porcentaje_del_organo": 0.024331633026580275
+  },
+  {
+   "codigo": "A0653",
+   "tipo": "Ente descentralizado",
+   "nombre": "Corporación para la Zona Libre para el Fomento de la Inversión Turística de la Península de Paraguaná, (CORPOTULIPA)",
+   "monto": 1287545290,
+   "detalle": [
+    {
+     "proyecto_o_accion": "1020002000",
+     "partida": "407.01.03.02",
+     "monto": 1287545290,
+     "pagina": 1018
+    }
+   ],
+   "porcentaje_del_organo": 0.02015179088351702
+  },
+  {
+   "codigo": "A0280",
+   "tipo": "Ente descentralizado",
+   "nombre": "Hotel Venetur Margarita, S.A.",
+   "monto": 351973050,
+   "detalle": [
+    {
+     "proyecto_o_accion": "1020002000",
+     "partida": "407.01.03.07",
+     "monto": 351973050,
+     "pagina": 1018
+    }
+   ],
+   "porcentaje_del_organo": 0.005508844896814216
+  },
+  {
+   "codigo": "A0534",
+   "tipo": "Ente descentralizado",
+   "nombre": "Sociedad de Garantías Recíprocas para la Pequeña y Mediana Empresa del Sector Turismo, SOGATUR, S.A.",
+   "monto": 223021152,
+   "detalle": [
+    {
+     "proyecto_o_accion": "1020002000",
+     "partida": "407.01.03.09",
+     "monto": 223021152,
+     "pagina": 1018
+    }
+   ],
+   "porcentaje_del_organo": 0.003490576721930351
+  },
+  {
+   "codigo": "A0230",
+   "tipo": "Ente descentralizado",
+   "nombre": "Desarrollos Gran Caracas, C.A.",
+   "monto": 196021914,
+   "detalle": [
+    {
+     "proyecto_o_accion": "1020002000",
+     "partida": "407.01.03.07",
+     "monto": 196021914,
+     "pagina": 1018
+    }
+   ],
+   "porcentaje_del_organo": 0.0030680028502257633
+  },
+  {
+   "codigo": "I0235",
+   "tipo": "Organismo internacional",
+   "nombre": "Organización Mundial del Turismo (OMT)",
+   "monto": 150000000,
+   "detalle": [
+    {
+     "proyecto_o_accion": "1020002000",
+     "partida": "407.02.01.04",
+     "monto": 150000000,
+     "pagina": 1018
+    }
+   ],
+   "porcentaje_del_organo": 0.0023476988778604853
+  },
+  {
+   "codigo": "A1557",
+   "tipo": "Ente descentralizado",
+   "nombre": "Residencias Anauco Suites, C.A.",
+   "monto": 121295328,
+   "detalle": [
+    {
+     "proyecto_o_accion": "1020002000",
+     "partida": "407.01.03.07",
+     "monto": 121295328,
+     "pagina": 1018
+    }
+   ],
+   "porcentaje_del_organo": 0.0018984327029021298
+  },
+  {
+   "codigo": "A0284",
+   "tipo": "Ente descentralizado",
+   "nombre": "Hotel Venetur Mérida, S.A.",
+   "monto": 106133412,
+   "detalle": [
+    {
+     "proyecto_o_accion": "1020002000",
+     "partida": "407.01.03.07",
+     "monto": 106133412,
+     "pagina": 1018
+    }
+   ],
+   "porcentaje_del_organo": 0.0016611286150393636
+  }
+ ]
+}

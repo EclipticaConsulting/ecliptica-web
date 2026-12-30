@@ -1,0 +1,851 @@
+{
+ "codigo": "021",
+ "nombre": "Tribunal Supremo de Justicia",
+ "tipo": "Otro órgano",
+ "poder": "Judicial",
+ "vicepresidencia": null,
+ "ejercicio": 2027,
+ "moneda": "VES",
+ "unidad": "bolívares",
+ "total": 136074354922,
+ "porcentaje_del_presupuesto_nacional": 0.005238647481001455,
+ "fuentes_de_financiamiento": {
+  "ordinarios": 134464539684,
+  "endeudamiento": 0,
+  "deuda": 0,
+  "gestion_fiscal": 0,
+  "otras_fuentes": 1609815238
+ },
+ "fuente": {
+  "documento": "Distribución General del Presupuesto de Egresos para el Ejercicio Económico Financiero 2027",
+  "tomo": "Tomo I",
+  "paginas": [
+   683,
+   803
+  ],
+  "pagina_total": 695
+ },
+ "verificacion": {
+  "suma_proyectos_y_acciones": 136074354922,
+  "diferencia_proyectos": 0,
+  "suma_partidas": 136074354922,
+  "diferencia_partidas": 0,
+  "cuadra": true
+ },
+ "partidas": [
+  {
+   "codigo": "401",
+   "nombre": "Gastos de personal",
+   "monto": 63209700215,
+   "porcentaje": 0.4645232398950766
+  },
+  {
+   "codigo": "402",
+   "nombre": "Materiales, suministros y mercancías",
+   "monto": 21054339405,
+   "porcentaje": 0.15472672581890015
+  },
+  {
+   "codigo": "403",
+   "nombre": "Servicios no personales",
+   "monto": 21163737950,
+   "porcentaje": 0.15553068733731196
+  },
+  {
+   "codigo": "404",
+   "nombre": "Activos reales",
+   "monto": 10368836157,
+   "porcentaje": 0.07619978182475003
+  },
+  {
+   "codigo": "407",
+   "nombre": "Transferencias y donaciones",
+   "monto": 19751861995,
+   "porcentaje": 0.14515491920812032
+  },
+  {
+   "codigo": "411",
+   "nombre": "Disminución de pasivos",
+   "monto": 525879200,
+   "porcentaje": 0.003864645915840956
+  }
+ ],
+ "proyectos_y_acciones": [
+  {
+   "tipo": "Proyecto",
+   "codigo": "0210044000",
+   "numero_proyecto": "1380",
+   "nombre": "OPTIMIZACIÓN INTEGRAL DE LA INFRAESTRUCTURA Y FLOTA VEHICULAR DEL TRIBUNAL SUPREMO DE JUSTICIA",
+   "ejecutor": "GERENCIA DE OPERACIONES",
+   "monto": 4500000000,
+   "porcentaje_del_organo": 0.03307015493536215,
+   "fuentes": {
+    "ordinarios": 4500000000,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 0
+   },
+   "partidas": {
+    "402": 897169959,
+    "403": 1798943641,
+    "404": 1803886400
+   },
+   "pagina_total": 697,
+   "acciones_especificas": [
+    {
+     "codigo": "0210044001",
+     "nombre": "MANTENIMIENTO DE LA INFRAESTRUCTURA Y ASEGURAMIENTO OPERATIVO DE LOS SISTEMAS DE CLIMATIZACIÓN Y REDES DE SOPORTE ENERGÉTICO E HÍDRICO DEL TSJ Y EL CEI",
+     "monto": 2300000000,
+     "pagina_total": 699
+    },
+    {
+     "codigo": "0210044002",
+     "nombre": "EJECUTAR LA OPTIMIZACIÓN Y MANTENIMIENTO DEL PARQUE AUTOMOTOR Y SISTEMAS DE TRANSPORTE VERTICAL DEL TSJ",
+     "monto": 2200000000,
+     "pagina_total": 700
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "0210045000",
+   "numero_proyecto": "1751",
+   "nombre": "FORTALECIMIENTO DE LA FUNCIÓN JUDICIAL DEL TRIBUNAL SUPREMO DE JUSTICIA",
+   "ejecutor": "GERENCIA DE FINANZAS",
+   "monto": 34322306476,
+   "porcentaje_del_organo": 0.25223199842228977,
+   "fuentes": {
+    "ordinarios": 34322306476,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 0
+   },
+   "partidas": {
+    "401": 9912689860,
+    "402": 10926129367,
+    "403": 8416734061,
+    "404": 1691595200,
+    "407": 3049278788,
+    "411": 325879200
+   },
+   "pagina_total": 707,
+   "acciones_especificas": [
+    {
+     "codigo": "0210045001",
+     "nombre": "FORTALECER LA ADMINISTRACIÓN Y DESARROLLO DEL TALENTO HUMANO DEL TSJ",
+     "monto": 8400000000,
+     "pagina_total": 711
+    },
+    {
+     "codigo": "0210045002",
+     "nombre": "GESTIONAR LA ATENCIÓN MÉDICA PARA TODOS LOS TRABAJADORES Y TRABAJADORAS DEL TSJ, A FIN DE BRINDAR PROTECCIÓN INSTITUCIONAL Y RESPUESTA OPORTUNA ANTE",
+     "monto": 4900000000,
+     "pagina_total": 712
+    },
+    {
+     "codigo": "0210045003",
+     "nombre": "ESTABLECER MECANISMOS QUE PROPICIEN EL BUEN VIVIR DE LOS TRABAJADORES Y TRABAJADORAS, MEDIANTE LA ATENCIÓN INTEGRAL DE SUS NECESIDADES SOCIALES",
+     "monto": 6050000000,
+     "pagina_total": 713
+    },
+    {
+     "codigo": "0210045004",
+     "nombre": "SUMINISTRAR LOS REQUERIMIENTOS, MATERIALES E INSUMOS PARA EL FUNCIONAMIENTO ÓPTIMO DEL TSJ",
+     "monto": 10572306476,
+     "pagina_total": 715
+    },
+    {
+     "codigo": "0210045005",
+     "nombre": "COORDINAR DE MANERA OPORTUNA EL PAGO DE SERVICIOS BÁSICOS ESENCIALES, ALQUILERES Y CONDOMINIOS",
+     "monto": 350000000,
+     "pagina_total": 716
+    },
+    {
+     "codigo": "0210045006",
+     "nombre": "GARANTIZAR EL SOPORTE TÉCNICO, LA ACTUALIZACIÓN TECNOLÓGICA Y EL CUMPLIMIENTO FINANCIERO DE LOS SERVICIOS DE TELEFONÍA E INTERNET",
+     "monto": 4000000000,
+     "pagina_total": 718
+    },
+    {
+     "codigo": "0210045007",
+     "nombre": "EXPANDIR EL ACCESO A LA JUSTICIA MEDIANTE JORNADAS DE CALLE, Y TRIBUNALES MÓVILES PARA CONSOLIDAR LA PARTICIPACIÓN SOCIAL Y LA SOBERANÍA POPULAR",
+     "monto": 50000000,
+     "pagina_total": 719
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "0210046000",
+   "numero_proyecto": "1418",
+   "nombre": "OPTIMIZACIÓN Y REHABILITACIÓN OPERATIVA DE LA INFRAESTRUCTURA DE LAS SEDES JUDICIALES PARA EL FORTALECIMIENTO DEL SERVICIO ADMINISTRATIVO DE JUSTICIA A NIVEL NACIONAL",
+   "ejecutor": "DIRECCION GENERAL DE INFRAESTRUCTURA",
+   "monto": 5371055469,
+   "porcentaje_del_organo": 0.03947147478361206,
+   "fuentes": {
+    "ordinarios": 5365213277,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 5842192
+   },
+   "partidas": {
+    "403": 2130404944,
+    "404": 3240650525
+   },
+   "pagina_total": 720,
+   "acciones_especificas": [
+    {
+     "codigo": "0210046001",
+     "nombre": "ADECUAR Y RESTAURAR LA INFRAESTRUCTURA DE LOS TRIBUNALES EXISTENTES, INCORPORANDO ACTUALIZACIÓN TECNOLÓGICA Y ADAPTACIÓN A LAS NUEVAS COMPETENCIAS E",
+     "monto": 3755649294,
+     "pagina_total": 721
+    },
+    {
+     "codigo": "0210046002",
+     "nombre": "EJECUTAR PROGRAMAS DE MANTENIMIENTO PREVENTIVO Y CORRECTIVO DE PLANTAS ELÉCTRICAS, SISTEMAS HIDRONEUMÁTICOS, REDES DE CLIMATIZACIÓN, ASCENSORES Y",
+     "monto": 1609563983,
+     "pagina_total": 722
+    },
+    {
+     "codigo": "0210046003",
+     "nombre": "HABILITAR Y DOTAR ESPACIOS FÍSICOS PARA EL DESPLIEGUE DE LA JURISDICCIÓN ESPECIAL DE PAZ COMUNAL, LA RESOLUCIÓN ALTERNATIVA DE CONFLICTOS Y LA ATENCIÓN",
+     "monto": 5842192,
+     "pagina_total": 723
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "0210047000",
+   "numero_proyecto": "1413",
+   "nombre": "INTEGRACIÓN DE EXPERIENCIAS INNOVADORAS, COOPERACIÓN INTERINSTITUCIONAL Y FORTALECIMIENTO ACADÉMICO PARA LA CONSOLIDACIÓN DEL SISTEMA NACIONAL DE DOCENCIA, INVESTIGACIÓN Y EXTENSIÓN DE LA ENM A ESCALA NACIONAL E INTERNACIONAL",
+   "ejecutor": "ESCUELA NACIONAL DE LA MAGISTRATURA",
+   "monto": 1740571866,
+   "porcentaje_del_organo": 0.012791329174389425,
+   "fuentes": {
+    "ordinarios": 1499099580,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 241472286
+   },
+   "partidas": {
+    "401": 349411021,
+    "402": 513326503,
+    "403": 583093891,
+    "404": 294740451
+   },
+   "pagina_total": 728,
+   "acciones_especificas": [
+    {
+     "codigo": "0210047001",
+     "nombre": "IMPLEMENTAR PROGRAMAS DE PROFESIONALIZACIÓN, ACTUALIZACIÓN Y CAPACITACIÓN CONTINUA DIRIGIDO A JUECES, JUEZAS, SERVIDORAS Y SERVIDORES DEL PODER JUDICIAL,",
+     "monto": 528856737,
+     "pagina_total": 731
+    },
+    {
+     "codigo": "0210047002",
+     "nombre": "FORTALECER AL INSTITUTO DE INVESTIGACIONES Y POSTGRADO DE LA ESCUELA NACIONAL DE LA MAGISTRATURA (IIPENM) EN DOCENCIA DE CUARTO NIVEL, INVESTIGACIÓN Y",
+     "monto": 298919025,
+     "pagina_total": 733
+    },
+    {
+     "codigo": "0210047003",
+     "nombre": "POTENCIAR AL INSTITUTO IBEROAMERICANO DE ALTOS ESTUDIOS JUDICIALES (IIAEJ) MEDIANTE METODOLOGÍAS INNOVADORAS Y TECNOLOGÍAS APLICADAS A LA FORMACIÓN DE",
+     "monto": 229937712,
+     "pagina_total": 736
+    },
+    {
+     "codigo": "0210047004",
+     "nombre": "DESARROLLAR PROGRAMAS DE FORMACIÓN ESPECIALIZADA Y PREVENCIÓN EN MATERIA DE LOS DELITOS Y FORMAS DE LAVADOS DE ACTIVOS, TERRORISMO Y FINANCIAMIENTO AL",
+     "monto": 91975085,
+     "pagina_total": 738
+    },
+    {
+     "codigo": "0210047005",
+     "nombre": "CONSOLIDAR Y DAR SEGUIMIENTO A LOS PROGRAMAS DE FORMACIÓN INICIAL Y PERMANENTE PARA JUECES Y JUEZAS DE PAZ COMUNAL, PERSONAL AUXILIAR Y VOCEROS DE LA",
+     "monto": 241472286,
+     "pagina_total": 740
+    },
+    {
+     "codigo": "0210047006",
+     "nombre": "EJECUTAR LA DIRECCIÓN, CONTROL Y GESTIÓN DE GASTOS CORRESPONDIENTES AL PERSONAL ACTIVO DE LA ESCUELA NACIONAL DE LA MAGISTRATURA",
+     "monto": 349411021,
+     "pagina_total": 743
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "0210048000",
+   "numero_proyecto": "1398",
+   "nombre": "MODERNIZACIÓN Y SEGURIDAD TECNOLÓGICA JUDICIAL",
+   "ejecutor": "OFICINA DE DESARROLLO INFORMÁTICO",
+   "monto": 2697478505,
+   "porcentaje_del_organo": 0.01982356268781313,
+   "fuentes": {
+    "ordinarios": 2554863465,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 142615040
+   },
+   "partidas": {
+    "402": 1148943755,
+    "403": 415459205,
+    "404": 1133075545
+   },
+   "pagina_total": 744,
+   "acciones_especificas": [
+    {
+     "codigo": "0210048001",
+     "nombre": "DISEÑAR E INTEGRAR UNA INFRAESTRUCTURA DE REDES Y COMUNICACIONES SOBERANA, ESCALABLE Y SEGURA PARA LA TRANSMISIÓN CONFIABLE DE DATOS",
+     "monto": 556963255,
+     "pagina_total": 745
+    },
+    {
+     "codigo": "0210048002",
+     "nombre": "IMPLEMENTAR UNA ARQUITECTURA DE SERVICIOS INTEROPERABLES ORIENTADA AL CIUDADANO Y AL OPERADOR JUDICIAL PARA FACILITAR TRÁMITES DIGITALES FLUIDOS Y",
+     "monto": 1985604790,
+     "pagina_total": 746
+    },
+    {
+     "codigo": "0210048003",
+     "nombre": "DESARROLLAR Y DESPLEGAR SOLUCIONES BASADAS EN INTELIGENCIA ARTIFICIAL GENERATIVA PARA AUTOMATIZAR EL ANÁLISIS DOCUMENTAL Y LA REDACCIÓN DE BORRADORES,",
+     "monto": 12295420,
+     "pagina_total": 747
+    },
+    {
+     "codigo": "0210048004",
+     "nombre": "ADAPTAR Y ACONDICIONAR TECNOLÓGICAMENTE LOS ESPACIOS PARA LA IMPLEMENTACIÓN DE LOS JUZGADOS DE PAZ COMUNAL",
+     "monto": 142615040,
+     "pagina_total": 748
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "0210049000",
+   "numero_proyecto": "1394",
+   "nombre": "OPTIMIZACIÓN DE LA CAPACIDAD FUNCIONAL, Y DOTACIONES MEDIANTE LA GESTIÓN DE LAS DIRECCIONES ADMINISTRATIVAS REGIONALES, PARA FORTALECER EL SERVICIO DE JUSTICIA EFICIENTE Y ACCESIBLE A LA CIUDADANÍA",
+   "ejecutor": "DIRECCIÓN GENERAL DE SERVICIOS REGIONALES",
+   "monto": 2497317452,
+   "porcentaje_del_organo": 0.018352594457871966,
+   "fuentes": {
+    "ordinarios": 1277431732,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 1219885720
+   },
+   "partidas": {
+    "402": 1392599634,
+    "403": 821403532,
+    "404": 283314286
+   },
+   "pagina_total": 749,
+   "acciones_especificas": [
+    {
+     "codigo": "0210049001",
+     "nombre": "SUMINISTRAR MATERIALES Y BIENES DE CONSUMO DESTINADOS AL FUNCIONAMIENTO, CONSERVACIÓN Y OPTIMIZACIÓN DE LAS SEDES ADMINISTRATIVAS Y JUDICIALES DE LA",
+     "monto": 76645904,
+     "pagina_total": 750
+    },
+    {
+     "codigo": "0210049002",
+     "nombre": "SUMINISTRAR MATERIALES Y BIENES DE CONSUMO DESTINADOS AL FUNCIONAMIENTO, CONSERVACIÓN Y OPTIMIZACIÓN DE LAS SEDES ADMINISTRATIVAS Y JUDICIALES DE LA",
+     "monto": 102194539,
+     "pagina_total": 751
+    },
+    {
+     "codigo": "0210049003",
+     "nombre": "SUMINISTRAR MATERIALES Y BIENES DE CONSUMO DESTINADOS AL FUNCIONAMIENTO, CONSERVACIÓN Y OPTIMIZACIÓN DE LAS SEDES ADMINISTRATIVAS Y JUDICIALES DE LA",
+     "monto": 89420221,
+     "pagina_total": 752
+    },
+    {
+     "codigo": "0210049004",
+     "nombre": "SUMINISTRAR MATERIALES Y BIENES DE CONSUMO DESTINADOS AL FUNCIONAMIENTO, CONSERVACIÓN Y OPTIMIZACIÓN DE LAS SEDES ADMINISTRATIVAS Y JUDICIALES DE LA",
+     "monto": 76645904,
+     "pagina_total": 753
+    },
+    {
+     "codigo": "0210049005",
+     "nombre": "SUMINISTRAR MATERIALES Y BIENES DE CONSUMO DESTINADOS AL FUNCIONAMIENTO, CONSERVACIÓN Y OPTIMIZACIÓN DE LAS SEDES ADMINISTRATIVAS Y JUDICIALES DE LA",
+     "monto": 127743173,
+     "pagina_total": 754
+    },
+    {
+     "codigo": "0210049006",
+     "nombre": "SUMINISTRAR MATERIALES Y BIENES DE CONSUMO DESTINADOS AL FUNCIONAMIENTO, CONSERVACIÓN Y OPTIMIZACIÓN DE LAS SEDES ADMINISTRATIVAS Y JUDICIALES DE LA",
+     "monto": 89420221,
+     "pagina_total": 755
+    },
+    {
+     "codigo": "0210049007",
+     "nombre": "SUMINISTRAR MATERIALES Y BIENES DE CONSUMO DESTINADOS AL FUNCIONAMIENTO, CONSERVACIÓN Y OPTIMIZACIÓN DE LAS SEDES ADMINISTRATIVAS Y JUDICIALES DE LA",
+     "monto": 76645904,
+     "pagina_total": 756
+    },
+    {
+     "codigo": "0210049008",
+     "nombre": "SUMINISTRAR MATERIALES Y BIENES DE CONSUMO DESTINADOS AL FUNCIONAMIENTO, CONSERVACIÓN Y OPTIMIZACIÓN DE LAS SEDES ADMINISTRATIVAS Y JUDICIALES",
+     "monto": 638715866,
+     "pagina_total": 757
+    },
+    {
+     "codigo": "0210049009",
+     "nombre": "SUMINISTRAR MATERIALES Y BIENES DE CONSUMO DESTINADOS AL FUNCIONAMIENTO, CONSERVACIÓN Y OPTIMIZACIÓN DE LAS SEDES ADMINISTRATIVAS Y JUDICIALES ASÍ COMO",
+     "monto": 1219885720,
+     "pagina_total": 758
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "0210050000",
+   "numero_proyecto": "1391",
+   "nombre": "MODERNIZACIÓN DEL SISTEMA DE INSPECCIÓN, VIGILANCIA Y CONTROL DE LOS JUZGADOS Y TRIBUNALES DE LA REPÚBLICA, MEDIANTE LA OPTIMIZACIÓN DE LA GESTIÓN INSTITUCIONAL Y EL FORTALECIMIENTO TECNOLÓGICO PARA LA CELERIDAD PROCESAL, EL DEBIDO PROCESO Y LA ATENCIÓN OPORTUNA AL JUSTICIABLE",
+   "ejecutor": "INSPECTORÍA GENERAL DE TRIBUNALES",
+   "monto": 1746844505,
+   "porcentaje_del_organo": 0.012837426317408003,
+   "fuentes": {
+    "ordinarios": 1746844505,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 0
+   },
+   "partidas": {
+    "401": 648252639,
+    "402": 391805844,
+    "403": 413635781,
+    "404": 293150241
+   },
+   "pagina_total": 763,
+   "acciones_especificas": [
+    {
+     "codigo": "0210050001",
+     "nombre": "FORTALECIMIENTO DE LAS CAPACIDADES TECNOLÓGICAS DE LA IGT MEDIANTE LA IMPLEMENTACIÓN DE HERRAMIENTAS DIGITALES Y SISTEMAS AUTOMATIZADOS PARA EL",
+     "monto": 186935508,
+     "pagina_total": 764
+    },
+    {
+     "codigo": "0210050002",
+     "nombre": "REFORZAMIENTO DE LOS PROCESOS DE INSPECCIÓN Y VIGILANCIA EN LOS TRIBUNALES DE LAS 24 CIRCUNSCRIPCIONES JUDICIALES, MEDIANTE EL DESPLIEGUE OPERATIVO",
+     "monto": 911655782,
+     "pagina_total": 767
+    },
+    {
+     "codigo": "0210050003",
+     "nombre": "FORTALECIMIENTO DEL ENTORNO LABORAL Y DEL TALENTO HUMANO DE LA IGT, MEDIANTE PROGRAMAS DE FORMACIÓN, CAPACITACIÓN Y BIENESTAR SOCIAL, PARA MEJORAR EL",
+     "monto": 648253215,
+     "pagina_total": 770
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "0210051000",
+   "numero_proyecto": "1389",
+   "nombre": "OPTIMIZACIÓN DE LA GESTIÓN LOGÍSTICA Y ADMINISTRATIVA ORIENTADA A GARANTIZAR LA SOSTENIBILIDAD OPERATIVA Y LOS GASTOS DE FUNCIONAMIENTO DE LA JURISDICCIÓN DISCIPLINARIA JUDICIAL",
+   "ejecutor": "CORTE DISCIPLINARIA JUDICIAL Y TRIBUNAL DISCIPLINARIO JUDICIAL",
+   "monto": 833843283,
+   "porcentaje_del_organo": 0.006127850346804674,
+   "fuentes": {
+    "ordinarios": 833843283,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 0
+   },
+   "partidas": {
+    "401": 271773321,
+    "402": 219368877,
+    "403": 198709882,
+    "404": 143991203
+   },
+   "pagina_total": 775,
+   "acciones_especificas": [
+    {
+     "codigo": "0210051001",
+     "nombre": "EJECUTAR EL CONTROL Y SEGUIMIENTO DE LOS PROCESOS ADMINISTRATIVOS PARA EL FUNCIONAMIENTO CONTINUO DE LA JURISDICCIÓN DISCIPLINARIA JUDICIAL",
+     "monto": 562069962,
+     "pagina_total": 778
+    },
+    {
+     "codigo": "0210051002",
+     "nombre": "CONTROL DE LOS GASTOS DE LOS TRABAJADORES ACTIVOS DE LA JURISDICCIÓN DISCIPLINARIA JUDICIAL",
+     "monto": 271773321,
+     "pagina_total": 780
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "0219999000",
+   "numero_proyecto": null,
+   "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DE LOS ENTES DESCENTRALIZADOS",
+   "ejecutor": "GERENCIA GENERAL DE ADMINISTRACIÓN Y SERVICIOS",
+   "monto": 2000000000,
+   "porcentaje_del_organo": 0.014697846637938735,
+   "fuentes": {
+    "ordinarios": 2000000000,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 0
+   },
+   "partidas": {
+    "407": 2000000000
+   },
+   "pagina_total": 781,
+   "acciones_especificas": [
+    {
+     "codigo": "0219999001",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE FUNDACIÓN GACETA JUDICIAL",
+     "monto": 2000000000,
+     "pagina_total": 783
+    }
+   ]
+  },
+  {
+   "tipo": "Acción centralizada",
+   "codigo": "0210001000",
+   "numero_proyecto": null,
+   "nombre": "DIRECCIÓN Y COORDINACIÓN DE LOS GASTOS DE LOS TRABAJADORES Y TRABAJADORAS",
+   "ejecutor": null,
+   "monto": 52198006393,
+   "porcentaje_del_organo": 0.38359914638522985,
+   "fuentes": {
+    "ordinarios": 52198006393,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 0
+   },
+   "partidas": {
+    "401": 52027573374,
+    "403": 170433019
+   },
+   "pagina_total": 788,
+   "acciones_especificas": [
+    {
+     "codigo": "0210001001",
+     "nombre": "ASIGNACIÓN Y CONTROL DE LOS RECURSOS PARA GASTOS DE LOS TRABAJADORES Y TRABAJADORAS",
+     "monto": 52198006393,
+     "pagina_total": 793
+    }
+   ]
+  },
+  {
+   "tipo": "Acción centralizada",
+   "codigo": "0210002000",
+   "numero_proyecto": null,
+   "nombre": "GESTIÓN ADMINISTRATIVA",
+   "ejecutor": null,
+   "monto": 13540776366,
+   "porcentaje_del_organo": 0.0995101271930467,
+   "fuentes": {
+    "ordinarios": 13540776366,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 0
+   },
+   "partidas": {
+    "402": 5564995466,
+    "403": 6209748594,
+    "404": 1484432306,
+    "407": 81600000,
+    "411": 200000000
+   },
+   "pagina_total": 796,
+   "acciones_especificas": [
+    {
+     "codigo": "0210002001",
+     "nombre": "APOYO INSTITUCIONAL A LAS ACCIONES ESPECÍFICAS DE LOS PROYECTOS DEL ORGANISMO",
+     "monto": 13459176366,
+     "pagina_total": 800
+    },
+    {
+     "codigo": "0210002002",
+     "nombre": "APOYO INSTITUCIONAL AL SECTOR PRIVADO Y AL SECTOR EXTERNO",
+     "monto": 81600000,
+     "pagina_total": 801
+    }
+   ]
+  },
+  {
+   "tipo": "Acción centralizada",
+   "codigo": "0210003000",
+   "numero_proyecto": null,
+   "nombre": "PREVISIÓN Y PROTECCIÓN SOCIAL",
+   "ejecutor": null,
+   "monto": 14626154607,
+   "porcentaje_del_organo": 0.10748648865823356,
+   "fuentes": {
+    "ordinarios": 14626154607,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 0
+   },
+   "partidas": {
+    "403": 5171400,
+    "407": 14620983207
+   },
+   "pagina_total": 802,
+   "acciones_especificas": [
+    {
+     "codigo": "0210003001",
+     "nombre": "ASIGNACIÓN Y CONTROL DE LOS RECURSOS PARA GASTOS DE LOS PENSIONADOS, PENSIONADAS, JUBILADOS Y JUBILADAS",
+     "monto": 14626154607,
+     "pagina_total": 803
+    }
+   ]
+  }
+ ],
+ "transferencias": {
+  "partida_407_total": 19751861995,
+  "con_receptor_nombrado": 2000000000,
+  "con_receptor_en_otras_partidas": 0,
+  "sin_receptor_nombrado": 17751861995,
+  "sin_receptor_detalle": [
+   {
+    "proyecto_o_accion": "0210045000",
+    "partida": "407.01.01.01",
+    "denominacion": "Pensiones del personal empleado, obrero y militar",
+    "monto": 16800000,
+    "pagina": 706
+   },
+   {
+    "proyecto_o_accion": "0210045000",
+    "partida": "407.01.01.02",
+    "denominacion": "Jubilaciones del personal empleado, obrero y militar",
+    "monto": 120000000,
+    "pagina": 706
+   },
+   {
+    "proyecto_o_accion": "0210045000",
+    "partida": "407.01.01.09",
+    "denominacion": "Aguinaldos al personal pensionado",
+    "monto": 40000000,
+    "pagina": 706
+   },
+   {
+    "proyecto_o_accion": "0210045000",
+    "partida": "407.01.01.10",
+    "denominacion": "Aportes a caja de ahorro del personal pensionado",
+    "monto": 278520,
+    "pagina": 706
+   },
+   {
+    "proyecto_o_accion": "0210045000",
+    "partida": "407.01.01.11",
+    "denominacion": "Aportes a los servicios de salud, accidentes personales y gastos funerarios al personal",
+    "monto": 137516400,
+    "pagina": 706
+   },
+   {
+    "proyecto_o_accion": "0210045000",
+    "partida": "407.01.01.12",
+    "denominacion": "Otras subvenciones socio - económicas del personal pensionado",
+    "monto": 118923766,
+    "pagina": 706
+   },
+   {
+    "proyecto_o_accion": "0210045000",
+    "partida": "407.01.01.13",
+    "denominacion": "Aguinaldos al personal jubilado",
+    "monto": 80000000,
+    "pagina": 706
+   },
+   {
+    "proyecto_o_accion": "0210045000",
+    "partida": "407.01.01.14",
+    "denominacion": "Aportes a caja de ahorro del personal jubilado",
+    "monto": 3585408,
+    "pagina": 706
+   },
+   {
+    "proyecto_o_accion": "0210045000",
+    "partida": "407.01.01.15",
+    "denominacion": "Aportes a los servicios de salud, accidentes personales y gastos funerarios del personal",
+    "monto": 961170300,
+    "pagina": 706
+   },
+   {
+    "proyecto_o_accion": "0210045000",
+    "partida": "407.01.01.16",
+    "denominacion": "Otras subvenciones socio - económicas del personal jubilado",
+    "monto": 1194502886,
+    "pagina": 706
+   },
+   {
+    "proyecto_o_accion": "0210045000",
+    "partida": "407.01.02.01",
+    "denominacion": "Donaciones corrientes a personas",
+    "monto": 88303200,
+    "pagina": 706
+   },
+   {
+    "proyecto_o_accion": "0210045000",
+    "partida": "407.01.05.01",
+    "denominacion": "Pensiones de altos funcionarios y altas funcionarias del poder público y de elección",
+    "monto": 12000000,
+    "pagina": 706
+   },
+   {
+    "proyecto_o_accion": "0210045000",
+    "partida": "407.01.05.06",
+    "denominacion": "Aguinaldos de altos funcionarios y altas funcionarias del poder público y de elección",
+    "monto": 40000000,
+    "pagina": 706
+   },
+   {
+    "proyecto_o_accion": "0210045000",
+    "partida": "407.01.05.11",
+    "denominacion": "Aportes a caja de ahorro de altos funcionarios y altas funcionarias del poder público y de",
+    "monto": 181860,
+    "pagina": 706
+   },
+   {
+    "proyecto_o_accion": "0210045000",
+    "partida": "407.01.05.98",
+    "denominacion": "Otras subvenciones de altos funcionarios y altas funcionarias del poder público y de",
+    "monto": 33732438,
+    "pagina": 706
+   },
+   {
+    "proyecto_o_accion": "0210045000",
+    "partida": "407.01.06.01",
+    "denominacion": "Jubilaciones de altos funcionarios y altas funcionarias del poder público y de elección",
+    "monto": 12000000,
+    "pagina": 707
+   },
+   {
+    "proyecto_o_accion": "0210045000",
+    "partida": "407.01.06.06",
+    "denominacion": "Aguinaldos de altos funcionarios y altas funcionarias del poder público y de elección",
+    "monto": 60000000,
+    "pagina": 707
+   },
+   {
+    "proyecto_o_accion": "0210045000",
+    "partida": "407.01.06.11",
+    "denominacion": "Aportes a caja de ahorro de altos funcionarios y altas funcionarias del poder público y de",
+    "monto": 472572,
+    "pagina": 707
+   },
+   {
+    "proyecto_o_accion": "0210045000",
+    "partida": "407.01.06.98",
+    "denominacion": "Otras subvenciones de altos funcionarios y altas funcionarias del poder público y de",
+    "monto": 129811438,
+    "pagina": 707
+   },
+   {
+    "proyecto_o_accion": "0210002000",
+    "partida": "407.01.02.01",
+    "denominacion": "Donaciones corrientes a personas",
+    "monto": 81600000,
+    "pagina": 796
+   },
+   {
+    "proyecto_o_accion": "0210003000",
+    "partida": "407.01.01.01",
+    "denominacion": "Pensiones del personal empleado, obrero y militar",
+    "monto": 30456810,
+    "pagina": 802
+   },
+   {
+    "proyecto_o_accion": "0210003000",
+    "partida": "407.01.01.02",
+    "denominacion": "Jubilaciones del personal empleado, obrero y militar",
+    "monto": 169513310,
+    "pagina": 802
+   },
+   {
+    "proyecto_o_accion": "0210003000",
+    "partida": "407.01.01.09",
+    "denominacion": "Aguinaldos al personal pensionado",
+    "monto": 5000000,
+    "pagina": 802
+   },
+   {
+    "proyecto_o_accion": "0210003000",
+    "partida": "407.01.01.10",
+    "denominacion": "Aportes a caja de ahorro del personal pensionado",
+    "monto": 4568520,
+    "pagina": 802
+   },
+   {
+    "proyecto_o_accion": "0210003000",
+    "partida": "407.01.01.11",
+    "denominacion": "Aportes a los servicios de salud, accidentes personales y gastos funerarios al personal",
+    "monto": 577209500,
+    "pagina": 802
+   },
+   {
+    "proyecto_o_accion": "0210003000",
+    "partida": "407.01.01.12",
+    "denominacion": "Otras subvenciones socio - económicas del personal pensionado",
+    "monto": 2169506717,
+    "pagina": 802
+   },
+   {
+    "proyecto_o_accion": "0210003000",
+    "partida": "407.01.01.13",
+    "denominacion": "Aguinaldos al personal jubilado",
+    "monto": 5000000,
+    "pagina": 802
+   },
+   {
+    "proyecto_o_accion": "0210003000",
+    "partida": "407.01.01.14",
+    "denominacion": "Aportes a caja de ahorro del personal jubilado",
+    "monto": 25427000,
+    "pagina": 802
+   },
+   {
+    "proyecto_o_accion": "0210003000",
+    "partida": "407.01.01.15",
+    "denominacion": "Aportes a los servicios de salud, accidentes personales y gastos funerarios del personal",
+    "monto": 2914264100,
+    "pagina": 802
+   },
+   {
+    "proyecto_o_accion": "0210003000",
+    "partida": "407.01.01.16",
+    "denominacion": "Otras subvenciones socio - económicas del personal jubilado",
+    "monto": 8720037250,
+    "pagina": 802
+   }
+  ],
+  "n_receptores": 1,
+  "n_por_tipo": {
+   "Ente descentralizado": 1
+  }
+ },
+ "receptores": [
+  {
+   "codigo": "A0475",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fundación Gaceta Judicial",
+   "monto": 2000000000,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0219999000",
+     "partida": "407.01.03.02",
+     "monto": 2000000000,
+     "pagina": 782
+    }
+   ],
+   "porcentaje_del_organo": 0.014697846637938735
+  }
+ ]
+}

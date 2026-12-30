@@ -1,0 +1,306 @@
+{
+ "codigo": "069",
+ "nombre": "Defensa Pública",
+ "tipo": "Otro órgano",
+ "poder": "Judicial",
+ "vicepresidencia": null,
+ "ejercicio": 2027,
+ "moneda": "VES",
+ "unidad": "bolívares",
+ "total": 46720535251,
+ "porcentaje_del_presupuesto_nacional": 0.0017986667248504453,
+ "fuentes_de_financiamiento": {
+  "ordinarios": 44787486647,
+  "endeudamiento": 0,
+  "deuda": 0,
+  "gestion_fiscal": 0,
+  "otras_fuentes": 1933048604
+ },
+ "fuente": {
+  "documento": "Distribución General del Presupuesto de Egresos para el Ejercicio Económico Financiero 2027",
+  "tomo": "Tomo II",
+  "paginas": [
+   64,
+   99
+  ],
+  "pagina_total": 71
+ },
+ "verificacion": {
+  "suma_proyectos_y_acciones": 46720535251,
+  "diferencia_proyectos": 0,
+  "suma_partidas": 46720535251,
+  "diferencia_partidas": 0,
+  "cuadra": true
+ },
+ "partidas": [
+  {
+   "codigo": "401",
+   "nombre": "Gastos de personal",
+   "monto": 10420777480,
+   "porcentaje": 0.22304490785509473
+  },
+  {
+   "codigo": "402",
+   "nombre": "Materiales, suministros y mercancías",
+   "monto": 15898457187,
+   "porcentaje": 0.34028842138874493
+  },
+  {
+   "codigo": "403",
+   "nombre": "Servicios no personales",
+   "monto": 7503850221,
+   "porcentaje": 0.16061139241420375
+  },
+  {
+   "codigo": "404",
+   "nombre": "Activos reales",
+   "monto": 10965839026,
+   "porcentaje": 0.2347113312612421
+  },
+  {
+   "codigo": "407",
+   "nombre": "Transferencias y donaciones",
+   "monto": 1931611337,
+   "porcentaje": 0.04134394708071449
+  }
+ ],
+ "proyectos_y_acciones": [
+  {
+   "tipo": "Proyecto",
+   "codigo": "0690024000",
+   "numero_proyecto": "1681",
+   "nombre": "MEJORAR Y ADECUAR LA INFRAESTRUCTURA FÍSICA EN LA SEDE CENTRAL Y SEDES REGIONALES, ORIENTADO A LA EFICACIA OPERACIONAL Y LA SOSTENIBILIDAD DE LA DEFENSA PÚBLICA",
+   "ejecutor": "INFRAESTRUCTURA",
+   "monto": 626861402,
+   "porcentaje_del_organo": 0.013417256429796205,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 626861402
+   },
+   "partidas": {
+    "402": 540397760,
+    "403": 86463642
+   },
+   "pagina_total": 72,
+   "acciones_especificas": [
+    {
+     "codigo": "0690024001",
+     "nombre": "OPTIMIZACIÓN Y MEJORAS DE LA INFRAESTRUCTURA DE LA SEDE CENTRAL Y ÁREA METROPOLITANA DE CARACAS",
+     "monto": 106532382,
+     "pagina_total": 74
+    },
+    {
+     "codigo": "0690024002",
+     "nombre": "MEJORAS DE LA INFRAESTRUCTURA DE LAS SEDES REGIONALES DE LA DEFENSA PÚBLICA",
+     "monto": 520329020,
+     "pagina_total": 76
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "0690025000",
+   "numero_proyecto": "1712",
+   "nombre": "AFIANZAR LA PLATAFORMA TECNOLÓGICA DE LA DEFENSA PÚBLICA",
+   "ejecutor": "TECNOLOGÍA DE LA INFORMACIÓN",
+   "monto": 1306187202,
+   "porcentaje_del_organo": 0.027957453718855725,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 1306187202
+   },
+   "partidas": {
+    "403": 180163753,
+    "404": 1126023449
+   },
+   "pagina_total": 77,
+   "acciones_especificas": [
+    {
+     "codigo": "0690025001",
+     "nombre": "FORTALECIMIENTO DE LA INFRAESTRUCTURA DEL CENTRO DE DATOS Y POTENCIACIÓN DE LA RED INTERNA EN LA SEDE CENTRAL DE LA DEFENSA PÚBLICA",
+     "monto": 1081674277,
+     "pagina_total": 79
+    },
+    {
+     "codigo": "0690025002",
+     "nombre": "TRANSFORMAR LA PLATAFORMA TECNOLÓGICA DE LA DEFENSA PÚBLICA PARA OPTIMIZAR LA GESTIÓN Y EL SERVICIO A NIVEL CENTRAL Y REGIONAL",
+     "monto": 224512925,
+     "pagina_total": 80
+    }
+   ]
+  },
+  {
+   "tipo": "Acción centralizada",
+   "codigo": "0690001000",
+   "numero_proyecto": null,
+   "nombre": "DIRECCIÓN Y COORDINACIÓN DE LOS GASTOS DE LOS TRABAJADORES Y TRABAJADORAS",
+   "ejecutor": null,
+   "monto": 10420777480,
+   "porcentaje_del_organo": 0.22304490785509473,
+   "fuentes": {
+    "ordinarios": 10420777480,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 0
+   },
+   "partidas": {
+    "401": 10420777480
+   },
+   "pagina_total": 83,
+   "acciones_especificas": [
+    {
+     "codigo": "0690001001",
+     "nombre": "ASIGNACIÓN Y CONTROL DE LOS RECURSOS PARA GASTOS DE LOS TRABAJADORES Y TRABAJADORAS",
+     "monto": 10420777480,
+     "pagina_total": 88
+    }
+   ]
+  },
+  {
+   "tipo": "Acción centralizada",
+   "codigo": "0690002000",
+   "numero_proyecto": null,
+   "nombre": "GESTIÓN ADMINISTRATIVA",
+   "ejecutor": null,
+   "monto": 32435097830,
+   "porcentaje_del_organo": 0.6942364349155389,
+   "fuentes": {
+    "ordinarios": 32435097830,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 0
+   },
+   "partidas": {
+    "402": 15358059427,
+    "403": 7237222826,
+    "404": 9839815577
+   },
+   "pagina_total": 91,
+   "acciones_especificas": [
+    {
+     "codigo": "0690002001",
+     "nombre": "APOYO INSTITUCIONAL A LAS ACCIONES ESPECÍFICAS DE LOS PROYECTOS DEL ORGANISMO",
+     "monto": 32435097830,
+     "pagina_total": 96
+    }
+   ]
+  },
+  {
+   "tipo": "Acción centralizada",
+   "codigo": "0690003000",
+   "numero_proyecto": null,
+   "nombre": "PREVISIÓN Y PROTECCIÓN SOCIAL",
+   "ejecutor": null,
+   "monto": 1931611337,
+   "porcentaje_del_organo": 0.04134394708071449,
+   "fuentes": {
+    "ordinarios": 1931611337,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 0
+   },
+   "partidas": {
+    "407": 1931611337
+   },
+   "pagina_total": 97,
+   "acciones_especificas": [
+    {
+     "codigo": "0690003001",
+     "nombre": "ASIGNACIÓN Y CONTROL DE LOS RECURSOS PARA GASTOS DE LOS PENSIONADOS, PENSIONADAS, JUBILADOS Y",
+     "monto": 1931611337,
+     "pagina_total": 99
+    }
+   ]
+  }
+ ],
+ "transferencias": {
+  "partida_407_total": 1931611337,
+  "con_receptor_nombrado": 0,
+  "con_receptor_en_otras_partidas": 0,
+  "sin_receptor_nombrado": 1931611337,
+  "sin_receptor_detalle": [
+   {
+    "proyecto_o_accion": "0690003000",
+    "partida": "407.01.01.01",
+    "denominacion": "Pensiones del personal empleado, obrero y militar",
+    "monto": 1650829,
+    "pagina": 97
+   },
+   {
+    "proyecto_o_accion": "0690003000",
+    "partida": "407.01.01.02",
+    "denominacion": "Jubilaciones del personal empleado, obrero y militar",
+    "monto": 8629747,
+    "pagina": 97
+   },
+   {
+    "proyecto_o_accion": "0690003000",
+    "partida": "407.01.01.09",
+    "denominacion": "Aguinaldos al personal pensionado",
+    "monto": 4306296,
+    "pagina": 97
+   },
+   {
+    "proyecto_o_accion": "0690003000",
+    "partida": "407.01.01.10",
+    "denominacion": "Aportes a caja de ahorro del personal pensionado",
+    "monto": 4719743,
+    "pagina": 97
+   },
+   {
+    "proyecto_o_accion": "0690003000",
+    "partida": "407.01.01.11",
+    "denominacion": "Aportes a los servicios de salud, accidentes personales y gastos funerarios al",
+    "monto": 150099778,
+    "pagina": 97
+   },
+   {
+    "proyecto_o_accion": "0690003000",
+    "partida": "407.01.01.12",
+    "denominacion": "Otras subvenciones socio - económicas del personal pensionado",
+    "monto": 198617633,
+    "pagina": 97
+   },
+   {
+    "proyecto_o_accion": "0690003000",
+    "partida": "407.01.01.13",
+    "denominacion": "Aguinaldos al personal jubilado",
+    "monto": 20311631,
+    "pagina": 97
+   },
+   {
+    "proyecto_o_accion": "0690003000",
+    "partida": "407.01.01.14",
+    "denominacion": "Aportes a caja de ahorro del personal jubilado",
+    "monto": 22404883,
+    "pagina": 97
+   },
+   {
+    "proyecto_o_accion": "0690003000",
+    "partida": "407.01.01.15",
+    "denominacion": "Aportes a los servicios de salud, accidentes personales y gastos funerarios del",
+    "monto": 654463488,
+    "pagina": 97
+   },
+   {
+    "proyecto_o_accion": "0690003000",
+    "partida": "407.01.01.16",
+    "denominacion": "Otras subvenciones socio - económicas del personal jubilado",
+    "monto": 866407309,
+    "pagina": 97
+   }
+  ],
+  "n_receptores": 0,
+  "n_por_tipo": {}
+ },
+ "receptores": []
+}

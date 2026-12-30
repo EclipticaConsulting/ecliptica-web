@@ -1,0 +1,206 @@
+{
+ "codigo": "104",
+ "nombre": "Vicepresidencia Sectorial de Política, Seguridad Ciudadana y Paz",
+ "tipo": "Vicepresidencia sectorial",
+ "poder": "Ejecutivo",
+ "vicepresidencia": null,
+ "ejercicio": 2027,
+ "moneda": "VES",
+ "unidad": "bolívares",
+ "total": 29687458390,
+ "porcentaje_del_presupuesto_nacional": 0.0011429202012477426,
+ "fuentes_de_financiamiento": {
+  "ordinarios": 15936802391,
+  "endeudamiento": 0,
+  "deuda": 0,
+  "gestion_fiscal": 0,
+  "otras_fuentes": 13750655999
+ },
+ "fuente": {
+  "documento": "Distribución General del Presupuesto de Egresos para el Ejercicio Económico Financiero 2027",
+  "tomo": "Tomo II",
+  "paginas": [
+   1061,
+   1080
+  ],
+  "pagina_total": 1065
+ },
+ "verificacion": {
+  "suma_proyectos_y_acciones": 29687458390,
+  "diferencia_proyectos": 0,
+  "suma_partidas": 29687458390,
+  "diferencia_partidas": 0,
+  "cuadra": true
+ },
+ "partidas": [
+  {
+   "codigo": "401",
+   "nombre": "Gastos de personal",
+   "monto": 43961071,
+   "porcentaje": 0.0014807960460100538
+  },
+  {
+   "codigo": "402",
+   "nombre": "Materiales, suministros y mercancías",
+   "monto": 2083857922,
+   "porcentaje": 0.07019320733437835
+  },
+  {
+   "codigo": "403",
+   "nombre": "Servicios no personales",
+   "monto": 9052430322,
+   "porcentaje": 0.30492439612308625
+  },
+  {
+   "codigo": "404",
+   "nombre": "Activos reales",
+   "monto": 3207209075,
+   "porcentaje": 0.10803245710250241
+  },
+  {
+   "codigo": "406",
+   "nombre": "Gastos de defensa y seguridad del estado",
+   "monto": 15000000000,
+   "porcentaje": 0.5052638660725716
+  },
+  {
+   "codigo": "407",
+   "nombre": "Transferencias y donaciones",
+   "monto": 300000000,
+   "porcentaje": 0.01010527732145143
+  }
+ ],
+ "proyectos_y_acciones": [
+  {
+   "tipo": "Proyecto",
+   "codigo": "1040027000",
+   "numero_proyecto": "1794",
+   "nombre": "REFORZAR LOS CUADRANTES DE PAZ COMO EJE TERRITORIAL DE SEGURIDAD",
+   "ejecutor": "OFICINA DE GESTION ADMINISTRATIVA",
+   "monto": 4059402068,
+   "porcentaje_del_organo": 0.13673794552137813,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 4059402068
+   },
+   "partidas": {
+    "402": 811880414,
+    "403": 1136632579,
+    "404": 2110889075
+   },
+   "pagina_total": 1066,
+   "acciones_especificas": [
+    {
+     "codigo": "1040027001",
+     "nombre": "DOTAR INTEGRALMENTE A LOS CUADRANTES DE PAZ",
+     "monto": 3247521654,
+     "pagina_total": 1068
+    },
+    {
+     "codigo": "1040027002",
+     "nombre": "EFECTUAR MANTENIMIENTO PREVENTIVO Y CORRECTIVO INTEGRAL DE LA RED DE TELECOMUNICACIONES",
+     "monto": 811880414,
+     "pagina_total": 1069
+    }
+   ]
+  },
+  {
+   "tipo": "Acción centralizada",
+   "codigo": "1040001000",
+   "numero_proyecto": null,
+   "nombre": "DIRECCIÓN Y COORDINACIÓN DE LOS GASTOS DE LOS TRABAJADORES Y",
+   "ejecutor": null,
+   "monto": 43964635,
+   "porcentaje_del_organo": 0.0014809160967046327,
+   "fuentes": {
+    "ordinarios": 43964635,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 0
+   },
+   "partidas": {
+    "401": 43961071,
+    "403": 3564
+   },
+   "pagina_total": 1071,
+   "acciones_especificas": [
+    {
+     "codigo": "1040001001",
+     "nombre": "ASIGNACIÓN Y CONTROL DE LOS RECURSOS PARA GASTOS DE LOS TRABAJADORES Y TRABAJADORAS",
+     "monto": 43964635,
+     "pagina_total": 1074
+    }
+   ]
+  },
+  {
+   "tipo": "Acción centralizada",
+   "codigo": "1040002000",
+   "numero_proyecto": null,
+   "nombre": "GESTIÓN ADMINISTRATIVA",
+   "ejecutor": null,
+   "monto": 25584091687,
+   "porcentaje_del_organo": 0.8617811383819173,
+   "fuentes": {
+    "ordinarios": 15892837756,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 9691253931
+   },
+   "partidas": {
+    "402": 1271977508,
+    "403": 7915794179,
+    "404": 1096320000,
+    "406": 15000000000,
+    "407": 300000000
+   },
+   "pagina_total": 1076,
+   "acciones_especificas": [
+    {
+     "codigo": "1040002001",
+     "nombre": "APOYO INSTITUCIONAL A LAS ACCIONES ESPECÍFICAS DE LOS PROYECTOS DEL ORGANISMO",
+     "monto": 25284091687,
+     "pagina_total": 1079
+    },
+    {
+     "codigo": "1040002003",
+     "nombre": "APOYO INSTITUCIONAL AL SECTOR PÚBLICO",
+     "monto": 300000000,
+     "pagina_total": 1080
+    }
+   ]
+  }
+ ],
+ "transferencias": {
+  "partida_407_total": 300000000,
+  "con_receptor_nombrado": 300000000,
+  "con_receptor_en_otras_partidas": 0,
+  "sin_receptor_nombrado": 0,
+  "sin_receptor_detalle": [],
+  "n_receptores": 1,
+  "n_por_tipo": {
+   "Estado, municipio o entidad": 1
+  }
+ },
+ "receptores": [
+  {
+   "codigo": "E7700",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Territorio Insular Francisco de Miranda",
+   "monto": 300000000,
+   "detalle": [
+    {
+     "proyecto_o_accion": "1040002000",
+     "partida": "407.01.03.10",
+     "monto": 300000000,
+     "pagina": 1077
+    }
+   ],
+   "porcentaje_del_organo": 0.01010527732145143
+  }
+ ]
+}

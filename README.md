@@ -15,6 +15,8 @@ Edita el JSON. El gráfico, los rótulos y el porcentaje sobre el máximo se rec
 ## Presupuesto 2027
 `data/presupuesto-2027/` guarda los datos de la ley en bolívares enteros; la página calcula todas las cifras desde ahí. La tasa está solo en `tasa.json` y el situado, con el monto de cada estado, en `situado.json`. Para activar el desglose de un órgano, agrega `organos/<codigo>.json` con el formato de `093.json`. `mapa-venezuela.geojson` sale de Natural Earth (dominio público), simplificado.
 
+`organos/<código>.json` tiene el desglose de cada órgano; la página lo carga al hacer clic y muestra "Desglose en revisión" si no suma el total. La vicepresidencia se toma de `organos.csv`. Los nombres en mayúsculas pasan a tipo oración en `js/nombres.js`; las siglas nuevas se añaden ahí.
+
 Después de tocar los datos: `node scripts/verificar-presupuesto.mjs`.
 
 ## Verlo en local

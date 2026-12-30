@@ -1,0 +1,237 @@
+{
+ "codigo": "039",
+ "nombre": "Superintendencia Nacional de Auditoría Interna",
+ "tipo": "Otro órgano",
+ "poder": "Ejecutivo",
+ "vicepresidencia": null,
+ "ejercicio": 2027,
+ "moneda": "VES",
+ "unidad": "bolívares",
+ "total": 27494331554,
+ "porcentaje_del_presupuesto_nacional": 0.001058488286200166,
+ "fuentes_de_financiamiento": {
+  "ordinarios": 16164812281,
+  "endeudamiento": 0,
+  "deuda": 0,
+  "gestion_fiscal": 0,
+  "otras_fuentes": 11329519273
+ },
+ "fuente": {
+  "documento": "Distribución General del Presupuesto de Egresos para el Ejercicio Económico Financiero 2027",
+  "tomo": "Tomo I",
+  "paginas": [
+   1381,
+   1410
+  ],
+  "pagina_total": 1388
+ },
+ "verificacion": {
+  "suma_proyectos_y_acciones": 27494331554,
+  "diferencia_proyectos": 0,
+  "suma_partidas": 27494331554,
+  "diferencia_partidas": 0,
+  "cuadra": true
+ },
+ "partidas": [
+  {
+   "codigo": "401",
+   "nombre": "Gastos de personal",
+   "monto": 213196757,
+   "porcentaje": 0.007754207683910146
+  },
+  {
+   "codigo": "402",
+   "nombre": "Materiales, suministros y mercancías",
+   "monto": 7660129959,
+   "porcentaje": 0.27860760840667065
+  },
+  {
+   "codigo": "403",
+   "nombre": "Servicios no personales",
+   "monto": 16410610354,
+   "porcentaje": 0.5968724979463088
+  },
+  {
+   "codigo": "404",
+   "nombre": "Activos reales",
+   "monto": 2798277484,
+   "porcentaje": 0.10177652359011048
+  },
+  {
+   "codigo": "407",
+   "nombre": "Transferencias y donaciones",
+   "monto": 412117000,
+   "porcentaje": 0.014989162372999876
+  }
+ ],
+ "proyectos_y_acciones": [
+  {
+   "tipo": "Acción centralizada",
+   "codigo": "0390001000",
+   "numero_proyecto": null,
+   "nombre": "DIRECCIÓN Y COORDINACIÓN DE LOS GASTOS DE LOS TRABAJADORES Y TRABAJADORAS",
+   "ejecutor": null,
+   "monto": 213201757,
+   "porcentaje_del_organo": 0.007754389539577021,
+   "fuentes": {
+    "ordinarios": 213201757,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 0
+   },
+   "partidas": {
+    "401": 213196757,
+    "403": 5000
+   },
+   "pagina_total": 1392,
+   "acciones_especificas": [
+    {
+     "codigo": "0390001001",
+     "nombre": "ASIGNACIÓN Y CONTROL DE LOS RECURSOS PARA GASTOS DE LOS TRABAJADORES Y TRABAJADORAS",
+     "monto": 213201757,
+     "pagina_total": 1396
+    }
+   ]
+  },
+  {
+   "tipo": "Acción centralizada",
+   "codigo": "0390002000",
+   "numero_proyecto": null,
+   "nombre": "GESTIÓN ADMINISTRATIVA",
+   "ejecutor": null,
+   "monto": 27269012797,
+   "porcentaje_del_organo": 0.9918049014373211,
+   "fuentes": {
+    "ordinarios": 15939493524,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 11329519273
+   },
+   "partidas": {
+    "402": 7660129959,
+    "403": 16410605354,
+    "404": 2798277484,
+    "407": 400000000
+   },
+   "pagina_total": 1400,
+   "acciones_especificas": [
+    {
+     "codigo": "0390002001",
+     "nombre": "APOYO INSTITUCIONAL A LAS ACCIONES ESPECÍFICAS DE LOS PROYECTOS DEL ORGANISMO",
+     "monto": 26869012797,
+     "pagina_total": 1406
+    },
+    {
+     "codigo": "0390002002",
+     "nombre": "APOYO INSTITUCIONAL AL SECTOR PRIVADO Y AL SECTOR EXTERNO",
+     "monto": 400000000,
+     "pagina_total": 1407
+    }
+   ]
+  },
+  {
+   "tipo": "Acción centralizada",
+   "codigo": "0390003000",
+   "numero_proyecto": null,
+   "nombre": "PREVISIÓN Y PROTECCIÓN SOCIAL",
+   "ejecutor": null,
+   "monto": 12117000,
+   "porcentaje_del_organo": 0.0004407090231017878,
+   "fuentes": {
+    "ordinarios": 12117000,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 0
+   },
+   "partidas": {
+    "407": 12117000
+   },
+   "pagina_total": 1408,
+   "acciones_especificas": [
+    {
+     "codigo": "0390003001",
+     "nombre": "ASIGNACIÓN Y CONTROL DE LOS RECURSOS PARA GASTOS DE LOS PENSIONADOS, PENSIONADAS, JUBILADOS Y",
+     "monto": 12117000,
+     "pagina_total": 1410
+    }
+   ]
+  }
+ ],
+ "transferencias": {
+  "partida_407_total": 412117000,
+  "con_receptor_nombrado": 0,
+  "con_receptor_en_otras_partidas": 0,
+  "sin_receptor_nombrado": 412117000,
+  "sin_receptor_detalle": [
+   {
+    "proyecto_o_accion": "0390002000",
+    "partida": "407.01.02.01",
+    "denominacion": "Donaciones corrientes a personas",
+    "monto": 400000000,
+    "pagina": 1400
+   },
+   {
+    "proyecto_o_accion": "0390003000",
+    "partida": "407.01.01.01",
+    "denominacion": "Pensiones del personal empleado, obrero y militar",
+    "monto": 7000,
+    "pagina": 1408
+   },
+   {
+    "proyecto_o_accion": "0390003000",
+    "partida": "407.01.01.02",
+    "denominacion": "Jubilaciones del personal empleado, obrero y militar",
+    "monto": 40000,
+    "pagina": 1408
+   },
+   {
+    "proyecto_o_accion": "0390003000",
+    "partida": "407.01.01.09",
+    "denominacion": "Aguinaldos al personal pensionado",
+    "monto": 5000,
+    "pagina": 1408
+   },
+   {
+    "proyecto_o_accion": "0390003000",
+    "partida": "407.01.01.10",
+    "denominacion": "Aportes a caja de ahorro del personal pensionado",
+    "monto": 2000,
+    "pagina": 1408
+   },
+   {
+    "proyecto_o_accion": "0390003000",
+    "partida": "407.01.01.11",
+    "denominacion": "Aportes a los servicios de salud, accidentes personales y gastos funerarios al",
+    "monto": 4010000,
+    "pagina": 1408
+   },
+   {
+    "proyecto_o_accion": "0390003000",
+    "partida": "407.01.01.13",
+    "denominacion": "Aguinaldos al personal jubilado",
+    "monto": 20000,
+    "pagina": 1408
+   },
+   {
+    "proyecto_o_accion": "0390003000",
+    "partida": "407.01.01.14",
+    "denominacion": "Aportes a caja de ahorro del personal jubilado",
+    "monto": 8000,
+    "pagina": 1408
+   },
+   {
+    "proyecto_o_accion": "0390003000",
+    "partida": "407.01.01.15",
+    "denominacion": "Aportes a los servicios de salud, accidentes personales y gastos funerarios del",
+    "monto": 8025000,
+    "pagina": 1408
+   }
+  ],
+  "n_receptores": 0,
+  "n_por_tipo": {}
+ },
+ "receptores": []
+}

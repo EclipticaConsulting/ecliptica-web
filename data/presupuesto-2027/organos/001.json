@@ -1,0 +1,364 @@
+{
+ "codigo": "001",
+ "nombre": "Asamblea Nacional",
+ "tipo": "Otro órgano",
+ "poder": "Legislativo",
+ "vicepresidencia": null,
+ "ejercicio": 2027,
+ "moneda": "VES",
+ "unidad": "bolívares",
+ "total": 34586616129,
+ "porcentaje_del_presupuesto_nacional": 0.001331530026832826,
+ "fuentes_de_financiamiento": {
+  "ordinarios": 22470322149,
+  "endeudamiento": 0,
+  "deuda": 0,
+  "gestion_fiscal": 0,
+  "otras_fuentes": 12116293980
+ },
+ "fuente": {
+  "documento": "Distribución General del Presupuesto de Egresos para el Ejercicio Económico Financiero 2027",
+  "tomo": "Tomo I",
+  "paginas": [
+   21,
+   60
+  ],
+  "pagina_total": 30
+ },
+ "verificacion": {
+  "suma_proyectos_y_acciones": 34586616129,
+  "diferencia_proyectos": 0,
+  "suma_partidas": 34586616129,
+  "diferencia_partidas": 0,
+  "cuadra": true
+ },
+ "partidas": [
+  {
+   "codigo": "401",
+   "nombre": "Gastos de personal",
+   "monto": 3705067500,
+   "porcentaje": 0.10712431323668564
+  },
+  {
+   "codigo": "402",
+   "nombre": "Materiales, suministros y mercancías",
+   "monto": 5789055133,
+   "porcentaje": 0.16737847702152117
+  },
+  {
+   "codigo": "403",
+   "nombre": "Servicios no personales",
+   "monto": 18193599492,
+   "porcentaje": 0.526030052322613
+  },
+  {
+   "codigo": "404",
+   "nombre": "Activos reales",
+   "monto": 2215254625,
+   "porcentaje": 0.06404947557568562
+  },
+  {
+   "codigo": "407",
+   "nombre": "Transferencias y donaciones",
+   "monto": 4673739379,
+   "porcentaje": 0.1351314439541597
+  },
+  {
+   "codigo": "411",
+   "nombre": "Disminución de pasivos",
+   "monto": 9900000,
+   "porcentaje": 0.0002862378893348604
+  }
+ ],
+ "proyectos_y_acciones": [
+  {
+   "tipo": "Proyecto",
+   "codigo": "0010023000",
+   "numero_proyecto": "2191",
+   "nombre": "MODERNIZACIÓN DE LA PLATAFORMA TECNOLÓGICA DE LAS SEDES ADMINISTRATIVAS DEL PODER LEGISLATIVO NACIONAL",
+   "ejecutor": "OFICINA DE TECNOLOGÍAS DE LA INFORMACIÓN Y LA COMUNICACIÓN",
+   "monto": 1609815238,
+   "porcentaje_del_organo": 0.04654445615598141,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 1609815238
+   },
+   "partidas": {
+    "402": 416331524,
+    "403": 222043476,
+    "404": 971440238
+   },
+   "pagina_total": 31,
+   "acciones_especificas": [
+    {
+     "codigo": "0010023001",
+     "nombre": "ADECUACIÓN Y OPTIMIZACIÓN DE LA PLATAFORMA TECNOLÓGICA DEL PODER LEGISLATIVO",
+     "monto": 321963046,
+     "pagina_total": 33
+    },
+    {
+     "codigo": "0010023002",
+     "nombre": "EQUIPAMIENTO DE LA INFRAESTRUCTURA TECNOLÓGICA",
+     "monto": 1287852192,
+     "pagina_total": 34
+    }
+   ]
+  },
+  {
+   "tipo": "Acción centralizada",
+   "codigo": "0010001000",
+   "numero_proyecto": null,
+   "nombre": "DIRECCIÓN Y COORDINACIÓN DE LOS GASTOS DE LOS TRABAJADORES Y TRABAJADORAS",
+   "ejecutor": null,
+   "monto": 3705121579,
+   "porcentaje_del_organo": 0.10712587681838437,
+   "fuentes": {
+    "ordinarios": 3705121579,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 0
+   },
+   "partidas": {
+    "401": 3705067500,
+    "403": 54079
+   },
+   "pagina_total": 39,
+   "acciones_especificas": [
+    {
+     "codigo": "0010001001",
+     "nombre": "ASIGNACIÓN Y CONTROL DE LOS RECURSOS PARA GASTOS DE LOS TRABAJADORES Y TRABAJADORAS",
+     "monto": 3705121579,
+     "pagina_total": 46
+    }
+   ]
+  },
+  {
+   "tipo": "Acción centralizada",
+   "codigo": "0010002000",
+   "numero_proyecto": null,
+   "nombre": "GESTIÓN ADMINISTRATIVA",
+   "ejecutor": null,
+   "monto": 27841028012,
+   "porcentaje_del_organo": 0.8049653631381419,
+   "fuentes": {
+    "ordinarios": 17334549270,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 10506478742
+   },
+   "partidas": {
+    "402": 5372723609,
+    "403": 17971501937,
+    "404": 1243814387,
+    "407": 3243088079,
+    "411": 9900000
+   },
+   "pagina_total": 50,
+   "acciones_especificas": [
+    {
+     "codigo": "0010002001",
+     "nombre": "APOYO INSTITUCIONAL A LAS ACCIONES ESPECÍFICAS DE LOS PROYECTOS DEL ORGANISMO",
+     "monto": 24597939933,
+     "pagina_total": 55
+    },
+    {
+     "codigo": "0010002002",
+     "nombre": "APOYO INSTITUCIONAL AL SECTOR PRIVADO Y AL SECTOR EXTERNO",
+     "monto": 22588296,
+     "pagina_total": 56
+    },
+    {
+     "codigo": "0010002003",
+     "nombre": "APOYO INSTITUCIONAL AL SECTOR PÚBLICO",
+     "monto": 3220499783,
+     "pagina_total": 57
+    }
+   ]
+  },
+  {
+   "tipo": "Acción centralizada",
+   "codigo": "0010003000",
+   "numero_proyecto": null,
+   "nombre": "PREVISIÓN Y PROTECCIÓN SOCIAL",
+   "ejecutor": null,
+   "monto": 1430651300,
+   "porcentaje_del_organo": 0.04136430388749234,
+   "fuentes": {
+    "ordinarios": 1430651300,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 0
+   },
+   "partidas": {
+    "407": 1430651300
+   },
+   "pagina_total": 58,
+   "acciones_especificas": [
+    {
+     "codigo": "0010003001",
+     "nombre": "ASIGNACIÓN Y CONTROL DE LOS RECURSOS PARA GASTOS DE LOS PENSIONADOS, PENSIONADAS, JUBILADOS Y",
+     "monto": 1430651300,
+     "pagina_total": 60
+    }
+   ]
+  }
+ ],
+ "transferencias": {
+  "partida_407_total": 4673739379,
+  "con_receptor_nombrado": 3231773359,
+  "con_receptor_en_otras_partidas": 0,
+  "sin_receptor_nombrado": 1441966020,
+  "sin_receptor_detalle": [
+   {
+    "proyecto_o_accion": "0010002000",
+    "partida": "407.01.02.01",
+    "denominacion": "Donaciones corrientes a personas",
+    "monto": 11314720,
+    "pagina": 50
+   },
+   {
+    "proyecto_o_accion": "0010003000",
+    "partida": "407.01.01.01",
+    "denominacion": "Pensiones del personal empleado, obrero y militar",
+    "monto": 1690015,
+    "pagina": 58
+   },
+   {
+    "proyecto_o_accion": "0010003000",
+    "partida": "407.01.01.02",
+    "denominacion": "Jubilaciones del personal empleado, obrero y militar",
+    "monto": 8389491,
+    "pagina": 58
+   },
+   {
+    "proyecto_o_accion": "0010003000",
+    "partida": "407.01.01.09",
+    "denominacion": "Aguinaldos al personal pensionado",
+    "monto": 1668200,
+    "pagina": 58
+   },
+   {
+    "proyecto_o_accion": "0010003000",
+    "partida": "407.01.01.10",
+    "denominacion": "Aportes a caja de ahorro del personal pensionado",
+    "monto": 122800,
+    "pagina": 58
+   },
+   {
+    "proyecto_o_accion": "0010003000",
+    "partida": "407.01.01.11",
+    "denominacion": "Aportes a los servicios de salud, accidentes personales y gastos funerarios al",
+    "monto": 20755500,
+    "pagina": 58
+   },
+   {
+    "proyecto_o_accion": "0010003000",
+    "partida": "407.01.01.12",
+    "denominacion": "Otras subvenciones socio - económicas del personal pensionado",
+    "monto": 332069600,
+    "pagina": 58
+   },
+   {
+    "proyecto_o_accion": "0010003000",
+    "partida": "407.01.01.13",
+    "denominacion": "Aguinaldos al personal jubilado",
+    "monto": 8083100,
+    "pagina": 58
+   },
+   {
+    "proyecto_o_accion": "0010003000",
+    "partida": "407.01.01.14",
+    "denominacion": "Aportes a caja de ahorro del personal jubilado",
+    "monto": 1226800,
+    "pagina": 58
+   },
+   {
+    "proyecto_o_accion": "0010003000",
+    "partida": "407.01.01.15",
+    "denominacion": "Aportes a los servicios de salud, accidentes personales y gastos funerarios del",
+    "monto": 41170400,
+    "pagina": 58
+   },
+   {
+    "proyecto_o_accion": "0010003000",
+    "partida": "407.01.01.16",
+    "denominacion": "Otras subvenciones socio - económicas del personal jubilado",
+    "monto": 1015475394,
+    "pagina": 58
+   }
+  ],
+  "n_receptores": 4,
+  "n_por_tipo": {
+   "Ente descentralizado": 3,
+   "Organismo internacional": 1
+  }
+ },
+ "receptores": [
+  {
+   "codigo": "A0238",
+   "tipo": "Ente descentralizado",
+   "nombre": "Instituto de Previsión Social del Parlamentario",
+   "monto": 1380454663,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0010002000",
+     "partida": "407.01.03.02",
+     "monto": 1380454663,
+     "pagina": 51
+    }
+   ],
+   "porcentaje_del_organo": 0.03991297263228141
+  },
+  {
+   "codigo": "A0234",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fundación Cardiovascular de la Asamblea Nacional",
+   "monto": 956533865,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0010002000",
+     "partida": "407.01.03.02",
+     "monto": 956533865,
+     "pagina": 51
+    }
+   ],
+   "porcentaje_del_organo": 0.02765618531261781
+  },
+  {
+   "codigo": "A0287",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fundación Fondo Editorial de la Asamblea Nacional \"Willian Lara\"",
+   "monto": 883511255,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0010002000",
+     "partida": "407.01.03.02",
+     "monto": 883511255,
+     "pagina": 51
+    }
+   ],
+   "porcentaje_del_organo": 0.025544888569171073
+  },
+  {
+   "codigo": "I0211",
+   "tipo": "Organismo internacional",
+   "nombre": "Unión Interparlamentaria Mundial",
+   "monto": 11273576,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0010002000",
+     "partida": "407.02.01.04",
+     "monto": 11273576,
+     "pagina": 51
+    }
+   ],
+   "porcentaje_del_organo": 0.0003259519797470847
+  }
+ ]
+}

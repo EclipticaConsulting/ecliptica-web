@@ -1,0 +1,285 @@
+{
+ "codigo": "023",
+ "nombre": "Ministerio Público",
+ "tipo": "Otro órgano",
+ "poder": "Ciudadano",
+ "vicepresidencia": null,
+ "ejercicio": 2027,
+ "moneda": "VES",
+ "unidad": "bolívares",
+ "total": 77557143023,
+ "porcentaje_del_presupuesto_nacional": 0.0029858273600782675,
+ "fuentes_de_financiamiento": {
+  "ordinarios": 75947327785,
+  "endeudamiento": 0,
+  "deuda": 0,
+  "gestion_fiscal": 0,
+  "otras_fuentes": 1609815238
+ },
+ "fuente": {
+  "documento": "Distribución General del Presupuesto de Egresos para el Ejercicio Económico Financiero 2027",
+  "tomo": "Tomo I",
+  "paginas": [
+   804,
+   835
+  ],
+  "pagina_total": 813
+ },
+ "verificacion": {
+  "suma_proyectos_y_acciones": 77557143023,
+  "diferencia_proyectos": 0,
+  "suma_partidas": 77557143023,
+  "diferencia_partidas": 0,
+  "cuadra": true
+ },
+ "partidas": [
+  {
+   "codigo": "401",
+   "nombre": "Gastos de personal",
+   "monto": 29950101038,
+   "porcentaje": 0.38616818349172727
+  },
+  {
+   "codigo": "402",
+   "nombre": "Materiales, suministros y mercancías",
+   "monto": 3498328232,
+   "porcentaje": 0.045106460806099466
+  },
+  {
+   "codigo": "403",
+   "nombre": "Servicios no personales",
+   "monto": 23322500130,
+   "porcentaje": 0.3007137604731467
+  },
+  {
+   "codigo": "404",
+   "nombre": "Activos reales",
+   "monto": 9793182233,
+   "porcentaje": 0.12627053874452
+  },
+  {
+   "codigo": "407",
+   "nombre": "Transferencias y donaciones",
+   "monto": 10992960837,
+   "porcentaje": 0.1417401467939578
+  },
+  {
+   "codigo": "411",
+   "nombre": "Disminución de pasivos",
+   "monto": 70553,
+   "porcentaje": 9.096905488006065e-07
+  }
+ ],
+ "proyectos_y_acciones": [
+  {
+   "tipo": "Acción centralizada",
+   "codigo": "0230001000",
+   "numero_proyecto": null,
+   "nombre": "DIRECCIÓN Y COORDINACIÓN DE LOS GASTOS DE LOS TRABAJADORES Y TRABAJADORAS",
+   "ejecutor": null,
+   "monto": 30216070395,
+   "porcentaje_del_organo": 0.3895975176140676,
+   "fuentes": {
+    "ordinarios": 30216070395,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 0
+   },
+   "partidas": {
+    "401": 29950101038,
+    "403": 265969357
+   },
+   "pagina_total": 817,
+   "acciones_especificas": [
+    {
+     "codigo": "0230001001",
+     "nombre": "ASIGNACIÓN Y CONTROL DE LOS RECURSOS PARA GASTOS DE LOS TRABAJADORES Y TRABAJADORAS",
+     "monto": 30216070395,
+     "pagina_total": 821
+    }
+   ]
+  },
+  {
+   "tipo": "Acción centralizada",
+   "codigo": "0230002000",
+   "numero_proyecto": null,
+   "nombre": "GESTIÓN ADMINISTRATIVA",
+   "ejecutor": null,
+   "monto": 38512621809,
+   "porcentaje_del_organo": 0.4965709192972576,
+   "fuentes": {
+    "ordinarios": 36902806571,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 1609815238
+   },
+   "partidas": {
+    "402": 3498328232,
+    "403": 22852109977,
+    "404": 9793182233,
+    "407": 2368930814,
+    "411": 70553
+   },
+   "pagina_total": 826,
+   "acciones_especificas": [
+    {
+     "codigo": "0230002001",
+     "nombre": "APOYO INSTITUCIONAL A LAS ACCIONES ESPECÍFICAS DE LOS PROYECTOS DEL ORGANISMO",
+     "monto": 36143690995,
+     "pagina_total": 832
+    },
+    {
+     "codigo": "0230002003",
+     "nombre": "APOYO INSTITUCIONAL AL SECTOR PÚBLICO",
+     "monto": 2368930814,
+     "pagina_total": 833
+    }
+   ]
+  },
+  {
+   "tipo": "Acción centralizada",
+   "codigo": "0230003000",
+   "numero_proyecto": null,
+   "nombre": "PREVISIÓN Y PROTECCIÓN SOCIAL",
+   "ejecutor": null,
+   "monto": 8828450819,
+   "porcentaje_del_organo": 0.11383156308867481,
+   "fuentes": {
+    "ordinarios": 8828450819,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 0
+   },
+   "partidas": {
+    "403": 204420796,
+    "407": 8624030023
+   },
+   "pagina_total": 834,
+   "acciones_especificas": [
+    {
+     "codigo": "0230003001",
+     "nombre": "ASIGNACIÓN Y CONTROL DE LOS RECURSOS PARA GASTOS DE LOS PENSIONADOS, PENSIONADAS, JUBILADOS Y JUBILADAS",
+     "monto": 8828450819,
+     "pagina_total": 835
+    }
+   ]
+  }
+ ],
+ "transferencias": {
+  "partida_407_total": 10992960837,
+  "con_receptor_nombrado": 2368930814,
+  "con_receptor_en_otras_partidas": 0,
+  "sin_receptor_nombrado": 8624030023,
+  "sin_receptor_detalle": [
+   {
+    "proyecto_o_accion": "0230003000",
+    "partida": "407.01.01.01",
+    "denominacion": "Pensiones del personal empleado, obrero y militar",
+    "monto": 290568,
+    "pagina": 834
+   },
+   {
+    "proyecto_o_accion": "0230003000",
+    "partida": "407.01.01.02",
+    "denominacion": "Jubilaciones del personal empleado, obrero y militar",
+    "monto": 2074724,
+    "pagina": 834
+   },
+   {
+    "proyecto_o_accion": "0230003000",
+    "partida": "407.01.01.09",
+    "denominacion": "Aguinaldos al personal pensionado",
+    "monto": 112076991,
+    "pagina": 834
+   },
+   {
+    "proyecto_o_accion": "0230003000",
+    "partida": "407.01.01.10",
+    "denominacion": "Aportes a caja de ahorro del personal pensionado",
+    "monto": 58114,
+    "pagina": 834
+   },
+   {
+    "proyecto_o_accion": "0230003000",
+    "partida": "407.01.01.11",
+    "denominacion": "Aportes a los servicios de salud, accidentes personales y gastos funerarios al personal",
+    "monto": 1423416225,
+    "pagina": 834
+   },
+   {
+    "proyecto_o_accion": "0230003000",
+    "partida": "407.01.01.12",
+    "denominacion": "Otras subvenciones socio - económicas del personal pensionado",
+    "monto": 377061181,
+    "pagina": 834
+   },
+   {
+    "proyecto_o_accion": "0230003000",
+    "partida": "407.01.01.13",
+    "denominacion": "Aguinaldos al personal jubilado",
+    "monto": 908528481,
+    "pagina": 834
+   },
+   {
+    "proyecto_o_accion": "0230003000",
+    "partida": "407.01.01.14",
+    "denominacion": "Aportes a caja de ahorro del personal jubilado",
+    "monto": 414945,
+    "pagina": 834
+   },
+   {
+    "proyecto_o_accion": "0230003000",
+    "partida": "407.01.01.15",
+    "denominacion": "Aportes a los servicios de salud, accidentes personales y gastos funerarios del personal",
+    "monto": 3034778670,
+    "pagina": 834
+   },
+   {
+    "proyecto_o_accion": "0230003000",
+    "partida": "407.01.01.16",
+    "denominacion": "Otras subvenciones socio - económicas del personal jubilado",
+    "monto": 2765330124,
+    "pagina": 834
+   }
+  ],
+  "n_receptores": 2,
+  "n_por_tipo": {
+   "Ente descentralizado": 2
+  }
+ },
+ "receptores": [
+  {
+   "codigo": "A0747",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fundación Servicio Integral de Salud del Ministerio Público (SERVISALUDMP)",
+   "monto": 1954385204,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0230002000",
+     "partida": "407.01.03.02",
+     "monto": 1954385204,
+     "pagina": 827
+    }
+   ],
+   "porcentaje_del_organo": 0.025199293421889153
+  },
+  {
+   "codigo": "A0239",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fundación Escuela Nacional de Fiscales del Ministerio Público (ENFMP)",
+   "monto": 414545610,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0230002000",
+     "partida": "407.01.03.02",
+     "monto": 414545610,
+     "pagina": 827
+    }
+   ],
+   "porcentaje_del_organo": 0.005345034562155857
+  }
+ ]
+}

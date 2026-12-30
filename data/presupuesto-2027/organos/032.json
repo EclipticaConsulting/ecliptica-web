@@ -1,0 +1,410 @@
+{
+ "codigo": "032",
+ "nombre": "Defensoría del Pueblo",
+ "tipo": "Otro órgano",
+ "poder": "Ciudadano",
+ "vicepresidencia": null,
+ "ejercicio": 2027,
+ "moneda": "VES",
+ "unidad": "bolívares",
+ "total": 28112317175,
+ "porcentaje_del_presupuesto_nacional": 0.0010822797553465934,
+ "fuentes_de_financiamiento": {
+  "ordinarios": 17885250542,
+  "endeudamiento": 0,
+  "deuda": 0,
+  "gestion_fiscal": 0,
+  "otras_fuentes": 10227066633
+ },
+ "fuente": {
+  "documento": "Distribución General del Presupuesto de Egresos para el Ejercicio Económico Financiero 2027",
+  "tomo": "Tomo I",
+  "paginas": [
+   1020,
+   1065
+  ],
+  "pagina_total": 1027
+ },
+ "verificacion": {
+  "suma_proyectos_y_acciones": 28112317175,
+  "diferencia_proyectos": 0,
+  "suma_partidas": 28112317175,
+  "diferencia_partidas": 0,
+  "cuadra": true
+ },
+ "partidas": [
+  {
+   "codigo": "401",
+   "nombre": "Gastos de personal",
+   "monto": 1339208242,
+   "porcentaje": 0.04763777506007027
+  },
+  {
+   "codigo": "402",
+   "nombre": "Materiales, suministros y mercancías",
+   "monto": 8026135150,
+   "porcentaje": 0.28550244008834536
+  },
+  {
+   "codigo": "403",
+   "nombre": "Servicios no personales",
+   "monto": 11126703002,
+   "porcentaje": 0.3957945882844145
+  },
+  {
+   "codigo": "404",
+   "nombre": "Activos reales",
+   "monto": 2082528880,
+   "porcentaje": 0.07407887677974735
+  },
+  {
+   "codigo": "407",
+   "nombre": "Transferencias y donaciones",
+   "monto": 5537741901,
+   "porcentaje": 0.1969863197874225
+  }
+ ],
+ "proyectos_y_acciones": [
+  {
+   "tipo": "Proyecto",
+   "codigo": "0320022000",
+   "numero_proyecto": "1729",
+   "nombre": "GESTIÓN DEFENSORIAL PARA LA ATENCIÓN DESPLEGADA EN LA PREVENCIÓN, PROTECCIÓN Y EDUCACIÓN, EN DD.HH. ACTIVA EN LAS ÁREAS TEMÁTICAS DE HUMANIZACIÓN, INCLUSIÓN, EDUCACIÓN VIAL E INNOVACIÓN TECNOLÓGICA.",
+   "ejecutor": "DESPACHO DE LA DEFENSORA, DIRECCIÓN EJECUTIVA, DIRECCIÓN GENERAL DE ATENCIÓN AL CIUDADANO, DIRECCIÓN GENERAL DE",
+   "monto": 188081628,
+   "porcentaje_del_organo": 0.006690363758675115,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 188081628
+   },
+   "partidas": {
+    "402": 5000000,
+    "403": 183081628
+   },
+   "pagina_total": 1028,
+   "acciones_especificas": [
+    {
+     "codigo": "0320022001",
+     "nombre": "HUMANIZACIÓN DEL SISTEMA PENITENCIARIO, PARA EL FORTALECIMIENTO DEL SISTEMA DE RECLUSIÓN VENEZOLANO BAJO CONDICIONES DIGNAS EN DD.HH.",
+     "monto": 35762376,
+     "pagina_total": 1030
+    },
+    {
+     "codigo": "0320022002",
+     "nombre": "SEGUNDA OPORTUNIDAD, VALORES Y DD.HH. EN LAS MUJERES PRIVADAS DE LIBERTAD PARA LA FORMACIÓN EN LA RECLUSIÓN Y REINSERCIÓN EN LA SOCIEDAD.",
+     "monto": 15812376,
+     "pagina_total": 1031
+    },
+    {
+     "codigo": "0320022003",
+     "nombre": "BRIGADAS DEFENSORIALES, PARA LA PROTECCIÓN ACTIVA Y MONITOREADA DE EMERGENCIAS, ANTE UNA SITUACIÓN DE AMENAZA O VIOLACIÓN DE LOS DD.HH.",
+     "monto": 49800000,
+     "pagina_total": 1032
+    },
+    {
+     "codigo": "0320022004",
+     "nombre": "MÁS VÍAS, MÁS VIDAS, EDUCANDO EN DD.HH. LA CONCIENTIZACIÓN, SEGURIDAD, SALUD PÚBLICA Y MOVILIDAD VIAL.",
+     "monto": 37806876,
+     "pagina_total": 1033
+    },
+    {
+     "codigo": "0320022005",
+     "nombre": "DIGITALIZACIÓN DE DENUNCIAS CIUDADANAS, ADECUACIÓN TECNOLÓGICA, AUTOMATIZAR REGISTROS, MAPA CALÓRICO NACIONAL, VISUALIZACIÓN GEOGRÁFICA Y CANALES",
+     "monto": 48900000,
+     "pagina_total": 1034
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "0320023000",
+   "numero_proyecto": "1733",
+   "nombre": "ALCANCE NACIONAL PARA LA RESTAURACIÓN DE LOS DD.HH. A TRAVÉS DE LOS JÓVENES DEFENSORIALES Y LOS DEFENSORITOS DE VENEZUELA",
+   "ejecutor": "DESPACHO DE LA DEFENSORA, DIRECCIÓN EJECUTIVA, DIRECCIÓN GENERAL DE ATENCIÓN AL CIUDADANO, DIRECCIÓN GENERAL DE",
+   "monto": 66561000,
+   "porcentaje_del_organo": 0.002367681026990974,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 66561000
+   },
+   "partidas": {
+    "403": 66561000
+   },
+   "pagina_total": 1035,
+   "acciones_especificas": [
+    {
+     "codigo": "0320023001",
+     "nombre": "DEFENSORITOS DE VENEZUELA, FORMACIÓN EDUCATIVA PARA EL EMPODERAMIENTO DE LA DEFENSA DE LOS DD. HH.",
+     "monto": 38250000,
+     "pagina_total": 1037
+    },
+    {
+     "codigo": "0320023002",
+     "nombre": "JÓVENES DEFENSORES, PARA EL DESPLIEGUE TERRITORIAL EN LA CAPTACIÓN Y ATENCIÓN DE DENUNCIAS POR PRESUNTAS VULNERACIONES DE LOS DD.HH.",
+     "monto": 28311000,
+     "pagina_total": 1038
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "0329999000",
+   "numero_proyecto": null,
+   "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DE LOS ENTES DESCENTRALIZADOS",
+   "ejecutor": "DIRECCIÓN GENERAL DE ADMINISTRACIÓN",
+   "monto": 38051000,
+   "porcentaje_del_organo": 0.0013535348140507738,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 38051000
+   },
+   "partidas": {
+    "407": 38051000
+   },
+   "pagina_total": 1039,
+   "acciones_especificas": [
+    {
+     "codigo": "0329999002",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE FUNDACIÓN JUAN VIVES SURIÁ",
+     "monto": 38051000,
+     "pagina_total": 1041
+    }
+   ]
+  },
+  {
+   "tipo": "Acción centralizada",
+   "codigo": "0320001000",
+   "numero_proyecto": null,
+   "nombre": "DIRECCIÓN Y COORDINACIÓN DE LOS GASTOS DE LOS TRABAJADORES Y TRABAJADORAS",
+   "ejecutor": null,
+   "monto": 1323976235,
+   "porcentaje_del_organo": 0.047095948254930714,
+   "fuentes": {
+    "ordinarios": 1323976235,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 0
+   },
+   "partidas": {
+    "401": 1323976235
+   },
+   "pagina_total": 1044,
+   "acciones_especificas": [
+    {
+     "codigo": "0320001001",
+     "nombre": "ASIGNACIÓN Y CONTROL DE LOS RECURSOS PARA GASTOS DE LOS TRABAJADORES Y TRABAJADORAS",
+     "monto": 1323976235,
+     "pagina_total": 1048
+    }
+   ]
+  },
+  {
+   "tipo": "Acción centralizada",
+   "codigo": "0320002000",
+   "numero_proyecto": null,
+   "nombre": "GESTIÓN ADMINISTRATIVA",
+   "ejecutor": null,
+   "monto": 26313905505,
+   "porcentaje_del_organo": 0.9360276259404433,
+   "fuentes": {
+    "ordinarios": 16379532500,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 9934373005
+   },
+   "partidas": {
+    "402": 8021135150,
+    "403": 10877060374,
+    "404": 2082528880,
+    "407": 5333181101
+   },
+   "pagina_total": 1052,
+   "acciones_especificas": [
+    {
+     "codigo": "0320002001",
+     "nombre": "APOYO INSTITUCIONAL A LAS ACCIONES ESPECÍFICAS DE LOS PROYECTOS DEL ORGANISMO",
+     "monto": 20980724404,
+     "pagina_total": 1057
+    },
+    {
+     "codigo": "0320002003",
+     "nombre": "APOYO INSTITUCIONAL AL SECTOR PÚBLICO",
+     "monto": 5333181101,
+     "pagina_total": 1058
+    }
+   ]
+  },
+  {
+   "tipo": "Acción centralizada",
+   "codigo": "0320003000",
+   "numero_proyecto": null,
+   "nombre": "PREVISIÓN Y PROTECCIÓN SOCIAL",
+   "ejecutor": null,
+   "monto": 166509800,
+   "porcentaje_del_organo": 0.00592301939976956,
+   "fuentes": {
+    "ordinarios": 166509800,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 0
+   },
+   "partidas": {
+    "407": 166509800
+   },
+   "pagina_total": 1059,
+   "acciones_especificas": [
+    {
+     "codigo": "0320003001",
+     "nombre": "ASIGNACIÓN Y CONTROL DE LOS RECURSOS PARA GASTOS DE LOS PENSIONADOS, PENSIONADAS, JUBILADOS Y",
+     "monto": 166509800,
+     "pagina_total": 1061
+    }
+   ]
+  },
+  {
+   "tipo": "Acción centralizada",
+   "codigo": "0320009000",
+   "numero_proyecto": null,
+   "nombre": "GESTIÓN AUDITORÍA INTERNA",
+   "ejecutor": null,
+   "monto": 15232007,
+   "porcentaje_del_organo": 0.0005418268051395517,
+   "fuentes": {
+    "ordinarios": 15232007,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 0
+   },
+   "partidas": {
+    "401": 15232007
+   },
+   "pagina_total": 1062,
+   "acciones_especificas": [
+    {
+     "codigo": "0320009001",
+     "nombre": "GESTIÓN AUDITORÍA INTERNA",
+     "monto": 15232007,
+     "pagina_total": 1065
+    }
+   ]
+  }
+ ],
+ "transferencias": {
+  "partida_407_total": 5537741901,
+  "con_receptor_nombrado": 5371232101,
+  "con_receptor_en_otras_partidas": 0,
+  "sin_receptor_nombrado": 166509800,
+  "sin_receptor_detalle": [
+   {
+    "proyecto_o_accion": "0320003000",
+    "partida": "407.01.01.01",
+    "denominacion": "Pensiones del personal empleado, obrero y militar",
+    "monto": 188202,
+    "pagina": 1059
+   },
+   {
+    "proyecto_o_accion": "0320003000",
+    "partida": "407.01.01.02",
+    "denominacion": "Jubilaciones del personal empleado, obrero y militar",
+    "monto": 3794400,
+    "pagina": 1059
+   },
+   {
+    "proyecto_o_accion": "0320003000",
+    "partida": "407.01.01.09",
+    "denominacion": "Aguinaldos al personal pensionado",
+    "monto": 2820000,
+    "pagina": 1059
+   },
+   {
+    "proyecto_o_accion": "0320003000",
+    "partida": "407.01.01.10",
+    "denominacion": "Aportes a caja de ahorro del personal pensionado",
+    "monto": 451200,
+    "pagina": 1059
+   },
+   {
+    "proyecto_o_accion": "0320003000",
+    "partida": "407.01.01.11",
+    "denominacion": "Aportes a los servicios de salud, accidentes personales y gastos funerarios al",
+    "monto": 4152638,
+    "pagina": 1059
+   },
+   {
+    "proyecto_o_accion": "0320003000",
+    "partida": "407.01.01.12",
+    "denominacion": "Otras subvenciones socio - económicas del personal pensionado",
+    "monto": 6063000,
+    "pagina": 1059
+   },
+   {
+    "proyecto_o_accion": "0320003000",
+    "partida": "407.01.01.13",
+    "denominacion": "Aguinaldos al personal jubilado",
+    "monto": 32300000,
+    "pagina": 1059
+   },
+   {
+    "proyecto_o_accion": "0320003000",
+    "partida": "407.01.01.14",
+    "denominacion": "Aportes a caja de ahorro del personal jubilado",
+    "monto": 42840000,
+    "pagina": 1059
+   },
+   {
+    "proyecto_o_accion": "0320003000",
+    "partida": "407.01.01.15",
+    "denominacion": "Aportes a los servicios de salud, accidentes personales y gastos funerarios del",
+    "monto": 30040360,
+    "pagina": 1059
+   },
+   {
+    "proyecto_o_accion": "0320003000",
+    "partida": "407.01.01.16",
+    "denominacion": "Otras subvenciones socio - económicas del personal jubilado",
+    "monto": 43860000,
+    "pagina": 1059
+   }
+  ],
+  "n_receptores": 1,
+  "n_por_tipo": {
+   "Ente descentralizado": 1
+  }
+ },
+ "receptores": [
+  {
+   "codigo": "A0412",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fundación Juan Vives Suriá",
+   "monto": 5371232101,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0329999000",
+     "partida": "407.01.03.02",
+     "monto": 38051000,
+     "pagina": 1040
+    },
+    {
+     "proyecto_o_accion": "0320002000",
+     "partida": "407.01.03.02",
+     "monto": 5333181101,
+     "pagina": 1053
+    }
+   ],
+   "porcentaje_del_organo": 0.19106330038765296
+  }
+ ]
+}

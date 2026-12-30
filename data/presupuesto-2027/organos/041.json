@@ -1,0 +1,929 @@
+{
+ "codigo": "041",
+ "nombre": "Ministerio del Poder Popular para la Alimentación",
+ "tipo": "Ministerio",
+ "poder": "Ejecutivo",
+ "vicepresidencia": "Vicepresidencia Sectorial de Economía",
+ "ejercicio": 2027,
+ "moneda": "VES",
+ "unidad": "bolívares",
+ "total": 139623498922,
+ "porcentaje_del_presupuesto_nacional": 0.0053752839125022255,
+ "fuentes_de_financiamiento": {
+  "ordinarios": 60275497967,
+  "endeudamiento": 0,
+  "deuda": 0,
+  "gestion_fiscal": 0,
+  "otras_fuentes": 79348000955
+ },
+ "fuente": {
+  "documento": "Distribución General del Presupuesto de Egresos para el Ejercicio Económico Financiero 2027",
+  "tomo": "Tomo I",
+  "paginas": [
+   1411,
+   1492
+  ],
+  "pagina_total": 1419
+ },
+ "verificacion": {
+  "suma_proyectos_y_acciones": 139623498922,
+  "diferencia_proyectos": 0,
+  "suma_partidas": 139623498922,
+  "diferencia_partidas": 0,
+  "cuadra": true
+ },
+ "partidas": [
+  {
+   "codigo": "401",
+   "nombre": "Gastos de personal",
+   "monto": 4385053177,
+   "porcentaje": 0.03140626907974631
+  },
+  {
+   "codigo": "402",
+   "nombre": "Materiales, suministros y mercancías",
+   "monto": 11701438708,
+   "porcentaje": 0.08380708690402432
+  },
+  {
+   "codigo": "403",
+   "nombre": "Servicios no personales",
+   "monto": 19505528137,
+   "porcentaje": 0.13970089768267926
+  },
+  {
+   "codigo": "404",
+   "nombre": "Activos reales",
+   "monto": 10389200154,
+   "porcentaje": 0.07440867929977801
+  },
+  {
+   "codigo": "407",
+   "nombre": "Transferencias y donaciones",
+   "monto": 93642278746,
+   "porcentaje": 0.6706770670337721
+  }
+ ],
+ "proyectos_y_acciones": [
+  {
+   "tipo": "Proyecto",
+   "codigo": "0410027000",
+   "numero_proyecto": "1356",
+   "nombre": "MODERNIZACIÓN Y PERFECCIONAMIENTO DE LA INFRAESTRUCTURA LOGÍSTICA, FÍSICA Y TECNOLÓGICA PARA LOS TRABAJADORES DEL MINISTERIO DEL PODER POPULAR PARA LA ALIMENTACIÓN",
+   "ejecutor": "OFICINA DE GESTIÓN ADMINISTRATIVA",
+   "monto": 8175146704,
+   "porcentaje_del_organo": 0.05855136683379498,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 8175146704
+   },
+   "partidas": {
+    "403": 5993012922,
+    "404": 2182133782
+   },
+   "pagina_total": 1420,
+   "acciones_especificas": [
+    {
+     "codigo": "0410027001",
+     "nombre": "ADECUACIÓN DE ESPACIOS FÍSICOS COMUNES PARA EL MEJOR DESENVOLVIMIENTO DE LAS ACTIVIDADES LOS TRABAJADORES DEL MINPPAL",
+     "monto": 3197487865,
+     "pagina_total": 1422
+    },
+    {
+     "codigo": "0410027002",
+     "nombre": "SISTEMATIZACIÓN DEL REGISTRO Y CONTROL DE BIENES PÚBLICOS PERTENECIENTES A LA MISIÓN ALIMENTACIÓN",
+     "monto": 721241600,
+     "pagina_total": 1423
+    },
+    {
+     "codigo": "0410027003",
+     "nombre": "SISTEMATIZACIÓN DEL REGISTRO Y CONTROL DE BIENES PÚBLICOS PERTENECIENTES A LA MISIÓN ALIMENTACIÓN",
+     "monto": 1598299968,
+     "pagina_total": 1424
+    },
+    {
+     "codigo": "0410027004",
+     "nombre": "MODERNIZACIÓN Y RECUPERACIÓN DE LA FLOTA VEHICULAR DEL MINISTERIO DEL PODER POPULAR PARA LA ALIMENTACIÓN",
+     "monto": 1534758423,
+     "pagina_total": 1425
+    },
+    {
+     "codigo": "0410027005",
+     "nombre": "DISEÑO E IMPLEMENTACIÓN DE UN TALLER OPERATIVO DE SERVICIOS GENERALES PARA EL FORTALECIMIENTO DEL MANTENIMIENTO INSTITUCIONAL DEL MINPPAL",
+     "monto": 659358848,
+     "pagina_total": 1426
+    },
+    {
+     "codigo": "0410027006",
+     "nombre": "IMPLANTAR LA PLATAFORMA AUTOMATIZADA DE RENDICIÓN DE CUENTAS FINANCIERA EN LOS ENTES ADSCRITOS A LA MISIÓN ALIMENTACIÓN.",
+     "monto": 464000000,
+     "pagina_total": 1427
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "0410028000",
+   "numero_proyecto": "1357",
+   "nombre": "FORTALECIMIENTO DE LA PLATAFORMA TECNOLÓGICA, POLÍTICAS DE MANTENIMIENTO Y RECUPERACIÓN DE LA INFRAESTRUCTURA APLICABLES PARA LA CIBERSEGURIDAD DEL",
+   "ejecutor": "OFICINA DE TECNOLOGÍA DE LA INFORMACIÓN Y COMUNICACIÓN",
+   "monto": 7034673330,
+   "porcentaje_del_organo": 0.050383161747936764,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 7034673330
+   },
+   "partidas": {
+    "403": 1496805020,
+    "404": 5537868310
+   },
+   "pagina_total": 1428,
+   "acciones_especificas": [
+    {
+     "codigo": "0410028001",
+     "nombre": "SISTEMAS DE SEGURIDAD Y RESGUARDO A LAS INSTALACIONES DEL CENTRO DE DATOS, SEDE CENTRAL Y OFICINAS REGIONALES.",
+     "monto": 2180375440,
+     "pagina_total": 1430
+    },
+    {
+     "codigo": "0410028002",
+     "nombre": "MANTENIMIENTO PREVENTIVO Y CORRECTIVO DE EQUIPOS PERTINENTES AL CENTRO DE DATOS Y SEDE CENTRAL.",
+     "monto": 185640000,
+     "pagina_total": 1431
+    },
+    {
+     "codigo": "0410028003",
+     "nombre": "ADQUISICIÓN DE EQUIPOS DE COMUNICACIONES Y VIDEO CONFERENCIA PARA LA SALA SITUACIONAL.",
+     "monto": 162920554,
+     "pagina_total": 1432
+    },
+    {
+     "codigo": "0410028004",
+     "nombre": "CAPACITACIÓN DEL PERSONAL PARA EL MANTENIMIENTO PREVENTIVO Y CORRECTIVO, APLICACIÓN DE CIBERSEGURIDAD DE LA PLATAFORMA TECNOLÓGICA.",
+     "monto": 30000000,
+     "pagina_total": 1433
+    },
+    {
+     "codigo": "0410028005",
+     "nombre": "ADECUACIÓN Y EQUIPAMIENTO DE LA SEDE CENTRAL Y UNIDADES REGIONALES",
+     "monto": 4115737336,
+     "pagina_total": 1434
+    },
+    {
+     "codigo": "0410028006",
+     "nombre": "MANTENIMIENTO PREVENTIVO E IMPLEMENTACIÓN DE NUEVOS SISTEMAS PARA LA AUTOMATIZACIÓN DE LOS PROCESOS ADMINISTRATIVOS Y PRESTACIÓN DE SERVICIOS AL",
+     "monto": 360000000,
+     "pagina_total": 1435
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "0410029000",
+   "numero_proyecto": "1465",
+   "nombre": "SALA SITUACIONAL PARA LA GESTIÓN DE COSTOS, ALMACENAMIENTO, DISTRIBUCIÓN Y RESERVAS DE ALIMENTOS, ADSCRITA AL DESPACHO DE POLÍTICAS DE CONTROL Y ABASTECIMIENTO ALIMENTARIO",
+   "ejecutor": "DESPACHO DE VICEMINISTRO O VICEMINISTRA DE POLÍTICAS DE CONTROL Y ABASTECIMIENTO ALIMENTARIO",
+   "monto": 491560410,
+   "porcentaje_del_organo": 0.003520613749083941,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 491560410
+   },
+   "partidas": {
+    "402": 103227686,
+    "403": 388332724
+   },
+   "pagina_total": 1436,
+   "acciones_especificas": [
+    {
+     "codigo": "0410029001",
+     "nombre": "ADECUACIÓN DE ESPACIO FÍSICO",
+     "monto": 142552519,
+     "pagina_total": 1438
+    },
+    {
+     "codigo": "0410029002",
+     "nombre": "EQUIPAMIENTO Y MOBILIARIO",
+     "monto": 119744116,
+     "pagina_total": 1439
+    },
+    {
+     "codigo": "0410029003",
+     "nombre": "DESARROLLO DEL SOFTWARE",
+     "monto": 119852484,
+     "pagina_total": 1440
+    },
+    {
+     "codigo": "0410029004",
+     "nombre": "CAPACITACIÓN",
+     "monto": 109411291,
+     "pagina_total": 1441
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "0410030000",
+   "numero_proyecto": "1493",
+   "nombre": "PLAN TERRITORIOS QUE ALIMENTAN 2027",
+   "ejecutor": "DESPACHO DE VICEMINISTRO O VICEMINISTRA DE POLÍTICAS DE COMERCIALIZACIÓN Y PRODUCCIÓN ALIMENTARIA",
+   "monto": 4000497500,
+   "porcentaje_del_organo": 0.028652035874239614,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 4000497500
+   },
+   "partidas": {
+    "402": 3236400000,
+    "403": 764097500
+   },
+   "pagina_total": 1442,
+   "acciones_especificas": [
+    {
+     "codigo": "0410030001",
+     "nombre": "DOTACIÓN DE INSUMOS, HERRAMIENTAS Y SEMILLAS A UNIDADES DE PRODUCCIÓN COMUNITARIAS Y CASAS DE ALIMENTACIÓN PRIORIZADAS ASEGURANDO SU",
+     "monto": 2610851000,
+     "pagina_total": 1444
+    },
+    {
+     "codigo": "0410030002",
+     "nombre": "ALIANZAS CON EL INIA, UNIVERSIDADES Y ENTES TÉCNICOS PARA FORMAR Y CERTIFICAR A PRODUCTORES COMUNITARIOS EN AGROECOLOGÍA, PLANIFICACIÓN",
+     "monto": 421105000,
+     "pagina_total": 1445
+    },
+    {
+     "codigo": "0410030003",
+     "nombre": "JORNADAS TERRITORIALES PARA REGISTRAR, VALIDAR Y CARACTERIZAR TÉCNICAMENTE LAS UNIDADES DE CULTIVO, INCORPORÁNDOLAS FORMALMENTE AL SISTEMA",
+     "monto": 336884000,
+     "pagina_total": 1446
+    },
+    {
+     "codigo": "0410030004",
+     "nombre": "PROCESOS DE CAPACITACIÓN EN BUENAS PRÁCTICAS AGRÍCOLAS, MANEJO POSTCOSECHA Y CONTROL DE CALIDAD, FORTALECIENDO LA TRAZABILIDAD, INOCUIDAD Y",
+     "monto": 336884000,
+     "pagina_total": 1447
+    },
+    {
+     "codigo": "0410030005",
+     "nombre": "DISEÑO Y ELABORACIÓN DE MATERIAL DIVULGATIVO (FOLLETO, REVISTAS, BOLETINES) PARA PROMOVER LA PRODUCCIÓN COMUNAL (CONUCOS, PRODUCCIÓN FAMILIAR,",
+     "monto": 294773500,
+     "pagina_total": 1448
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "0410031000",
+   "numero_proyecto": "1572",
+   "nombre": "LABORATORIO INTEGRAL DE CALIDAD E INOCUIDAD ALIMENTARIA LABINCA",
+   "ejecutor": "DESPACHO DE VICEMINISTRO O VICEMINISTRA DE POLÍTICAS DE COMERCIALIZACIÓN Y PRODUCCIÓN ALIMENTARIA",
+   "monto": 443087446,
+   "porcentaje_del_organo": 0.0031734446523756627,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 443087446
+   },
+   "partidas": {
+    "402": 58308192,
+    "403": 130107510,
+    "404": 254671744
+   },
+   "pagina_total": 1449,
+   "acciones_especificas": [
+    {
+     "codigo": "0410031001",
+     "nombre": "ACONDICIONAMIENTO Y ADECUACIÓN DE LAS INSTALACIONES DEL LABORATORIO.",
+     "monto": 122195328,
+     "pagina_total": 1451
+    },
+    {
+     "codigo": "0410031002",
+     "nombre": "ADQUISICIÓN Y DOTACIÓN DE UTENSILIOS DE LABORATORIO",
+     "monto": 307677398,
+     "pagina_total": 1452
+    },
+    {
+     "codigo": "0410031003",
+     "nombre": "SELECCIÓN Y CAPACITACIÓN DEL PERSONAL.",
+     "monto": 13214720,
+     "pagina_total": 1453
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "0419999000",
+   "numero_proyecto": null,
+   "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DE LOS ENTES DESCENTRALIZADOS",
+   "ejecutor": "OFICINA DE GESTIÓN ADMINISTRATIVA",
+   "monto": 37846492730,
+   "porcentaje_del_organo": 0.27106105363498134,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 37846492730
+   },
+   "partidas": {
+    "407": 37846492730
+   },
+   "pagina_total": 1454,
+   "acciones_especificas": [
+    {
+     "codigo": "0419999001",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE INSTITUTO NACIONAL DE NUTRICIÓN (INN)",
+     "monto": 190168057,
+     "pagina_total": 1456
+    },
+    {
+     "codigo": "0419999002",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE SUPERINTENDENCIA NACIONAL DE GESTIÓN AGROALIMENTARIA (SUNAGRO)",
+     "monto": 1352328000,
+     "pagina_total": 1457
+    },
+    {
+     "codigo": "0419999003",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE FUNDACIÓN PROGRAMA DE ALIMENTOS ESTRATÉGICOS (FUNDAPROAL)",
+     "monto": 1976348862,
+     "pagina_total": 1458
+    },
+    {
+     "codigo": "0419999004",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE CORPORACIÓN ÚNICA DE SERVICIOS PRODUCTIVOS Y ALIMENTARIOS, C.A.",
+     "monto": 5458615662,
+     "pagina_total": 1459
+    },
+    {
+     "codigo": "0419999005",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE MERCADOS DE ALIMENTOS, C.A. (MERCAL, C.A.)",
+     "monto": 11100000000,
+     "pagina_total": 1460
+    },
+    {
+     "codigo": "0419999006",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE PRODUCTORA Y DISTRIBUIDORA VENEZOLANA DE ALIMENTOS, S.A. (PDVAL)",
+     "monto": 1526515920,
+     "pagina_total": 1461
+    },
+    {
+     "codigo": "0419999007",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE COMERCIALIZADORA Y DISTRIBUIDORA RED VENEZUELA, C.A.",
+     "monto": 1920000000,
+     "pagina_total": 1462
+    },
+    {
+     "codigo": "0419999008",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE LÁCTEOS LOS ANDES, C.A.",
+     "monto": 3870856480,
+     "pagina_total": 1463
+    },
+    {
+     "codigo": "0419999009",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE INDUSTRIAS DIANA, C.A.",
+     "monto": 1595124512,
+     "pagina_total": 1464
+    },
+    {
+     "codigo": "0419999010",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE INDUGRAM, C.A.",
+     "monto": 960000000,
+     "pagina_total": 1465
+    },
+    {
+     "codigo": "0419999011",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE PRODUCTOS LA FINA, C.A.",
+     "monto": 336000000,
+     "pagina_total": 1466
+    },
+    {
+     "codigo": "0419999012",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE FABRICA PARA EL PROCESAMIENTO DE SÁBILA DE VENEZUELA, S.A. (SABILVEN)",
+     "monto": 2130401470,
+     "pagina_total": 1467
+    },
+    {
+     "codigo": "0419999013",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE PLANTA PROCESADORA DE PLÁTANOS ARGELIA LAYA, S.A.",
+     "monto": 245166100,
+     "pagina_total": 1468
+    },
+    {
+     "codigo": "0419999014",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE LOGISTICA CASA LOGICASA, S.A.",
+     "monto": 5184967667,
+     "pagina_total": 1469
+    }
+   ]
+  },
+  {
+   "tipo": "Acción centralizada",
+   "codigo": "0410001000",
+   "numero_proyecto": null,
+   "nombre": "DIRECCIÓN Y COORDINACIÓN DE LOS GASTOS DE LOS TRABAJADORES Y TRABAJADORAS",
+   "ejecutor": null,
+   "monto": 4385960607,
+   "porcentaje_del_organo": 0.03141276820064648,
+   "fuentes": {
+    "ordinarios": 4385960607,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 0
+   },
+   "partidas": {
+    "401": 4385053177,
+    "403": 907430
+   },
+   "pagina_total": 1473,
+   "acciones_especificas": [
+    {
+     "codigo": "0410001001",
+     "nombre": "ASIGNACIÓN Y CONTROL DE LOS RECURSOS PARA GASTOS DE LOS TRABAJADORES Y TRABAJADORAS",
+     "monto": 4385960607,
+     "pagina_total": 1478
+    }
+   ]
+  },
+  {
+   "tipo": "Acción centralizada",
+   "codigo": "0410002000",
+   "numero_proyecto": null,
+   "nombre": "GESTIÓN ADMINISTRATIVA",
+   "ejecutor": null,
+   "monto": 77243470049,
+   "porcentaje_del_organo": 0.5532268611328219,
+   "fuentes": {
+    "ordinarios": 55886927214,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 21356542835
+   },
+   "partidas": {
+    "402": 8303502830,
+    "403": 10732265031,
+    "404": 2414526318,
+    "407": 55793175870
+   },
+   "pagina_total": 1482,
+   "acciones_especificas": [
+    {
+     "codigo": "0410002001",
+     "nombre": "APOYO INSTITUCIONAL A LAS ACCIONES ESPECÍFICAS DE LOS PROYECTOS DEL ORGANISMO",
+     "monto": 21834294179,
+     "pagina_total": 1487
+    },
+    {
+     "codigo": "0410002002",
+     "nombre": "APOYO INSTITUCIONAL AL SECTOR PRIVADO Y AL SECTOR EXTERNO",
+     "monto": 728827000,
+     "pagina_total": 1488
+    },
+    {
+     "codigo": "0410002003",
+     "nombre": "APOYO INSTITUCIONAL AL SECTOR PÚBLICO",
+     "monto": 54680348870,
+     "pagina_total": 1489
+    }
+   ]
+  },
+  {
+   "tipo": "Acción centralizada",
+   "codigo": "0410003000",
+   "numero_proyecto": null,
+   "nombre": "PREVISIÓN Y PROTECCIÓN SOCIAL",
+   "ejecutor": null,
+   "monto": 2610146,
+   "porcentaje_del_organo": 1.8694174119344666e-05,
+   "fuentes": {
+    "ordinarios": 2610146,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 0
+   },
+   "partidas": {
+    "407": 2610146
+   },
+   "pagina_total": 1490,
+   "acciones_especificas": [
+    {
+     "codigo": "0410003001",
+     "nombre": "ASIGNACIÓN Y CONTROL DE LOS RECURSOS PARA GASTOS DE LOS PENSIONADOS, PENSIONADAS, JUBILADOS Y",
+     "monto": 2610146,
+     "pagina_total": 1492
+    }
+   ]
+  }
+ ],
+ "transferencias": {
+  "partida_407_total": 93642278746,
+  "con_receptor_nombrado": 92526841600,
+  "con_receptor_en_otras_partidas": 0,
+  "sin_receptor_nombrado": 1115437146,
+  "sin_receptor_detalle": [
+   {
+    "proyecto_o_accion": "0410002000",
+    "partida": "407.01.02.01",
+    "denominacion": "Donaciones corrientes a personas",
+    "monto": 728827000,
+    "pagina": 1482
+   },
+   {
+    "proyecto_o_accion": "0410002000",
+    "partida": "407.12.01.02",
+    "denominacion": "Donaciones corrientes de Organismos del Sector Público a Consejos",
+    "monto": 384000000,
+    "pagina": 1482
+   },
+   {
+    "proyecto_o_accion": "0410003000",
+    "partida": "407.01.01.01",
+    "denominacion": "Pensiones del personal empleado, obrero y militar",
+    "monto": 406926,
+    "pagina": 1490
+   },
+   {
+    "proyecto_o_accion": "0410003000",
+    "partida": "407.01.01.02",
+    "denominacion": "Jubilaciones del personal empleado, obrero y militar",
+    "monto": 1488851,
+    "pagina": 1490
+   },
+   {
+    "proyecto_o_accion": "0410003000",
+    "partida": "407.01.01.09",
+    "denominacion": "Aguinaldos al personal pensionado",
+    "monto": 94716,
+    "pagina": 1490
+   },
+   {
+    "proyecto_o_accion": "0410003000",
+    "partida": "407.01.01.10",
+    "denominacion": "Aportes a caja de ahorro del personal pensionado",
+    "monto": 48831,
+    "pagina": 1490
+   },
+   {
+    "proyecto_o_accion": "0410003000",
+    "partida": "407.01.01.13",
+    "denominacion": "Aguinaldos al personal jubilado",
+    "monto": 392160,
+    "pagina": 1490
+   },
+   {
+    "proyecto_o_accion": "0410003000",
+    "partida": "407.01.01.14",
+    "denominacion": "Aportes a caja de ahorro del personal jubilado",
+    "monto": 178662,
+    "pagina": 1490
+   }
+  ],
+  "n_receptores": 16,
+  "n_por_tipo": {
+   "Ente descentralizado": 16
+  }
+ },
+ "receptores": [
+  {
+   "codigo": "A1206",
+   "tipo": "Ente descentralizado",
+   "nombre": "Mercados de Alimentos, C.A. (MERCAL, C.A.)",
+   "monto": 24066999239,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0419999000",
+     "partida": "407.01.03.07",
+     "monto": 11100000000,
+     "pagina": 1455
+    },
+    {
+     "proyecto_o_accion": "0410002000",
+     "partida": "407.01.03.07",
+     "monto": 12966999239,
+     "pagina": 1483
+    }
+   ],
+   "porcentaje_del_organo": 0.17237069279036557
+  },
+  {
+   "codigo": "A0735",
+   "tipo": "Ente descentralizado",
+   "nombre": "Corporación Única de Servicios Productivos y Alimentarios, C.A.",
+   "monto": 18191922611,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0419999000",
+     "partida": "407.01.03.07",
+     "monto": 5458615662,
+     "pagina": 1455
+    },
+    {
+     "proyecto_o_accion": "0410002000",
+     "partida": "407.01.03.07",
+     "monto": 12733306949,
+     "pagina": 1483
+    }
+   ],
+   "porcentaje_del_organo": 0.13029269966342005
+  },
+  {
+   "codigo": "A1549",
+   "tipo": "Ente descentralizado",
+   "nombre": "Productora y Distribuidora Venezolana de Alimentos, S.A. (PDVAL)",
+   "monto": 9890489655,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0419999000",
+     "partida": "407.01.03.07",
+     "monto": 1526515920,
+     "pagina": 1455
+    },
+    {
+     "proyecto_o_accion": "0410002000",
+     "partida": "407.01.03.07",
+     "monto": 8363973735,
+     "pagina": 1483
+    }
+   ],
+   "porcentaje_del_organo": 0.07083685576827776
+  },
+  {
+   "codigo": "A0225",
+   "tipo": "Ente descentralizado",
+   "nombre": "Lácteos Los Andes, C.A.",
+   "monto": 9199771374,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0419999000",
+     "partida": "407.01.03.07",
+     "monto": 3870856480,
+     "pagina": 1455
+    },
+    {
+     "proyecto_o_accion": "0410002000",
+     "partida": "407.01.03.07",
+     "monto": 5328914894,
+     "pagina": 1483
+    }
+   ],
+   "porcentaje_del_organo": 0.06588984981059247
+  },
+  {
+   "codigo": "A1257",
+   "tipo": "Ente descentralizado",
+   "nombre": "Logistica Casa LOGICASA, S.A.",
+   "monto": 6520667420,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0419999000",
+     "partida": "407.01.03.07",
+     "monto": 5184967667,
+     "pagina": 1455
+    },
+    {
+     "proyecto_o_accion": "0410002000",
+     "partida": "407.01.03.07",
+     "monto": 1335699753,
+     "pagina": 1483
+    }
+   ],
+   "porcentaje_del_organo": 0.046701790675241134
+  },
+  {
+   "codigo": "A0057",
+   "tipo": "Ente descentralizado",
+   "nombre": "Instituto Nacional de Nutrición (INN)",
+   "monto": 5777160613,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0419999000",
+     "partida": "407.01.03.02",
+     "monto": 190168057,
+     "pagina": 1455
+    },
+    {
+     "proyecto_o_accion": "0410002000",
+     "partida": "407.01.03.02",
+     "monto": 5586992556,
+     "pagina": 1483
+    }
+   ],
+   "porcentaje_del_organo": 0.04137670705578997
+  },
+  {
+   "codigo": "A0421",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fundación Programa de Alimentos Estratégicos (Fundaproal)",
+   "monto": 4174943310,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0419999000",
+     "partida": "407.01.03.02",
+     "monto": 1976348862,
+     "pagina": 1455
+    },
+    {
+     "proyecto_o_accion": "0410002000",
+     "partida": "407.01.03.02",
+     "monto": 2198594448,
+     "pagina": 1483
+    }
+   ],
+   "porcentaje_del_organo": 0.029901437381484847
+  },
+  {
+   "codigo": "A0575",
+   "tipo": "Ente descentralizado",
+   "nombre": "Superintendencia Nacional de Gestión Agroalimentaria (SUNAGRO)",
+   "monto": 3331865740,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0419999000",
+     "partida": "407.01.03.02",
+     "monto": 1352328000,
+     "pagina": 1455
+    },
+    {
+     "proyecto_o_accion": "0410002000",
+     "partida": "407.01.03.02",
+     "monto": 1979537740,
+     "pagina": 1483
+    }
+   ],
+   "porcentaje_del_organo": 0.02386321619014383
+  },
+  {
+   "codigo": "A0537",
+   "tipo": "Ente descentralizado",
+   "nombre": "Comercializadora y Distribuidora Red Venezuela, C.A.",
+   "monto": 2590107833,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0419999000",
+     "partida": "407.01.03.07",
+     "monto": 1920000000,
+     "pagina": 1455
+    },
+    {
+     "proyecto_o_accion": "0410002000",
+     "partida": "407.01.03.07",
+     "monto": 670107833,
+     "pagina": 1483
+    }
+   ],
+   "porcentaje_del_organo": 0.01855065839917786
+  },
+  {
+   "codigo": "A0273",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fabrica para el Procesamiento de Sábila de Venezuela, S.A. (SABILVEN)",
+   "monto": 2349526682,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0419999000",
+     "partida": "407.01.03.07",
+     "monto": 2130401470,
+     "pagina": 1455
+    },
+    {
+     "proyecto_o_accion": "0410002000",
+     "partida": "407.01.03.07",
+     "monto": 219125212,
+     "pagina": 1483
+    }
+   ],
+   "porcentaje_del_organo": 0.016827587763808667
+  },
+  {
+   "codigo": "A1561",
+   "tipo": "Ente descentralizado",
+   "nombre": "Industrias Diana, C.A.",
+   "monto": 2242453264,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0419999000",
+     "partida": "407.01.03.07",
+     "monto": 1595124512,
+     "pagina": 1455
+    },
+    {
+     "proyecto_o_accion": "0410002000",
+     "partida": "407.01.03.07",
+     "monto": 647328752,
+     "pagina": 1483
+    }
+   ],
+   "porcentaje_del_organo": 0.016060715290144217
+  },
+  {
+   "codigo": "A0742",
+   "tipo": "Ente descentralizado",
+   "nombre": "Indugram, C.A.",
+   "monto": 1239157864,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0419999000",
+     "partida": "407.01.03.07",
+     "monto": 960000000,
+     "pagina": 1455
+    },
+    {
+     "proyecto_o_accion": "0410002000",
+     "partida": "407.01.03.07",
+     "monto": 279157864,
+     "pagina": 1483
+    }
+   ],
+   "porcentaje_del_organo": 0.008874995065782227
+  },
+  {
+   "codigo": "A1556",
+   "tipo": "Ente descentralizado",
+   "nombre": "Centro de Almacenes Congelados, C.A. (CEALCO)",
+   "monto": 1073664376,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0410002000",
+     "partida": "407.01.03.07",
+     "monto": 1073664376,
+     "pagina": 1483
+    }
+   ],
+   "porcentaje_del_organo": 0.007689711146687403
+  },
+  {
+   "codigo": "A0222",
+   "tipo": "Ente descentralizado",
+   "nombre": "Red de Abastos Bicentenario, S.A.",
+   "monto": 809602588,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0410002000",
+     "partida": "407.01.03.07",
+     "monto": 809602588,
+     "pagina": 1483
+    }
+   ],
+   "porcentaje_del_organo": 0.00579846941417992
+  },
+  {
+   "codigo": "A0741",
+   "tipo": "Ente descentralizado",
+   "nombre": "Productos La Fina, C.A.",
+   "monto": 605061634,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0419999000",
+     "partida": "407.01.03.07",
+     "monto": 336000000,
+     "pagina": 1455
+    },
+    {
+     "proyecto_o_accion": "0410002000",
+     "partida": "407.01.03.07",
+     "monto": 269061634,
+     "pagina": 1483
+    }
+   ],
+   "porcentaje_del_organo": 0.0043335229289592206
+  },
+  {
+   "codigo": "A1521",
+   "tipo": "Ente descentralizado",
+   "nombre": "Planta Procesadora de Plátanos Argelia Laya, S.A.",
+   "monto": 463447397,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0419999000",
+     "partida": "407.01.03.07",
+     "monto": 245166100,
+     "pagina": 1455
+    },
+    {
+     "proyecto_o_accion": "0410002000",
+     "partida": "407.01.03.07",
+     "monto": 218281297,
+     "pagina": 1483
+    }
+   ],
+   "porcentaje_del_organo": 0.003319265027578937
+  }
+ ]
+}

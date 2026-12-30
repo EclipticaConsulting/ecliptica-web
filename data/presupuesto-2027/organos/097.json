@@ -1,0 +1,545 @@
+{
+ "codigo": "097",
+ "nombre": "Ministerio del Poder Popular de Atención de las Aguas",
+ "tipo": "Ministerio",
+ "poder": "Ejecutivo",
+ "vicepresidencia": "Vicepresidencia Sectorial de Obras Públicas y Servicios",
+ "ejercicio": 2027,
+ "moneda": "VES",
+ "unidad": "bolívares",
+ "total": 1045925374469,
+ "porcentaje_del_presupuesto_nacional": 0.040266472925176204,
+ "fuentes_de_financiamiento": {
+  "ordinarios": 50314124683,
+  "endeudamiento": 919522917500,
+  "deuda": 0,
+  "gestion_fiscal": 0,
+  "otras_fuentes": 76088332286
+ },
+ "fuente": {
+  "documento": "Distribución General del Presupuesto de Egresos para el Ejercicio Económico Financiero 2027",
+  "tomo": "Tomo II",
+  "paginas": [
+   834,
+   874
+  ],
+  "pagina_total": 840
+ },
+ "verificacion": {
+  "suma_proyectos_y_acciones": 1045925374469,
+  "diferencia_proyectos": 0,
+  "suma_partidas": 1045925374469,
+  "diferencia_partidas": 0,
+  "cuadra": true
+ },
+ "partidas": [
+  {
+   "codigo": "401",
+   "nombre": "Gastos de personal",
+   "monto": 764233480,
+   "porcentaje": 0.000730676871079822
+  },
+  {
+   "codigo": "402",
+   "nombre": "Materiales, suministros y mercancías",
+   "monto": 9577379802,
+   "porcentaje": 0.009156848122995664
+  },
+  {
+   "codigo": "403",
+   "nombre": "Servicios no personales",
+   "monto": 7970454028,
+   "porcentaje": 0.007620480602687812
+  },
+  {
+   "codigo": "404",
+   "nombre": "Activos reales",
+   "monto": 3018980000,
+   "porcentaje": 0.00288642007708503
+  },
+  {
+   "codigo": "407",
+   "nombre": "Transferencias y donaciones",
+   "monto": 1024594077159,
+   "porcentaje": 0.9796053353033628
+  },
+  {
+   "codigo": "411",
+   "nombre": "Disminución de pasivos",
+   "monto": 250000,
+   "porcentaje": 2.390227889125657e-07
+  }
+ ],
+ "proyectos_y_acciones": [
+  {
+   "tipo": "Proyecto",
+   "codigo": "0970022000",
+   "numero_proyecto": "1481",
+   "nombre": "FORMULACIÓN Y APLICACIÓN DE POLÍTICAS PARA LA ORGANIZACIÓN DEL SISTEMA COMUNAL DE AGREGACIÓN Y SU PARTICIPACIÓN EN LA GESTIÓN INTEGRAL DEL RECURSO HÍDRICO.",
+   "ejecutor": "OFICINA DE GESTIÓN ADMINISTRATIVA",
+   "monto": 550000000,
+   "porcentaje_del_organo": 0.0005258501356076445,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 550000000
+   },
+   "partidas": {
+    "402": 104500000,
+    "403": 236500000,
+    "404": 209000000
+   },
+   "pagina_total": 841,
+   "acciones_especificas": [
+    {
+     "codigo": "0970022001",
+     "nombre": "FOMENTO DEL SISTEMA COMUNAL DE AGREGACIÓN Y SU PARTICIPACIÓN EN LA CREACIÓN Y ORGANIZACIÓN DE INSTANCIAS COMO MTA, CCA, ENTRE OTRAS.",
+     "monto": 522500000,
+     "pagina_total": 843
+    },
+    {
+     "codigo": "0970022002",
+     "nombre": "ASESORÍA TÉCNICA A ORGANIZACIONES COMUNALES EN LA FORMULACIÓN Y EJECUCIÓN DE PROYECTOS EN MATERIA DE AGUA POTABLE Y SANEAMIENTO PARA SU",
+     "monto": 27500000,
+     "pagina_total": 844
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "0970023000",
+   "numero_proyecto": "1513",
+   "nombre": "DISEÑO E IMPLEMENTACIÓN DE SISTEMA PARA LA MODERNIZACIÓN Y CANALIZACIÓN DE TRÁMITES ADMINISTRATIVOS ASOCIADOS A LAS FUENTES HÍDRICAS.",
+   "ejecutor": "OFICINA DE GESTIÓN ADMINISTRATIVA",
+   "monto": 550000000,
+   "porcentaje_del_organo": 0.0005258501356076445,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 550000000
+   },
+   "partidas": {
+    "402": 58344000,
+    "403": 194656000,
+    "404": 297000000
+   },
+   "pagina_total": 845,
+   "acciones_especificas": [
+    {
+     "codigo": "0970023001",
+     "nombre": "EVALUACIÓN Y ANÁLISIS DE LOS PROCESOS ADMINISTRATIVOS Y REINGENIERÍA DE LOS PROCEDIMIENTOS APLICABLES SEGÚN LOS CASOS.",
+     "monto": 501468000,
+     "pagina_total": 847
+    },
+    {
+     "codigo": "0970023002",
+     "nombre": "IMPLEMENTACIÓN Y DESPLIEGUE DE LA PRUEBA PILOTO DEL SISTEMA.",
+     "monto": 48532000,
+     "pagina_total": 848
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "0970024000",
+   "numero_proyecto": "1528",
+   "nombre": "AMPLIACIÓN EN LA ATENCIÓN A LAS DEMANDAS REPORTADAS EN MATERIA DE AGUA POTABLE Y SANEAMIENTO EN EL SISTEMA INTEGRADO VENAPP.",
+   "ejecutor": "OFICINA DE GESTIÓN ADMINISTRATIVA",
+   "monto": 2771458120,
+   "porcentaje_del_organo": 0.0026497665967871046,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 2771458120
+   },
+   "partidas": {
+    "402": 8250000,
+    "403": 13208120,
+    "407": 2750000000
+   },
+   "pagina_total": 849,
+   "acciones_especificas": [
+    {
+     "codigo": "0970024001",
+     "nombre": "MONITOREO AL FUNCIONAMIENTO Y PRODUCTIVIDAD DEL SISTEMA HÍDRICO NACIONAL.",
+     "monto": 21458120,
+     "pagina_total": 851
+    },
+    {
+     "codigo": "0970024002",
+     "nombre": "ASISTENCIA PARA LA AMPLIACIÓN EN LA ATENCIÓN A LAS DEMANDAS REPORTADAS A TRAVÉS DEL SISTEMA INTEGRADO VENAPP.",
+     "monto": 2750000000,
+     "pagina_total": 852
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "0979999000",
+   "numero_proyecto": null,
+   "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DE LOS ENTES DESCENTRALIZADOS",
+   "ejecutor": "OFICINA DE GESTIÓN ADMINISTRATIVA",
+   "monto": 973642917500,
+   "porcentaje_del_organo": 0.9308913821832684,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 919522917500,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 54120000000
+   },
+   "partidas": {
+    "407": 973642917500
+   },
+   "pagina_total": 853,
+   "acciones_especificas": [
+    {
+     "codigo": "0979999001",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE COMPAÑIA ANÓNIMA HIDROLÓGICA VENEZOLANA (HIDROVEN)",
+     "monto": 973642917500,
+     "pagina_total": 855
+    }
+   ]
+  },
+  {
+   "tipo": "Acción centralizada",
+   "codigo": "0970001000",
+   "numero_proyecto": null,
+   "nombre": "DIRECCIÓN Y COORDINACIÓN DE LOS GASTOS DE LOS TRABAJADORES Y TRABAJADORAS",
+   "ejecutor": null,
+   "monto": 764277940,
+   "porcentaje_del_organo": 0.0007307193788926022,
+   "fuentes": {
+    "ordinarios": 764277940,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 0
+   },
+   "partidas": {
+    "401": 764233480,
+    "403": 44460
+   },
+   "pagina_total": 858,
+   "acciones_especificas": [
+    {
+     "codigo": "0970001001",
+     "nombre": "ASIGNACIÓN Y CONTROL DE LOS RECURSOS PARA GASTOS DE LOS TRABAJADORES Y TRABAJADORAS",
+     "monto": 764277940,
+     "pagina_total": 863
+    }
+   ]
+  },
+  {
+   "tipo": "Acción centralizada",
+   "codigo": "0970002000",
+   "numero_proyecto": null,
+   "nombre": "GESTIÓN ADMINISTRATIVA",
+   "ejecutor": null,
+   "monto": 67540421909,
+   "porcentaje_del_organo": 0.06457480003608214,
+   "fuentes": {
+    "ordinarios": 49443547743,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 18096874166
+   },
+   "partidas": {
+    "402": 9406285802,
+    "403": 7526045448,
+    "404": 2512980000,
+    "407": 48094860659,
+    "411": 250000
+   },
+   "pagina_total": 866,
+   "acciones_especificas": [
+    {
+     "codigo": "0970002001",
+     "nombre": "APOYO INSTITUCIONAL A LAS ACCIONES ESPECÍFICAS DE LOS PROYECTOS DEL ORGANISMO",
+     "monto": 19445561250,
+     "pagina_total": 870
+    },
+    {
+     "codigo": "0970002003",
+     "nombre": "APOYO INSTITUCIONAL AL SECTOR PÚBLICO",
+     "monto": 48094860659,
+     "pagina_total": 871
+    }
+   ]
+  },
+  {
+   "tipo": "Acción centralizada",
+   "codigo": "0970003000",
+   "numero_proyecto": null,
+   "nombre": "PREVISIÓN Y PROTECCIÓN SOCIAL",
+   "ejecutor": null,
+   "monto": 106299000,
+   "porcentaje_del_organo": 0.00010163153375446728,
+   "fuentes": {
+    "ordinarios": 106299000,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 0
+   },
+   "partidas": {
+    "407": 106299000
+   },
+   "pagina_total": 872,
+   "acciones_especificas": [
+    {
+     "codigo": "0970003001",
+     "nombre": "ASIGNACIÓN Y CONTROL DE LOS RECURSOS PARA GASTOS DE LOS PENSIONADOS, PENSIONADAS, JUBILADOS Y",
+     "monto": 106299000,
+     "pagina_total": 874
+    }
+   ]
+  }
+ ],
+ "transferencias": {
+  "partida_407_total": 1024594077159,
+  "con_receptor_nombrado": 1021737778159,
+  "con_receptor_en_otras_partidas": 0,
+  "sin_receptor_nombrado": 2856299000,
+  "sin_receptor_detalle": [
+   {
+    "proyecto_o_accion": "0970024000",
+    "partida": "407.12.01.02",
+    "denominacion": "Donaciones corrientes de Organismos del Sector Público a Consejos",
+    "monto": 2750000000,
+    "pagina": 849
+   },
+   {
+    "proyecto_o_accion": "0970003000",
+    "partida": "407.01.01.01",
+    "denominacion": "Pensiones del personal empleado, obrero y militar",
+    "monto": 54600,
+    "pagina": 872
+   },
+   {
+    "proyecto_o_accion": "0970003000",
+    "partida": "407.01.01.02",
+    "denominacion": "Jubilaciones del personal empleado, obrero y militar",
+    "monto": 354900,
+    "pagina": 872
+   },
+   {
+    "proyecto_o_accion": "0970003000",
+    "partida": "407.01.01.09",
+    "denominacion": "Aguinaldos al personal pensionado",
+    "monto": 18200,
+    "pagina": 872
+   },
+   {
+    "proyecto_o_accion": "0970003000",
+    "partida": "407.01.01.11",
+    "denominacion": "Aportes a los servicios de salud, accidentes personales y gastos funerarios al",
+    "monto": 4950000,
+    "pagina": 872
+   },
+   {
+    "proyecto_o_accion": "0970003000",
+    "partida": "407.01.01.12",
+    "denominacion": "Otras subvenciones socio - económicas del personal pensionado",
+    "monto": 10158000,
+    "pagina": 872
+   },
+   {
+    "proyecto_o_accion": "0970003000",
+    "partida": "407.01.01.13",
+    "denominacion": "Aguinaldos al personal jubilado",
+    "monto": 118300,
+    "pagina": 872
+   },
+   {
+    "proyecto_o_accion": "0970003000",
+    "partida": "407.01.01.15",
+    "denominacion": "Aportes a los servicios de salud, accidentes personales y gastos funerarios del",
+    "monto": 29700000,
+    "pagina": 872
+   },
+   {
+    "proyecto_o_accion": "0970003000",
+    "partida": "407.01.01.16",
+    "denominacion": "Otras subvenciones socio - económicas del personal jubilado",
+    "monto": 60945000,
+    "pagina": 872
+   }
+  ],
+  "n_receptores": 10,
+  "n_por_tipo": {
+   "Ente descentralizado": 10
+  }
+ },
+ "receptores": [
+  {
+   "codigo": "A0606",
+   "tipo": "Ente descentralizado",
+   "nombre": "Compañia Anónima Hidrológica Venezolana (HIDROVEN)",
+   "monto": 1012945615726,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0979999000",
+     "partida": "407.01.03.07",
+     "monto": 54120000000,
+     "pagina": 854
+    },
+    {
+     "proyecto_o_accion": "0979999000",
+     "partida": "407.03.03.05",
+     "monto": 919522917500,
+     "pagina": 854
+    },
+    {
+     "proyecto_o_accion": "0970002000",
+     "partida": "407.01.03.07",
+     "monto": 39302698226,
+     "pagina": 867
+    }
+   ],
+   "porcentaje_del_organo": 0.9684683443503382
+  },
+  {
+   "codigo": "A0864",
+   "tipo": "Ente descentralizado",
+   "nombre": "Industria Nacional del Agua, S.A. (INASA)",
+   "monto": 1999711000,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0970002000",
+     "partida": "407.01.03.07",
+     "monto": 1999711000,
+     "pagina": 867
+    }
+   ],
+   "porcentaje_del_organo": 0.0019119060009565425
+  },
+  {
+   "codigo": "A1240",
+   "tipo": "Ente descentralizado",
+   "nombre": "Empresa Noroccidental de Mantenimiento y Obras Hidráulicas, C.A. (ENMOHCA)",
+   "monto": 1845630000,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0970002000",
+     "partida": "407.01.03.07",
+     "monto": 1845630000,
+     "pagina": 867
+    }
+   ],
+   "porcentaje_del_organo": 0.0017645905196027943
+  },
+  {
+   "codigo": "A0678",
+   "tipo": "Ente descentralizado",
+   "nombre": "Sistema Hidráulico Yacambú Quíbor, C.A.",
+   "monto": 884139000,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0970002000",
+     "partida": "407.01.03.07",
+     "monto": 884139000,
+     "pagina": 867
+    }
+   ],
+   "porcentaje_del_organo": 0.0008453174782654676
+  },
+  {
+   "codigo": "A1379",
+   "tipo": "Ente descentralizado",
+   "nombre": "Planta General José Antonio Anzoátegui, S.A",
+   "monto": 853549000,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0970002000",
+     "partida": "407.01.03.07",
+     "monto": 853549000,
+     "pagina": 867
+    }
+   ],
+   "porcentaje_del_organo": 0.0008160706498141261
+  },
+  {
+   "codigo": "A0756",
+   "tipo": "Ente descentralizado",
+   "nombre": "Tuberías Helicoidales, C.A. (Tubhelca)",
+   "monto": 803699433,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0970002000",
+     "partida": "407.01.03.07",
+     "monto": 803699433,
+     "pagina": 867
+    }
+   ],
+   "porcentaje_del_organo": 0.0007684099196924309
+  },
+  {
+   "codigo": "A0697",
+   "tipo": "Ente descentralizado",
+   "nombre": "Empresa Regional Desarrollos Hidraúlicos Cojedes, C.A.",
+   "monto": 799168000,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0970002000",
+     "partida": "407.01.03.07",
+     "monto": 799168000,
+     "pagina": 867
+    }
+   ],
+   "porcentaje_del_organo": 0.0007640774566787091
+  },
+  {
+   "codigo": "A0696",
+   "tipo": "Ente descentralizado",
+   "nombre": "Empresa Regional Sistema Hidráulico Trujillano, S.A.",
+   "monto": 784439000,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0970002000",
+     "partida": "407.01.03.07",
+     "monto": 784439000,
+     "pagina": 867
+    }
+   ],
+   "porcentaje_del_organo": 0.0007499951900471364
+  },
+  {
+   "codigo": "A0343",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fundación Laboratorio Nacional de Hidráulica",
+   "monto": 776509000,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0970002000",
+     "partida": "407.01.03.02",
+     "monto": 776509000,
+     "pagina": 867
+    }
+   ],
+   "porcentaje_del_organo": 0.0007424133871828299
+  },
+  {
+   "codigo": "A0861",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fondo Nacional para la Gestión Integral de las Aguas (FONAGUAS)",
+   "monto": 45318000,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0970002000",
+     "partida": "407.01.03.02",
+     "monto": 45318000,
+     "pagina": 867
+    }
+   ],
+   "porcentaje_del_organo": 4.33281389917586e-05
+  }
+ ]
+}

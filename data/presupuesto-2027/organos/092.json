@@ -1,0 +1,419 @@
+{
+ "codigo": "092",
+ "nombre": "Ministerio del Poder Popular de Obras Públicas",
+ "tipo": "Ministerio",
+ "poder": "Ejecutivo",
+ "vicepresidencia": "Vicepresidencia Sectorial de Obras Públicas y Servicios",
+ "ejercicio": 2027,
+ "moneda": "VES",
+ "unidad": "bolívares",
+ "total": 114494001078,
+ "porcentaje_del_presupuesto_nacional": 0.00440783798446705,
+ "fuentes_de_financiamiento": {
+  "ordinarios": 20802898417,
+  "endeudamiento": 23779411700,
+  "deuda": 0,
+  "gestion_fiscal": 0,
+  "otras_fuentes": 69911690961
+ },
+ "fuente": {
+  "documento": "Distribución General del Presupuesto de Egresos para el Ejercicio Económico Financiero 2027",
+  "tomo": "Tomo II",
+  "paginas": [
+   692,
+   734
+  ],
+  "pagina_total": 699
+ },
+ "verificacion": {
+  "suma_proyectos_y_acciones": 114494001078,
+  "diferencia_proyectos": 0,
+  "suma_partidas": 114494001078,
+  "diferencia_partidas": 0,
+  "cuadra": true
+ },
+ "partidas": [
+  {
+   "codigo": "401",
+   "nombre": "Gastos de personal",
+   "monto": 1445641397,
+   "porcentaje": 0.01262635058071859
+  },
+  {
+   "codigo": "402",
+   "nombre": "Materiales, suministros y mercancías",
+   "monto": 11772071228,
+   "porcentaje": 0.10281823603998412
+  },
+  {
+   "codigo": "403",
+   "nombre": "Servicios no personales",
+   "monto": 6847950703,
+   "porcentaje": 0.05981056333540808
+  },
+  {
+   "codigo": "404",
+   "nombre": "Activos reales",
+   "monto": 5025806779,
+   "porcentaje": 0.043895808790681765
+  },
+  {
+   "codigo": "407",
+   "nombre": "Transferencias y donaciones",
+   "monto": 89402530971,
+   "porcentaje": 0.7808490412532074
+  }
+ ],
+ "proyectos_y_acciones": [
+  {
+   "tipo": "Proyecto",
+   "codigo": "0920022000",
+   "numero_proyecto": "1718",
+   "nombre": "TRANSFORMACIÓN TECNOLÓGICA Y REHABILITACIÓN DE LA INFRAESTRUCTURA DEL MINISTERIO DEL PODER POPULAR DE OBRAS PÚBLICAS",
+   "ejecutor": "OFICINA DE GESTIÓN ADMINISTRATIVA",
+   "monto": 4293816164,
+   "porcentaje_del_organo": 0.03750254269719164,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 4293816164
+   },
+   "partidas": {
+    "402": 1074340550,
+    "403": 1408611191,
+    "404": 1810864423
+   },
+   "pagina_total": 701,
+   "acciones_especificas": [
+    {
+     "codigo": "0920022001",
+     "nombre": "TRANSFORMACIÓN Y FORTALECIMIENTO DE LA PLATAFORMA TECNOLÓGICA DEL MINISTERIO DEL PODER POPULAR DE OBRAS PÚBLICAS (MPPOP)",
+     "monto": 2275722567,
+     "pagina_total": 703
+    },
+    {
+     "codigo": "0920022002",
+     "nombre": "ADECUACIÓN Y REHABILITACIÓN DE LA INFRAESTRUCTURA DEL MINISTERIO DEL PODER POPULAR DE OBRAS PÚBLICAS (MPPOP)",
+     "monto": 2018093597,
+     "pagina_total": 705
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "0920023000",
+   "numero_proyecto": "1793",
+   "nombre": "OPTIMIZACIÓN Y FORTALECIMIENTO OPERATIVO DE LA FLOTA VEHICULAR LIVIANA Y PESADA DEL MINISTERIO DEL PODER POPULAR DE OBRAS PÚBLICAS PARA LA ATENCIÓN DE LA CONTINGENCIA Y DESARROLLO NACIONAL",
+   "ejecutor": "OFICINA DE GESTIÓN ADMINISTRATIVA",
+   "monto": 7304475460,
+   "porcentaje_del_organo": 0.06379788802230577,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 7304475460
+   },
+   "partidas": {
+    "402": 1954137252,
+    "403": 2135395852,
+    "404": 3214942356
+   },
+   "pagina_total": 706,
+   "acciones_especificas": [
+    {
+     "codigo": "0920023001",
+     "nombre": "MANTENIMIENTO INTEGRAL, REHABILITACIÓN Y REACONDICIONAMIENTO TÉCNICO DE VEHÍCULOS LIVIANOS Y EQUIPOS PESADOS",
+     "monto": 4089533104,
+     "pagina_total": 708
+    },
+    {
+     "codigo": "0920023002",
+     "nombre": "ADQUISICIÓN E INCORPORACIÓN DE UNIDADES VEHICULARES Y MAQUINARIA PESADA",
+     "monto": 3214942356,
+     "pagina_total": 709
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "0929999000",
+   "numero_proyecto": null,
+   "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DE LOS ENTES DESCENTRALIZADOS",
+   "ejecutor": "OFICINA DE GESTIÓN ADMINISTRATIVA",
+   "monto": 70172578196,
+   "porcentaje_del_organo": 0.6128930558396185,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 23779411700,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 46393166496
+   },
+   "partidas": {
+    "407": 70172578196
+   },
+   "pagina_total": 710,
+   "acciones_especificas": [
+    {
+     "codigo": "0929999001",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE FUNDACIÓN LABORATORIO NACIONAL DE VIALIDAD (FUNDALANAVIAL)",
+     "monto": 5799145812,
+     "pagina_total": 712
+    },
+    {
+     "codigo": "0929999002",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE VIALIDAD Y CONSTRUCCIONES SUCRE, S.A.",
+     "monto": 58574286572,
+     "pagina_total": 713
+    },
+    {
+     "codigo": "0929999003",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE CORPORACIÓN DE ASFALTO S.A",
+     "monto": 5799145812,
+     "pagina_total": 714
+    }
+   ]
+  },
+  {
+   "tipo": "Acción centralizada",
+   "codigo": "0920001000",
+   "numero_proyecto": null,
+   "nombre": "DIRECCIÓN Y COORDINACIÓN DE LOS GASTOS DE LOS TRABAJADORES Y TRABAJADORAS",
+   "ejecutor": null,
+   "monto": 1587554592,
+   "porcentaje_del_organo": 0.013865832070262485,
+   "fuentes": {
+    "ordinarios": 1587554592,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 0
+   },
+   "partidas": {
+    "401": 1445641397,
+    "403": 141913195
+   },
+   "pagina_total": 718,
+   "acciones_especificas": [
+    {
+     "codigo": "0920001001",
+     "nombre": "ASIGNACIÓN Y CONTROL DE LOS RECURSOS PARA GASTOS DE LOS TRABAJADORES Y TRABAJADORAS",
+     "monto": 1587554592,
+     "pagina_total": 724
+    }
+   ]
+  },
+  {
+   "tipo": "Acción centralizada",
+   "codigo": "0920002000",
+   "numero_proyecto": null,
+   "nombre": "GESTIÓN ADMINISTRATIVA",
+   "ejecutor": null,
+   "monto": 30969601765,
+   "porcentaje_del_organo": 0.2704910429665367,
+   "fuentes": {
+    "ordinarios": 19049368924,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 11920232841
+   },
+   "partidas": {
+    "402": 8743593426,
+    "403": 3162030465,
+    "407": 19063977874
+   },
+   "pagina_total": 726,
+   "acciones_especificas": [
+    {
+     "codigo": "0920002001",
+     "nombre": "APOYO INSTITUCIONAL A LAS ACCIONES ESPECÍFICAS DE LOS PROYECTOS DEL ORGANISMO",
+     "monto": 11905623891,
+     "pagina_total": 729
+    },
+    {
+     "codigo": "0920002002",
+     "nombre": "APOYO INSTITUCIONAL AL SECTOR PRIVADO Y AL SECTOR EXTERNO",
+     "monto": 14608950,
+     "pagina_total": 730
+    },
+    {
+     "codigo": "0920002003",
+     "nombre": "APOYO INSTITUCIONAL AL SECTOR PÚBLICO",
+     "monto": 19049368924,
+     "pagina_total": 731
+    }
+   ]
+  },
+  {
+   "tipo": "Acción centralizada",
+   "codigo": "0920003000",
+   "numero_proyecto": null,
+   "nombre": "PREVISIÓN Y PROTECCIÓN SOCIAL",
+   "ejecutor": null,
+   "monto": 165974901,
+   "porcentaje_del_organo": 0.0014496384040848412,
+   "fuentes": {
+    "ordinarios": 165974901,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 0
+   },
+   "partidas": {
+    "407": 165974901
+   },
+   "pagina_total": 732,
+   "acciones_especificas": [
+    {
+     "codigo": "0920003001",
+     "nombre": "ASIGNACIÓN Y CONTROL DE LOS RECURSOS PARA GASTOS DE LOS PENSIONADOS, PENSIONADAS, JUBILADOS Y",
+     "monto": 165974901,
+     "pagina_total": 734
+    }
+   ]
+  }
+ ],
+ "transferencias": {
+  "partida_407_total": 89402530971,
+  "con_receptor_nombrado": 89221947120,
+  "con_receptor_en_otras_partidas": 0,
+  "sin_receptor_nombrado": 180583851,
+  "sin_receptor_detalle": [
+   {
+    "proyecto_o_accion": "0920002000",
+    "partida": "407.01.02.01",
+    "denominacion": "Donaciones corrientes a personas",
+    "monto": 14608950,
+    "pagina": 726
+   },
+   {
+    "proyecto_o_accion": "0920003000",
+    "partida": "407.01.01.01",
+    "denominacion": "Pensiones del personal empleado, obrero y militar",
+    "monto": 128666,
+    "pagina": 732
+   },
+   {
+    "proyecto_o_accion": "0920003000",
+    "partida": "407.01.01.02",
+    "denominacion": "Jubilaciones del personal empleado, obrero y militar",
+    "monto": 4455962,
+    "pagina": 732
+   },
+   {
+    "proyecto_o_accion": "0920003000",
+    "partida": "407.01.01.09",
+    "denominacion": "Aguinaldos al personal pensionado",
+    "monto": 90933,
+    "pagina": 732
+   },
+   {
+    "proyecto_o_accion": "0920003000",
+    "partida": "407.01.01.11",
+    "denominacion": "Aportes a los servicios de salud, accidentes personales y gastos funerarios al",
+    "monto": 70080590,
+    "pagina": 732
+   },
+   {
+    "proyecto_o_accion": "0920003000",
+    "partida": "407.01.01.13",
+    "denominacion": "Aguinaldos al personal jubilado",
+    "monto": 3149168,
+    "pagina": 732
+   },
+   {
+    "proyecto_o_accion": "0920003000",
+    "partida": "407.01.01.14",
+    "denominacion": "Aportes a caja de ahorro del personal jubilado",
+    "monto": 468844,
+    "pagina": 732
+   },
+   {
+    "proyecto_o_accion": "0920003000",
+    "partida": "407.01.01.15",
+    "denominacion": "Aportes a los servicios de salud, accidentes personales y gastos funerarios del",
+    "monto": 87600738,
+    "pagina": 732
+   }
+  ],
+  "n_receptores": 3,
+  "n_por_tipo": {
+   "Ente descentralizado": 3
+  }
+ },
+ "receptores": [
+  {
+   "codigo": "A1221",
+   "tipo": "Ente descentralizado",
+   "nombre": "Vialidad y Construcciones Sucre, S.A.",
+   "monto": 66608941929,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0929999000",
+     "partida": "407.01.03.07",
+     "monto": 34794874872,
+     "pagina": 711
+    },
+    {
+     "proyecto_o_accion": "0929999000",
+     "partida": "407.03.03.05",
+     "monto": 23779411700,
+     "pagina": 711
+    },
+    {
+     "proyecto_o_accion": "0920002000",
+     "partida": "407.01.03.07",
+     "monto": 8034655357,
+     "pagina": 727
+    }
+   ],
+   "porcentaje_del_organo": 0.58176796427633
+  },
+  {
+   "codigo": "A0367",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fundación Laboratorio Nacional de Vialidad (FUNDALANAVIAL)",
+   "monto": 12197644605,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0929999000",
+     "partida": "407.01.03.02",
+     "monto": 5799145812,
+     "pagina": 711
+    },
+    {
+     "proyecto_o_accion": "0920002000",
+     "partida": "407.01.03.02",
+     "monto": 6398498793,
+     "pagina": 727
+    }
+   ],
+   "porcentaje_del_organo": 0.10653522883430593
+  },
+  {
+   "codigo": "A1393",
+   "tipo": "Ente descentralizado",
+   "nombre": "Corporación de Asfalto S.A",
+   "monto": 10415360586,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0929999000",
+     "partida": "407.01.03.06",
+     "monto": 5799145812,
+     "pagina": 711
+    },
+    {
+     "proyecto_o_accion": "0920002000",
+     "partida": "407.01.03.06",
+     "monto": 4616214774,
+     "pagina": 727
+    }
+   ],
+   "porcentaje_del_organo": 0.09096861397047735
+  }
+ ]
+}

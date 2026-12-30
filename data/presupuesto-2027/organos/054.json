@@ -1,0 +1,1342 @@
+{
+ "codigo": "054",
+ "nombre": "Ministerio del Poder Popular para la Salud",
+ "tipo": "Ministerio",
+ "poder": "Ejecutivo",
+ "vicepresidencia": "Vicepresidencia Sectorial de Ciencia, Tecnología, Educación y Salud",
+ "ejercicio": 2027,
+ "moneda": "VES",
+ "unidad": "bolívares",
+ "total": 863192012051,
+ "porcentaje_del_presupuesto_nacional": 0.033231527440593836,
+ "fuentes_de_financiamiento": {
+  "ordinarios": 572071297332,
+  "endeudamiento": 0,
+  "deuda": 0,
+  "gestion_fiscal": 0,
+  "otras_fuentes": 291120714719
+ },
+ "fuente": {
+  "documento": "Distribución General del Presupuesto de Egresos para el Ejercicio Económico Financiero 2027",
+  "tomo": "Tomo I",
+  "paginas": [
+   1689,
+   1791
+  ],
+  "pagina_total": 1699
+ },
+ "verificacion": {
+  "suma_proyectos_y_acciones": 863192012051,
+  "diferencia_proyectos": 0,
+  "suma_partidas": 863192012051,
+  "diferencia_partidas": 0,
+  "cuadra": true
+ },
+ "partidas": [
+  {
+   "codigo": "401",
+   "nombre": "Gastos de personal",
+   "monto": 267598224291,
+   "porcentaje": 0.31001007951309617
+  },
+  {
+   "codigo": "402",
+   "nombre": "Materiales, suministros y mercancías",
+   "monto": 137894221526,
+   "porcentaje": 0.15974918627705373
+  },
+  {
+   "codigo": "403",
+   "nombre": "Servicios no personales",
+   "monto": 44205688323,
+   "porcentaje": 0.051211882994566214
+  },
+  {
+   "codigo": "404",
+   "nombre": "Activos reales",
+   "monto": 39679150244,
+   "porcentaje": 0.04596793029828876
+  },
+  {
+   "codigo": "407",
+   "nombre": "Transferencias y donaciones",
+   "monto": 373814727667,
+   "porcentaje": 0.4330609209169951
+  }
+ ],
+ "proyectos_y_acciones": [
+  {
+   "tipo": "Proyecto",
+   "codigo": "0540028000",
+   "numero_proyecto": "1995",
+   "nombre": "DESARROLLO DEL MÓDULO DE CANALES ENDÉMICOS EN EL SISTEMA ÚNICO DE INFORMACIÓN EN SALUD SUIS PARA EL FORTALECIMIENTO AUTOMATIZADO DE LA VIGILANCIA EPIDEMIOLÓGICA A NIVEL NACIONAL.",
+   "ejecutor": "OFICINA DE TECNOLOGÍAS DE LA INFORMACIÓN Y LA COMUNICACIÓN",
+   "monto": 56391358,
+   "porcentaje_del_organo": 6.532886914234816e-05,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 56391358
+   },
+   "partidas": {
+    "402": 917240,
+    "403": 8726118,
+    "404": 46748000
+   },
+   "pagina_total": 1700,
+   "acciones_especificas": [
+    {
+     "codigo": "0540028001",
+     "nombre": "DESARROLLAR E IMPLEMENTAR EL MÓDULO DE VIGILANCIA EPIDEMIOLÓGICA EN EL SUIS PARA LA CAPTURA, DIGITALIZACIÓN Y CONSOLIDACIÓN DE LA MORBILIDAD DIARIA",
+     "monto": 54227680,
+     "pagina_total": 1702
+    },
+    {
+     "codigo": "0540028002",
+     "nombre": "GENERAR CANALES ENDÉMICOS AUTOMATIZADOS Y BOLETINES EPIDEMIOLÓGICOS PERIÓDICOS A PARTIR DE LOS DATOS CONSOLIDADOS DEL (SUIS), PARA FORTALECER LA",
+     "monto": 2163678,
+     "pagina_total": 1703
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "0540029000",
+   "numero_proyecto": "2015",
+   "nombre": "IMPLEMENTACIÓN Y CONSOLIDACIÓN DEL OBSERVATORIO DE TALENTO HUMANO EN SALUD OTHS.",
+   "ejecutor": "DIRECCIÓN GENERAL DE INVESTIGACIÓN Y EDUCACIÓN PARA LA SALUD INTEGRAL",
+   "monto": 4957080000,
+   "porcentaje_del_organo": 0.005742731548478603,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 4957080000
+   },
+   "partidas": {
+    "402": 2002660320,
+    "403": 1645750560,
+    "404": 1308669120
+   },
+   "pagina_total": 1705,
+   "acciones_especificas": [
+    {
+     "codigo": "0540029001",
+     "nombre": "FORTALECIMIENTO Y CONSOLIDACIÓN DE LOS ORTHS EN CADA CRIE, MEDIANTE LA ADECUACIÓN DE ESPACIOS FÍSICOS, LA DOTACIÓN DE MATERIALES, MOBILIARIOS,",
+     "monto": 3965664000,
+     "pagina_total": 1708
+    },
+    {
+     "codigo": "0540029002",
+     "nombre": "DESARROLLO DE LA PLATAFORMA TECNOLÓGICA DEL MÓDULO DEL OTHS EN EL SUIS Y REGISTRO DE LA DATA ACTUALIZADA DE LA FTS AÑO 2027.",
+     "monto": 594849600,
+     "pagina_total": 1709
+    },
+    {
+     "codigo": "0540029003",
+     "nombre": "DISEÑO DEL BOLETÍN INFORMATIVO DEL OTHS DONDE SE MUESTREN LAS ESTADÍSTICAS E INDICADORES DE LA FTS AÑO 2027 Y EL ANÁLISIS DE LA TENDENCIA CON",
+     "monto": 396566400,
+     "pagina_total": 1710
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "0540030000",
+   "numero_proyecto": "2101",
+   "nombre": "FORTALECIMIENTO DE LAS REDES DE ATENCIÓN PRIORIZADAS MEDIANTE LA REHABILITACIÓN DE SERVICIOS ESTRATÉGICOS EN LA RED HOSPITALARIA NACIONAL.",
+   "ejecutor": "DESPACHO DEL VICEMINISTRO O DE LA VICEMINISTRA DE HOSPITALES",
+   "monto": 77020197011,
+   "porcentaje_del_organo": 0.0892271892414702,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 77020197011
+   },
+   "partidas": {
+    "402": 32940046631,
+    "403": 12983129839,
+    "404": 31097020541
+   },
+   "pagina_total": 1711,
+   "acciones_especificas": [
+    {
+     "codigo": "0540030001",
+     "nombre": "REHABILITACIÓN DE QUIRÓFANOS INOPERATIVOS EN LA RED HOSPITALARIA PRIORIZADA MEDIANTE INTERVENCIONES DE INGENIERÍA CRÍTICA Y DOTACIÓN BIOMÉDICA PARA",
+     "monto": 17612582515,
+     "pagina_total": 1714
+    },
+    {
+     "codigo": "0540030002",
+     "nombre": "INCREMENTAR CUPOS DISPONIBLES DE CUIDADOS INTENSIVOS, MEDIANTE LA DOTACIÓN DE EQUIPAMIENTO DE SOPORTE VITAL PESADO, REPOTENCIACIÓN DE EQUIPOS",
+     "monto": 26380410360,
+     "pagina_total": 1716
+    },
+    {
+     "codigo": "0540030003",
+     "nombre": "REHABILITACIÓN INTEGRAL DEL ÁREA DE EMERGENCIAS (OBSERVACIÓN/ TRAUMASHOCK) PARA FORTALECIMIENTO DE LAS RUTAS DE ATENCIÓN PRIORIZADAS.",
+     "monto": 13696038021,
+     "pagina_total": 1718
+    },
+    {
+     "codigo": "0540030004",
+     "nombre": "FORTALECIMIENTO Y REHABILITACIÓN DE LOS SERVICIOS DE APOYO DIAGNÓSTICOS (IMAGENOLOGÍA, LABORATORIO CLÍNICO, ANATOMÍA PATOLÓGICA) DE LOS HOSPITALES",
+     "monto": 19331166115,
+     "pagina_total": 1720
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "0540031000",
+   "numero_proyecto": "2116",
+   "nombre": "FORTALECIMIENTO DE LAS ACCIONES DE CONTROL VECTORIAL, FAUNA NOCIVA Y REACTIVACIÓN DEL LABORATORIO CENTRAL DE AGUA PARA LA PREVENCIÓN DE ENFERMEDADES DE SALUD PÚBLICA Y LA MEJORA DE LA CALIDAD DE VIDA DE LA POBLACIÓN A NIVEL NACIONAL.",
+   "ejecutor": "DIRECCIÓN GENERAL DE SALUD AMBIENTAL",
+   "monto": 3989189038,
+   "porcentaje_del_organo": 0.0046214387787503145,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 3989189038
+   },
+   "partidas": {
+    "402": 2604601667,
+    "403": 587978971,
+    "404": 796608400
+   },
+   "pagina_total": 1722,
+   "acciones_especificas": [
+    {
+     "codigo": "0540031001",
+     "nombre": "DETERMINACIÓN DE ESTUDIOS ENTOMOLÓGICOS, MALACOLÓGICOS Y DE LABORATORIO PARA DETERMINAR LA PRESENCIA DE ARTRÓPODOS, VERTEBRADOS E",
+     "monto": 3149789760,
+     "pagina_total": 1724
+    },
+    {
+     "codigo": "0540031002",
+     "nombre": "DOTACIÓN DE MATERIALES, INSUMOS, REACTIVOS Y EQUIPOS AL LABORATORIO CENTRAL DE AGUA PARA LA REACTIVACIÓN OPERATIVA DEL MONITOREO AMBIENTAL",
+     "monto": 839399278,
+     "pagina_total": 1727
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "0540032000",
+   "numero_proyecto": "2127",
+   "nombre": "RED TERRITORIAL COMUNIDAD SIN BARRERAS, FORTALECIMIENTO DE LOS ASIC PARA EL ABORDAJE INTEGRAL, PREVENCIÓN Y PROMOCIÓN DE LA SALUD EN PERSONAS CON DISCAPACIDAD, EN EL EJE CENTRAL DISTRITO CAPITAL, MIRANDA Y ARAGUA.",
+   "ejecutor": "DIRECCIÓN GENERAL DE SALUD INTEGRAL PARA PERSONAS CON DISCAPACIDAD",
+   "monto": 1250000000,
+   "porcentaje_del_organo": 0.0014481134933465375,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 1250000000
+   },
+   "partidas": {
+    "402": 150000000,
+    "403": 467500000,
+    "404": 632500000
+   },
+   "pagina_total": 1728,
+   "acciones_especificas": [
+    {
+     "codigo": "0540032001",
+     "nombre": "DESARROLLAR PROGRAMAS DE PREVENCIÓN Y PROMOCIÓN DE LA SALUD: EJECUTAR CICLOS DE TALLERES Y CAMPAÑAS INFORMATIVAS EN LAS COMUNIDADES SOBRE LA",
+     "monto": 250000000,
+     "pagina_total": 1730
+    },
+    {
+     "codigo": "0540032002",
+     "nombre": "GARANTIZAR LA ENTREGA Y MANTENIMIENTO DE AYUDAS TÉCNICAS: PROVEER DE PRÓTESIS DE EXTREMIDADES SUPERIORES E INFERIORES, IMPLANTES COCLEARES Y",
+     "monto": 812500000,
+     "pagina_total": 1731
+    },
+    {
+     "codigo": "0540032003",
+     "nombre": "FORTALECER LA CAPACIDAD RESOLUTIVA DE LOS ASIC: CAPACITAR AL SERVIDOR PÚBLICO EN LAS ÁREAS DE SALUD INTEGRAL COMUNITARIA EN DISTRITO CAPITAL,",
+     "monto": 187500000,
+     "pagina_total": 1732
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "0540033000",
+   "numero_proyecto": "2162",
+   "nombre": "FORTALECIMIENTO DE LA RED DE ATENCIÓN COMUNAL Y AMBULATORIA ESPECIALIZADA DESDE LAS ÁREAS DE SALUD INTEGRAL COMUNITARIA ASIC, ESTRATEGIA DE PROMOCIÓN DE LA SALUD Y PREVENCIÓN DE ENFERMEDADES.",
+   "ejecutor": "DIRECCIÓN GENERAL DE ASEGURAMIENTO Y CONTROL DE GESTIÓN DE LA RED DE ATENCIÓN DE SALUD COMUNAL Y AMBULATORIA",
+   "monto": 30004452,
+   "porcentaje_del_organo": 3.47598814413348e-05,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 30004452
+   },
+   "partidas": {
+    "402": 4750500,
+    "403": 19873952,
+    "404": 5380000
+   },
+   "pagina_total": 1733,
+   "acciones_especificas": [
+    {
+     "codigo": "0540033001",
+     "nombre": "PROMOCIÓN Y PREVENCIÓN EN SALUD SEXUAL Y REPRODUCTIVA",
+     "monto": 22895152,
+     "pagina_total": 1735
+    },
+    {
+     "codigo": "0540033002",
+     "nombre": "CAMPAÑAS DE PREVENCIÓN Y DIAGNÓSTICO TEMPRANO DE CÁNCER DE CUELLO UTERINO, MAMA, PULMÓN Y PRÓSTATA",
+     "monto": 2509900,
+     "pagina_total": 1736
+    },
+    {
+     "codigo": "0540033003",
+     "nombre": "PREVENCIÓN DE ACCIDENTES DE TRÁNSITO Y PROMOCIÓN DE CONDUCTAS SEGURAS",
+     "monto": 4599400,
+     "pagina_total": 1737
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "0540034000",
+   "numero_proyecto": "2169",
+   "nombre": "SISTEMA UNIFICADO DE CONTROL DIGITAL Y TRAZA DE INSUMOS MÉDICOS.",
+   "ejecutor": "DIRECCIÓN GENERAL DE PRODUCCIÓN DE INSUMOS",
+   "monto": 678796500,
+   "porcentaje_del_organo": 0.0007863794967091223,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 678796500
+   },
+   "partidas": {
+    "402": 67879650,
+    "403": 265092621,
+    "404": 345824229
+   },
+   "pagina_total": 1738,
+   "acciones_especificas": [
+    {
+     "codigo": "0540034001",
+     "nombre": "EQUIPAMIENTO, CONECTIVIDAD E INTERCONEXIÓN DE ALMACENES Y FARMACIAS HOSPITALARIAS AL SISTEMA.",
+     "monto": 453796500,
+     "pagina_total": 1740
+    },
+    {
+     "codigo": "0540034002",
+     "nombre": "FORTALECIMIENTO DEL ACCESO AL MEDICAMENTO Y A LA EVALUACIÓN DE TECNOLOGÍAS EN SALUD.",
+     "monto": 156000000,
+     "pagina_total": 1741
+    },
+    {
+     "codigo": "0540034003",
+     "nombre": "CAPACITACIÓN Y FORMACIÓN DEL PERSONAL DEL SPNS EN REGULACIÓN, LOGÍSTICA Y USO RACIONAL",
+     "monto": 69000000,
+     "pagina_total": 1742
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "0549999000",
+   "numero_proyecto": null,
+   "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DE LOS ENTES DESCENTRALIZADOS",
+   "ejecutor": "OFICINA DE GESTIÓN ADMINISTRATIVA",
+   "monto": 106768834169,
+   "porcentaje_del_organo": 0.12369071154320618,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 106768834169
+   },
+   "partidas": {
+    "407": 106768834169
+   },
+   "pagina_total": 1743,
+   "acciones_especificas": [
+    {
+     "codigo": "0549999001",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE INSTITUTO AUTÓNOMO HOSPITAL UNIVERSITARIO DE CARACAS (HUC)",
+     "monto": 936824248,
+     "pagina_total": 1746
+    },
+    {
+     "codigo": "0549999002",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE INSTITUTO NACIONAL DE HIGIENE \"RAFAEL RANGEL\" (INHRR)",
+     "monto": 939178886,
+     "pagina_total": 1747
+    },
+    {
+     "codigo": "0549999003",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE SERVICIO AUTÓNOMO HOSPITAL UNIVERSITARIO DE MARACAIBO (SAHUM)",
+     "monto": 304535348,
+     "pagina_total": 1748
+    },
+    {
+     "codigo": "0549999004",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE FARMAPATRIA, COMPAÑIA ANÓNIMA (FARMAPATRIA, C.A.)",
+     "monto": 6328406038,
+     "pagina_total": 1749
+    },
+    {
+     "codigo": "0549999005",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE LABORATORIOS MIRANDA, C.A. (LABMIRCA)",
+     "monto": 2308486372,
+     "pagina_total": 1750
+    },
+    {
+     "codigo": "0549999006",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE FUNDACIÓN HOSPITAL CARDIOLÓGICO INFANTIL LATINOAMERICANO \"DR. GILBERTO RODRÍGUEZ",
+     "monto": 6540000000,
+     "pagina_total": 1751
+    },
+    {
+     "codigo": "0549999007",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE FUNDACIÓN MISIÓN BARRIO ADENTRO",
+     "monto": 19499137625,
+     "pagina_total": 1752
+    },
+    {
+     "codigo": "0549999008",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE FUNDACIÓN DE EDIFICACIONES Y EQUIPAMIENTO HOSPITALARIO (FUNDEEH)",
+     "monto": 38950098506,
+     "pagina_total": 1753
+    },
+    {
+     "codigo": "0549999009",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE CORPORACIÓN NACIONAL DE INSUMOS PARA LA SALUD, S.A. (CONSALUD)",
+     "monto": 2420058356,
+     "pagina_total": 1754
+    },
+    {
+     "codigo": "0549999010",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE UNIVERSIDAD DE LAS CIENCIAS DE LA SALUD \"HUGO CHÁVEZ FRÍAS\"",
+     "monto": 5793562539,
+     "pagina_total": 1755
+    },
+    {
+     "codigo": "0549999011",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE EMPRESA SOCIALISTA PARA LA PRODUCCIÓN DE MEDICAMENTOS BIOLÓGICOS, C.A. (ESPROMED",
+     "monto": 4202395217,
+     "pagina_total": 1756
+    },
+    {
+     "codigo": "0549999012",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE QUÍMICA, BIOTECNOLOGÍA AL SERVICIO SOCIAL (QUIMBIOTEC, C.A.)",
+     "monto": 7242302375,
+     "pagina_total": 1757
+    },
+    {
+     "codigo": "0549999013",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE VENEZOLANA DE SERVICIOS TECNOLÓGICOS PARA EQUIPOS DE SALUD, S.A. (VENSALUD), S.A.)",
+     "monto": 1698005420,
+     "pagina_total": 1758
+    },
+    {
+     "codigo": "0549999014",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE SOCIEDAD CIVIL PARA EL CONTROL DE ENFERMEDADES ENDÉMICAS Y ASISTENCIA AL INDÍGENA,",
+     "monto": 90000000,
+     "pagina_total": 1759
+    },
+    {
+     "codigo": "0549999015",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE SERVICIO AUTÓNOMO INSTITUTO DE ALTOS ESTUDIOS \"DR. ARNOLDO GABALDÓN\"",
+     "monto": 4416346147,
+     "pagina_total": 1760
+    },
+    {
+     "codigo": "0549999016",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE SERVICIO AUTÓNOMO CENTRO AMAZÓNICO DE INVESTIGACIÓN Y CONTROL DE ENFERMEDADES",
+     "monto": 533750000,
+     "pagina_total": 1761
+    },
+    {
+     "codigo": "0549999017",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE SERVICIO AUTÓNOMO DE CONTRALORÍA SANITARIA (SACS)",
+     "monto": 3289438000,
+     "pagina_total": 1762
+    },
+    {
+     "codigo": "0549999018",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE FUNDACIÓN CENTRO NACIONAL DE GENÉTICA MÉDICA DR. JOSÉ GREGORIO HERNÁNDEZ",
+     "monto": 1276309092,
+     "pagina_total": 1763
+    }
+   ]
+  },
+  {
+   "tipo": "Acción centralizada",
+   "codigo": "0540001000",
+   "numero_proyecto": null,
+   "nombre": "DIRECCIÓN Y COORDINACIÓN DE LOS GASTOS DE LOS TRABAJADORES Y TRABAJADORAS",
+   "ejecutor": null,
+   "monto": 267598224291,
+   "porcentaje_del_organo": 0.31001007951309617,
+   "fuentes": {
+    "ordinarios": 267598224291,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 0
+   },
+   "partidas": {
+    "401": 267598224291
+   },
+   "pagina_total": 1768,
+   "acciones_especificas": [
+    {
+     "codigo": "0540001001",
+     "nombre": "ASIGNACIÓN Y CONTROL DE LOS RECURSOS PARA GASTOS DE LOS TRABAJADORES Y TRABAJADORAS",
+     "monto": 267598224291,
+     "pagina_total": 1774
+    }
+   ]
+  },
+  {
+   "tipo": "Acción centralizada",
+   "codigo": "0540002000",
+   "numero_proyecto": null,
+   "nombre": "GESTIÓN ADMINISTRATIVA",
+   "ejecutor": null,
+   "monto": 314646838392,
+   "porcentaje_del_organo": 0.364515465851426,
+   "fuentes": {
+    "ordinarios": 218276616201,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 96370222191
+   },
+   "partidas": {
+    "402": 100123365518,
+    "403": 28227636262,
+    "404": 5446399954,
+    "407": 180849436658
+   },
+   "pagina_total": 1779,
+   "acciones_especificas": [
+    {
+     "codigo": "0540002001",
+     "nombre": "APOYO INSTITUCIONAL A LAS ACCIONES ESPECÍFICAS DE LOS PROYECTOS DEL ORGANISMO",
+     "monto": 133797401734,
+     "pagina_total": 1786
+    },
+    {
+     "codigo": "0540002002",
+     "nombre": "APOYO INSTITUCIONAL AL SECTOR PRIVADO Y AL SECTOR EXTERNO",
+     "monto": 50000000,
+     "pagina_total": 1787
+    },
+    {
+     "codigo": "0540002003",
+     "nombre": "APOYO INSTITUCIONAL AL SECTOR PÚBLICO",
+     "monto": 180799436658,
+     "pagina_total": 1788
+    }
+   ]
+  },
+  {
+   "tipo": "Acción centralizada",
+   "codigo": "0540003000",
+   "numero_proyecto": null,
+   "nombre": "PREVISIÓN Y PROTECCIÓN SOCIAL",
+   "ejecutor": null,
+   "monto": 86196456840,
+   "porcentaje_del_organo": 0.09985780178293314,
+   "fuentes": {
+    "ordinarios": 86196456840,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 0
+   },
+   "partidas": {
+    "407": 86196456840
+   },
+   "pagina_total": 1789,
+   "acciones_especificas": [
+    {
+     "codigo": "0540003001",
+     "nombre": "ASIGNACIÓN Y CONTROL DE LOS RECURSOS PARA GASTOS DE LOS PENSIONADOS, PENSIONADAS, JUBILADOS Y",
+     "monto": 86196456840,
+     "pagina_total": 1791
+    }
+   ]
+  }
+ ],
+ "transferencias": {
+  "partida_407_total": 373814727667,
+  "con_receptor_nombrado": 287568270827,
+  "con_receptor_en_otras_partidas": 0,
+  "sin_receptor_nombrado": 86246456840,
+  "sin_receptor_detalle": [
+   {
+    "proyecto_o_accion": "0540002000",
+    "partida": "407.01.02.01",
+    "denominacion": "Donaciones corrientes a personas",
+    "monto": 50000000,
+    "pagina": 1778
+   },
+   {
+    "proyecto_o_accion": "0540003000",
+    "partida": "407.01.01.01",
+    "denominacion": "Pensiones del personal empleado, obrero y militar",
+    "monto": 27680076,
+    "pagina": 1789
+   },
+   {
+    "proyecto_o_accion": "0540003000",
+    "partida": "407.01.01.02",
+    "denominacion": "Jubilaciones del personal empleado, obrero y militar",
+    "monto": 408699627,
+    "pagina": 1789
+   },
+   {
+    "proyecto_o_accion": "0540003000",
+    "partida": "407.01.01.09",
+    "denominacion": "Aguinaldos al personal pensionado",
+    "monto": 10336447,
+    "pagina": 1789
+   },
+   {
+    "proyecto_o_accion": "0540003000",
+    "partida": "407.01.01.10",
+    "denominacion": "Aportes a caja de ahorro del personal pensionado",
+    "monto": 29179,
+    "pagina": 1789
+   },
+   {
+    "proyecto_o_accion": "0540003000",
+    "partida": "407.01.01.12",
+    "denominacion": "Otras subvenciones socio - económicas del personal pensionado",
+    "monto": 9507130240,
+    "pagina": 1789
+   },
+   {
+    "proyecto_o_accion": "0540003000",
+    "partida": "407.01.01.13",
+    "denominacion": "Aguinaldos al personal jubilado",
+    "monto": 163490830,
+    "pagina": 1789
+   },
+   {
+    "proyecto_o_accion": "0540003000",
+    "partida": "407.01.01.14",
+    "denominacion": "Aportes a caja de ahorro del personal jubilado",
+    "monto": 530335,
+    "pagina": 1789
+   },
+   {
+    "proyecto_o_accion": "0540003000",
+    "partida": "407.01.01.16",
+    "denominacion": "Otras subvenciones socio - económicas del personal jubilado",
+    "monto": 76078560106,
+    "pagina": 1789
+   }
+  ],
+  "n_receptores": 38,
+  "n_por_tipo": {
+   "Ente descentralizado": 23,
+   "Estado, municipio o entidad": 15
+  }
+ },
+ "receptores": [
+  {
+   "codigo": "A0446",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fundación Misión Barrio Adentro",
+   "monto": 49736445632,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0549999000",
+     "partida": "407.01.03.02",
+     "monto": 19499137625,
+     "pagina": 1744
+    },
+    {
+     "proyecto_o_accion": "0540002000",
+     "partida": "407.01.03.02",
+     "monto": 30237308007,
+     "pagina": 1780
+    }
+   ],
+   "porcentaje_del_organo": 0.05761921442463652
+  },
+  {
+   "codigo": "A0457",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fundación de Edificaciones y Equipamiento Hospitalario (FUNDEEH)",
+   "monto": 43744969847,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0549999000",
+     "partida": "407.01.03.02",
+     "monto": 38950098506,
+     "pagina": 1744
+    },
+    {
+     "proyecto_o_accion": "0540002000",
+     "partida": "407.01.03.02",
+     "monto": 4794871341,
+     "pagina": 1780
+    }
+   ],
+   "porcentaje_del_organo": 0.05067814488118249
+  },
+  {
+   "codigo": "A0025",
+   "tipo": "Ente descentralizado",
+   "nombre": "Instituto Autónomo Hospital Universitario de Caracas (HUC)",
+   "monto": 20881122857,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0549999000",
+     "partida": "407.01.03.02",
+     "monto": 936824248,
+     "pagina": 1744
+    },
+    {
+     "proyecto_o_accion": "0540002000",
+     "partida": "407.01.03.02",
+     "monto": 19944298609,
+     "pagina": 1780
+    }
+   ],
+   "porcentaje_del_organo": 0.024190588612358798
+  },
+  {
+   "codigo": "A0731",
+   "tipo": "Ente descentralizado",
+   "nombre": "Universidad de las Ciencias de la Salud \"Hugo Chávez Frías\"",
+   "monto": 17634072491,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0549999000",
+     "partida": "407.01.03.02",
+     "monto": 5793562539,
+     "pagina": 1744
+    },
+    {
+     "proyecto_o_accion": "0540002000",
+     "partida": "407.01.03.02",
+     "monto": 11840509952,
+     "pagina": 1780
+    }
+   ],
+   "porcentaje_del_organo": 0.02042891065349447
+  },
+  {
+   "codigo": "A0153",
+   "tipo": "Ente descentralizado",
+   "nombre": "Servicio Autónomo Hospital Universitario de Maracaibo (SAHUM)",
+   "monto": 13541058068,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0549999000",
+     "partida": "407.01.03.02",
+     "monto": 304535348,
+     "pagina": 1744
+    },
+    {
+     "proyecto_o_accion": "0540002000",
+     "partida": "407.01.03.02",
+     "monto": 13236522720,
+     "pagina": 1780
+    }
+   ],
+   "porcentaje_del_organo": 0.015687191121967835
+  },
+  {
+   "codigo": "A0253",
+   "tipo": "Ente descentralizado",
+   "nombre": "Farmapatria, Compañia Anónima (FARMAPATRIA, C.A.)",
+   "monto": 12694040885,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0549999000",
+     "partida": "407.01.03.07",
+     "monto": 6328406038,
+     "pagina": 1744
+    },
+    {
+     "proyecto_o_accion": "0540002000",
+     "partida": "407.01.03.07",
+     "monto": 6365634847,
+     "pagina": 1780
+    }
+   ],
+   "porcentaje_del_organo": 0.014705929512528897
+  },
+  {
+   "codigo": "A0677",
+   "tipo": "Ente descentralizado",
+   "nombre": "Química, Biotecnología al Servicio Social (QUIMBIOTEC, C.A.)",
+   "monto": 11655392759,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0549999000",
+     "partida": "407.01.03.07",
+     "monto": 7242302375,
+     "pagina": 1744
+    },
+    {
+     "proyecto_o_accion": "0540002000",
+     "partida": "407.01.03.07",
+     "monto": 4413090384,
+     "pagina": 1780
+    }
+   ],
+   "porcentaje_del_organo": 0.013502665219649141
+  },
+  {
+   "codigo": "A0445",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fundación Hospital Cardiológico Infantil Latinoamericano \"Dr. Gilberto Rodríguez Ochoa\"",
+   "monto": 10426052111,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0549999000",
+     "partida": "407.01.03.02",
+     "monto": 6540000000,
+     "pagina": 1744
+    },
+    {
+     "proyecto_o_accion": "0540002000",
+     "partida": "407.01.03.02",
+     "monto": 3886052111,
+     "pagina": 1780
+    }
+   ],
+   "porcentaje_del_organo": 0.0120784853954186
+  },
+  {
+   "codigo": "A0560",
+   "tipo": "Ente descentralizado",
+   "nombre": "Empresa Socialista para la Producción de Medicamentos Biológicos, C.A. (ESPROMED BIO)",
+   "monto": 8680374505,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0549999000",
+     "partida": "407.01.03.07",
+     "monto": 4202395217,
+     "pagina": 1744
+    },
+    {
+     "proyecto_o_accion": "0540002000",
+     "partida": "407.01.03.07",
+     "monto": 4477979288,
+     "pagina": 1780
+    }
+   ],
+   "porcentaje_del_organo": 0.010056133958393417
+  },
+  {
+   "codigo": "A0543",
+   "tipo": "Ente descentralizado",
+   "nombre": "Corporación Nacional de Insumos para la Salud, S.A. (CONSALUD)",
+   "monto": 7685271401,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0549999000",
+     "partida": "407.01.03.07",
+     "monto": 2420058356,
+     "pagina": 1744
+    },
+    {
+     "proyecto_o_accion": "0540002000",
+     "partida": "407.01.03.07",
+     "monto": 5265213045,
+     "pagina": 1780
+    }
+   ],
+   "porcentaje_del_organo": 0.008903316172654678
+  },
+  {
+   "codigo": "E7200",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Estado Zulia",
+   "monto": 6382436975,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0540002000",
+     "partida": "407.01.03.10",
+     "monto": 6382436975,
+     "pagina": 1781
+    }
+   ],
+   "porcentaje_del_organo": 0.007393994483145086
+  },
+  {
+   "codigo": "A0907",
+   "tipo": "Ente descentralizado",
+   "nombre": "Servicio Autónomo Instituto de Altos Estudios \"Dr. Arnoldo Gabaldón\"",
+   "monto": 6066267876,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0549999000",
+     "partida": "407.01.03.02",
+     "monto": 4416346147,
+     "pagina": 1744
+    },
+    {
+     "proyecto_o_accion": "0540002000",
+     "partida": "407.01.03.02",
+     "monto": 1649921729,
+     "pagina": 1780
+    }
+   ],
+   "porcentaje_del_organo": 0.007027715492392192
+  },
+  {
+   "codigo": "A0061",
+   "tipo": "Ente descentralizado",
+   "nombre": "Instituto Nacional de Higiene \"Rafael Rangel\" (INHRR)",
+   "monto": 5629066655,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0549999000",
+     "partida": "407.01.03.02",
+     "monto": 939178886,
+     "pagina": 1744
+    },
+    {
+     "proyecto_o_accion": "0540002000",
+     "partida": "407.01.03.02",
+     "monto": 4689887769,
+     "pagina": 1780
+    }
+   ],
+   "porcentaje_del_organo": 0.006521221902442046
+  },
+  {
+   "codigo": "E5700",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Estado Carabobo",
+   "monto": 5613191366,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0540002000",
+     "partida": "407.01.03.10",
+     "monto": 5613191366,
+     "pagina": 1781
+    }
+   ],
+   "porcentaje_del_organo": 0.006502830526272705
+  },
+  {
+   "codigo": "E5400",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Estado Aragua",
+   "monto": 5279092853,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0540002000",
+     "partida": "407.01.03.10",
+     "monto": 5279092853,
+     "pagina": 1781
+    }
+   ],
+   "porcentaje_del_organo": 0.0061157804744468545
+  },
+  {
+   "codigo": "A0991",
+   "tipo": "Ente descentralizado",
+   "nombre": "Servicio Autónomo de Contraloría Sanitaria (SACS)",
+   "monto": 4811242425,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0549999000",
+     "partida": "407.01.03.02",
+     "monto": 3289438000,
+     "pagina": 1744
+    },
+    {
+     "proyecto_o_accion": "0540002000",
+     "partida": "407.01.03.02",
+     "monto": 1521804425,
+     "pagina": 1780
+    }
+   ],
+   "porcentaje_del_organo": 0.0055737800603230525
+  },
+  {
+   "codigo": "E6200",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Estado Lara",
+   "monto": 4439658225,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0540002000",
+     "partida": "407.01.03.10",
+     "monto": 4439658225,
+     "pagina": 1781
+    }
+   ],
+   "porcentaje_del_organo": 0.00514330318517555
+  },
+  {
+   "codigo": "E5600",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Estado Bolívar",
+   "monto": 4409314544,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0540002000",
+     "partida": "407.01.03.10",
+     "monto": 4409314544,
+     "pagina": 1781
+    }
+   ],
+   "porcentaje_del_organo": 0.0051081503100604275
+  },
+  {
+   "codigo": "E5200",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Estado Anzoátegui",
+   "monto": 4125085251,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0540002000",
+     "partida": "407.01.03.10",
+     "monto": 4125085251,
+     "pagina": 1781
+    }
+   ],
+   "porcentaje_del_organo": 0.00477887329054231
+  },
+  {
+   "codigo": "A0295",
+   "tipo": "Ente descentralizado",
+   "nombre": "Laboratorios Miranda, C.A. (LABMIRCA)",
+   "monto": 3985676137,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0549999000",
+     "partida": "407.01.03.07",
+     "monto": 2308486372,
+     "pagina": 1744
+    },
+    {
+     "proyecto_o_accion": "0540002000",
+     "partida": "407.01.03.07",
+     "monto": 1677189765,
+     "pagina": 1780
+    }
+   ],
+   "porcentaje_del_organo": 0.004617369115279202
+  },
+  {
+   "codigo": "E6800",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Estado Sucre",
+   "monto": 3601487280,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0540002000",
+     "partida": "407.01.03.10",
+     "monto": 3601487280,
+     "pagina": 1781
+    }
+   ],
+   "porcentaje_del_organo": 0.004172289861027135
+  },
+  {
+   "codigo": "E6900",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Estado Táchira",
+   "monto": 3590598380,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0540002000",
+     "partida": "407.01.03.10",
+     "monto": 3590598380,
+     "pagina": 1781
+    }
+   ],
+   "porcentaje_del_organo": 0.004159675170612974
+  },
+  {
+   "codigo": "A0784",
+   "tipo": "Ente descentralizado",
+   "nombre": "Venezolana de Servicios Tecnológicos para Equipos de Salud, S.A. (VENSALUD), S.A.)",
+   "monto": 3455436902,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0549999000",
+     "partida": "407.01.03.07",
+     "monto": 1698005420,
+     "pagina": 1744
+    },
+    {
+     "proyecto_o_accion": "0540002000",
+     "partida": "407.01.03.07",
+     "monto": 1757431482,
+     "pagina": 1780
+    }
+   ],
+   "porcentaje_del_organo": 0.004003091842555005
+  },
+  {
+   "codigo": "E7000",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Estado Trujillo",
+   "monto": 3108100660,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0540002000",
+     "partida": "407.01.03.10",
+     "monto": 3108100660,
+     "pagina": 1781
+    }
+   ],
+   "porcentaje_del_organo": 0.0036007060035402228
+  },
+  {
+   "codigo": "E6500",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Estado Monagas",
+   "monto": 2863626712,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0540002000",
+     "partida": "407.01.03.10",
+     "monto": 2863626712,
+     "pagina": 1781
+    }
+   ],
+   "porcentaje_del_organo": 0.003317485185243823
+  },
+  {
+   "codigo": "E6000",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Estado Falcón",
+   "monto": 2836235874,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0540002000",
+     "partida": "407.01.03.10",
+     "monto": 2836235874,
+     "pagina": 1781
+    }
+   ],
+   "porcentaje_del_organo": 0.0032857531515623276
+  },
+  {
+   "codigo": "E6300",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Estado Mérida",
+   "monto": 2697345148,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0540002000",
+     "partida": "407.01.03.10",
+     "monto": 2697345148,
+     "pagina": 1781
+    }
+   ],
+   "porcentaje_del_organo": 0.0031248495240252905
+  },
+  {
+   "codigo": "E5300",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Estado Apure",
+   "monto": 2510375849,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0540002000",
+     "partida": "407.01.03.10",
+     "monto": 2510375849,
+     "pagina": 1781
+    }
+   ],
+   "porcentaje_del_organo": 0.0029082473122465356
+  },
+  {
+   "codigo": "A0862",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fundación Centro Nacional de Genética Médica Dr. José Gregorio Hernández",
+   "monto": 2078815128,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0549999000",
+     "partida": "407.01.03.02",
+     "monto": 1276309092,
+     "pagina": 1744
+    },
+    {
+     "proyecto_o_accion": "0540002000",
+     "partida": "407.01.03.02",
+     "monto": 802506036,
+     "pagina": 1780
+    }
+   ],
+   "porcentaje_del_organo": 0.0024082881896237674
+  },
+  {
+   "codigo": "A0557",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fundación Venezolana de Donaciones y Trasplantes de Órganos, Tejidos y Células (FUNDAVENE)",
+   "monto": 2005113634,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0540002000",
+     "partida": "407.01.03.02",
+     "monto": 2005113634,
+     "pagina": 1780
+    }
+   ],
+   "porcentaje_del_organo": 0.0023229056872708085
+  },
+  {
+   "codigo": "E7100",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Estado Yaracuy",
+   "monto": 1868780339,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0540002000",
+     "partida": "407.01.03.10",
+     "monto": 1868780339,
+     "pagina": 1781
+    }
+   ],
+   "porcentaje_del_organo": 0.002164964820005293
+  },
+  {
+   "codigo": "E6600",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Estado Nueva Esparta",
+   "monto": 1843696101,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0540002000",
+     "partida": "407.01.03.10",
+     "monto": 1843696101,
+     "pagina": 1781
+    }
+   ],
+   "porcentaje_del_organo": 0.0021359049611908002
+  },
+  {
+   "codigo": "A0460",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fundación Misión Milagro",
+   "monto": 1793552491,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0540002000",
+     "partida": "407.01.03.02",
+     "monto": 1793552491,
+     "pagina": 1780
+    }
+   ],
+   "porcentaje_del_organo": 0.0020778140505939152
+  },
+  {
+   "codigo": "A0572",
+   "tipo": "Ente descentralizado",
+   "nombre": "Productos Farmacéuticos para el Vivir Viviendo, C.A. (PROFARMACOS, C.A.)",
+   "monto": 1571742212,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0540002000",
+     "partida": "407.01.03.07",
+     "monto": 1571742212,
+     "pagina": 1780
+    }
+   ],
+   "porcentaje_del_organo": 0.0018208488842076272
+  },
+  {
+   "codigo": "A0181",
+   "tipo": "Ente descentralizado",
+   "nombre": "Servicio Autónomo Instituto de Biomedicina Dr. Jacinto Convit",
+   "monto": 1339223312,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0540002000",
+     "partida": "407.01.03.02",
+     "monto": 1339223312,
+     "pagina": 1780
+    }
+   ],
+   "porcentaje_del_organo": 0.0015514778789691517
+  },
+  {
+   "codigo": "A0957",
+   "tipo": "Ente descentralizado",
+   "nombre": "Servicio Autónomo Centro Amazónico de Investigación y Control de Enfermedades Tropicales - Simón Bolívar (CAICET)",
+   "monto": 1258256215,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0549999000",
+     "partida": "407.01.03.02",
+     "monto": 533750000,
+     "pagina": 1744
+    },
+    {
+     "proyecto_o_accion": "0540002000",
+     "partida": "407.01.03.02",
+     "monto": 724506215,
+     "pagina": 1780
+    }
+   ],
+   "porcentaje_del_organo": 0.0014576782424229134
+  },
+  {
+   "codigo": "A0871",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fundación Centro Científico Nacional del Ozono",
+   "monto": 968913874,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0540002000",
+     "partida": "407.01.03.02",
+     "monto": 968913874,
+     "pagina": 1780
+    }
+   ],
+   "porcentaje_del_organo": 0.0011224778038640534
+  },
+  {
+   "codigo": "A0818",
+   "tipo": "Ente descentralizado",
+   "nombre": "Sociedad Civil para el Control de Enfermedades Endémicas y Asistencia al Indígena, Estado Bolívar (CENASAI BOLÍVAR)",
+   "monto": 757137853,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0549999000",
+     "partida": "407.01.03.02",
+     "monto": 90000000,
+     "pagina": 1744
+    },
+    {
+     "proyecto_o_accion": "0540002000",
+     "partida": "407.01.03.02",
+     "monto": 667137853,
+     "pagina": 1780
+    }
+   ],
+   "porcentaje_del_organo": 0.0008771372330021816
+  }
+ ]
+}
