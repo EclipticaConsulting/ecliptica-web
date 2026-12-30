@@ -34,6 +34,10 @@ const gasto = [min, suma(organos.map(valor)) - min, p498].map(v => Math.round(v 
 comprobar('Porcentajes del gasto suman 100 % (en décimas)', suma(gasto), 1000);
 
 const S = JSON.parse(leer('situado.json')), tasa = JSON.parse(leer('tasa.json'));
+// La ley fija cuántos ministerios coordinan estas dos vicepresidencias (Título II, Tomo II, 084-1 y 087-1)
+const enVice = v => organos.filter(f => f[col('tipo')] === 'Ministerio' && f[col('vicepresidencia')] === v).length;
+comprobar('Ministerios de Socialismo Social y Territorial', enVice('Vicepresidencia Sectorial del Socialismo Social y Territorial'), 9);
+comprobar('Ministerios de Economía', enVice('Vicepresidencia Sectorial de Economía'), 8);
 comprobar('Situado = 20 % de los ingresos ordinarios', S.estadal_bs + S.municipal_bs, Math.floor(R.ordinarios.bs / 5));
 comprobar('Situado por estado = estadal', suma(S.estados.map(x => x.monto_bs)), S.estadal_bs);
 comprobar('Tasa igual a la de los datos', tasa.bs_por_usd, P.recursos_republica.tipo_de_cambio_referencia.bs_por_usd);
