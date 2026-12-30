@@ -90,12 +90,17 @@ html { scroll-padding-top: calc(var(--cabecera) + var(--barra)); }
 #situado dd { margin: 0; font-size: .9375rem; color: var(--gris-suave); }
 #situado dd.cifra { margin: 4px 0; font-size: clamp(1.7rem, 3.4vw, 3rem); color: var(--amarillo); }
 .mapa { margin: 0; }
-.mapa .chip { width: fit-content; margin-bottom: 12px; }
+.escala { display: flex; align-items: center; gap: 10px; margin-bottom: 12px; font: 400 .75rem/1.4 var(--mono); }
+.escala i { flex: 0 1 120px; height: 10px; background: linear-gradient(90deg, rgb(42 235 206 / .12), var(--turquesa)); border: 1px solid var(--turquesa); }
+.por-estado { margin-top: 24px; }
+.por-estado summary { width: fit-content; padding: 8px 0; color: var(--turquesa); font-weight: 600; cursor: pointer; }
+#situado .por-estado dl { max-height: 240px; margin: 6px 0 0; overflow-y: auto; }
+#situado .por-estado dl div { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 16px; margin: 0; padding: 4px 8px 4px 0; border-bottom: 1px solid var(--gris-linea); font-size: .9375rem; }
+#situado .por-estado dd { font: 400 .8125rem/1.8 var(--mono); }
 #mapa svg { width: 100%; max-height: calc(100svh - 330px); min-height: 280px; }
-#mapa path { fill: rgb(242 242 242 / .12); stroke: var(--turquesa); stroke-width: 1.5; stroke-linejoin: round; vector-effect: non-scaling-stroke; transition: fill var(--suave); }
-#mapa path:hover { fill: rgb(242 242 242 / .34); }
-#mapa .reclamacion { fill: var(--amarillo); stroke: var(--amarillo); }
-#mapa .reclamacion:hover { fill: var(--amarillo); }
+#mapa path { fill: rgb(242 242 242 / .12); stroke: var(--gris); stroke-width: 1; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
+#mapa path:hover { stroke-width: 3; }
+#mapa .reclamacion { stroke: var(--amarillo); stroke-width: 2.5; }
 .mapa figcaption { margin-top: 12px !important; }
 
 #metodo .columnas .boton { margin-top: 20px; }

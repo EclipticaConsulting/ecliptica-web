@@ -35,6 +35,7 @@ comprobar('Porcentajes del gasto suman 100 % (en décimas)', suma(gasto), 1000);
 
 const S = JSON.parse(leer('situado.json')), tasa = JSON.parse(leer('tasa.json'));
 comprobar('Situado = 20 % de los ingresos ordinarios', S.estadal_bs + S.municipal_bs, Math.floor(R.ordinarios.bs / 5));
+comprobar('Situado por estado = estadal', suma(S.estados.map(x => x.monto_bs)), S.estadal_bs);
 comprobar('Tasa igual a la de los datos', tasa.bs_por_usd, P.recursos_republica.tipo_de_cambio_referencia.bs_por_usd);
 for (const o of P.organos) {
   let d; try { d = JSON.parse(leer(o.archivo)); } catch { continue; }

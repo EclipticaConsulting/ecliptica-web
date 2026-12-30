@@ -250,8 +250,11 @@
     $('#titulo-organos').replaceChildren(`${mayor.nombre} concentra el ${pct(mayor.valor / total)} del presupuesto`, el('span', 'punto', '.'));
   }
 
-  // Mapa: proyección plana corregida por la latitud media. Sin montos por estado
-  function mapa(geo) {
+  // Mapa: proyección plana corregida por la latitud media. Más turquesa, más situado
+  function mapa(geo, S) {
+    const montos = S.estados.map(x => x.monto_bs), min = Math.min(...montos), max = Math.max(...montos);
+    if (suma(montos) !== S.estadal_bs) throw new Error('El situado por estado no suma el estadal');
+    const orden = [...S.estados].sort((a, b) => b.monto_bs - a.monto_bs);
     const NS = 'http://www.w3.org/2000/svg', svg = document.createElementNS(NS, 'svg'), caja = $('#mapa');
     const poligonos = f => f.geometry.type === 'Polygon' ? [f.geometry.coordinates] : f.geometry.coordinates;
     const puntos = geo.features.flatMap(f => poligonos(f).flat(2));
@@ -260,12 +263,16 @@
     const px = p => [(p[0] - x0) * k * e, (y1 - p[1]) * e];
     svg.setAttribute('viewBox', `-3 -3 ${(x1 - x0) * k * e + 6} ${(y1 - y0) * e + 6}`);
     svg.setAttribute('role', 'img');
-    svg.setAttribute('aria-label', 'Mapa de Venezuela por estados, sin montos. El Esequibo aparece como zona en reclamación.');
+    svg.setAttribute('aria-label', 'Mapa de Venezuela con el situado de cada estado. Los montos están en la lista por entidad.');
     geo.features.forEach(f => {
-      const c = document.createElementNS(NS, 'path'), nombre = f.properties.nombre + (f.properties.reclamacion ? ', zona en reclamación' : '');
+      const c = document.createElementNS(NS, 'path'), dato = S.estados.find(x => x.nombre === (f.properties.reclamacion ? 'Guayana Esequiba' : f.properties.nombre));
+      const nombre = f.properties.reclamacion ? `${dato.nombre}, zona en reclamación` : f.properties.nombre;
+      if (dato) c.style.fill = `rgb(42 235 206 / ${(.12 + .88 * (dato.monto_bs - min) / (max - min || 1)).toFixed(3)})`;
       c.setAttribute('d', poligonos(f).flat().map(a => 'M' + a.map(p => px(p).map(n => n.toFixed(1)).join(' ')).join('L') + 'Z').join(''));
       if (f.properties.reclamacion) c.setAttribute('class', 'reclamacion');
-      const ver = ev => verGlobo(ev, nombre);
+      const ver = ev => dato
+        ? verGlobo(ev, nombre, dinero(dato.monto_bs), `${pct(dato.monto_bs / S.estadal_bs)} del situado estadal · Tomo I, p.\u00a0${dato.pagina}`)
+        : verGlobo(ev, nombre, null, 'Sin asignación en el situado');
       c.addEventListener('pointermove', ver);
       c.addEventListener('pointerdown', ver);
       c.addEventListener('pointerleave', ev => { if (ev.pointerType === 'mouse') quitarGlobo(); });
@@ -273,6 +280,17 @@
     });
     document.addEventListener('pointerdown', ev => { if (!caja.contains(ev.target)) quitarGlobo(); });
     caja.append(svg);
+    $('#estados-titulo').textContent = `Ver el situado de las ${S.estados.length} entidades`;
+    alCambiar.push(() => {
+      $('#escala-min').textContent = dinero(min);
+      $('#escala-max').textContent = dinero(max);
+      $('#estados').replaceChildren(...orden.map(x => {
+        const d = el('div');
+        el('dt', '', x.nombre, d);
+        el('dd', '', `${dinero(x.monto_bs)} · ${pct(x.monto_bs / S.estadal_bs)}`, d);
+        return d;
+      }));
+    });
   }
 
   async function iniciar() {
@@ -330,7 +348,7 @@
       return d;
     })));
     $('#fuente-situado').textContent = `Fuente: ${S.fuente}. Juntos equivalen al ${num((S.estadal_bs + S.municipal_bs) / R.ordinarios * 100)}\u00a0% de los ingresos ordinarios.`;
-    mapa(geo);
+    mapa(geo, S);
 
     $('#tasa').textContent = `Tasa ${tasa.fuente} del ${fecha}, solo de referencia: Bs\u00a0${num(tasa.bs_por_usd, 4)} por dólar.`;
 
