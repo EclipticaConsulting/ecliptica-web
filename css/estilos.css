@@ -121,17 +121,14 @@ button[data-efecto]::after { display: flex; align-items: center; justify-content
 .situado { display: flex; flex-wrap: wrap; gap: 4px clamp(20px, 3vw, 48px); margin: 10px 0 0; }
 .situado dt { font: 400 .8125rem/1.5 var(--mono); color: var(--gris-suave); }
 .situado dd { margin: 0; font: 700 clamp(1.5rem, 2.8vw, 2.5rem)/1.1 var(--titulares); letter-spacing: -.03em; color: var(--amarillo); white-space: nowrap; }
-.mapa-inicio { position: relative; flex: 1; min-height: 0; margin: 14px 0; }
-.mapa-inicio svg { position: absolute; inset: 0; width: 100%; height: 100%; }
-.ficha-mapa { background: var(--gris); color: var(--azul); }
-.ficha-mapa :is(.etiqueta, .situado dt) { color: var(--azul-suave); }
-.ficha-mapa :is(.situado dd, .ir) { color: var(--azul); }
-.ficha-mapa :focus-visible { outline-color: var(--azul); }
+/* Solo el mapa va sobre fondo claro, para que el azul marino de los montos mayores se distinga */
+.mapa-inicio { position: relative; flex: 1; min-height: 0; margin: 14px 0; background: var(--gris); color: var(--azul); }
+.mapa-inicio svg { position: absolute; inset: 12px; width: calc(100% - 24px); height: calc(100% - 24px); }
 .mapa-inicio path { fill: rgb(26 23 81 / .1); opacity: .85; stroke: var(--gris); stroke-width: 1; stroke-linejoin: round; vector-effect: non-scaling-stroke; transition: opacity var(--suave); }
 .mapa-inicio .reclamacion { stroke: var(--azul); stroke-width: 1.5; stroke-dasharray: 5 4; }
 .vista:is(:hover, :focus-visible) path { opacity: 1; }
 .vista path:hover { stroke: var(--amarillo); stroke-width: 3; }
-.vista .globo { background: var(--azul); color: var(--gris); }
+.vista .globo { background: var(--azul); color: var(--gris); outline: 1px solid var(--turquesa); }
 .vista h3 { font-size: clamp(1.125rem, 1.6vw, 1.5rem); }
 .ir { display: none; margin-top: 8px; font-weight: 600; color: var(--turquesa); }
 .vista .globo { z-index: 1; transition: opacity 160ms ease; }
