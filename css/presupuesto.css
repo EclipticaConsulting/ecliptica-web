@@ -6,11 +6,6 @@ html { scroll-padding-top: calc(var(--cabecera) + var(--barra)); }
 
 /* Migas e interruptor de moneda, siempre a la vista */
 .barra-pagina { position: sticky; top: var(--cabecera); z-index: 15; display: flex; align-items: center; justify-content: space-between; gap: 12px; height: var(--barra); padding: 0 var(--margen-der) 0 var(--margen); background: var(--azul); border-bottom: 1px solid var(--gris-linea); }
-.migas { min-width: 0; overflow: hidden; }
-.migas ol { display: flex; font: 400 .8125rem/1.4 var(--mono); white-space: nowrap; }
-.migas li + li::before { content: "/"; margin: 0 .6em; color: var(--gris-suave); }
-.migas a { text-decoration: none; color: var(--gris-suave); }
-.migas a:hover { color: var(--turquesa); }
 .interruptor { display: flex; flex: none; border: 1px solid var(--turquesa); }
 .presupuesto :is(.interruptor, .agrupar) button { min-width: 48px; height: 36px; padding: 0 12px; background: none; border: 0; font: 400 .875rem/1 var(--mono); color: var(--turquesa); cursor: pointer; transition: background-color var(--suave), color var(--suave); }
 .presupuesto :is(.interruptor, .agrupar) button[aria-pressed="true"] { background: var(--amarillo); color: var(--azul); }
@@ -166,8 +161,6 @@ button.fila:focus-visible { outline-offset: -3px; }
 #metodo li + li { margin-top: 12px; }
 
 @media (max-width: 819px) {
-  .migas ol { font-size: .6875rem; }
-  .migas li + li::before { margin: 0 .35em; }
   .presupuesto .interruptor button { min-width: 44px; padding: 0 8px; }
   .tramos { height: 28px; }
   .leyenda { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }

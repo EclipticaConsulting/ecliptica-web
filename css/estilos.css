@@ -140,6 +140,7 @@ button[data-efecto]::after { display: flex; align-items: center; justify-content
 .cifra-nota { margin-top: 6px; font: 400 .8125rem/1.5 var(--mono); }
 .conclusion { margin-top: 18px; }
 .fuente { margin-top: 18px; padding-top: 14px; border-top: 1px solid var(--gris-linea); font-size: .875rem; line-height: 1.5; color: var(--gris-suave); }
+.abrir { margin-top: 12px; font-size: .875rem; }
 .fuente a { color: var(--turquesa); text-underline-offset: 3px; }
 
 /* Escritorio: la escena queda fija mientras el scroll pasa las piezas */
@@ -219,6 +220,36 @@ button[data-efecto]::after { display: flex; align-items: center; justify-content
 .persona p { margin-top: 8px; font: 400 .875rem/1.5 var(--mono); color: var(--amarillo); }
 .retrato { flex: none; display: grid; place-items: center; width: clamp(76px, 8vw, 112px); aspect-ratio: 1; background: var(--turquesa); color: var(--azul); font: 700 clamp(1.5rem, 2.6vw, 2.25rem)/1 var(--titulares); }
 
+/* Migas */
+.migas { min-width: 0; overflow: hidden; }
+.migas ol { display: flex; font: 400 .8125rem/1.4 var(--mono); white-space: nowrap; }
+.migas li + li::before { content: "/"; margin: 0 .6em; color: var(--gris-suave); }
+.migas a { text-decoration: none; color: var(--gris-suave); }
+.migas a:hover { color: var(--turquesa); }
+
+/* Datos, países y estudios globales: lista de estudios */
+:is(.listado, .estudio) { min-height: calc(100svh - var(--cabecera) - 150px); padding-top: 40px; }
+:is(.listado, .estudio) h1 { margin-top: clamp(24px, 4vh, 48px); font-size: clamp(2.2rem, 5vw, 4.5rem); }
+.listado .bajada { margin-top: 16px; }
+.estudios { margin-top: clamp(28px, 5vh, 56px); border-bottom: 1px solid var(--gris-linea); }
+.estudios li { border-top: 1px solid var(--gris-linea); }
+.estudios li > * { display: grid; grid-template-columns: minmax(130px, 1fr) minmax(0, 4fr) auto; align-items: center; gap: 6px clamp(16px, 3vw, 48px); padding: clamp(20px, 3.4vh, 34px) 0; text-decoration: none; }
+.estudios h2 { font-size: clamp(1.35rem, 2.4vw, 2.1rem); transition: color var(--suave); }
+.estudios :is(.etiqueta, .flecha, .chip) { grid-row: 1 / 3; }
+.estudios h2, .estudios p:not(.etiqueta) { grid-column: 2; }
+.estudios p:not(.etiqueta) { color: var(--gris-suave); }
+.estudios :is(.flecha, .chip) { grid-column: 3; }
+.flecha { font: 700 1.75rem/1 var(--titulares); color: var(--turquesa); transition: transform var(--suave), color var(--suave); }
+.estudios a:is(:hover, :focus-visible) :is(h2, .flecha) { color: var(--amarillo); }
+.estudios a:is(:hover, :focus-visible) .flecha { transform: translateX(6px); }
+.pendiente h2 { color: var(--gris-suave); }
+
+/* Página de un estudio */
+.estudio .unidad { margin-top: 8px; color: var(--gris-suave); }
+.estudio .grafico { height: clamp(300px, 52vh, 560px); margin-top: 28px; }
+.estudio .info { display: grid; grid-template-columns: auto minmax(0, 40em); gap: 20px clamp(28px, 5vw, 80px); margin: 32px 0; }
+.estudio .conclusion { margin-top: 0; font-size: 1.125rem; }
+
 /* Páginas en preparación */
 .preparacion { min-height: calc(100svh - var(--cabecera) - 150px); display: flex; flex-direction: column; justify-content: center; align-items: flex-start; gap: 24px; }
 .preparacion h1 { font-size: clamp(2.4rem, 7vw, 6rem); }
@@ -255,6 +286,14 @@ button[data-efecto]::after { display: flex; align-items: center; justify-content
   .portada .boton { padding: 10px clamp(8px, 2.6vw, 16px); }
   .columnas, .marcos { grid-template-columns: 1fr; }
   .pasos { grid-template-columns: 1fr; }
+  .migas ol { font-size: .6875rem; }
+  .migas li + li::before { margin: 0 .35em; }
+  .barra-pagina .migas li:first-child, .barra-pagina .migas li:nth-child(2)::before { display: none; } /* cabe junto a la moneda */
+  .estudios li > * { grid-template-columns: minmax(0, 1fr) auto; }
+  .estudios .etiqueta, .estudios h2, .estudios p:not(.etiqueta) { grid-column: 1; grid-row: auto; }
+  .estudios .flecha { grid-column: 2; grid-row: 1 / 4; }
+  .estudios .chip { grid-column: 1; grid-row: auto; justify-self: start; margin-top: 6px; }
+  .estudio .info { grid-template-columns: 1fr; }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
