@@ -7,7 +7,8 @@
 
   // Formato: punto de miles y coma decimal
   const num = (n, dec = 0) => n.toLocaleString('de-DE', { minimumFractionDigits: dec, maximumFractionDigits: dec });
-  const pct = p => num(p * 100, p > 0 && p < .001 ? 2 : 1) + '\u00a0%';
+  // Un monto real nunca se muestra como "0,00 %"
+  const pct = p => p > 0 && p < .00005 ? 'menos de 0,01\u00a0%' : num(p * 100, p > 0 && p < .001 ? 2 : 1) + '\u00a0%';
   // `corto`: en bolívares, billones (10^12) si llega; si no, el monto completo
   function dinero(bs, corto) {
     if (moneda === 'bs') return 'Bs\u00a0' + (corto && bs >= 1e12 ? num(bs / 1e12, 2) + '\u00a0billones' : num(bs));
@@ -167,10 +168,12 @@
       cuadricular(porVice(), 0, 0, w, h).forEach(g => {
         const alto = g.w > 90 && g.h > 60 ? 24 : 0;
         if (alto) {
-          const t = el('p', 'grupo', `${g.nombre} · ${pct(g.valor / total)}`, caja);
+          const t = el('p', 'grupo', null, caja);
+          el('span', '', g.nombre, t); // si no cabe, se recorta el nombre, nunca la cifra
+          el('span', '', `\u00a0· ${pct(g.valor / total)}`, t);
           t.style.cssText = `left:${g.x}px;top:${g.y}px;width:${g.w - 8}px`;
         }
-        cuadricular(g.hijos, g.x, g.y + alto, g.w - 4, g.h - alto - 4).forEach(r => ponerCelda(r, caja, g.nombre));
+        cuadricular(g.hijos, g.x, g.y + alto, g.w - 4, g.h - alto - 4).forEach(r => ponerCelda(r, caja, `${g.nombre} (${pct(g.valor / total)})`));
       });
     }
     function enLista(lista) {
@@ -203,7 +206,7 @@
       $('.agrupar').hidden = !!zoom;
       if (zoom) {
         estado.textContent = `${zoom.nombre}: ${dinero(zoom.total)}. ` + (zoom.items.length
-          ? `Sus ${zoom.items.length} proyectos y acciones centralizadas suman el 100\u00a0%. En turquesa, los proyectos; en gris, las acciones.` + (zoom.receptor ? ` Principal receptor de transferencias: ${zoom.receptor.nombre}, con ${dinero(zoom.receptor.monto)} (${pct(zoom.receptor.monto / zoom.total)}).` : '')
+          ? `Sus ${zoom.items.length} proyectos y acciones centralizadas suman el ${num(suma(zoom.items.map(x => x.valor)) / zoom.total * 100)}\u00a0%. En turquesa, los proyectos; en gris, las acciones.` + (zoom.receptor ? ` Principal receptor de transferencias: ${zoom.receptor.nombre}, con ${dinero(zoom.receptor.monto)} (${pct(zoom.receptor.monto / zoom.total)}).` : '')
           : '');
         if (!zoom.items.length) { el('p', 'proximamente', zoom.aviso, caja); return; }
       } else estado.textContent = 'En turquesa, los ministerios; en gris, los órganos no ministeriales. ' + (estrecho.matches ? 'Toca un órgano para ver su desglose.' : 'Pasa el puntero para ver el monto. Haz clic para ver el desglose.');
@@ -286,6 +289,7 @@
     });
 
     // Ingresos
+    if (Math.round((R.islr_petrolero + R.extraordinarios_petroleros) / total * 10) !== 4) throw new Error('El titular "Cuatro de cada diez" ya no corresponde a los datos');
     const C = { amarillo: 'var(--amarillo)', turquesa: 'var(--turquesa)', medio: 'rgb(242 242 242 / .5)', gris: 'var(--gris)' };
     reparto($('#barra-ingresos'), [
       { nombre: 'Petróleo', valor: R.islr_petrolero + R.extraordinarios_petroleros, color: C.amarillo,
@@ -301,7 +305,7 @@
 
     // Gasto
     const organos = leerCSV(csv).filter(o => o.tipo !== 'Entidad federal');
-    const p498 = P.partidas_nacionales.find(p => p.codigo === '498');
+    const p498 = P.partidas_nacionales.find(p => p.codigo === '498'), partida = p498.codigo.replace(/^4/, '4.');
     const ministerios = organos.filter(o => o.tipo === 'Ministerio'), otros = organos.filter(o => o.tipo !== 'Ministerio');
     const deLista = (lista, nombre, color) => {
       const o = lista.map(x => [breve(x.nombre), Number(x.total_bs)]).sort((a, b) => b[1] - a[1]), valor = suma(o.map(x => x[1]));
@@ -310,11 +314,11 @@
     reparto($('#barra-gasto'), [
       deLista(ministerios, 'ministerios', C.turquesa),
       deLista(otros, 'órganos no ministeriales', C.gris),
-      { nombre: `Partida 4.98, ${p498.nombre}`, valor: p498.monto, color: C.amarillo, nota: 'El Resumen Nacional la incluye en el total, pero no está asignada a ningún órgano.', detalle: [[p498.nombre, p498.monto]] },
+      { nombre: `Partida ${partida}, ${p498.nombre}`, valor: p498.monto, color: C.amarillo, nota: 'El Resumen Nacional la incluye en el total, pero no está asignada a ningún órgano.', detalle: [[p498.nombre, p498.monto]] },
     ], total);
-    const F = P.fuente_total;
-    $('#fuente-gasto').textContent = `Fuente: ${P.documento}, ${F.tomo}, p. ${F.pagina} (${F.seccion}), y Tomos I y II para cada órgano.`;
-    $('#fuente-organos').textContent = `Los ${organos.length} órganos más la partida 4.98 suman el total; esa partida no aparece en este gráfico.`;
+    const F = P.fuente_total, tomos = [...new Set(organos.map(o => o.tomo.replace('Tomo ', '')))].sort();
+    $('#fuente-gasto').textContent = `Fuente: ${P.documento}, ${F.tomo}, p. ${F.pagina} (${F.seccion}), y ${tomos.length > 1 ? 'Tomos' : 'Tomo'} ${tomos.join(' y ')} para cada órgano.`;
+    $('#fuente-organos').textContent = `Los ${organos.length} órganos más la partida ${partida} suman el total; esa partida no aparece en este gráfico.`;
     mosaico(organos, total);
 
     // Situado

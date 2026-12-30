@@ -56,7 +56,9 @@ html { scroll-padding-top: calc(var(--cabecera) + var(--barra)); }
 .mosaico:not(.lista) .nombre { display: -webkit-box; -webkit-box-orient: vertical; overflow: hidden; flex: none; max-width: calc(100% - 14px); margin: 7px 7px 0; font-weight: 600; font-size: .8125rem; hyphens: auto; overflow-wrap: anywhere; line-height: 17px; }
 .mosaico:not(.lista) .valor { display: block; flex: none; margin: 2px 7px 0; font: 400 .75rem/17px var(--mono); white-space: nowrap; }
 .mosaico .grupo { font: 400 .75rem/22px var(--mono); }
-.mosaico:not(.lista) .grupo { position: absolute; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+.mosaico:not(.lista) .grupo { position: absolute; display: flex; white-space: nowrap; }
+.mosaico:not(.lista) .grupo span:first-child { min-width: 0; overflow: hidden; text-overflow: ellipsis; }
+.mosaico:not(.lista) .grupo span:last-child { flex: none; }
 .proximamente { display: grid; place-content: center; height: 100%; border: 1px solid var(--gris-linea); font: 700 clamp(1.5rem, 3vw, 2.5rem)/1.2 var(--titulares); text-align: center; }
 
 /* Mosaico en móvil: lista de barras */
