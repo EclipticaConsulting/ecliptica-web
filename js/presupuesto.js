@@ -126,7 +126,7 @@
     return salida;
   }
 
-  function mosaico(organos, entidades, total) {
+  function mosaico(organos, total) {
     const caja = $('#mosaico'), estado = $('#estado-organos'), volver = $('.volver'), botones = [...document.querySelectorAll('.agrupar button')];
     const SIN = 'Sin vicepresidencia asignada', PRIMEROS = 10, RECEPTORES = 12;
     const detalle = $('#detalle'), cabecera = $('#cabecera-organos'), pestanas = [...document.querySelectorAll('.pestanas button')], cargados = new Map();
@@ -136,25 +136,13 @@
       nombre: breve(o.nombre), completo: o.nombre, valor: Number(o.total_bs), codigo: o.codigo, clase: o.tipo === 'Ministerio' ? '' : 'no-ministerio',
       viceCompleta: o.vicepresidencia || SIN, vice: o.vicepresidencia ? breveVice(o.vicepresidencia) : SIN, nota: `${o.tomo}, p. ${o.pagina_total}`,
     }));
-    // Entidades con presupuesto propio: se pueden abrir, pero nunca entran en el treemap ni en el total
-    const aparte = $('#aparte');
-    entidades.forEach(o => {
-      const nombre = o.nombre.replace(' De ', ' de '), i = { nombre, completo: nombre, valor: Number(o.total_bs), codigo: o.codigo, viceCompleta: 'Entidad federal', aparte: true };
-      const b = el('button', '', null, $('#entidades'));
-      b.type = 'button';
-      b.dataset.codigo = o.codigo;
-      el('span', '', nombre, b);
-      const monto = el('span', 'monto', '', b);
-      b.addEventListener('click', () => abrir(i));
-      alCambiar.push(() => { monto.textContent = dinero(i.valor, true); });
-    });
     const porVice = () => {
       const g = new Map();
       items.forEach(i => g.set(i.vice, [...(g.get(i.vice) || []), i]));
       return [...g].map(([nombre, hijos]) => ({ nombre, hijos, valor: suma(hijos.map(h => h.valor)) })).sort((a, b) => b.valor - a.valor);
     };
     const base = () => zoom ? zoom.total : total;
-    const de = () => zoom ? (zoom.aparte ? 'de la entidad' : 'del órgano') : 'del presupuesto';
+    const de = () => zoom ? 'del órgano' : 'del presupuesto';
 
     function celda(i, padre) {
       const b = el(i.codigo ? 'button' : 'div', 'celda ' + (i.clase || ''), null, padre);
@@ -236,7 +224,7 @@
       caja.classList.toggle('lista', estrecho.matches);
       caja.replaceChildren();
       detalle.hidden = !zoom;
-      cabecera.hidden = $('#fuente-mosaico').hidden = aparte.hidden = !!zoom;
+      cabecera.hidden = $('#fuente-mosaico').hidden = !!zoom;
       $('#fuente-detalle').hidden = !zoom || !$('#fuente-detalle').textContent;
       if (zoom) caja.setAttribute('role', 'tabpanel'); else { caja.removeAttribute('role'); caja.removeAttribute('aria-labelledby'); }
       if (!zoom) {
@@ -244,14 +232,14 @@
         (estrecho.matches ? enLista : enMosaico)(items);
         return;
       }
-      $('#detalle-datos').textContent = `${dinero(zoom.total)} · ${zoom.aparte ? 'Aparte del total nacional' : `${pct(zoom.total / total)} del presupuesto nacional`} · ${zoom.vice}`;
+      $('#detalle-datos').textContent = `${dinero(zoom.total)} · ${pct(zoom.total / total)} del presupuesto nacional · ${zoom.vice}`;
       $('.pestanas').hidden = !zoom.vistas;
       pestanas.forEach(p => { const si = p.dataset.vista === vista; p.setAttribute('aria-selected', si); p.tabIndex = si ? 0 : -1; if (si) caja.setAttribute('aria-labelledby', p.id); });
       const v = zoom.vistas?.[vista];
       estado.textContent = v ? v.leyenda() : '';
       if (!v || !v.items.length) {
         const p = el('div', 'proximamente', null, caja);
-        el('p', '', v ? `${zoom.aparte ? 'Esta entidad' : 'Este órgano'} no transfiere a instituciones con nombre` : zoom.aviso, p);
+        el('p', '', v ? 'Este órgano no transfiere a instituciones con nombre' : zoom.aviso, p);
         return;
       }
       (estrecho.matches ? enLista : enMosaico)(v.items);
@@ -315,7 +303,7 @@
         } catch (e) { console.error('No se pudo cargar el desglose', e); aviso = 'No se pudo cargar el desglose. Vuelve a intentarlo.'; }
       }
       if (turno !== pedido) return;
-      zoom = { codigo: i.codigo, total: i.valor, vice: i.viceCompleta, aparte: i.aparte, vistas, aviso };
+      zoom = { codigo: i.codigo, total: i.valor, vice: i.viceCompleta, vistas, aviso };
       vista = 'proyectos';
       $('#miga-organo').textContent = i.nombre;
       $('#detalle-nombre').textContent = i.completo;
@@ -339,7 +327,7 @@
     const cerrar = () => {
       const codigo = zoom.codigo;
       zoom = null; pedido++; pintar();
-      document.querySelector(`#organos [data-codigo="${codigo}"]`)?.focus({ preventScroll: !estrecho.matches });
+      caja.querySelector(`[data-codigo="${codigo}"]`)?.focus({ preventScroll: !estrecho.matches });
     };
     volver.addEventListener('click', cerrar);
     addEventListener('keydown', e => { if (e.key === 'Escape' && zoom && document.activeElement.closest('#organos')) cerrar(); });
@@ -429,7 +417,7 @@
     $('#fuente-ingresos').textContent = `Fuente: ${recursos.documento}, pp. ${recursos.paginas.join('-')}.`;
 
     // Gasto
-    const filas = leerCSV(csv), organos = filas.filter(o => o.tipo !== 'Entidad federal'), entidades = filas.filter(o => o.tipo === 'Entidad federal');
+    const organos = leerCSV(csv).filter(o => o.tipo !== 'Entidad federal');
     const p498 = P.partidas_nacionales.find(p => p.codigo === '498'), partida = p498.codigo.replace(/^4/, '4.');
     const ministerios = organos.filter(o => o.tipo === 'Ministerio'), otros = organos.filter(o => o.tipo !== 'Ministerio');
     const deLista = (lista, nombre, color) => {
@@ -446,7 +434,7 @@
     const F = P.fuente_total, tomos = [...new Set(organos.map(o => o.tomo.replace('Tomo ', '')))].sort();
     $('#fuente-gasto').textContent = `Fuente: ${P.documento}, ${F.tomo}, p. ${F.pagina} (${F.seccion}), y ${tomos.length > 1 ? 'Tomos' : 'Tomo'} ${tomos.join(' y ')} para cada órgano.`;
     $('#fuente-organos').textContent = `Los ${organos.length} órganos más la partida ${partida} suman el total; esa partida no aparece en este gráfico.`;
-    mosaico(organos, entidades, total);
+    mosaico(organos, total);
 
     // Situado
     alCambiar.push(() => $('#situado-cifras').replaceChildren(...[['Situado estadal', S.estadal_bs], ['Situado municipal', S.municipal_bs]].map(([n, v]) => {
