@@ -1,0 +1,826 @@
+{
+ "documento": "Ley de Presupuesto 2027, Título II: Presupuestos de recursos y egresos de la República, Tomo I",
+ "articulo": 43,
+ "paginas": [
+  2,
+  6
+ ],
+ "moneda": "VES",
+ "unidad": "bolívares",
+ "tipo_de_cambio_referencia": {
+  "bs_por_usd": 950.0484,
+  "fecha_valor": "2026-12-29",
+  "fuente": "Tipo de cambio oficial del BCV, fecha valor martes 29 de diciembre de 2026 (publicado por Finanzas Digital)",
+  "nota": "Conversión solo de referencia: la ley está en bolívares y no fija un tipo de cambio."
+ },
+ "resumen": {
+  "total_recursos": {
+   "bs": 25975092887141,
+   "usd": 27340810096.77,
+   "porcentaje": 1.0
+  },
+  "ingresos_corrientes": {
+   "bs": 20697391940641,
+   "usd": 21785618438.64,
+   "porcentaje": 0.7968168595419063
+  },
+  "ordinarios": {
+   "bs": 12759967705787,
+   "usd": 13430860686.45,
+   "porcentaje": 0.49123857848084296
+  },
+  "ordinarios_petroleros": {
+   "bs": 3182136303500,
+   "usd": 3349446516.09,
+   "porcentaje": 0.12250721555938382
+  },
+  "ordinarios_no_petroleros": {
+   "bs": 9577831402287,
+   "usd": 10081414170.36,
+   "porcentaje": 0.36873136292145914
+  },
+  "iva": {
+   "bs": 5465044474185,
+   "usd": 5752385324.98,
+   "porcentaje": 0.2103955700150923
+  },
+  "islr_petrolero": {
+   "bs": 3182136303500,
+   "usd": 3349446516.09,
+   "porcentaje": 0.12250721555938382
+  },
+  "islr_otras_actividades": {
+   "bs": 1992251167900,
+   "usd": 2096999655.91,
+   "porcentaje": 0.0766985194838809
+  },
+  "importacion": {
+   "bs": 1278208688462,
+   "usd": 1345414284.64,
+   "porcentaje": 0.04920901318873738
+  },
+  "extraordinarios": {
+   "bs": 7937424234854,
+   "usd": 8354757752.19,
+   "porcentaje": 0.30557828106106333
+  },
+  "extraordinarios_tributarios": {
+   "bs": 346643753036,
+   "usd": 364869571.95,
+   "porcentaje": 0.013345236320891326
+  },
+  "extraordinarios_petroleros": {
+   "bs": 7468406518100,
+   "usd": 7861080044.03,
+   "porcentaje": 0.28752184065517794
+  },
+  "extraordinarios_mineros": {
+   "bs": 122373963718,
+   "usd": 128808136.21,
+   "porcentaje": 0.004711204084994105
+  },
+  "endeudamiento": {
+   "bs": 5277700946500,
+   "usd": 5555191658.13,
+   "porcentaje": 0.2031831404580937
+  },
+  "endeudamiento_proyectos": {
+   "bs": 4194955946500,
+   "usd": 4415518142.55,
+   "porcentaje": 0.16149917017531507
+  },
+  "endeudamiento_servicio_deuda": {
+   "bs": 532745000000,
+   "usd": 560755641.5,
+   "porcentaje": 0.02050984003463318
+  },
+  "endeudamiento_gestion_fiscal": {
+   "bs": 550000000000,
+   "usd": 578917874.08,
+   "porcentaje": 0.02117413024814545
+  },
+  "petroleros_total": {
+   "bs": 10650542821600,
+   "usd": 11210526560.12,
+   "porcentaje": 0.41002905621456176
+  }
+ },
+ "verificacion": {
+  "recursos_igual_egresos": true,
+  "total_egresos_articulo_44": 25975092887141,
+  "suma_corrientes_mas_fuentes": 25975092887141,
+  "columnas_distribucion_general": "Ordinarios = ingresos corrientes ordinarios; Otras fuentes = ingresos extraordinarios; Proyectos por endeudamiento, Deuda pública y Gestión fiscal = las tres partes de la Ley de Endeudamiento. Las cinco coinciden con el Resumen Nacional (Distribución General, Tomo I, p. 20).",
+  "articulo_45": "Los 52 órganos y las rectificaciones (Bs 127.599.677.058) del artículo 45 (pp. 8-10) coinciden con los totales de la Distribución General."
+ },
+ "supuestos_macroeconomicos": "Ni el Título II ni los Títulos III y la Distribución General traen tipo de cambio, inflación, precio del petróleo ni PIB.",
+ "recursos": [
+  {
+   "concepto": "A. INGRESOS CORRIENTES",
+   "monto": 20697391940641,
+   "pagina": 2,
+   "nivel": 1,
+   "monto_usd": 21785618438.64
+  },
+  {
+   "concepto": "A.1. INGRESOS CORRIENTES ORDINARIOS",
+   "monto": 12759967705787,
+   "pagina": 2,
+   "nivel": 2,
+   "monto_usd": 13430860686.45
+  },
+  {
+   "concepto": "1. PETROLEROS",
+   "monto": 3182136303500,
+   "pagina": 2,
+   "nivel": 3,
+   "monto_usd": 3349446516.09
+  },
+  {
+   "concepto": "1.1. INGRESOS TRIBUTARIOS",
+   "monto": 3182136303500,
+   "pagina": 2,
+   "nivel": 4,
+   "monto_usd": 3349446516.09
+  },
+  {
+   "concepto": "IMPUESTOS DIRECTOS",
+   "monto": 3182136303500,
+   "pagina": 2,
+   "nivel": 5,
+   "monto_usd": 3349446516.09
+  },
+  {
+   "concepto": "Impuesto sobre la renta",
+   "monto": 3182136303500,
+   "pagina": 2,
+   "nivel": 6,
+   "monto_usd": 3349446516.09
+  },
+  {
+   "concepto": "2. NO PETROLEROS",
+   "monto": 9577831402287,
+   "pagina": 2,
+   "nivel": 3,
+   "monto_usd": 10081414170.36
+  },
+  {
+   "concepto": "2.1. INGRESOS TRIBUTARIOS",
+   "monto": 9435888452880,
+   "pagina": 2,
+   "nivel": 4,
+   "monto_usd": 9932008151.25
+  },
+  {
+   "concepto": "IMPUESTOS DIRECTOS",
+   "monto": 2025532204765,
+   "pagina": 2,
+   "nivel": 5,
+   "monto_usd": 2132030541.57
+  },
+  {
+   "concepto": "Impuesto sobre la renta otras actividades",
+   "monto": 1992251167900,
+   "pagina": 2,
+   "nivel": 6,
+   "monto_usd": 2096999655.91
+  },
+  {
+   "concepto": "Impuesto sobre herencias, legados y regalos",
+   "monto": 7662324707,
+   "pagina": 2,
+   "nivel": 6,
+   "monto_usd": 8065194.05
+  },
+  {
+   "concepto": "Impuestos sobre sucesiones, donaciones y demás ramos conexos",
+   "monto": 7662324707,
+   "pagina": 2,
+   "nivel": 6,
+   "monto_usd": 8065194.05
+  },
+  {
+   "concepto": "Impuesto al patrimonio",
+   "monto": 25618712158,
+   "pagina": 2,
+   "nivel": 6,
+   "monto_usd": 26965691.6
+  },
+  {
+   "concepto": "IMPUESTOS INDIRECTOS",
+   "monto": 7410356248115,
+   "pagina": 3,
+   "nivel": 5,
+   "monto_usd": 7799977609.68
+  },
+  {
+   "concepto": "Impuestos de importación",
+   "monto": 1278208688462,
+   "pagina": 3,
+   "nivel": 6,
+   "monto_usd": 1345414284.64
+  },
+  {
+   "concepto": "Impuesto de importación ordinario",
+   "monto": 1278208688462,
+   "pagina": 3,
+   "nivel": 6,
+   "monto_usd": 1345414284.64
+  },
+  {
+   "concepto": "Impuestos sobre la producción, el consumo y transacciones financieras",
+   "monto": 6130271622774,
+   "pagina": 3,
+   "nivel": 6,
+   "monto_usd": 6452588755.24
+  },
+  {
+   "concepto": "Impuesto al valor agregado (neto)",
+   "monto": 5465044474185,
+   "pagina": 3,
+   "nivel": 6,
+   "monto_usd": 5752385324.98
+  },
+  {
+   "concepto": "Impuesto sobre licores",
+   "monto": 230230683945,
+   "pagina": 3,
+   "nivel": 6,
+   "monto_usd": 242335741.99
+  },
+  {
+   "concepto": "Impuesto sobre cigarrillos",
+   "monto": 211544362202,
+   "pagina": 3,
+   "nivel": 6,
+   "monto_usd": 222666931.71
+  },
+  {
+   "concepto": "Impuesto sobre telecomunicaciones",
+   "monto": 24475155323,
+   "pagina": 3,
+   "nivel": 6,
+   "monto_usd": 25762008.89
+  },
+  {
+   "concepto": "Impuesto a las grandes transacciones financieras",
+   "monto": 198976947119,
+   "pagina": 3,
+   "nivel": 6,
+   "monto_usd": 209438747.67
+  },
+  {
+   "concepto": "Impuestos a las actividades de juegos de envite o azar",
+   "monto": 1875936879,
+   "pagina": 3,
+   "nivel": 6,
+   "monto_usd": 1974569.8
+  },
+  {
+   "concepto": "Impuestos sobre casinos y salas de bingo",
+   "monto": 1875936879,
+   "pagina": 3,
+   "nivel": 6,
+   "monto_usd": 1974569.8
+  },
+  {
+   "concepto": "2.2. INGRESOS NO TRIBUTARIOS",
+   "monto": 76339346012,
+   "pagina": 3,
+   "nivel": 4,
+   "monto_usd": 80353112.55
+  },
+  {
+   "concepto": "INGRESOS POR TASAS",
+   "monto": 76339346012,
+   "pagina": 3,
+   "nivel": 5,
+   "monto_usd": 80353112.55
+  },
+  {
+   "concepto": "Servicios de aduana",
+   "monto": 76339346012,
+   "pagina": 3,
+   "nivel": 6,
+   "monto_usd": 80353112.55
+  },
+  {
+   "concepto": "Servicios de aduana",
+   "monto": 76339346012,
+   "pagina": 3,
+   "nivel": 6,
+   "monto_usd": 80353112.55
+  },
+  {
+   "concepto": "2.3. OTROS INGRESOS",
+   "monto": 65603603395,
+   "pagina": 3,
+   "nivel": 4,
+   "monto_usd": 69052906.56
+  },
+  {
+   "concepto": "DIVERSOS INGRESOS",
+   "monto": 65603603395,
+   "pagina": 3,
+   "nivel": 5,
+   "monto_usd": 69052906.56
+  },
+  {
+   "concepto": "Multas y recargos",
+   "monto": 17283116117,
+   "pagina": 3,
+   "nivel": 6,
+   "monto_usd": 18191826.98
+  },
+  {
+   "concepto": "Intereses moratorios",
+   "monto": 48320487278,
+   "pagina": 3,
+   "nivel": 6,
+   "monto_usd": 50861079.58
+  },
+  {
+   "concepto": "A.2. INGRESOS CORRIENTES EXTRAORDINARIOS",
+   "monto": 7937424234854,
+   "pagina": 3,
+   "nivel": 2,
+   "monto_usd": 8354757752.19
+  },
+  {
+   "concepto": "1. TRIBUTARIOS",
+   "monto": 346643753036,
+   "pagina": 3,
+   "nivel": 3,
+   "monto_usd": 364869571.95
+  },
+  {
+   "concepto": "2. NO TRIBUTARIOS",
+   "monto": 7590780481818,
+   "pagina": 3,
+   "nivel": 3,
+   "monto_usd": 7989888180.24
+  },
+  {
+   "concepto": "1. PETROLEROS",
+   "monto": 7468406518100,
+   "pagina": 3,
+   "nivel": 3,
+   "monto_usd": 7861080044.03
+  },
+  {
+   "concepto": "1.1. INGRESOS NO TRIBUTARIOS",
+   "monto": 7468406518100,
+   "pagina": 4,
+   "nivel": 4,
+   "monto_usd": 7861080044.03
+  },
+  {
+   "concepto": "INGRESOS PETROLEROS EXTRAORDINARIOS",
+   "monto": 7468406518100,
+   "pagina": 4,
+   "nivel": 5,
+   "monto_usd": 7861080044.03
+  },
+  {
+   "concepto": "2. NO PETROLEROS",
+   "monto": 122373963718,
+   "pagina": 4,
+   "nivel": 3,
+   "monto_usd": 128808136.21
+  },
+  {
+   "concepto": "2.1. INGRESOS NO TRIBUTARIOS",
+   "monto": 122373963718,
+   "pagina": 4,
+   "nivel": 4,
+   "monto_usd": 128808136.21
+  },
+  {
+   "concepto": "INGRESOS MINEROS EXTRAORDINARIOS",
+   "monto": 122373963718,
+   "pagina": 4,
+   "nivel": 5,
+   "monto_usd": 128808136.21
+  },
+  {
+   "concepto": "B. FUENTES FINANCIERAS",
+   "monto": 5277700946500,
+   "pagina": 4,
+   "nivel": 1,
+   "monto_usd": 5555191658.13
+  },
+  {
+   "concepto": "B.1. INCREMENTO DE PASIVOS",
+   "monto": 5277700946500,
+   "pagina": 4,
+   "nivel": 2,
+   "monto_usd": 5555191658.13
+  },
+  {
+   "concepto": "1. LEY ESPECIAL DE ENDEUDAMIENTO ANUAL PARA EL EJERCICIO ECONÓMICO FINANCIERO 2027",
+   "monto": 5277700946500,
+   "pagina": 4,
+   "nivel": 3,
+   "monto_usd": 5555191658.13
+  },
+  {
+   "concepto": "1.1. FINANCIAMIENTO DE PROYECTOS POR ENDEUDAMIENTO",
+   "monto": 4194955946500,
+   "pagina": 4,
+   "nivel": 4,
+   "monto_usd": 4415518142.55
+  },
+  {
+   "concepto": "- MINISTERIO DEL PODER POPULAR PARA RELACIONES INTERIORES, JUSTICIA Y PAZ",
+   "monto": 12103922600,
+   "pagina": 4,
+   "nivel": 5,
+   "monto_usd": 12740322.07
+  },
+  {
+   "concepto": "Optimización de la Red Hidrometeorológica Nacional",
+   "monto": 12103922600,
+   "pagina": 4,
+   "nivel": 6,
+   "monto_usd": 12740322.07
+  },
+  {
+   "concepto": "- MINISTERIO DEL PODER POPULAR DE ATENCIÓN DE LAS AGUAS",
+   "monto": 919522917500,
+   "pagina": 4,
+   "nivel": 5,
+   "monto_usd": 967869550.12
+  },
+  {
+   "concepto": "Saneamiento y Control de Nivel del Lago de Valencia",
+   "monto": 35203672900,
+   "pagina": 4,
+   "nivel": 6,
+   "monto_usd": 37054609.95
+  },
+  {
+   "concepto": "Rehabilitación y Optimización de las Plantas Mayores de Potabilización de Agua en Venezuela",
+   "monto": 102392400000,
+   "pagina": 4,
+   "nivel": 6,
+   "monto_usd": 107775982.78
+  },
+  {
+   "concepto": "Construcción, Modernización y Optimización de la Infraestructura de los Sistemas de Abastecimiento de Agua Potable a Nivel Nacional",
+   "monto": 66926844600,
+   "pagina": 4,
+   "nivel": 6,
+   "monto_usd": 70445721.08
+  },
+  {
+   "concepto": "Estabilizar los sistemas de agua potable y saneamiento existentes en el pais, a los efectos de optimizar el servicio",
+   "monto": 715000000000,
+   "pagina": 4,
+   "nivel": 6,
+   "monto_usd": 752593236.3
+  },
+  {
+   "concepto": "- MINISTERIO DEL PODER POPULAR PARA EL TRANSPORTE",
+   "monto": 24554444200,
+   "pagina": 4,
+   "nivel": 5,
+   "monto_usd": 25845466.61
+  },
+  {
+   "concepto": "Construcción de obras civiles y equipamiento en los sistemas por cable y metroviario",
+   "monto": 24554444200,
+   "pagina": 4,
+   "nivel": 6,
+   "monto_usd": 25845466.61
+  },
+  {
+   "concepto": "- MINISTERIO DEL PODER POPULAR DEL DESPACHO DE LA PRESIDENCIA Y SEGUIMIENTO DE LA GESTIÓN DE GOBIERNO",
+   "monto": 48570280000,
+   "pagina": 4,
+   "nivel": 5,
+   "monto_usd": 51124005.89
+  },
+  {
+   "concepto": "Segunda Fase del Programa de Apoyo al Centro de Acción Social por la Música",
+   "monto": 48570280000,
+   "pagina": 4,
+   "nivel": 6,
+   "monto_usd": 51124005.89
+  },
+  {
+   "concepto": "- MINISTERIO DEL PODER POPULAR PARA EL ECOSOCIALISMO",
+   "monto": 351515435700,
+   "pagina": 4,
+   "nivel": 5,
+   "monto_usd": 369997397.71
+  },
+  {
+   "concepto": "Fortalecimiento de un sistema integral de recolección y procesamiento de desechos sólidos, con visión ecosocialista",
+   "monto": 351515435700,
+   "pagina": 4,
+   "nivel": 6,
+   "monto_usd": 369997397.71
+  },
+  {
+   "concepto": "- MINISTERIO DEL PODER POPULAR PARA LA ENERGÍA ELÉCTRICA",
+   "monto": 2172866961100,
+   "pagina": 5,
+   "nivel": 5,
+   "monto_usd": 2287111857.77
+  },
+  {
+   "concepto": "Suministro e Instalación de Cable Sublacustre a 400 kV en el Lago de Maracaibo",
+   "monto": 220122100000,
+   "pagina": 5,
+   "nivel": 6,
+   "monto_usd": 231695669.4
+  },
+  {
+   "concepto": "Rehabilitación de las Unidades 1 a 6 de la Casa de Máquinas 1 de la Central Hidroeléctrica Simón Bolívar (Guri).",
+   "monto": 165000000000,
+   "pagina": 5,
+   "nivel": 6,
+   "monto_usd": 173675362.22
+  },
+  {
+   "concepto": "Obras Nuevas Termozulia II",
+   "monto": 220244861100,
+   "pagina": 5,
+   "nivel": 6,
+   "monto_usd": 231824885.03
+  },
+  {
+   "concepto": "Expansión Valles del Tuy",
+   "monto": 110000000000,
+   "pagina": 5,
+   "nivel": 6,
+   "monto_usd": 115783574.82
+  },
+  {
+   "concepto": "Modernización del Sistema de Transmisión a 765 kV.",
+   "monto": 110000000000,
+   "pagina": 5,
+   "nivel": 6,
+   "monto_usd": 115783574.82
+  },
+  {
+   "concepto": "Construccion del Segundo Desarrollo Doradas - Camburito del Complejo Hidroeléctrico Uribante - Caparo, estado Táchira",
+   "monto": 264000000000,
+   "pagina": 5,
+   "nivel": 6,
+   "monto_usd": 277880579.56
+  },
+  {
+   "concepto": "Arreglo y mantenimiento de las maquinas 18 y 20 Complejo Hidroelectrico Simón Bolivar - Guri",
+   "monto": 258500000000,
+   "pagina": 5,
+   "nivel": 6,
+   "monto_usd": 272091400.82
+  },
+  {
+   "concepto": "Instalación y ajuste, puesta en marcha de la máquinas 1 y 2, así como el suministro de equipos de comunicaciones y baterias, se suma los trabajos de interconexión de la Linea 400 kV de la Central Hidroeléctrica Tocoma – Bajo Caroní",
+   "monto": 220000000000,
+   "pagina": 5,
+   "nivel": 6,
+   "monto_usd": 231567149.63
+  },
+  {
+   "concepto": "Mantenimiento mayor de la maquina 5 Central Termoelectrica Planta Centro",
+   "monto": 143000000000,
+   "pagina": 5,
+   "nivel": 6,
+   "monto_usd": 150518647.26
+  },
+  {
+   "concepto": "Línea de Transmisión Venado (Zulia) – Buena Vista (Trujillo) y ampliación de las Subestaciones (S/E Venado y S/E Buenas Vista)",
+   "monto": 176000000000,
+   "pagina": 5,
+   "nivel": 6,
+   "monto_usd": 185253719.71
+  },
+  {
+   "concepto": "Rehabilitación de las maquinas 7 Y 8 del Complejo Generador Josefa Joaquina Sánchez Bastidas, en el Estado La Guaira, para fortalecer la generación en la Región Capital",
+   "monto": 88000000000,
+   "pagina": 5,
+   "nivel": 6,
+   "monto_usd": 92626859.85
+  },
+  {
+   "concepto": "Trabajo para aumentar la capacidad de transformación del Sistema Eléctrico Nacional",
+   "monto": 198000000000,
+   "pagina": 5,
+   "nivel": 6,
+   "monto_usd": 208410434.67
+  },
+  {
+   "concepto": "- MINISTERIO DEL PODER POPULAR DE DESARROLLO MINERO ECOLÓGICO E INDUSTRIAS BÁSICAS",
+   "monto": 224570573700,
+   "pagina": 5,
+   "nivel": 5,
+   "monto_usd": 236378034.74
+  },
+  {
+   "concepto": "Diseño, construcción y puesta en marcha de un complejo siderúrgico.",
+   "monto": 224570573700,
+   "pagina": 5,
+   "nivel": 6,
+   "monto_usd": 236378034.74
+  },
+  {
+   "concepto": "- MINISTERIO DEL PODER POPULAR DE OBRAS PÚBLICAS",
+   "monto": 23779411700,
+   "pagina": 5,
+   "nivel": 5,
+   "monto_usd": 25029684.49
+  },
+  {
+   "concepto": "Construcción del Tramo Pachaquito-Clarines de la Autopista de Oriente Gran Mariscal de Ayacucho, Estado Anzoátegui",
+   "monto": 23779411700,
+   "pagina": 5,
+   "nivel": 6,
+   "monto_usd": 25029684.49
+  },
+  {
+   "concepto": "- MINISTERIO DEL PODER POPULAR DE ECONOMÍA Y FINANZAS",
+   "monto": 330000000000,
+   "pagina": 5,
+   "nivel": 5,
+   "monto_usd": 347350724.45
+  },
+  {
+   "concepto": "Programa Nacional de Integración Productiva",
+   "monto": 330000000000,
+   "pagina": 5,
+   "nivel": 6,
+   "monto_usd": 347350724.45
+  },
+  {
+   "concepto": "- MINISTERIO DEL PODER POPULAR DE PLANIFICACIÓN",
+   "monto": 16280000000,
+   "pagina": 6,
+   "nivel": 5,
+   "monto_usd": 17135969.07
+  },
+  {
+   "concepto": "Generación y Actualización de la Cartografía Básica en el marco del Sistema Estadístico y Geografico Nacional. (IGVSB)",
+   "monto": 16280000000,
+   "pagina": 6,
+   "nivel": 6,
+   "monto_usd": 17135969.07
+  },
+  {
+   "concepto": "- MINISTERIO DEL PODER POPULAR PARA LAS COMUNAS, MOVIMIENTOS SOCIALES Y AGRICULTURA URBANA",
+   "monto": 2992000000,
+   "pagina": 6,
+   "nivel": 5,
+   "monto_usd": 3149313.23
+  },
+  {
+   "concepto": "Fortalecimiento del Plan Agroalimentario Comunal a nivel nacional en el marco de la diversificación económica productiva del país.",
+   "monto": 2992000000,
+   "pagina": 6,
+   "nivel": 6,
+   "monto_usd": 3149313.23
+  },
+  {
+   "concepto": "- VICEPRESIDENCIA DE LA REPÚBLICA",
+   "monto": 68200000000,
+   "pagina": 6,
+   "nivel": 5,
+   "monto_usd": 71785816.39
+  },
+  {
+   "concepto": "Saneamiento y Desarrollo Integral de la Cuenca del Río Tuy",
+   "monto": 68200000000,
+   "pagina": 6,
+   "nivel": 6,
+   "monto_usd": 71785816.39
+  },
+  {
+   "concepto": "1.2. FINANCIAMIENTO DEL SERVICIO DE LA DEUDA",
+   "monto": 532745000000,
+   "pagina": 6,
+   "nivel": 4,
+   "monto_usd": 560755641.5
+  },
+  {
+   "concepto": "1.3. FINANCIAMIENTO DE LA GESTIÓN FISCAL",
+   "monto": 550000000000,
+   "pagina": 6,
+   "nivel": 4,
+   "monto_usd": 578917874.08
+  },
+  {
+   "concepto": "TOTAL PRESUPUESTO DE RECURSOS",
+   "monto": 25975092887141,
+   "pagina": 6,
+   "nivel": 5,
+   "monto_usd": 27340810096.77
+  }
+ ],
+ "egresos_articulo_44": {
+  "paginas": [
+   7,
+   7
+  ],
+  "lineas": [
+   {
+    "concepto": "A. GASTOS CORRIENTES",
+    "monto": 11236599417027,
+    "pagina": 7,
+    "nivel": 1,
+    "monto_usd": 11827396811.6
+   },
+   {
+    "concepto": "A.1. GASTOS DE CONSUMO",
+    "monto": 4994263213410,
+    "pagina": 7,
+    "nivel": 2,
+    "monto_usd": 5256851349.27
+   },
+   {
+    "concepto": "A.2. GASTOS DE LA PROPIEDAD",
+    "monto": 526008648808,
+    "pagina": 7,
+    "nivel": 2,
+    "monto_usd": 553665106.75
+   },
+   {
+    "concepto": "A.3. TRANSFERENCIAS Y DONACIONES CORRIENTES",
+    "monto": 5588692777751,
+    "pagina": 7,
+    "nivel": 2,
+    "monto_usd": 5882534803.23
+   },
+   {
+    "concepto": "A.4. RECTIFICACIONES AL PRESUPUESTO",
+    "monto": 127599677058,
+    "pagina": 7,
+    "nivel": 2,
+    "monto_usd": 134308606.86
+   },
+   {
+    "concepto": "A.5. OTROS GASTOS CORRIENTES",
+    "monto": 35100000,
+    "pagina": 7,
+    "nivel": 2,
+    "monto_usd": 36945.49
+   },
+   {
+    "concepto": "B. GASTOS DE CAPITAL E INVERSIONES FINANCIERAS",
+    "monto": 14662548318511,
+    "pagina": 7,
+    "nivel": 1,
+    "monto_usd": 15433475092.96
+   },
+   {
+    "concepto": "B.1. INVERSIÓN DIRECTA",
+    "monto": 659687597803,
+    "pagina": 7,
+    "nivel": 2,
+    "monto_usd": 694372621.23
+   },
+   {
+    "concepto": "B.2. TRANSFERENCIAS Y DONACIONES DE CAPITAL",
+    "monto": 14002610720708,
+    "pagina": 7,
+    "nivel": 2,
+    "monto_usd": 14738839327.25
+   },
+   {
+    "concepto": "B.3. APORTES EN ACCIONES Y PARTICIPACIÓN DE CAPITAL",
+    "monto": 250000000,
+    "pagina": 7,
+    "nivel": 2,
+    "monto_usd": 263144.49
+   },
+   {
+    "concepto": "C. APLICACIONES FINANCIERAS",
+    "monto": 75945151603,
+    "pagina": 7,
+    "nivel": 1,
+    "monto_usd": 79938192.2
+   },
+   {
+    "concepto": "C.1. AMORTIZACIÓN DE LA DEUDA",
+    "monto": 73500003495,
+    "pagina": 7,
+    "nivel": 2,
+    "monto_usd": 77364483.21
+   },
+   {
+    "concepto": "C.2 SERVICIO DE LA DEUDA PÚBLICA POR OBLIGACIONES DE EJERCICIOS ANTERIORES",
+    "monto": 1151876310,
+    "pagina": 7,
+    "nivel": 2,
+    "monto_usd": 1212439.61
+   },
+   {
+    "concepto": "C.2. DISMINUCIÓN DE PASIVOS FINANCIEROS",
+    "monto": 1293271798,
+    "pagina": 7,
+    "nivel": 2,
+    "monto_usd": 1361269.38
+   }
+  ]
+ }
+}
