@@ -329,6 +329,8 @@
       const o = lista.map(x => [breve(x.nombre), Number(x.total_bs)]).sort((a, b) => b[1] - a[1]), valor = suma(o.map(x => x[1]));
       return { nombre: `${lista.length} ${nombre}`, valor, color, detalle: [...o.slice(0, 3), [`Los otros ${o.length - 3}`, suma(o.slice(3).map(x => x[1]))]] };
     };
+    const tresMayores = suma(ministerios.map(o => Number(o.total_bs)).sort((a, b) => b - a).slice(0, 3));
+    $('#titulo-gasto').replaceChildren(`Tres ministerios reciben el ${pct(tresMayores / total)} del presupuesto`, el('span', 'punto', '.'));
     reparto($('#barra-gasto'), [
       deLista(ministerios, 'ministerios', C.turquesa),
       deLista(otros, 'órganos no ministeriales', C.gris),
@@ -363,7 +365,7 @@
   }
   iniciar().catch(e => {
     console.error('No se pudieron cargar los datos', e);
-    document.querySelectorAll('.bloque ~ .bloque, #ingresos > :not(.total)').forEach(s => { s.hidden = true; });
+    document.querySelectorAll('.bloque').forEach(s => { s.hidden = true; });
     $('#total-nota').textContent = 'No se pudieron cargar los datos. Recarga la página para volver a intentarlo.';
   });
 })();

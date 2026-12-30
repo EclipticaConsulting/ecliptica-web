@@ -20,6 +20,7 @@ html { scroll-padding-top: calc(var(--cabecera) + var(--barra)); }
 .bloque h2 { font-size: clamp(1.7rem, 3.4vw, 3.1rem); }
 .bloque h2#titulo-organos { font-size: clamp(1.7rem, 2.9vw, 2.7rem); }
 .bloque .fuente { margin: 0; }
+.total { padding-top: 36px; padding-bottom: 28px; border-bottom: 1px solid var(--gris-linea); }
 .total .cifra { margin-top: 8px; font-size: clamp(1.75rem, 6.6vw, 5.75rem); }
 
 /* Barra apilada, leyenda y desglose */
@@ -110,6 +111,7 @@ html { scroll-padding-top: calc(var(--cabecera) + var(--barra)); }
   .migas ol { font-size: .6875rem; }
   .migas li + li::before { margin: 0 .35em; }
   .presupuesto .interruptor button { min-width: 44px; padding: 0 8px; }
+  .tramos { height: 28px; }
   .leyenda { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
   .leyenda button { padding: 8px; }
   .leyenda b { font-size: 1.3rem; }
@@ -121,6 +123,10 @@ html { scroll-padding-top: calc(var(--cabecera) + var(--barra)); }
   .presupuesto .agrupar button { height: 44px; }
   .volver { min-height: 44px; }
   .controles { scroll-margin-top: 16px; }
-  #situado { grid-template-columns: minmax(0, 1fr); }
+  /* El mapa va justo después de las dos cifras */
+  #situado { grid-template-columns: minmax(0, 1fr); gap: 0; }
+  .situado-texto { display: contents; }
+  .mapa { margin-top: 28px; }
+  .por-estado, #situado .situado-texto .fuente { order: 1; }
   #mapa svg { max-height: none; }
 }

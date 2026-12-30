@@ -16,7 +16,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;600&family=Space+Grotesk:wght@700&family=Space+Mono&display=swap">
   <link rel="stylesheet" href="css/estilos.css?v=6">
-  <link rel="stylesheet" href="css/presupuesto.css?v=1">
+  <link rel="stylesheet" href="css/presupuesto.css?v=2">
 </head>
 <body>
   <a class="saltar" href="#contenido">Saltar al contenido</a>
@@ -40,34 +40,10 @@
     </div>
     <noscript><p class="seccion">Activa JavaScript para ver las cifras y los gráficos.</p></noscript>
 
-    <section class="seccion bloque" id="ingresos" aria-labelledby="titulo-ingresos">
-      <div class="total">
-        <h1 class="etiqueta">Presupuesto 2027 de Venezuela</h1>
-        <p class="cifra" id="total"></p>
-        <p class="cifra-nota" id="total-nota"></p>
-      </div>
-      <h2 id="titulo-ingresos">Cuatro de cada diez dólares vienen del petróleo<span class="punto">.</span></h2>
-      <div class="reparto" id="barra-ingresos"></div>
-      <p class="fuente" id="fuente-ingresos"></p>
-    </section>
-
-    <section class="seccion bloque" id="gasto" aria-labelledby="titulo-gasto">
-      <p class="etiqueta">Quién lo gasta</p>
-      <h2 id="titulo-gasto">Los ministerios concentran casi todo el gasto<span class="punto">.</span></h2>
-      <div class="reparto" id="barra-gasto"></div>
-      <p class="fuente" id="fuente-gasto"></p>
-    </section>
-
-    <section class="seccion bloque" id="organos" aria-labelledby="titulo-organos">
-      <p class="etiqueta">Órgano por órgano</p>
-      <h2 id="titulo-organos"></h2>
-      <div class="controles">
-        <div class="agrupar" role="group" aria-label="Agrupar por"><span>Agrupar por:</span><button type="button" data-grupo="organo" aria-pressed="true">órgano</button><button type="button" data-grupo="vicepresidencia" aria-pressed="false">vicepresidencia</button></div>
-        <button class="volver" type="button" hidden>← Todos los órganos</button>
-      </div>
-      <p class="estado" id="estado-organos" aria-live="polite"></p>
-      <div class="mosaico" id="mosaico"></div>
-      <p class="fuente">El agrupamiento por vicepresidencia sale de la Ley de Presupuesto 2027 (Título II, Tomo II) y, donde la ley no lo precisa, de decretos y Wikipedia. <span id="fuente-organos"></span></p>
+    <section class="seccion total" aria-labelledby="titulo-total">
+      <h1 class="etiqueta" id="titulo-total">Presupuesto 2027 de Venezuela</h1>
+      <p class="cifra" id="total"></p>
+      <p class="cifra-nota" id="total-nota"></p>
     </section>
 
     <section class="seccion bloque" id="situado" aria-labelledby="titulo-situado">
@@ -83,6 +59,32 @@
         <div id="mapa"></div>
         <figcaption class="fuente">Mapa: <a href="https://www.naturalearthdata.com/">Natural Earth</a>, dominio público, simplificado. Con borde amarillo, el Esequibo, zona en reclamación, que la ley incluye como Guayana Esequiba. La Isla de Aves no se muestra por la escala.</figcaption>
       </figure>
+    </section>
+
+    <section class="seccion bloque" id="ingresos" aria-labelledby="titulo-ingresos">
+      <p class="etiqueta">De dónde sale el dinero</p>
+      <h2 id="titulo-ingresos">Cuatro de cada diez dólares vienen del petróleo<span class="punto">.</span></h2>
+      <div class="reparto" id="barra-ingresos"></div>
+      <p class="fuente" id="fuente-ingresos"></p>
+    </section>
+
+    <section class="seccion bloque" id="gasto" aria-labelledby="titulo-gasto">
+      <p class="etiqueta">Quién lo gasta</p>
+      <h2 id="titulo-gasto"></h2>
+      <div class="reparto" id="barra-gasto"></div>
+      <p class="fuente" id="fuente-gasto"></p>
+    </section>
+
+    <section class="seccion bloque" id="organos" aria-labelledby="titulo-organos">
+      <p class="etiqueta">Órgano por órgano</p>
+      <h2 id="titulo-organos"></h2>
+      <div class="controles">
+        <div class="agrupar" role="group" aria-label="Agrupar por"><span>Agrupar por:</span><button type="button" data-grupo="organo" aria-pressed="true">órgano</button><button type="button" data-grupo="vicepresidencia" aria-pressed="false">vicepresidencia</button></div>
+        <button class="volver" type="button" hidden>← Todos los órganos</button>
+      </div>
+      <p class="estado" id="estado-organos" aria-live="polite"></p>
+      <div class="mosaico" id="mosaico"></div>
+      <p class="fuente">El agrupamiento por vicepresidencia sale de la Ley de Presupuesto 2027 (Título II, Tomo II) y, donde la ley no lo precisa, de decretos y Wikipedia. <span id="fuente-organos"></span></p>
     </section>
 
     <section class="seccion claro" id="metodo" aria-labelledby="titulo-metodo">
@@ -117,6 +119,6 @@
     </ul>
   </footer>
   <script src="js/sitio.js?v=6" defer></script>
-  <script src="js/presupuesto.js?v=1" defer></script>
+  <script src="js/presupuesto.js?v=2" defer></script>
 </body>
 </html>
