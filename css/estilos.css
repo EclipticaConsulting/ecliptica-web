@@ -92,13 +92,15 @@ svg { display: block; }
 .escena > .etiqueta { grid-area: titulo; }
 .contador { grid-area: contador; justify-self: end; font: 400 .9375rem/1.5 var(--mono); }
 .contador b { font-weight: 400; color: var(--amarillo); }
+.contador button { display: none; width: 44px; height: 44px; padding: 0; background: none; border: 1px solid var(--turquesa); color: var(--turquesa); cursor: pointer; }
+.contador button:disabled { opacity: .35; cursor: default; }
 .indice { grid-area: indice; align-self: center; }
 .indice li { border-top: 1px solid var(--gris-linea); }
 .indice li:last-child { border-bottom: 1px solid var(--gris-linea); }
-.indice button { display: block; width: 100%; padding: 12px 0 12px 14px; background: none; font-size: .9688rem; border: 0; text-align: left; line-height: 1.35; cursor: pointer; transition: color var(--suave), box-shadow var(--suave); }
+.indice :is(button, a) { display: block; text-decoration: none; width: 100%; padding: 12px 0 12px 14px; background: none; font-size: .9688rem; border: 0; text-align: left; line-height: 1.35; cursor: pointer; transition: color var(--suave), box-shadow var(--suave); }
 .indice small { display: block; margin-top: 4px; font: 400 .75rem/1.4 var(--mono); color: var(--gris-suave); }
-.indice button:hover { color: var(--turquesa); }
-.indice button[aria-current] { box-shadow: inset 3px 0 var(--amarillo); color: var(--amarillo); }
+.indice :is(button, a):hover { color: var(--turquesa); }
+.indice [aria-current] { box-shadow: inset 3px 0 var(--amarillo); color: var(--amarillo); }
 .pila { grid-area: pila; position: relative; overflow: hidden; --i: 0; --asoma: 13vh; }
 .ficha { position: absolute; inset: var(--asoma) 0; display: flex; flex-direction: column; padding: clamp(16px, 2vw, 28px); border: 1px solid var(--turquesa); background: var(--azul); transform: translateY(calc((var(--k) - var(--i)) * (100% + 20px))); transition: transform 600ms cubic-bezier(.3, .7, .2, 1), filter 400ms ease, opacity 400ms ease; }
 .ficha:not(.activa) { filter: blur(2.5px); opacity: .6; }
@@ -107,6 +109,23 @@ svg { display: block; }
 .proxima { align-items: flex-start; gap: 8px; }
 .proxima .chip { margin-top: auto; }
 .proxima h3 { font-size: clamp(1.6rem, 3.2vw, 2.75rem); }
+/* Vista previa del situado: toda la ficha es un enlace */
+.vista { position: relative; flex: 1; min-height: 0; margin: calc(-1 * clamp(16px, 2vw, 28px)); padding: clamp(16px, 2vw, 28px); display: flex; flex-direction: column; text-decoration: none; }
+.vista:focus-visible { outline-offset: -4px; }
+.situado { display: flex; flex-wrap: wrap; gap: 4px clamp(20px, 3vw, 48px); margin: 10px 0 0; }
+.situado dt { font: 400 .8125rem/1.5 var(--mono); color: var(--gris-suave); }
+.situado dd { margin: 0; font: 700 clamp(1.5rem, 2.8vw, 2.5rem)/1.1 var(--titulares); letter-spacing: -.03em; color: var(--amarillo); white-space: nowrap; }
+.mapa-inicio { position: relative; flex: 1; min-height: 0; margin: 14px 0; }
+.mapa-inicio svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+.mapa-inicio path { fill: var(--turquesa); fill-opacity: .55; stroke: var(--azul); stroke-width: 1.5; stroke-linejoin: round; vector-effect: non-scaling-stroke; transition: fill-opacity var(--suave); }
+.mapa-inicio .reclamacion { stroke: var(--amarillo); }
+.vista:is(:hover, :focus-visible) path { fill-opacity: .75; }
+.vista path:hover { fill-opacity: 1; }
+.vista h3 { font-size: clamp(1.125rem, 1.6vw, 1.5rem); }
+.ir { display: none; margin-top: 8px; font-weight: 600; color: var(--turquesa); }
+.vista .globo { z-index: 1; transition: opacity 160ms ease; }
+.activa .marcada .globo { opacity: 1; }
+@media (hover: none) { .ir { display: block; } }
 .chip { padding: 4px 10px; background: var(--amarillo); color: var(--azul); font: 400 .8125rem/1.5 var(--mono); }
 .info { grid-area: info; align-self: center; }
 .cifra { font: 700 clamp(2.6rem, 4vw, 3.6rem)/1 var(--titulares); letter-spacing: -.03em; color: var(--amarillo); white-space: nowrap; }
@@ -202,6 +221,9 @@ svg { display: block; }
   .pila { --asoma: 26px; height: clamp(420px, 70svh, 540px); margin: -8px 0; }
   .ficha { transform: translateY(calc((var(--k) - var(--i)) * (100% + 12px))); }
   .info, .indice { align-self: start; }
+  .contador { display: flex; align-items: center; gap: 12px; }
+  .contador button { display: block; }
+  .escena > .etiqueta { align-self: center; }
 }
 @media (max-width: 1100px) {
   .presentacion { grid-template-columns: 1fr; }

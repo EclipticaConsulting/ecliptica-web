@@ -4,7 +4,7 @@ Sitio de Eclíptica. HTML, CSS y JavaScript puros, sin compilación: Cloudflare 
 
 - `index.html`: Inicio. `nosotros.html`: Nosotros. `presupuesto-2027.html`: Presupuesto 2027 (con `css/presupuesto.css` y `js/presupuesto.js`). `datos.html` y `como-trabajamos.html`: páginas en preparación. `404.html`: error.
 - `css/estilos.css`: sistema de diseño (variables en `:root`) y estilos.
-- `js/sitio.js`: menú y línea guía. `js/inicio.js`: piezas del Inicio. `js/cubos.js`: cubos de la portada, que arman por turno las figuras de `js/figuras.js`. `js/grafico-linea.js`: gráfico de línea.
+- `js/sitio.js`: menú y línea guía. `js/inicio.js`: piezas del Inicio. `js/cubos.js`: cubos de la portada, que arman por turno las figuras de `js/figuras.js`. `js/grafico-linea.js`: gráfico de línea. `js/mapa.js`: mapa de Venezuela, común al Inicio y al Presupuesto.
 - `data/`: un JSON por pieza, con `titulo`, `unidad`, `fuente`, `url_fuente`, `fecha_consulta`, `serie` (`anio`, `valor`) y `conclusion`.
 
 La cabecera y el pie se repiten en cada HTML: un cambio en el menú va en los seis archivos.
@@ -20,7 +20,7 @@ Edita el JSON. El gráfico, los rótulos y el porcentaje sobre el máximo se rec
 Después de tocar los datos: `node scripts/verificar-presupuesto.mjs`.
 
 ## Verlo en local
-Necesita un servidor, porque el gráfico lee el JSON: `npx serve .`
+Necesita un servidor que abra las rutas sin `.html`, como Cloudflare Pages: `npx serve .`
 
 ## Al cambiar el CSS o el JS
 Sube el número de `?v=` en los seis HTML. El dominio hace que los navegadores guarden esos archivos 4 horas; sin el cambio, quien ya visitó el sitio vería la versión anterior.
