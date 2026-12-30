@@ -1,0 +1,683 @@
+{
+ "ejercicio": 2027,
+ "moneda": "VES",
+ "unidad": "bolívares",
+ "documento": "Distribución General del Presupuesto de Egresos para el Ejercicio Económico Financiero 2027",
+ "total_presupuesto_republica": 25975092887141,
+ "fuente_total": {
+  "tomo": "Tomo I",
+  "pagina": 20,
+  "seccion": "Resumen Nacional"
+ },
+ "conciliacion": {
+  "suma_de_organos_de_la_republica": 25847493210083,
+  "n_organos": 52,
+  "diferencia": 127599677058,
+  "explicacion": "La diferencia es la partida 4.98 \"Rectificaciones al presupuesto\" (Bs 127.599.677.058), que el Resumen Nacional incluye y que no está asignada a ningún órgano.",
+  "partida_498_resumen_nacional": 127599677058
+ },
+ "partidas_nacionales": [
+  {
+   "codigo": "401",
+   "nombre": "Gastos de personal",
+   "monto": 2015866887477,
+   "porcentaje": 0.07760768734247558
+  },
+  {
+   "codigo": "402",
+   "nombre": "Materiales, suministros y mercancías",
+   "monto": 1168103374253,
+   "porcentaje": 0.04497013270860221
+  },
+  {
+   "codigo": "403",
+   "nombre": "Servicios no personales",
+   "monto": 1453264367508,
+   "porcentaje": 0.05594838000473293
+  },
+  {
+   "codigo": "404",
+   "nombre": "Activos reales",
+   "monto": 672435883735,
+   "porcentaje": 0.025887718155875785
+  },
+  {
+   "codigo": "405",
+   "nombre": "Activos financieros",
+   "monto": 250000000,
+   "porcentaje": 9.624604658247932e-06
+  },
+  {
+   "codigo": "406",
+   "nombre": "Gastos de defensa y seguridad del estado",
+   "monto": 333530971714,
+   "porcentaje": 0.012840414976114095
+  },
+  {
+   "codigo": "407",
+   "nombre": "Transferencias y donaciones",
+   "monto": 18905884600562,
+   "porcentaje": 0.7278466599794675
+  },
+  {
+   "codigo": "408",
+   "nombre": "Otros gastos",
+   "monto": 35100000,
+   "porcentaje": 1.3512944940180096e-06
+  },
+  {
+   "codigo": "409",
+   "nombre": "Asignaciones no distribuidas",
+   "monto": 676643753036,
+   "porcentaje": 0.026049714469778596
+  },
+  {
+   "codigo": "410",
+   "nombre": "Servicio de la deuda pública",
+   "monto": 620185000000,
+   "porcentaje": 0.023876141759901975
+  },
+  {
+   "codigo": "411",
+   "nombre": "Disminución de pasivos",
+   "monto": 1293271798,
+   "porcentaje": 4.978891908564591e-05
+  },
+  {
+   "codigo": "498",
+   "nombre": "Rectificaciones al presupuesto",
+   "monto": 127599677058,
+   "porcentaje": 0.004912385784813435
+  }
+ ],
+ "organos": [
+  {
+   "codigo": "093",
+   "nombre": "Ministerio del Poder Popular de Economía y Finanzas",
+   "tipo": "Ministerio",
+   "total": 10297318699795,
+   "porcentaje_del_presupuesto_nacional": 0.396430486102042,
+   "n_receptores": 14,
+   "cuadra": true,
+   "archivo": "organos/093.json"
+  },
+  {
+   "codigo": "026",
+   "nombre": "Ministerio del Poder Popular para Relaciones Interiores, Justicia y Paz",
+   "tipo": "Ministerio",
+   "total": 3211695165429,
+   "porcentaje_del_presupuesto_nacional": 0.12364518500024127,
+   "n_receptores": 379,
+   "cuadra": true,
+   "archivo": "organos/026.json"
+  },
+  {
+   "codigo": "059",
+   "nombre": "Ministerio del Poder Popular para la Energía Eléctrica",
+   "tipo": "Ministerio",
+   "total": 2348458126768,
+   "porcentaje_del_presupuesto_nacional": 0.09041192410636602,
+   "n_receptores": 9,
+   "cuadra": true,
+   "archivo": "organos/059.json"
+  },
+  {
+   "codigo": "010",
+   "nombre": "Ministerio del Poder Popular para la Educación",
+   "tipo": "Ministerio",
+   "total": 2101579842566,
+   "porcentaje_del_presupuesto_nacional": 0.08090750056976272,
+   "n_receptores": 49,
+   "cuadra": true,
+   "archivo": "organos/010.json"
+  },
+  {
+   "codigo": "097",
+   "nombre": "Ministerio del Poder Popular de Atención de las Aguas",
+   "tipo": "Ministerio",
+   "total": 1045925374469,
+   "porcentaje_del_presupuesto_nacional": 0.040266472925176204,
+   "n_receptores": 10,
+   "cuadra": true,
+   "archivo": "organos/097.json"
+  },
+  {
+   "codigo": "054",
+   "nombre": "Ministerio del Poder Popular para la Salud",
+   "tipo": "Ministerio",
+   "total": 863192012051,
+   "porcentaje_del_presupuesto_nacional": 0.033231527440593836,
+   "n_receptores": 38,
+   "cuadra": true,
+   "archivo": "organos/054.json"
+  },
+  {
+   "codigo": "063",
+   "nombre": "Consejo Federal de Gobierno",
+   "tipo": "Otro órgano",
+   "total": 848548784027,
+   "porcentaje_del_presupuesto_nacional": 0.03266778631798753,
+   "n_receptores": 3,
+   "cuadra": true,
+   "archivo": "organos/063.json"
+  },
+  {
+   "codigo": "008",
+   "nombre": "Ministerio del Poder Popular para la Defensa",
+   "tipo": "Ministerio",
+   "total": 678205675562,
+   "porcentaje_del_presupuesto_nacional": 0.026109846017056845,
+   "n_receptores": 17,
+   "cuadra": true,
+   "archivo": "organos/008.json"
+  },
+  {
+   "codigo": "072",
+   "nombre": "Ministerio del Poder Popular para la Educación Universitaria",
+   "tipo": "Ministerio",
+   "total": 585009829648,
+   "porcentaje_del_presupuesto_nacional": 0.02252195332620388,
+   "n_receptores": 73,
+   "cuadra": true,
+   "archivo": "organos/072.json"
+  },
+  {
+   "codigo": "075",
+   "nombre": "Ministerio del Poder Popular para el Ecosocialismo",
+   "tipo": "Ministerio",
+   "total": 446858648619,
+   "porcentaje_del_presupuesto_nacional": 0.01720335132430721,
+   "n_receptores": 11,
+   "cuadra": true,
+   "archivo": "organos/075.json"
+  },
+  {
+   "codigo": "086",
+   "nombre": "Ministerio del Poder Popular de Desarrollo Minero Ecológico e Industrias Básicas",
+   "tipo": "Ministerio",
+   "total": 292028966671,
+   "porcentaje_del_presupuesto_nacional": 0.011242653411860147,
+   "n_receptores": 7,
+   "cuadra": true,
+   "archivo": "organos/086.json"
+  },
+  {
+   "codigo": "013",
+   "nombre": "Ministerio del Poder Popular para el Proceso Social de Trabajo",
+   "tipo": "Ministerio",
+   "total": 253061611902,
+   "porcentaje_del_presupuesto_nacional": 0.009742471874942878,
+   "n_receptores": 6,
+   "cuadra": true,
+   "archivo": "organos/013.json"
+  },
+  {
+   "codigo": "091",
+   "nombre": "Ministerio del Poder Popular para el Transporte",
+   "tipo": "Ministerio",
+   "total": 225713386031,
+   "porcentaje_del_presupuesto_nacional": 0.008689608426491505,
+   "n_receptores": 23,
+   "cuadra": true,
+   "archivo": "organos/091.json"
+  },
+  {
+   "codigo": "037",
+   "nombre": "Ministerio del Poder Popular del Despacho de la Presidencia y Seguimiento de la Gestión de Gobierno",
+   "tipo": "Ministerio",
+   "total": 154672659586,
+   "porcentaje_del_presupuesto_nacional": 0.005954652799820049,
+   "n_receptores": 19,
+   "cuadra": true,
+   "archivo": "organos/037.json"
+  },
+  {
+   "codigo": "033",
+   "nombre": "Vicepresidencia de la República",
+   "tipo": "Vicepresidencia de la República",
+   "total": 149784994181,
+   "porcentaje_del_presupuesto_nacional": 0.005766485410920368,
+   "n_receptores": 14,
+   "cuadra": true,
+   "archivo": "organos/033.json"
+  },
+  {
+   "codigo": "110",
+   "nombre": "Ministerio del Poder Popular de Industrias y Comercio Nacional",
+   "tipo": "Ministerio",
+   "total": 143830720769,
+   "porcentaje_del_presupuesto_nacional": 0.0055372553004499,
+   "n_receptores": 29,
+   "cuadra": true,
+   "archivo": "organos/110.json"
+  },
+  {
+   "codigo": "041",
+   "nombre": "Ministerio del Poder Popular para la Alimentación",
+   "tipo": "Ministerio",
+   "total": 139623498922,
+   "porcentaje_del_presupuesto_nacional": 0.0053752839125022255,
+   "n_receptores": 16,
+   "cuadra": true,
+   "archivo": "organos/041.json"
+  },
+  {
+   "codigo": "034",
+   "nombre": "Ministerio del Poder Popular para la Agricultura Productiva y Tierras",
+   "tipo": "Ministerio",
+   "total": 136829180929,
+   "porcentaje_del_presupuesto_nacional": 0.00526770708861401,
+   "n_receptores": 23,
+   "cuadra": true,
+   "archivo": "organos/034.json"
+  },
+  {
+   "codigo": "021",
+   "nombre": "Tribunal Supremo de Justicia",
+   "tipo": "Otro órgano",
+   "total": 136074354922,
+   "porcentaje_del_presupuesto_nacional": 0.005238647481001455,
+   "n_receptores": 1,
+   "cuadra": true,
+   "archivo": "organos/021.json"
+  },
+  {
+   "codigo": "101",
+   "nombre": "Ministerio del Poder Popular para la Ciencia y Tecnología",
+   "tipo": "Ministerio",
+   "total": 122204438367,
+   "porcentaje_del_presupuesto_nacional": 0.004704677627062402,
+   "n_receptores": 51,
+   "cuadra": true,
+   "archivo": "organos/101.json"
+  },
+  {
+   "codigo": "E5000",
+   "nombre": "Distrito Capital",
+   "tipo": "Entidad federal",
+   "total": 115951767670,
+   "porcentaje_del_presupuesto_nacional": null,
+   "n_receptores": 25,
+   "cuadra": true,
+   "archivo": "organos/E5000.json"
+  },
+  {
+   "codigo": "092",
+   "nombre": "Ministerio del Poder Popular de Obras Públicas",
+   "tipo": "Ministerio",
+   "total": 114494001078,
+   "porcentaje_del_presupuesto_nacional": 0.00440783798446705,
+   "n_receptores": 3,
+   "cuadra": true,
+   "archivo": "organos/092.json"
+  },
+  {
+   "codigo": "046",
+   "nombre": "Ministerio del Poder Popular para la Cultura",
+   "tipo": "Ministerio",
+   "total": 88491643109,
+   "porcentaje_del_presupuesto_nacional": 0.00340678832193158,
+   "n_receptores": 27,
+   "cuadra": true,
+   "archivo": "organos/046.json"
+  },
+  {
+   "codigo": "036",
+   "nombre": "Ministerio del Poder Popular para la Comunicación e Información",
+   "tipo": "Ministerio",
+   "total": 85604066386,
+   "porcentaje_del_presupuesto_nacional": 0.003295621184414643,
+   "n_receptores": 26,
+   "cuadra": true,
+   "archivo": "organos/036.json"
+  },
+  {
+   "codigo": "071",
+   "nombre": "Ministerio del Poder Popular de Planificación",
+   "tipo": "Ministerio",
+   "total": 83976036053,
+   "porcentaje_del_presupuesto_nacional": 0.0032329445911076005,
+   "n_receptores": 8,
+   "cuadra": true,
+   "archivo": "organos/071.json"
+  },
+  {
+   "codigo": "057",
+   "nombre": "Ministerio del Poder Popular para las Comunas, Movimientos Sociales y Agricultura Urbana",
+   "tipo": "Ministerio",
+   "total": 83138193128,
+   "porcentaje_del_presupuesto_nacional": 0.0032006889634322603,
+   "n_receptores": 10,
+   "cuadra": true,
+   "archivo": "organos/057.json"
+  },
+  {
+   "codigo": "076",
+   "nombre": "Ministerio del Poder Popular para Hábitat y Vivienda",
+   "tipo": "Ministerio",
+   "total": 81057907704,
+   "porcentaje_del_presupuesto_nacional": 0.003120601264302997,
+   "n_receptores": 16,
+   "cuadra": true,
+   "archivo": "organos/076.json"
+  },
+  {
+   "codigo": "023",
+   "nombre": "Ministerio Público",
+   "tipo": "Otro órgano",
+   "total": 77557143023,
+   "porcentaje_del_presupuesto_nacional": 0.0029858273600782675,
+   "n_receptores": 2,
+   "cuadra": true,
+   "archivo": "organos/023.json"
+  },
+  {
+   "codigo": "065",
+   "nombre": "Ministerio del Poder Popular para el Servicio Penitenciario",
+   "tipo": "Ministerio",
+   "total": 68397547327,
+   "porcentaje_del_presupuesto_nacional": 0.0026331974104647103,
+   "n_receptores": 2,
+   "cuadra": true,
+   "archivo": "organos/065.json"
+  },
+  {
+   "codigo": "102",
+   "nombre": "Ministerio del Poder Popular para el Turismo",
+   "tipo": "Ministerio",
+   "total": 63892350682,
+   "porcentaje_del_presupuesto_nacional": 0.0024597544640015505,
+   "n_receptores": 13,
+   "cuadra": true,
+   "archivo": "organos/102.json"
+  },
+  {
+   "codigo": "045",
+   "nombre": "Ministerio del Poder Popular de Hidrocarburos",
+   "tipo": "Ministerio",
+   "total": 60713978637,
+   "porcentaje_del_presupuesto_nacional": 0.0023373921664417425,
+   "n_receptores": 8,
+   "cuadra": true,
+   "archivo": "organos/045.json"
+  },
+  {
+   "codigo": "107",
+   "nombre": "Ministerio del Poder Popular para el Deporte",
+   "tipo": "Ministerio",
+   "total": 58755709829,
+   "porcentaje_del_presupuesto_nacional": 0.0022620019140754287,
+   "n_receptores": 4,
+   "cuadra": true,
+   "archivo": "organos/107.json"
+  },
+  {
+   "codigo": "006",
+   "nombre": "Ministerio del Poder Popular para Relaciones Exteriores y Comercio Internacional",
+   "tipo": "Ministerio",
+   "total": 57520038948,
+   "porcentaje_del_presupuesto_nacional": 0.0022144305392060933,
+   "n_receptores": 3,
+   "cuadra": true,
+   "archivo": "organos/006.json"
+  },
+  {
+   "codigo": "080",
+   "nombre": "Ministerio del Poder Popular de Pesca y Acuicultura",
+   "tipo": "Ministerio",
+   "total": 57224097195,
+   "porcentaje_del_presupuesto_nacional": 0.0022030372497081176,
+   "n_receptores": 5,
+   "cuadra": true,
+   "archivo": "organos/080.json"
+  },
+  {
+   "codigo": "106",
+   "nombre": "Ministerio del Poder Popular para los Adultos y Adultas Mayores, Abuelos y Abuelas de la Patria",
+   "tipo": "Ministerio",
+   "total": 56698130908,
+   "porcentaje_del_presupuesto_nacional": 0.0021827883794043514,
+   "n_receptores": 1,
+   "cuadra": true,
+   "archivo": "organos/106.json"
+  },
+  {
+   "codigo": "108",
+   "nombre": "Ministerio del Poder Popular para la Juventud",
+   "tipo": "Ministerio",
+   "total": 54413611541,
+   "porcentaje_del_presupuesto_nacional": 0.0020948379964384083,
+   "n_receptores": 3,
+   "cuadra": true,
+   "archivo": "organos/108.json"
+  },
+  {
+   "codigo": "058",
+   "nombre": "Ministerio del Poder Popular para la Mujer y la Igualdad de Género",
+   "tipo": "Ministerio",
+   "total": 53004635771,
+   "porcentaje_del_presupuesto_nacional": 0.002040594657401206,
+   "n_receptores": 3,
+   "cuadra": true,
+   "archivo": "organos/058.json"
+  },
+  {
+   "codigo": "052",
+   "nombre": "Ministerio del Poder Popular para los Pueblos Indígenas",
+   "tipo": "Ministerio",
+   "total": 47941812005,
+   "porcentaje_del_presupuesto_nacional": 0.0018456839485926785,
+   "n_receptores": 0,
+   "cuadra": true,
+   "archivo": "organos/052.json"
+  },
+  {
+   "codigo": "069",
+   "nombre": "Defensa Pública",
+   "tipo": "Otro órgano",
+   "total": 46720535251,
+   "porcentaje_del_presupuesto_nacional": 0.0017986667248504453,
+   "n_receptores": 0,
+   "cuadra": true,
+   "archivo": "organos/069.json"
+  },
+  {
+   "codigo": "003",
+   "nombre": "Consejo Nacional Electoral",
+   "tipo": "Otro órgano",
+   "total": 38000107844,
+   "porcentaje_del_presupuesto_nacional": 0.0014629440598771448,
+   "n_receptores": 1,
+   "cuadra": true,
+   "archivo": "organos/003.json"
+  },
+  {
+   "codigo": "001",
+   "nombre": "Asamblea Nacional",
+   "tipo": "Otro órgano",
+   "total": 34586616129,
+   "porcentaje_del_presupuesto_nacional": 0.001331530026832826,
+   "n_receptores": 4,
+   "cuadra": true,
+   "archivo": "organos/001.json"
+  },
+  {
+   "codigo": "025",
+   "nombre": "Procuraduría General de la República",
+   "tipo": "Otro órgano",
+   "total": 32400522827,
+   "porcentaje_del_presupuesto_nacional": 0.0012473688917216507,
+   "n_receptores": 1,
+   "cuadra": true,
+   "archivo": "organos/025.json"
+  },
+  {
+   "codigo": "002",
+   "nombre": "Contraloría General de la República",
+   "tipo": "Otro órgano",
+   "total": 31297710989,
+   "porcentaje_del_presupuesto_nacional": 0.0012049123799089075,
+   "n_receptores": 2,
+   "cuadra": true,
+   "archivo": "organos/002.json"
+  },
+  {
+   "codigo": "084",
+   "nombre": "Vicepresidencia Sectorial del Socialismo Social y Territorial",
+   "tipo": "Vicepresidencia sectorial",
+   "total": 29687458390,
+   "porcentaje_del_presupuesto_nacional": 0.0011429202012477426,
+   "n_receptores": 3,
+   "cuadra": true,
+   "archivo": "organos/084.json"
+  },
+  {
+   "codigo": "087",
+   "nombre": "Vicepresidencia Sectorial de Economía",
+   "tipo": "Vicepresidencia sectorial",
+   "total": 29687458390,
+   "porcentaje_del_presupuesto_nacional": 0.0011429202012477426,
+   "n_receptores": 4,
+   "cuadra": true,
+   "archivo": "organos/087.json"
+  },
+  {
+   "codigo": "090",
+   "nombre": "Vicepresidencia Sectorial de Obras Públicas y Servicios",
+   "tipo": "Vicepresidencia sectorial",
+   "total": 29687458390,
+   "porcentaje_del_presupuesto_nacional": 0.0011429202012477426,
+   "n_receptores": 0,
+   "cuadra": true,
+   "archivo": "organos/090.json"
+  },
+  {
+   "codigo": "103",
+   "nombre": "Vicepresidencia Sectorial de Comunicación y Cultura",
+   "tipo": "Vicepresidencia sectorial",
+   "total": 29687458390,
+   "porcentaje_del_presupuesto_nacional": 0.0011429202012477426,
+   "n_receptores": 0,
+   "cuadra": true,
+   "archivo": "organos/103.json"
+  },
+  {
+   "codigo": "104",
+   "nombre": "Vicepresidencia Sectorial de Política, Seguridad Ciudadana y Paz",
+   "tipo": "Vicepresidencia sectorial",
+   "total": 29687458390,
+   "porcentaje_del_presupuesto_nacional": 0.0011429202012477426,
+   "n_receptores": 1,
+   "cuadra": true,
+   "archivo": "organos/104.json"
+  },
+  {
+   "codigo": "105",
+   "nombre": "Vicepresidencia Sectorial de Ciencia, Tecnología, Educación y Salud",
+   "tipo": "Vicepresidencia sectorial",
+   "total": 29687458390,
+   "porcentaje_del_presupuesto_nacional": 0.0011429202012477426,
+   "n_receptores": 0,
+   "cuadra": true,
+   "archivo": "organos/105.json"
+  },
+  {
+   "codigo": "083",
+   "nombre": "Vicepresidencia Sectorial de Planificación",
+   "tipo": "Vicepresidencia sectorial",
+   "total": 29687458389,
+   "porcentaje_del_presupuesto_nacional": 0.0011429202012092443,
+   "n_receptores": 0,
+   "cuadra": true,
+   "archivo": "organos/083.json"
+  },
+  {
+   "codigo": "032",
+   "nombre": "Defensoría del Pueblo",
+   "tipo": "Otro órgano",
+   "total": 28112317175,
+   "porcentaje_del_presupuesto_nacional": 0.0010822797553465934,
+   "n_receptores": 1,
+   "cuadra": true,
+   "archivo": "organos/032.json"
+  },
+  {
+   "codigo": "038",
+   "nombre": "Consejo Moral Republicano",
+   "tipo": "Otro órgano",
+   "total": 27571985047,
+   "porcentaje_del_presupuesto_nacional": 0.0010614778228819942,
+   "n_receptores": 0,
+   "cuadra": true,
+   "archivo": "organos/038.json"
+  },
+  {
+   "codigo": "039",
+   "nombre": "Superintendencia Nacional de Auditoría Interna",
+   "tipo": "Otro órgano",
+   "total": 27494331554,
+   "porcentaje_del_presupuesto_nacional": 0.001058488286200166,
+   "n_receptores": 0,
+   "cuadra": true,
+   "archivo": "organos/039.json"
+  },
+  {
+   "codigo": "E7700",
+   "nombre": "Territorio Insular Francisco De Miranda",
+   "tipo": "Entidad federal",
+   "total": 6305625959,
+   "porcentaje_del_presupuesto_nacional": null,
+   "n_receptores": 2,
+   "cuadra": true,
+   "archivo": "organos/E7700.json"
+  }
+ ],
+ "entes_descentralizados": {
+  "documento": "Título III: Presupuestos de recursos y egresos de los entes descentralizados funcionalmente de la República, sin fines empresariales (Ley de Presupuesto 2027)",
+  "n_entes_articulo_47": 384,
+  "n_entes_leidos": 384,
+  "n_entes_no_leidos": 0,
+  "no_leidos_motivo": null,
+  "total_recursos_entes_leidos": 7777511223669,
+  "total_egresos_entes_leidos": 7777511223669,
+  "de_la_republica_entes_leidos": 3078467607296,
+  "n_recursos_igual_egresos": 384,
+  "n_transferencias_cuadran": 380,
+  "n_diferencias": 4,
+  "transferencias_dg_a_entes_no_leidos": 0,
+  "entes_con_transferencia_fuera_del_titulo_iii": {
+   "n": 185,
+   "monto": 12372604884184,
+   "nota": "Reciben transferencias en la Distribución General pero no están en el Título III (sin fines empresariales); en su mayoría son empresas del Estado, como FONDEN, CORPOELEC o HIDROVEN. Su presupuesto propio no está en estos tomos."
+  },
+  "archivos": {
+   "por_ente": "entes/<codigo>.json",
+   "csv": [
+    "entes.csv",
+    "entes_lineas.csv",
+    "entes_diferencias.csv",
+    "entes_fuera_del_titulo_iii.csv"
+   ]
+  }
+ },
+ "recursos_republica": {
+  "archivo": "recursos-2027.json",
+  "csv": "recursos.csv",
+  "total": 25975092887141,
+  "cuadra_con_egresos": true,
+  "fuente": {
+   "documento": "Ley de Presupuesto 2027, Título II: Presupuestos de recursos y egresos de la República, Tomo I",
+   "articulo": 43,
+   "paginas": [
+    2,
+    6
+   ]
+  },
+  "tipo_de_cambio_referencia": {
+   "bs_por_usd": 950.0484,
+   "fecha_valor": "2026-12-29",
+   "fuente": "Tipo de cambio oficial del BCV, fecha valor martes 29 de diciembre de 2026 (publicado por Finanzas Digital)",
+   "nota": "Conversión solo de referencia: la ley está en bolívares y no fija un tipo de cambio."
+  }
+ }
+}

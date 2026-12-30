@@ -1,0 +1,988 @@
+{
+ "codigo": "093",
+ "nombre": "Ministerio del Poder Popular de Economía y Finanzas",
+ "tipo": "Ministerio",
+ "poder": "Ejecutivo",
+ "vicepresidencia": "Vicepresidencia Sectorial de Economía",
+ "ejercicio": 2027,
+ "moneda": "VES",
+ "unidad": "bolívares",
+ "total": 10297318699795,
+ "porcentaje_del_presupuesto_nacional": 0.396430486102042,
+ "fuentes_de_financiamiento": {
+  "ordinarios": 4072964525003,
+  "endeudamiento": 330000000000,
+  "deuda": 532745000000,
+  "gestion_fiscal": 550000000000,
+  "otras_fuentes": 4811609174792
+ },
+ "fuente": {
+  "documento": "Distribución General del Presupuesto de Egresos para el Ejercicio Económico Financiero 2027",
+  "tomo": "Tomo II",
+  "paginas": [
+   735,
+   833
+  ],
+  "pagina_total": 746
+ },
+ "verificacion": {
+  "suma_proyectos_y_acciones": 10297318699795,
+  "diferencia_proyectos": 0,
+  "suma_partidas": 10297318699795,
+  "diferencia_partidas": 0,
+  "cuadra": true
+ },
+ "partidas": [
+  {
+   "codigo": "401",
+   "nombre": "Gastos de personal",
+   "monto": 19550018489,
+   "porcentaje": 0.0018985542799009613
+  },
+  {
+   "codigo": "402",
+   "nombre": "Materiales, suministros y mercancías",
+   "monto": 15455600446,
+   "porcentaje": 0.0015009344564918333
+  },
+  {
+   "codigo": "403",
+   "nombre": "Servicios no personales",
+   "monto": 92415190965,
+   "porcentaje": 0.008974684931023822
+  },
+  {
+   "codigo": "404",
+   "nombre": "Activos reales",
+   "monto": 4411181557,
+   "porcentaje": 0.0004283815705430015
+  },
+  {
+   "codigo": "407",
+   "nombre": "Transferencias y donaciones",
+   "monto": 8868257955302,
+   "porcentaje": 0.8612201111614182
+  },
+  {
+   "codigo": "408",
+   "nombre": "Otros gastos",
+   "monto": 35000000,
+   "porcentaje": 3.3989430666739277e-06
+  },
+  {
+   "codigo": "409",
+   "nombre": "Asignaciones no distribuidas",
+   "monto": 676643753036,
+   "porcentaje": 0.06571067408542679
+  },
+  {
+   "codigo": "410",
+   "nombre": "Servicio de la deuda pública",
+   "monto": 620185000000,
+   "porcentaje": 0.06022781445157628
+  },
+  {
+   "codigo": "411",
+   "nombre": "Disminución de pasivos",
+   "monto": 365000000,
+   "porcentaje": 3.5446120552456675e-05
+  }
+ ],
+ "proyectos_y_acciones": [
+  {
+   "tipo": "Proyecto",
+   "codigo": "0930056000",
+   "numero_proyecto": "1743",
+   "nombre": "REHABILITACIÓN INTEGRAL POR AFECTACIONES SÍSMICAS DE LAS FACHADAS EXTERIORES DE LAS INSTALACIONES EDUCATIVAS Y ADMINISTRATIVAS PERTENECIENTES AL MINISTERIO DE ECONOMÍA Y FINANZAS.",
+   "ejecutor": "OFICINA DE INFRAESTRUCTURA Y SERVICIOS",
+   "monto": 10000000000,
+   "porcentaje_del_organo": 0.0009711265904782651,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 10000000000
+   },
+   "partidas": {
+    "402": 1250000000,
+    "403": 7379310345,
+    "404": 1370689655
+   },
+   "pagina_total": 747,
+   "acciones_especificas": [
+    {
+     "codigo": "0930056001",
+     "nombre": "REPARACIÓN Y MANTENIMIENTO POST-TERREMOTO DE LAS FACHADAS DEL MINISTERIO DEL PODER POPULAR DE ECONOMIA Y FINANZAS (CENTROS EDUCATIVOS Y SEDES",
+     "monto": 6520000000,
+     "pagina_total": 749
+    },
+    {
+     "codigo": "0930056002",
+     "nombre": "EJECUCIÓN DE LIMPIEZA PROFUNDA, SANEAMIENTO Y ACONDICIONAMIENTO TÉCNICO DE VENTANALES Y FACHADAS DE LA TORRE NORTE Y EL EDIFICIO RAMIA DEL",
+     "monto": 3480000000,
+     "pagina_total": 750
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "0930057000",
+   "numero_proyecto": "1748",
+   "nombre": "MODERNIZACIÓN Y REUBICACIÓN DE LA RED DE DESCARGAS DE GRASA PARA EL FORTALECIMIENTO DE LOS SERVICIOS GENERALES DEL MINISTERIO DEL PODER POPULAR DE ECONOMÍA Y FINANZAS.",
+   "ejecutor": "OFICINA DE INFRAESTRUCTURA Y SERVICIOS",
+   "monto": 1160000000,
+   "porcentaje_del_organo": 0.00011265068449547874,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 1160000000
+   },
+   "partidas": {
+    "402": 500000000,
+    "403": 660000000
+   },
+   "pagina_total": 751,
+   "acciones_especificas": [
+    {
+     "codigo": "0930057001",
+     "nombre": "DESMONTAJE CONTROLADO Y ADECUACIÓN CIVIL DE LA NUEVA RUTA (FASE PREPARATORIA Y DE SANEAMIENTO)",
+     "monto": 290000000,
+     "pagina_total": 753
+    },
+    {
+     "codigo": "0930057002",
+     "nombre": "INSTALACIÓN DEL NUEVO SISTEMA: ENSAMBLAR Y FIJAR LA NUEVA TUBERÍA DE DESCARGAS DE GRASA SIGUIENDO LOS PLANOS DE REUBICACIÓN, ASEGURANDO LAS",
+     "monto": 870000000,
+     "pagina_total": 754
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "0930058000",
+   "numero_proyecto": "1752",
+   "nombre": "ACTUALIZACIÓN Y MANTENIMIENTO DE LOS SISTEMAS DE SEGURIDAD INTEGRAL DEL MINISTERIO DEL PODER POPULAR DE ECONOMÍA Y FINANZAS MPPEF .",
+   "ejecutor": "OFICINA DE SEGURIDAD Y PROTECCIÓN INTEGRAL",
+   "monto": 348000000,
+   "porcentaje_del_organo": 3.3795205348643625e-05,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 348000000
+   },
+   "partidas": {
+    "402": 35000000,
+    "403": 143000000,
+    "404": 170000000
+   },
+   "pagina_total": 755,
+   "acciones_especificas": [
+    {
+     "codigo": "0930058001",
+     "nombre": "ADECUACIÓN Y MANTENIMIENTO DEL SISTEMA DE DETECCIÓN Y EXTINCIÓN DE INCENDIOS.",
+     "monto": 133400000,
+     "pagina_total": 757
+    },
+    {
+     "codigo": "0930058002",
+     "nombre": "MODERNIZACIÓN DEL SISTEMA DE CONTROL DE ACCESO DEL MPPEF",
+     "monto": 214600000,
+     "pagina_total": 758
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "0930059000",
+   "numero_proyecto": "2167",
+   "nombre": "CONTRIBUCIÓN ESPECIAL DE PENSIONES.",
+   "ejecutor": "OFICINA DE GESTIÓN ADMINISTRATIVA",
+   "monto": 346643753036,
+   "porcentaje_del_organo": 0.033663496599644044,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 346643753036
+   },
+   "partidas": {
+    "409": 346643753036
+   },
+   "pagina_total": 759,
+   "acciones_especificas": [
+    {
+     "codigo": "0930059001",
+     "nombre": "CONTRIBUCIÓN ESPECIAL PENSIONES 1ER. SEMESTRE.",
+     "monto": 173321876518,
+     "pagina_total": 761
+    },
+    {
+     "codigo": "0930059002",
+     "nombre": "CONTRIBUCIÓN ESPECIAL PENSIONES 2DO. SEMESTRE",
+     "monto": 173321876518,
+     "pagina_total": 762
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "0930060000",
+   "numero_proyecto": "2107",
+   "nombre": "ADECUACIÓN Y EQUIPAMIENTO DE LABORATORIOS DE PRÁCTICA FISCAL E INVESTIGACIÓN TRIBUTARIA EN LA ESCUELA NACIONAL DE ADMINISTRACIÓN Y HACIENDA PÚBLICA ENAHP .",
+   "ejecutor": "ESCUELA NACIONAL DE ADMINISTRACIÓN Y HACIENDA PÚBLICA - INSTITUTO UNIVERSITARIO DE TECNOLOGÍA",
+   "monto": 900000000,
+   "porcentaje_del_organo": 8.740139314304386e-05,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 900000000
+   },
+   "partidas": {
+    "402": 113000000,
+    "403": 444000000,
+    "404": 343000000
+   },
+   "pagina_total": 764,
+   "acciones_especificas": [
+    {
+     "codigo": "0930060001",
+     "nombre": "HABILITACIÓN FÍSICA DE DOS LABORATORIOS DESTINADOS A LA PRÁCTICA FISCAL E INVESTIGACIÓN ACADÉMICA EN LA ENAHP.",
+     "monto": 500000000,
+     "pagina_total": 767
+    },
+    {
+     "codigo": "0930060002",
+     "nombre": "ADQUISICIÓN, ENSAMBLAJE E INSTALACIÓN DEL MOBILIARIO ERGONÓMICO Y EL EQUIPAMIENTO TECNOLÓGICO DE LOS LABORATORIOS.",
+     "monto": 200000000,
+     "pagina_total": 769
+    },
+    {
+     "codigo": "0930060003",
+     "nombre": "ADECUACIÓN DE PROCESOS TÉCNICOS Y DESPLIEGUE DEL SIMULADOR FISCAL PARA LA EJECUCIÓN DE LAS PRÁCTICAS ACÁDEMICAS",
+     "monto": 200000000,
+     "pagina_total": 771
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "0930061000",
+   "numero_proyecto": "2104",
+   "nombre": "FASE II DE ACTUALIZACIÓN DE PLATAFORMA VIRTUAL Y DIGITAL PARA LA TRANSFORMACIÓN DEL SISTEMA DE GESTIÓN ACADÉMICA SIGA",
+   "ejecutor": "ESCUELA NACIONAL DE ADMINISTRACIÓN Y HACIENDA PÚBLICA - INSTITUTO UNIVERSITARIO DE TECNOLOGÍA",
+   "monto": 800000000,
+   "porcentaje_del_organo": 7.769012723826121e-05,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 800000000
+   },
+   "partidas": {
+    "402": 105000000,
+    "403": 450000000,
+    "404": 245000000
+   },
+   "pagina_total": 772,
+   "acciones_especificas": [
+    {
+     "codigo": "0930061001",
+     "nombre": "ADECUACIÓN DE LA INFRAESTRUCTURA (HARDWARE) Y ENTORNOS VIRTUALES DE CONECTIVIDAD ACADÉMICA, PARA EL SOPORTE DE LA PLATAFORMA DIGITALES LA ENAHP.",
+     "monto": 400000000,
+     "pagina_total": 774
+    },
+    {
+     "codigo": "0930061002",
+     "nombre": "ACTUALIZACIÓN, PROGRAMACIÓN E INTEGRACIÓN DE NUEVOS MÓDULOS EN EL SISTEMA DE GESTIÓN ACADÉMICA (SIGA)",
+     "monto": 200000000,
+     "pagina_total": 775
+    },
+    {
+     "codigo": "0930061003",
+     "nombre": "MIGRACIÓN DE DATOS HISTÓRICOS Y DESPLIEGUE OPERATIVO DE LA PLATAFORMA VIRTUAL ACTUALIZADA.",
+     "monto": 200000000,
+     "pagina_total": 776
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "0930062000",
+   "numero_proyecto": "2113",
+   "nombre": "FORTALECIMIENTO TECNOLÓGICO DE LA PLATAFORMA DE MODIFICACIONES",
+   "ejecutor": "OFICINA NACIONAL DE PRESUPUESTO",
+   "monto": 1684610000,
+   "porcentaje_del_organo": 0.00016359695655855902,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 1684610000
+   },
+   "partidas": {
+    "403": 879860000,
+    "404": 804750000
+   },
+   "pagina_total": 777,
+   "acciones_especificas": [
+    {
+     "codigo": "0930062001",
+     "nombre": "DESARROLLO DE SEIS (6) MÓDULOS PARA EL PROCESO DE MODIFICACIONES PRESUPUESTARIAS Y EVALUACIÓN DE LA EJECUCIÓN DEL GASTO PÚBLICO",
+     "monto": 751100000,
+     "pagina_total": 779
+    },
+    {
+     "codigo": "0930062002",
+     "nombre": "ADQUISICIÓN DE EQUIPAMIENTO DE CIBERSEGURIDAD Y UNIDAD DE RESPALDO",
+     "monto": 289710000,
+     "pagina_total": 780
+    },
+    {
+     "codigo": "0930062003",
+     "nombre": "ADQUISICIÓN DE DOS (02) SERVIDORES DE ÚLTIMA GENERACIÓN",
+     "monto": 214600000,
+     "pagina_total": 781
+    },
+    {
+     "codigo": "0930062004",
+     "nombre": "ADQUISICIÓN DE CIEN (100) EQUIPOS DE COMPUTACIÓN",
+     "monto": 429200000,
+     "pagina_total": 782
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "0930063000",
+   "numero_proyecto": "2148",
+   "nombre": "MODERNIZACIÓN DEL ENTORNO LABORAL MEDIANTE LA DOTACIÓN DE CUBÍCULOS Y",
+   "ejecutor": "UNIDAD NACIONAL DE INTELIGENCIA FINANCIERA",
+   "monto": 700384800,
+   "porcentaje_del_organo": 6.801623028468015e-05,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 700384800
+   },
+   "partidas": {
+    "403": 131884800,
+    "404": 568500000
+   },
+   "pagina_total": 783,
+   "acciones_especificas": [
+    {
+     "codigo": "0930063001",
+     "nombre": "ADQUISICIÓN DE CUBÍCULOS DE PUESTOS TRABAJO Y MOBILIARIOS DE OFICINA",
+     "monto": 659460000,
+     "pagina_total": 785
+    },
+    {
+     "codigo": "0930063002",
+     "nombre": "INSTALACIÓN DE CUBÍCULOS DE PUESTOS TRABAJO",
+     "monto": 40924800,
+     "pagina_total": 786
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "0930064000",
+   "numero_proyecto": "2158",
+   "nombre": "FORTALECIMIENTO DE LA PLATAFORMA TECNÓLOGICA DE LA UNIDAD NACIONAL DE INTELIGENCIA FINANCIERA UNIF FASE II",
+   "ejecutor": "UNIDAD NACIONAL DE INTELIGENCIA FINANCIERA",
+   "monto": 22068768,
+   "porcentaje_del_organo": 2.143156742389584e-06,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 22068768
+   },
+   "partidas": {
+    "403": 22068768
+   },
+   "pagina_total": 787,
+   "acciones_especificas": [
+    {
+     "codigo": "0930064001",
+     "nombre": "MANTENIMIENTO DE LOS SOFTWARE (SISTEMAS AUTOMATIZADOS) DE LA UNIDAD NACIONAL DE INTELIGENCIA FINANCIERA \"UNIF\"",
+     "monto": 12180000,
+     "pagina_total": 789
+    },
+    {
+     "codigo": "0930064002",
+     "nombre": "CONFIGURACIÓN DE LA WEB DEL SISTEMA AUTOMATIZADO DE REPORTES DE ACTIVIDADES SOSPECHOSAS (SIGRAS)",
+     "monto": 9888768,
+     "pagina_total": 790
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "0930065000",
+   "numero_proyecto": "2234",
+   "nombre": "PROGRAMA NACIONAL DE INTEGRACIÓN PRODUCTIVA",
+   "ejecutor": "OFICINA DE GESTIÓN ADMINISTRATIVA",
+   "monto": 330000000000,
+   "porcentaje_del_organo": 0.03204717748578275,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 330000000000,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 0
+   },
+   "partidas": {
+    "409": 330000000000
+   },
+   "pagina_total": 791,
+   "acciones_especificas": [
+    {
+     "codigo": "0930065001",
+     "nombre": "ENCUENTROS INTERSECTORIALES PARA LA INTEGRACIÓN DE LOS SECTORES PRODUCTIVOS PÚBLICOS Y PRIVADOS.",
+     "monto": 165000000000,
+     "pagina_total": 793
+    },
+    {
+     "codigo": "0930065002",
+     "nombre": "EVALUACIÓN DEL SECTOR ECONÓMICO",
+     "monto": 165000000000,
+     "pagina_total": 794
+    }
+   ]
+  },
+  {
+   "tipo": "Proyecto",
+   "codigo": "0939999000",
+   "numero_proyecto": null,
+   "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DE LOS ENTES DESCENTRALIZADOS",
+   "ejecutor": "OFICINA DE GESTIÓN ADMINISTRATIVA",
+   "monto": 8297805631294,
+   "porcentaje_del_organo": 0.805821969116989,
+   "fuentes": {
+    "ordinarios": 3979492091863,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 4318313539431
+   },
+   "partidas": {
+    "407": 8297805631294
+   },
+   "pagina_total": 795,
+   "acciones_especificas": [
+    {
+     "codigo": "0939999001",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE SUPERINTENDENCIA DE BIENES PÚBLICOS",
+     "monto": 2087647984,
+     "pagina_total": 797
+    },
+    {
+     "codigo": "0939999002",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE FONDO NACIONAL PARA LOS EMPRENDIMIENTOS S.A. (FONAEM, S.A.)",
+     "monto": 3775606270,
+     "pagina_total": 798
+    },
+    {
+     "codigo": "0939999003",
+     "nombre": "APORTES Y TRANSFERENCIAS PARA FINANCIAR LOS PROYECTOS DEL ENTE FONDO DE DESARROLLO NACIONAL, S.A. (FONDEN, S.A.)",
+     "monto": 8291942377040,
+     "pagina_total": 799
+    }
+   ]
+  },
+  {
+   "tipo": "Acción centralizada",
+   "codigo": "0930001000",
+   "numero_proyecto": null,
+   "nombre": "DIRECCIÓN Y COORDINACIÓN DE LOS GASTOS DE LOS TRABAJADORES Y TRABAJADORAS",
+   "ejecutor": null,
+   "monto": 21137627822,
+   "porcentaje_del_organo": 0.0020527312437577374,
+   "fuentes": {
+    "ordinarios": 21137627822,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 0
+   },
+   "partidas": {
+    "401": 19550018489,
+    "403": 1587609333
+   },
+   "pagina_total": 804,
+   "acciones_especificas": [
+    {
+     "codigo": "0930001001",
+     "nombre": "ASIGNACIÓN Y CONTROL DE LOS RECURSOS PARA GASTOS DE LOS TRABAJADORES Y TRABAJADORAS",
+     "monto": 21137627822,
+     "pagina_total": 811
+    }
+   ]
+  },
+  {
+   "tipo": "Acción centralizada",
+   "codigo": "0930002000",
+   "numero_proyecto": null,
+   "nombre": "GESTIÓN ADMINISTRATIVA",
+   "ejecutor": null,
+   "monto": 651805161809,
+   "porcentaje_del_organo": 0.06329853244437081,
+   "fuentes": {
+    "ordinarios": 59168343052,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 550000000000,
+    "otras_fuentes": 42636818757
+   },
+   "partidas": {
+    "402": 13452600446,
+    "403": 79757457719,
+    "404": 909241902,
+    "407": 557285861742,
+    "408": 35000000,
+    "411": 365000000
+   },
+   "pagina_total": 816,
+   "acciones_especificas": [
+    {
+     "codigo": "0930002001",
+     "nombre": "APOYO INSTITUCIONAL A LAS ACCIONES ESPECÍFICAS DE LOS PROYECTOS DEL ORGANISMO",
+     "monto": 94519300067,
+     "pagina_total": 822
+    },
+    {
+     "codigo": "0930002002",
+     "nombre": "APOYO INSTITUCIONAL AL SECTOR PRIVADO Y AL SECTOR EXTERNO",
+     "monto": 2422171653,
+     "pagina_total": 823
+    },
+    {
+     "codigo": "0930002003",
+     "nombre": "APOYO INSTITUCIONAL AL SECTOR PÚBLICO",
+     "monto": 554863690089,
+     "pagina_total": 824
+    }
+   ]
+  },
+  {
+   "tipo": "Acción centralizada",
+   "codigo": "0930003000",
+   "numero_proyecto": null,
+   "nombre": "PREVISIÓN Y PROTECCIÓN SOCIAL",
+   "ejecutor": null,
+   "monto": 7117083612,
+   "porcentaje_del_organo": 0.0006911589142270296,
+   "fuentes": {
+    "ordinarios": 7117083612,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 0
+   },
+   "partidas": {
+    "407": 7117083612
+   },
+   "pagina_total": 825,
+   "acciones_especificas": [
+    {
+     "codigo": "0930003001",
+     "nombre": "ASIGNACIÓN Y CONTROL DE LOS RECURSOS PARA GASTOS DE LOS PENSIONADOS, PENSIONADAS, JUBILADOS Y",
+     "monto": 7117083612,
+     "pagina_total": 827
+    }
+   ]
+  },
+  {
+   "tipo": "Acción centralizada",
+   "codigo": "0930005000",
+   "numero_proyecto": null,
+   "nombre": "DIRECCIÓN Y COORDINACIÓN DEL SERVICIO DE LA DEUDA PÚBLICA NACIONAL",
+   "ejecutor": null,
+   "monto": 621145000000,
+   "porcentaje_del_organo": 0.060321042604262194,
+   "fuentes": {
+    "ordinarios": 0,
+    "endeudamiento": 0,
+    "deuda": 532745000000,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 88400000000
+   },
+   "partidas": {
+    "403": 960000000,
+    "410": 620185000000
+   },
+   "pagina_total": 828,
+   "acciones_especificas": [
+    {
+     "codigo": "0930005001",
+     "nombre": "ASIGNACIÓN Y CONTROL DE LOS RECURSOS PARA EL SERVICIO DE LA DEUDA PÚBLICA NACIONAL",
+     "monto": 621145000000,
+     "pagina_total": 830
+    }
+   ]
+  },
+  {
+   "tipo": "Acción centralizada",
+   "codigo": "0930010000",
+   "numero_proyecto": null,
+   "nombre": "GASTOS CENTRALIZADOS",
+   "ejecutor": null,
+   "monto": 6049378654,
+   "porcentaje_del_organo": 0.0005874712466771016,
+   "fuentes": {
+    "ordinarios": 6049378654,
+    "endeudamiento": 0,
+    "deuda": 0,
+    "gestion_fiscal": 0,
+    "otras_fuentes": 0
+   },
+   "partidas": {
+    "407": 6049378654
+   },
+   "pagina_total": 831,
+   "acciones_especificas": [
+    {
+     "codigo": "0930010001",
+     "nombre": "GASTOS CENTRALIZADOS",
+     "monto": 6049378654,
+     "pagina_total": 833
+    }
+   ]
+  }
+ ],
+ "transferencias": {
+  "partida_407_total": 8868257955302,
+  "con_receptor_nombrado": 8308718700037,
+  "con_receptor_en_otras_partidas": 0,
+  "sin_receptor_nombrado": 559539255265,
+  "sin_receptor_detalle": [
+   {
+    "proyecto_o_accion": "0930002000",
+    "partida": "407.01.02.01",
+    "denominacion": "Donaciones corrientes a personas",
+    "monto": 2422171653,
+    "pagina": 816
+   },
+   {
+    "proyecto_o_accion": "0930002000",
+    "partida": "407.01.03.99",
+    "denominacion": "Otras transferencias corrientes internas al sector público",
+    "monto": 550000000000,
+    "pagina": 816
+   },
+   {
+    "proyecto_o_accion": "0930003000",
+    "partida": "407.01.01.01",
+    "denominacion": "Pensiones del personal empleado, obrero y militar",
+    "monto": 7000000,
+    "pagina": 825
+   },
+   {
+    "proyecto_o_accion": "0930003000",
+    "partida": "407.01.01.02",
+    "denominacion": "Jubilaciones del personal empleado, obrero y militar",
+    "monto": 20000000,
+    "pagina": 825
+   },
+   {
+    "proyecto_o_accion": "0930003000",
+    "partida": "407.01.01.09",
+    "denominacion": "Aguinaldos al personal pensionado",
+    "monto": 2000000,
+    "pagina": 825
+   },
+   {
+    "proyecto_o_accion": "0930003000",
+    "partida": "407.01.01.10",
+    "denominacion": "Aportes a caja de ahorro del personal pensionado",
+    "monto": 1100000,
+    "pagina": 825
+   },
+   {
+    "proyecto_o_accion": "0930003000",
+    "partida": "407.01.01.11",
+    "denominacion": "Aportes a los servicios de salud, accidentes personales y gastos funerarios al",
+    "monto": 2729398340,
+    "pagina": 825
+   },
+   {
+    "proyecto_o_accion": "0930003000",
+    "partida": "407.01.01.12",
+    "denominacion": "Otras subvenciones socio - económicas del personal pensionado",
+    "monto": 10000,
+    "pagina": 825
+   },
+   {
+    "proyecto_o_accion": "0930003000",
+    "partida": "407.01.01.13",
+    "denominacion": "Aguinaldos al personal jubilado",
+    "monto": 8000000,
+    "pagina": 825
+   },
+   {
+    "proyecto_o_accion": "0930003000",
+    "partida": "407.01.01.14",
+    "denominacion": "Aportes a caja de ahorro del personal jubilado",
+    "monto": 2000000,
+    "pagina": 825
+   },
+   {
+    "proyecto_o_accion": "0930003000",
+    "partida": "407.01.01.15",
+    "denominacion": "Aportes a los servicios de salud, accidentes personales y gastos funerarios del",
+    "monto": 4347560272,
+    "pagina": 825
+   },
+   {
+    "proyecto_o_accion": "0930003000",
+    "partida": "407.01.01.16",
+    "denominacion": "Otras subvenciones socio - económicas del personal jubilado",
+    "monto": 15000,
+    "pagina": 825
+   }
+  ],
+  "n_receptores": 14,
+  "n_por_tipo": {
+   "Ente descentralizado": 13,
+   "Estado, municipio o entidad": 1
+  }
+ },
+ "receptores": [
+  {
+   "codigo": "A0850",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fondo de Desarrollo Nacional, S.A. (FONDEN, S.A.)",
+   "monto": 8291942377040,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0939999000",
+     "partida": "407.01.03.09",
+     "monto": 82919423771,
+     "pagina": 796
+    },
+    {
+     "proyecto_o_accion": "0939999000",
+     "partida": "407.03.03.07",
+     "monto": 8209022953269,
+     "pagina": 796
+    }
+   ],
+   "porcentaje_del_organo": 0.8052525729057096
+  },
+  {
+   "codigo": "E5000",
+   "tipo": "Estado, municipio o entidad",
+   "nombre": "Distrito Capital",
+   "monto": 6049378654,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0930010000",
+     "partida": "407.01.03.10",
+     "monto": 6049378654,
+     "pagina": 832
+    }
+   ],
+   "porcentaje_del_organo": 0.0005874712466771016
+  },
+  {
+   "codigo": "A0892",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fondo Nacional para los Emprendimientos S.A. (FONAEM, S.A.)",
+   "monto": 3775606270,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0939999000",
+     "partida": "407.03.03.07",
+     "monto": 3775606270,
+     "pagina": 796
+    }
+   ],
+   "porcentaje_del_organo": 0.00036665916439734597
+  },
+  {
+   "codigo": "A0279",
+   "tipo": "Ente descentralizado",
+   "nombre": "Superintendencia de Bienes Públicos",
+   "monto": 3683635454,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0939999000",
+     "partida": "407.01.03.02",
+     "monto": 2087647984,
+     "pagina": 796
+    },
+    {
+     "proyecto_o_accion": "0930002000",
+     "partida": "407.01.03.02",
+     "monto": 1595987470,
+     "pagina": 817
+    }
+   ],
+   "porcentaje_del_organo": 0.0003577276339007876
+  },
+  {
+   "codigo": "A0185",
+   "tipo": "Ente descentralizado",
+   "nombre": "Superintendencia Nacional de Valores",
+   "monto": 905157384,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0930002000",
+     "partida": "407.01.03.02",
+     "monto": 905157384,
+     "pagina": 817
+    }
+   ],
+   "porcentaje_del_organo": 8.790224041701457e-05
+  },
+  {
+   "codigo": "A1377",
+   "tipo": "Ente descentralizado",
+   "nombre": "Bolsa Pública de Valores Bicentenaria",
+   "monto": 818803976,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0930002000",
+     "partida": "407.01.03.09",
+     "monto": 818803976,
+     "pagina": 817
+    }
+   ],
+   "porcentaje_del_organo": 7.951623134829273e-05
+  },
+  {
+   "codigo": "A0944",
+   "tipo": "Ente descentralizado",
+   "nombre": "Superintendencia de Seguridad Social",
+   "monto": 758211202,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0930002000",
+     "partida": "407.01.03.02",
+     "monto": 758211202,
+     "pagina": 817
+    }
+   ],
+   "porcentaje_del_organo": 7.36319059460687e-05
+  },
+  {
+   "codigo": "A0841",
+   "tipo": "Ente descentralizado",
+   "nombre": "Fondo Nacional de Garantías Reciprocas para la Pequeña y Mediana Empresa, S.A. (FONPYME)",
+   "monto": 272244313,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0930002000",
+     "partida": "407.01.03.09",
+     "monto": 272244313,
+     "pagina": 817
+    }
+   ],
+   "porcentaje_del_organo": 2.6438369146078763e-05
+  },
+  {
+   "codigo": "A0817",
+   "tipo": "Ente descentralizado",
+   "nombre": "Sociedad Nacional de Garantías Reciprocas para la Mediana y Pequeña Industria, S.A. (SOGAMPI, S.A)",
+   "monto": 240982260,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0930002000",
+     "partida": "407.01.03.09",
+     "monto": 240982260,
+     "pagina": 817
+    }
+   ],
+   "porcentaje_del_organo": 2.340242805195468e-05
+  },
+  {
+   "codigo": "A1560",
+   "tipo": "Ente descentralizado",
+   "nombre": "Empresa Mixta Comercializadora de Productos Bielorrusa Venezolana (VENBELCOM), S.A.",
+   "monto": 136011378,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0930002000",
+     "partida": "407.01.03.07",
+     "monto": 136011378,
+     "pagina": 817
+    }
+   ],
+   "porcentaje_del_organo": 1.3208426578339051e-05
+  },
+  {
+   "codigo": "A0546",
+   "tipo": "Ente descentralizado",
+   "nombre": "Sociedad de Garantías Recíprocas para la Pequeña y Mediana Empresa del Estado Lara, S.A. (SGR- LARA, S.A.)",
+   "monto": 57154538,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0930002000",
+     "partida": "407.01.03.09",
+     "monto": 57154538,
+     "pagina": 817
+    }
+   ],
+   "porcentaje_del_organo": 5.550429161830044e-06
+  },
+  {
+   "codigo": "A0470",
+   "tipo": "Ente descentralizado",
+   "nombre": "Sociedad de Garantías Recíprocas para la Mediana y Pequeña Empresa del Estado Mérida, S.A. (SGR - MÉRIDA, S.A.)",
+   "monto": 37136814,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0930002000",
+     "partida": "407.01.03.09",
+     "monto": 37136814,
+     "pagina": 817
+    }
+   ],
+   "porcentaje_del_organo": 3.60645475610455e-06
+  },
+  {
+   "codigo": "A0854",
+   "tipo": "Ente descentralizado",
+   "nombre": "Sociedad de Garantías Recíprocas para el Sector Microfinanciero, S.A. (S.G.R. SOGAMIC, S.A.)",
+   "monto": 24227475,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0930002000",
+     "partida": "407.01.03.09",
+     "monto": 24227475,
+     "pagina": 817
+    }
+   ],
+   "porcentaje_del_organo": 2.3527945192647404e-06
+  },
+  {
+   "codigo": "A0955",
+   "tipo": "Ente descentralizado",
+   "nombre": "Servicio Autónomo Comisión Nacional de Lotería (CONALOT)",
+   "monto": 17773279,
+   "detalle": [
+    {
+     "proyecto_o_accion": "0930002000",
+     "partida": "407.01.03.02",
+     "monto": 17773279,
+     "pagina": 817
+    }
+   ],
+   "porcentaje_del_organo": 1.7260103836888948e-06
+  }
+ ]
+}
