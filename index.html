@@ -15,7 +15,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;600&family=Space+Grotesk:wght@700&family=Space+Mono&display=swap">
-  <link rel="stylesheet" href="css/estilos.css?v=6">
+  <link rel="stylesheet" href="css/estilos.css?v=7">
 </head>
 <body>
   <a class="saltar" href="#contenido">Saltar al contenido</a>
@@ -47,18 +47,25 @@
     <section class="seccion piezas" id="piezas" aria-labelledby="titulo-piezas">
       <div class="escena">
         <h2 class="etiqueta" id="titulo-piezas">Pieza destacada</h2>
-        <p class="contador"><span class="oculto">Pieza </span><b>01</b>/05</p>
+        <div class="contador">
+          <button type="button" data-paso="-1" aria-label="Pieza anterior">←</button>
+          <p><span class="oculto">Pieza </span><b>01</b>/05</p>
+          <button type="button" data-paso="1" aria-label="Pieza siguiente">→</button>
+        </div>
         <div class="pila">
           <article class="ficha activa" style="--k:0" data-datos="data/pib-venezuela.json" data-procedencia="A">
             <h3>PIB de Venezuela</h3>
             <p class="unidad"></p>
             <div class="grafico"><noscript><p class="aviso">Activa JavaScript para ver el gráfico.</p></noscript></div>
           </article>
-          <article class="ficha proxima" style="--k:1">
-            <p class="etiqueta">Finanzas públicas</p>
-            <h3>Presupuesto 2027 de Venezuela</h3>
-            <p class="chip">Disponible</p>
-            <a class="boton boton-amarillo" href="presupuesto-2027.html">Ver el presupuesto</a>
+          <article class="ficha" style="--k:1">
+            <a class="vista" href="/presupuesto-2027">
+              <p class="etiqueta">Situado constitucional 2027</p>
+              <dl class="situado"></dl>
+              <div class="mapa-inicio" aria-hidden="true"></div>
+              <h3>Lo que va a estados y municipios</h3>
+              <p class="ir">Ver el presupuesto →</p>
+            </a>
           </article>
           <article class="ficha proxima" style="--k:2">
             <p class="etiqueta">Economía</p>
@@ -83,7 +90,7 @@
             <p class="conclusion"></p>
             <p class="fuente"></p>
           </div>
-          <div hidden><p>De dónde sale el dinero, quién lo gasta y cuánto va a estados y municipios, según la Ley de Presupuesto 2027.</p><p class="fuente"><a href="presupuesto-2027.html">Abrir la pieza completa</a></p></div>
+          <div hidden><p>De dónde sale el dinero, quién lo gasta y cuánto va a estados y municipios, según la Ley de Presupuesto 2027.</p><p class="fuente"><a href="/presupuesto-2027">Abrir la pieza completa</a></p></div>
           <div hidden><p>Publicaremos esta pieza cuando sus datos estén verificados.</p></div>
           <div hidden><p>Publicaremos esta pieza cuando sus datos estén verificados.</p></div>
           <div hidden><p>Publicaremos esta pieza cuando sus datos estén verificados.</p></div>
@@ -91,7 +98,7 @@
         <nav class="indice" aria-label="Índice de piezas">
           <ol>
             <li><button type="button" aria-current="true">PIB de Venezuela<small>Economía</small></button></li>
-            <li><button type="button">Presupuesto 2027 de Venezuela<small>Finanzas públicas</small></button></li>
+            <li><a href="/presupuesto-2027">Presupuesto 2027 de Venezuela<small>Finanzas públicas</small></a></li>
             <li><button type="button">Inflación de Argentina<small>Economía · próximamente</small></button></li>
             <li><button type="button">Elecciones en España<small>Elecciones · próximamente</small></button></li>
             <li><button type="button">Elecciones en Argentina<small>Elecciones · próximamente</small></button></li>
@@ -135,6 +142,7 @@
   <script src="js/figuras.js?v=6" defer></script>
   <script src="js/cubos.js?v=6" defer></script>
   <script src="js/grafico-linea.js?v=6" defer></script>
-  <script src="js/inicio.js?v=6" defer></script>
+  <script src="js/mapa.js?v=1" defer></script>
+  <script src="js/inicio.js?v=7" defer></script>
 </body>
 </html>
