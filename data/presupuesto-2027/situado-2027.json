@@ -1,0 +1,2676 @@
+{
+ "documento": "Distribución General del Presupuesto de Egresos 2027, Tomo I",
+ "organo": "026 Ministerio del Poder Popular para Relaciones Interiores, Justicia y Paz",
+ "accion_centralizada": "0260004000 Asignaciones predeterminadas",
+ "partidas": {
+  "407.05.01.01": "Situado estadal",
+  "407.05.01.02": "Situado municipal"
+ },
+ "paginas": [
+  1006,
+  1018
+ ],
+ "tipo_de_cambio_referencia": {
+  "bs_por_usd": 950.0484,
+  "fecha_valor": "2026-12-29",
+  "fuente": "BCV, publicado por Finanzas Digital"
+ },
+ "total_situado_estadal_bs": 2041594832926,
+ "total_situado_estadal_usd": 2148937710,
+ "total_situado_municipal_bs": 510398708231,
+ "total_situado_municipal_usd": 537234427,
+ "verificacion": {
+  "suma_estados_bs": 2041594832926,
+  "suma_municipios_bs": 510398708231,
+  "cuadra": true,
+  "n_estados": 25,
+  "n_municipios": 335
+ },
+ "nota": "Municipios asignados a su estado por el código (E51xx pertenece a E5100). Distrito Capital (E5000) recibe situado estadal aunque tiene presupuesto propio. La ley incluye \"Estado Guayana Esequiba\" (E9900).",
+ "estados": [
+  {
+   "codigo": "E5000",
+   "nombre": "Distrito Capital",
+   "situado_estadal_bs": 109566911410,
+   "situado_estadal_usd": 115327715,
+   "situado_municipal_total_bs": 27414654654,
+   "situado_municipal_total_usd": 28856061,
+   "n_municipios": 1,
+   "pagina": 1006,
+   "municipios": [
+    {
+     "codigo": "E5001",
+     "nombre": "Municipio Libertador",
+     "situado_municipal_bs": 27414654654,
+     "situado_municipal_usd": 28856061,
+     "pagina": 1007
+    }
+   ]
+  },
+  {
+   "codigo": "E5100",
+   "nombre": "Estado Amazonas",
+   "situado_estadal_bs": 34201651613,
+   "situado_estadal_usd": 35999904,
+   "situado_municipal_total_bs": 8710900517,
+   "situado_municipal_total_usd": 9168902,
+   "n_municipios": 7,
+   "pagina": 1006,
+   "municipios": [
+    {
+     "codigo": "E5101",
+     "nombre": "Municipio Atures",
+     "situado_municipal_bs": 3721056275,
+     "situado_municipal_usd": 3916702,
+     "pagina": 1007
+    },
+    {
+     "codigo": "E5102",
+     "nombre": "Municipio Alto Orinoco",
+     "situado_municipal_bs": 1017607388,
+     "situado_municipal_usd": 1071111,
+     "pagina": 1007
+    },
+    {
+     "codigo": "E5103",
+     "nombre": "Municipio Atabapo",
+     "situado_municipal_bs": 882456263,
+     "situado_municipal_usd": 928854,
+     "pagina": 1007
+    },
+    {
+     "codigo": "E5104",
+     "nombre": "Municipio Autana",
+     "situado_municipal_bs": 839950141,
+     "situado_municipal_usd": 884113,
+     "pagina": 1007
+    },
+    {
+     "codigo": "E5105",
+     "nombre": "Municipio Guainía",
+     "situado_municipal_bs": 662178896,
+     "situado_municipal_usd": 696995,
+     "pagina": 1007
+    },
+    {
+     "codigo": "E5106",
+     "nombre": "Municipio Manapiare",
+     "situado_municipal_bs": 861539141,
+     "situado_municipal_usd": 906837,
+     "pagina": 1007
+    },
+    {
+     "codigo": "E5107",
+     "nombre": "Municipio Río Negro",
+     "situado_municipal_bs": 726112413,
+     "situado_municipal_usd": 764290,
+     "pagina": 1007
+    }
+   ]
+  },
+  {
+   "codigo": "E5200",
+   "nombre": "Estado Anzoátegui",
+   "situado_estadal_bs": 102809208503,
+   "situado_estadal_usd": 108214706,
+   "situado_municipal_total_bs": 26183764970,
+   "situado_municipal_total_usd": 27560454,
+   "n_municipios": 21,
+   "pagina": 1006,
+   "municipios": [
+    {
+     "codigo": "E5201",
+     "nombre": "Municipio Anaco",
+     "situado_municipal_bs": 1683142393,
+     "situado_municipal_usd": 1771639,
+     "pagina": 1007
+    },
+    {
+     "codigo": "E5202",
+     "nombre": "Municipio Aragua",
+     "situado_municipal_bs": 918472173,
+     "situado_municipal_usd": 966764,
+     "pagina": 1007
+    },
+    {
+     "codigo": "E5203",
+     "nombre": "Municipio Simón Bolívar",
+     "situado_municipal_bs": 4241134675,
+     "situado_municipal_usd": 4464125,
+     "pagina": 1007
+    },
+    {
+     "codigo": "E5204",
+     "nombre": "Municipio Manuel Ezequiel Bruzual",
+     "situado_municipal_bs": 880870416,
+     "situado_municipal_usd": 927185,
+     "pagina": 1007
+    },
+    {
+     "codigo": "E5205",
+     "nombre": "Municipio Carvajal",
+     "situado_municipal_bs": 693897149,
+     "situado_municipal_usd": 730381,
+     "pagina": 1007
+    },
+    {
+     "codigo": "E5206",
+     "nombre": "Municipio Juan Manuel Cajigal",
+     "situado_municipal_bs": 745793576,
+     "situado_municipal_usd": 785006,
+     "pagina": 1007
+    },
+    {
+     "codigo": "E5207",
+     "nombre": "Municipio Diego Bautista Urbaneja",
+     "situado_municipal_bs": 932090833,
+     "situado_municipal_usd": 981098,
+     "pagina": 1007
+    },
+    {
+     "codigo": "E5208",
+     "nombre": "Municipio Pedro Maria Freites",
+     "situado_municipal_bs": 1379962250,
+     "situado_municipal_usd": 1452518,
+     "pagina": 1007
+    },
+    {
+     "codigo": "E5209",
+     "nombre": "Municipio San José de Guanipa",
+     "situado_municipal_bs": 1166148595,
+     "situado_municipal_usd": 1227462,
+     "pagina": 1007
+    },
+    {
+     "codigo": "E5210",
+     "nombre": "Municipio Guanta",
+     "situado_municipal_bs": 863930120,
+     "situado_municipal_usd": 909354,
+     "pagina": 1007
+    },
+    {
+     "codigo": "E5211",
+     "nombre": "Municipio Independencia",
+     "situado_municipal_bs": 1042748894,
+     "situado_municipal_usd": 1097574,
+     "pagina": 1007
+    },
+    {
+     "codigo": "E5212",
+     "nombre": "Municipio Libertad",
+     "situado_municipal_bs": 761396414,
+     "situado_municipal_usd": 801429,
+     "pagina": 1007
+    },
+    {
+     "codigo": "E5213",
+     "nombre": "Municipio Francisco de Miranda",
+     "situado_municipal_bs": 1057530411,
+     "situado_municipal_usd": 1113133,
+     "pagina": 1007
+    },
+    {
+     "codigo": "E5214",
+     "nombre": "Municipio José Gregorio Monagas",
+     "situado_municipal_bs": 985481201,
+     "situado_municipal_usd": 1037296,
+     "pagina": 1007
+    },
+    {
+     "codigo": "E5215",
+     "nombre": "Municipio Fernando de Peñalver",
+     "situado_municipal_bs": 927642751,
+     "situado_municipal_usd": 976416,
+     "pagina": 1007
+    },
+    {
+     "codigo": "E5216",
+     "nombre": "Municipio Píritu",
+     "situado_municipal_bs": 792239869,
+     "situado_municipal_usd": 833894,
+     "pagina": 1007
+    },
+    {
+     "codigo": "E5217",
+     "nombre": "Municipio Simón Rodríguez",
+     "situado_municipal_bs": 2193315567,
+     "situado_municipal_usd": 2308636,
+     "pagina": 1007
+    },
+    {
+     "codigo": "E5218",
+     "nombre": "Municipio Juán Antonio Sotillo",
+     "situado_municipal_bs": 2869840663,
+     "situado_municipal_usd": 3020731,
+     "pagina": 1007
+    },
+    {
+     "codigo": "E5219",
+     "nombre": "Municipio San Juan de Capistrano",
+     "situado_municipal_bs": 657489030,
+     "situado_municipal_usd": 692058,
+     "pagina": 1007
+    },
+    {
+     "codigo": "E5220",
+     "nombre": "Municipio Sir Mc Gregor",
+     "situado_municipal_bs": 696614626,
+     "situado_municipal_usd": 733241,
+     "pagina": 1007
+    },
+    {
+     "codigo": "E5221",
+     "nombre": "Municipio Santa Ana",
+     "situado_municipal_bs": 694023364,
+     "situado_municipal_usd": 730514,
+     "pagina": 1007
+    }
+   ]
+  },
+  {
+   "codigo": "E5300",
+   "nombre": "Estado Apure",
+   "situado_estadal_bs": 53445812018,
+   "situado_estadal_usd": 56255883,
+   "situado_municipal_total_bs": 13521940618,
+   "situado_municipal_total_usd": 14232897,
+   "n_municipios": 7,
+   "pagina": 1006,
+   "municipios": [
+    {
+     "codigo": "E5301",
+     "nombre": "Municipio Achaguas",
+     "situado_municipal_bs": 1872259272,
+     "situado_municipal_usd": 1970699,
+     "pagina": 1007
+    },
+    {
+     "codigo": "E5302",
+     "nombre": "Municipio Biruaca",
+     "situado_municipal_bs": 1704907412,
+     "situado_municipal_usd": 1794548,
+     "pagina": 1008
+    },
+    {
+     "codigo": "E5303",
+     "nombre": "Municipio Muñoz",
+     "situado_municipal_bs": 1328237013,
+     "situado_municipal_usd": 1398073,
+     "pagina": 1008
+    },
+    {
+     "codigo": "E5304",
+     "nombre": "Municipio Páez",
+     "situado_municipal_bs": 2372828911,
+     "situado_municipal_usd": 2497587,
+     "pagina": 1008
+    },
+    {
+     "codigo": "E5305",
+     "nombre": "Municipio Pedro Camejo",
+     "situado_municipal_bs": 1500014557,
+     "situado_municipal_usd": 1578882,
+     "pagina": 1008
+    },
+    {
+     "codigo": "E5306",
+     "nombre": "Municipio Rómulo Gallegos",
+     "situado_municipal_bs": 1352538142,
+     "situado_municipal_usd": 1423652,
+     "pagina": 1008
+    },
+    {
+     "codigo": "E5307",
+     "nombre": "Municipio San Fernando",
+     "situado_municipal_bs": 3391155311,
+     "situado_municipal_usd": 3569455,
+     "pagina": 1008
+    }
+   ]
+  },
+  {
+   "codigo": "E5400",
+   "nombre": "Estado Aragua",
+   "situado_estadal_bs": 104746414509,
+   "situado_estadal_usd": 110253767,
+   "situado_municipal_total_bs": 26599286063,
+   "situado_municipal_total_usd": 27997822,
+   "n_municipios": 18,
+   "pagina": 1006,
+   "municipios": [
+    {
+     "codigo": "E5401",
+     "nombre": "Municipio Sucre",
+     "situado_municipal_bs": 1643946907,
+     "situado_municipal_usd": 1730382,
+     "pagina": 1008
+    },
+    {
+     "codigo": "E5402",
+     "nombre": "Municipio Bolívar",
+     "situado_municipal_bs": 978410221,
+     "situado_municipal_usd": 1029853,
+     "pagina": 1008
+    },
+    {
+     "codigo": "E5403",
+     "nombre": "Municipio Camatagua",
+     "situado_municipal_bs": 962465092,
+     "situado_municipal_usd": 1013070,
+     "pagina": 1008
+    },
+    {
+     "codigo": "E5404",
+     "nombre": "Municipio Girardot",
+     "situado_municipal_bs": 4029607625,
+     "situado_municipal_usd": 4241476,
+     "pagina": 1008
+    },
+    {
+     "codigo": "E5405",
+     "nombre": "Municipio José Angel Lamas",
+     "situado_municipal_bs": 934333882,
+     "situado_municipal_usd": 983459,
+     "pagina": 1008
+    },
+    {
+     "codigo": "E5406",
+     "nombre": "Municipio José Felix Ribas",
+     "situado_municipal_bs": 1912530194,
+     "situado_municipal_usd": 2013087,
+     "pagina": 1008
+    },
+    {
+     "codigo": "E5407",
+     "nombre": "Municipio Libertador",
+     "situado_municipal_bs": 1597034785,
+     "situado_municipal_usd": 1681004,
+     "pagina": 1008
+    },
+    {
+     "codigo": "E5408",
+     "nombre": "Municipio Santiago Mariño",
+     "situado_municipal_bs": 2477950317,
+     "situado_municipal_usd": 2608236,
+     "pagina": 1008
+    },
+    {
+     "codigo": "E5409",
+     "nombre": "Municipio Mario Briceño Iragorry",
+     "situado_municipal_bs": 1497538487,
+     "situado_municipal_usd": 1576276,
+     "pagina": 1008
+    },
+    {
+     "codigo": "E5410",
+     "nombre": "Municipio San Casimiro",
+     "situado_municipal_bs": 969598478,
+     "situado_municipal_usd": 1020578,
+     "pagina": 1008
+    },
+    {
+     "codigo": "E5411",
+     "nombre": "Municipio San Sebastián",
+     "situado_municipal_bs": 954892622,
+     "situado_municipal_usd": 1005099,
+     "pagina": 1008
+    },
+    {
+     "codigo": "E5412",
+     "nombre": "Municipio Autónomo las Tejerías",
+     "situado_municipal_bs": 1015815641,
+     "situado_municipal_usd": 1069225,
+     "pagina": 1008
+    },
+    {
+     "codigo": "E5413",
+     "nombre": "Municipio Tovar",
+     "situado_municipal_bs": 844505128,
+     "situado_municipal_usd": 888907,
+     "pagina": 1008
+    },
+    {
+     "codigo": "E5414",
+     "nombre": "Municipio Urdaneta",
+     "situado_municipal_bs": 1228205976,
+     "situado_municipal_usd": 1292783,
+     "pagina": 1008
+    },
+    {
+     "codigo": "E5415",
+     "nombre": "Municipio Zamora",
+     "situado_municipal_bs": 1930861794,
+     "situado_municipal_usd": 2032383,
+     "pagina": 1008
+    },
+    {
+     "codigo": "E5416",
+     "nombre": "Municipio José Rafael Revenga",
+     "situado_municipal_bs": 1106454311,
+     "situado_municipal_usd": 1164629,
+     "pagina": 1008
+    },
+    {
+     "codigo": "E5417",
+     "nombre": "Municipio Francisco Linares Alcántara",
+     "situado_municipal_bs": 1666613886,
+     "situado_municipal_usd": 1754241,
+     "pagina": 1008
+    },
+    {
+     "codigo": "E5418",
+     "nombre": "Municipio Ocumare de la Costa de Oro",
+     "situado_municipal_bs": 848520717,
+     "situado_municipal_usd": 893134,
+     "pagina": 1008
+    }
+   ]
+  },
+  {
+   "codigo": "E5500",
+   "nombre": "Estado Barinas",
+   "situado_estadal_bs": 67655715419,
+   "situado_estadal_usd": 71212914,
+   "situado_municipal_total_bs": 17189050477,
+   "situado_municipal_total_usd": 18092816,
+   "n_municipios": 12,
+   "pagina": 1006,
+   "municipios": [
+    {
+     "codigo": "E5501",
+     "nombre": "Municipio Alberto Arvelo Torrealba",
+     "situado_municipal_bs": 1094471793,
+     "situado_municipal_usd": 1152017,
+     "pagina": 1008
+    },
+    {
+     "codigo": "E5502",
+     "nombre": "Municipio Antonio José de Sucre",
+     "situado_municipal_bs": 1509277598,
+     "situado_municipal_usd": 1588632,
+     "pagina": 1008
+    },
+    {
+     "codigo": "E5503",
+     "nombre": "Municipio Arismendi",
+     "situado_municipal_bs": 1104260855,
+     "situado_municipal_usd": 1162321,
+     "pagina": 1008
+    },
+    {
+     "codigo": "E5504",
+     "nombre": "Municipio Barinas",
+     "situado_municipal_bs": 4537728794,
+     "situado_municipal_usd": 4776313,
+     "pagina": 1008
+    },
+    {
+     "codigo": "E5505",
+     "nombre": "Municipio Bolívar",
+     "situado_municipal_bs": 1225252710,
+     "situado_municipal_usd": 1289674,
+     "pagina": 1008
+    },
+    {
+     "codigo": "E5506",
+     "nombre": "Municipio Cruz Paredes",
+     "situado_municipal_bs": 934753237,
+     "situado_municipal_usd": 983901,
+     "pagina": 1008
+    },
+    {
+     "codigo": "E5507",
+     "nombre": "Municipio Ezequiel Zamora",
+     "situado_municipal_bs": 1286185293,
+     "situado_municipal_usd": 1353810,
+     "pagina": 1009
+    },
+    {
+     "codigo": "E5508",
+     "nombre": "Municipio Obispos",
+     "situado_municipal_bs": 1066168968,
+     "situado_municipal_usd": 1122226,
+     "pagina": 1009
+    },
+    {
+     "codigo": "E5509",
+     "nombre": "Municipio Pedraza",
+     "situado_municipal_bs": 1496287927,
+     "situado_municipal_usd": 1574960,
+     "pagina": 1009
+    },
+    {
+     "codigo": "E5510",
+     "nombre": "Municipio Rojas",
+     "situado_municipal_bs": 1098411373,
+     "situado_municipal_usd": 1156164,
+     "pagina": 1009
+    },
+    {
+     "codigo": "E5511",
+     "nombre": "Municipio Sosa",
+     "situado_municipal_bs": 985708279,
+     "situado_municipal_usd": 1037535,
+     "pagina": 1009
+    },
+    {
+     "codigo": "E5512",
+     "nombre": "Municipio Andrés Eloy Blanco",
+     "situado_municipal_bs": 850543650,
+     "situado_municipal_usd": 895263,
+     "pagina": 1009
+    }
+   ]
+  },
+  {
+   "codigo": "E5600",
+   "nombre": "Estado Bolívar",
+   "situado_estadal_bs": 108691377887,
+   "situado_estadal_usd": 114406148,
+   "situado_municipal_total_bs": 27425039295,
+   "situado_municipal_total_usd": 28866992,
+   "n_municipios": 11,
+   "pagina": 1006,
+   "municipios": [
+    {
+     "codigo": "E5601",
+     "nombre": "Municipio Caroní",
+     "situado_municipal_bs": 7981955943,
+     "situado_municipal_usd": 8401631,
+     "pagina": 1009
+    },
+    {
+     "codigo": "E5602",
+     "nombre": "Municipio Cedeño",
+     "situado_municipal_bs": 2162543603,
+     "situado_municipal_usd": 2276246,
+     "pagina": 1009
+    },
+    {
+     "codigo": "E5603",
+     "nombre": "Municipio El Callao",
+     "situado_municipal_bs": 1339039608,
+     "situado_municipal_usd": 1409444,
+     "pagina": 1009
+    },
+    {
+     "codigo": "E5604",
+     "nombre": "Municipio Gran Sabana",
+     "situado_municipal_bs": 1609184968,
+     "situado_municipal_usd": 1693793,
+     "pagina": 1009
+    },
+    {
+     "codigo": "E5605",
+     "nombre": "Alcaldia del Municipio Angostura del Orinoco",
+     "situado_municipal_bs": 4330564613,
+     "situado_municipal_usd": 4558257,
+     "pagina": 1009
+    },
+    {
+     "codigo": "E5606",
+     "nombre": "Municipio Piar",
+     "situado_municipal_bs": 2169453146,
+     "situado_municipal_usd": 2283519,
+     "pagina": 1009
+    },
+    {
+     "codigo": "E5607",
+     "nombre": "Municipio Bolivariano Angostura",
+     "situado_municipal_bs": 1847093336,
+     "situado_municipal_usd": 1944210,
+     "pagina": 1009
+    },
+    {
+     "codigo": "E5608",
+     "nombre": "Municipio Roscio",
+     "situado_municipal_bs": 1376983390,
+     "situado_municipal_usd": 1449382,
+     "pagina": 1009
+    },
+    {
+     "codigo": "E5609",
+     "nombre": "Municipio Sifontes",
+     "situado_municipal_bs": 1744635977,
+     "situado_municipal_usd": 1836365,
+     "pagina": 1009
+    },
+    {
+     "codigo": "E5610",
+     "nombre": "Municipio Sucre",
+     "situado_municipal_bs": 1578275249,
+     "situado_municipal_usd": 1661258,
+     "pagina": 1009
+    },
+    {
+     "codigo": "E5611",
+     "nombre": "Municipio Padre Pedro Chien",
+     "situado_municipal_bs": 1285309462,
+     "situado_municipal_usd": 1352888,
+     "pagina": 1009
+    }
+   ]
+  },
+  {
+   "codigo": "E5700",
+   "nombre": "Estado Carabobo",
+   "situado_estadal_bs": 134199786650,
+   "situado_estadal_usd": 141255737,
+   "situado_municipal_total_bs": 33870921891,
+   "situado_municipal_total_usd": 35651786,
+   "n_municipios": 14,
+   "pagina": 1006,
+   "municipios": [
+    {
+     "codigo": "E5701",
+     "nombre": "Municipio Bejuma",
+     "situado_municipal_bs": 1631570537,
+     "situado_municipal_usd": 1717355,
+     "pagina": 1009
+    },
+    {
+     "codigo": "E5702",
+     "nombre": "Municipio Carlos Arvelo",
+     "situado_municipal_bs": 2495777042,
+     "situado_municipal_usd": 2627000,
+     "pagina": 1009
+    },
+    {
+     "codigo": "E5703",
+     "nombre": "Municipio Diego Ibarra",
+     "situado_municipal_bs": 1901864649,
+     "situado_municipal_usd": 2001861,
+     "pagina": 1009
+    },
+    {
+     "codigo": "E5704",
+     "nombre": "Municipio Guacara",
+     "situado_municipal_bs": 2472026935,
+     "situado_municipal_usd": 2602001,
+     "pagina": 1009
+    },
+    {
+     "codigo": "E5705",
+     "nombre": "Municipio Juan José Mora",
+     "situado_municipal_bs": 1787092623,
+     "situado_municipal_usd": 1881054,
+     "pagina": 1009
+    },
+    {
+     "codigo": "E5706",
+     "nombre": "Municipio Miranda",
+     "situado_municipal_bs": 1383938142,
+     "situado_municipal_usd": 1456703,
+     "pagina": 1009
+    },
+    {
+     "codigo": "E5707",
+     "nombre": "Municipio Montalbán",
+     "situado_municipal_bs": 1342315184,
+     "situado_municipal_usd": 1412891,
+     "pagina": 1009
+    },
+    {
+     "codigo": "E5708",
+     "nombre": "Municipio Puerto Cabello",
+     "situado_municipal_bs": 2602095972,
+     "situado_municipal_usd": 2738909,
+     "pagina": 1009
+    },
+    {
+     "codigo": "E5709",
+     "nombre": "Municipio San Joaquín",
+     "situado_municipal_bs": 1605460718,
+     "situado_municipal_usd": 1689873,
+     "pagina": 1009
+    },
+    {
+     "codigo": "E5710",
+     "nombre": "Municipio Valencia",
+     "situado_municipal_bs": 7472967276,
+     "situado_municipal_usd": 7865881,
+     "pagina": 1009
+    },
+    {
+     "codigo": "E5711",
+     "nombre": "Municipio Libertador",
+     "situado_municipal_bs": 2567591677,
+     "situado_municipal_usd": 2702590,
+     "pagina": 1009
+    },
+    {
+     "codigo": "E5712",
+     "nombre": "Municipio Los Guayos",
+     "situado_municipal_bs": 2225344291,
+     "situado_municipal_usd": 2342348,
+     "pagina": 1009
+    },
+    {
+     "codigo": "E5713",
+     "nombre": "Municipio Naguanagua",
+     "situado_municipal_bs": 2422679664,
+     "situado_municipal_usd": 2550059,
+     "pagina": 1009
+    },
+    {
+     "codigo": "E5714",
+     "nombre": "Municipio San Diego",
+     "situado_municipal_bs": 1960197181,
+     "situado_municipal_usd": 2063260,
+     "pagina": 1010
+    }
+   ]
+  },
+  {
+   "codigo": "E5800",
+   "nombre": "Estado Cojedes",
+   "situado_estadal_bs": 41441428510,
+   "situado_estadal_usd": 43620334,
+   "situado_municipal_total_bs": 10566698347,
+   "situado_municipal_total_usd": 11122274,
+   "n_municipios": 9,
+   "pagina": 1006,
+   "municipios": [
+    {
+     "codigo": "E5801",
+     "nombre": "Municipio Anzoátegui",
+     "situado_municipal_bs": 819094632,
+     "situado_municipal_usd": 862161,
+     "pagina": 1010
+    },
+    {
+     "codigo": "E5802",
+     "nombre": "Municipio Falcón",
+     "situado_municipal_bs": 2188126364,
+     "situado_municipal_usd": 2303174,
+     "pagina": 1010
+    },
+    {
+     "codigo": "E5803",
+     "nombre": "Municipio Girardot",
+     "situado_municipal_bs": 822020868,
+     "situado_municipal_usd": 865241,
+     "pagina": 1010
+    },
+    {
+     "codigo": "E5804",
+     "nombre": "Municipio Pao de San Juan Bautista",
+     "situado_municipal_bs": 969387661,
+     "situado_municipal_usd": 1020356,
+     "pagina": 1010
+    },
+    {
+     "codigo": "E5805",
+     "nombre": "Municipio Ricaurte",
+     "situado_municipal_bs": 760677035,
+     "situado_municipal_usd": 800672,
+     "pagina": 1010
+    },
+    {
+     "codigo": "E5806",
+     "nombre": "Municipio Ezequiel Zamora",
+     "situado_municipal_bs": 2371109958,
+     "situado_municipal_usd": 2495778,
+     "pagina": 1010
+    },
+    {
+     "codigo": "E5807",
+     "nombre": "Municipio Tinaco",
+     "situado_municipal_bs": 1110329794,
+     "situado_municipal_usd": 1168709,
+     "pagina": 1010
+    },
+    {
+     "codigo": "E5808",
+     "nombre": "Municipio Lima Blanco",
+     "situado_municipal_bs": 686086248,
+     "situado_municipal_usd": 722159,
+     "pagina": 1010
+    },
+    {
+     "codigo": "E5809",
+     "nombre": "Municipio Rómulo Gallegos",
+     "situado_municipal_bs": 839865787,
+     "situado_municipal_usd": 884024,
+     "pagina": 1010
+    }
+   ]
+  },
+  {
+   "codigo": "E5900",
+   "nombre": "Estado Delta Amacuro",
+   "situado_estadal_bs": 34476891035,
+   "situado_estadal_usd": 36289615,
+   "situado_municipal_total_bs": 8710929967,
+   "situado_municipal_total_usd": 9168933,
+   "n_municipios": 4,
+   "pagina": 1006,
+   "municipios": [
+    {
+     "codigo": "E5901",
+     "nombre": "Municipio Tucupita",
+     "situado_municipal_bs": 3739155128,
+     "situado_municipal_usd": 3935752,
+     "pagina": 1010
+    },
+    {
+     "codigo": "E5902",
+     "nombre": "Municipio Antonio Díaz",
+     "situado_municipal_bs": 1926101979,
+     "situado_municipal_usd": 2027372,
+     "pagina": 1010
+    },
+    {
+     "codigo": "E5903",
+     "nombre": "Municipio Casacoima",
+     "situado_municipal_bs": 1850380703,
+     "situado_municipal_usd": 1947670,
+     "pagina": 1010
+    },
+    {
+     "codigo": "E5904",
+     "nombre": "Municipio Pedernales",
+     "situado_municipal_bs": 1195292157,
+     "situado_municipal_usd": 1258138,
+     "pagina": 1010
+    }
+   ]
+  },
+  {
+   "codigo": "E6000",
+   "nombre": "Estado Falcón",
+   "situado_estadal_bs": 72759187281,
+   "situado_estadal_usd": 76584716,
+   "situado_municipal_total_bs": 18762966871,
+   "situado_municipal_total_usd": 19749485,
+   "n_municipios": 25,
+   "pagina": 1006,
+   "municipios": [
+    {
+     "codigo": "E6001",
+     "nombre": "Municipio Acosta",
+     "situado_municipal_bs": 571092593,
+     "situado_municipal_usd": 601119,
+     "pagina": 1010
+    },
+    {
+     "codigo": "E6002",
+     "nombre": "Municipio Bolívar",
+     "situado_municipal_bs": 443974402,
+     "situado_municipal_usd": 467318,
+     "pagina": 1010
+    },
+    {
+     "codigo": "E6003",
+     "nombre": "Municipio Buchivacoa",
+     "situado_municipal_bs": 676094505,
+     "situado_municipal_usd": 711642,
+     "pagina": 1010
+    },
+    {
+     "codigo": "E6004",
+     "nombre": "Municipio Cacique Manaure",
+     "situado_municipal_bs": 465265226,
+     "situado_municipal_usd": 489728,
+     "pagina": 1010
+    },
+    {
+     "codigo": "E6005",
+     "nombre": "Municipio Carirubana",
+     "situado_municipal_bs": 2798924799,
+     "situado_municipal_usd": 2946087,
+     "pagina": 1010
+    },
+    {
+     "codigo": "E6006",
+     "nombre": "Municipio Colina",
+     "situado_municipal_bs": 779407847,
+     "situado_municipal_usd": 820388,
+     "pagina": 1010
+    },
+    {
+     "codigo": "E6007",
+     "nombre": "Municipio Dabajuro",
+     "situado_municipal_bs": 628446877,
+     "situado_municipal_usd": 661489,
+     "pagina": 1010
+    },
+    {
+     "codigo": "E6008",
+     "nombre": "Municipio Democracia",
+     "situado_municipal_bs": 543508150,
+     "situado_municipal_usd": 572085,
+     "pagina": 1010
+    },
+    {
+     "codigo": "E6009",
+     "nombre": "Municipio Falcón",
+     "situado_municipal_bs": 883674144,
+     "situado_municipal_usd": 930136,
+     "pagina": 1010
+    },
+    {
+     "codigo": "E6010",
+     "nombre": "Municipio Federación",
+     "situado_municipal_bs": 688077459,
+     "situado_municipal_usd": 724255,
+     "pagina": 1010
+    },
+    {
+     "codigo": "E6011",
+     "nombre": "Municipio Jacura",
+     "situado_municipal_bs": 530504816,
+     "situado_municipal_usd": 558398,
+     "pagina": 1010
+    },
+    {
+     "codigo": "E6012",
+     "nombre": "Municipio Unión",
+     "situado_municipal_bs": 543252670,
+     "situado_municipal_usd": 571816,
+     "pagina": 1010
+    },
+    {
+     "codigo": "E6013",
+     "nombre": "Municipio Los Taques",
+     "situado_municipal_bs": 756842344,
+     "situado_municipal_usd": 796636,
+     "pagina": 1010
+    },
+    {
+     "codigo": "E6014",
+     "nombre": "Municipio Mauroa",
+     "situado_municipal_bs": 668828023,
+     "situado_municipal_usd": 703994,
+     "pagina": 1010
+    },
+    {
+     "codigo": "E6015",
+     "nombre": "Municipio Miranda",
+     "situado_municipal_bs": 2523950088,
+     "situado_municipal_usd": 2656654,
+     "pagina": 1010
+    },
+    {
+     "codigo": "E6016",
+     "nombre": "Municipio Monseñor Iturriza",
+     "situado_municipal_bs": 582585060,
+     "situado_municipal_usd": 613216,
+     "pagina": 1010
+    },
+    {
+     "codigo": "E6017",
+     "nombre": "Municipio Palmasola",
+     "situado_municipal_bs": 430699264,
+     "situado_municipal_usd": 453345,
+     "pagina": 1011
+    },
+    {
+     "codigo": "E6018",
+     "nombre": "Municipio Petit",
+     "situado_municipal_bs": 528310063,
+     "situado_municipal_usd": 556088,
+     "pagina": 1011
+    },
+    {
+     "codigo": "E6019",
+     "nombre": "Municipio Píritu",
+     "situado_municipal_bs": 496322917,
+     "situado_municipal_usd": 522419,
+     "pagina": 1011
+    },
+    {
+     "codigo": "E6020",
+     "nombre": "Municipio San Francisco",
+     "situado_municipal_bs": 472039497,
+     "situado_municipal_usd": 496858,
+     "pagina": 1011
+    },
+    {
+     "codigo": "E6021",
+     "nombre": "Municipio Silva",
+     "situado_municipal_bs": 740869644,
+     "situado_municipal_usd": 779823,
+     "pagina": 1011
+    },
+    {
+     "codigo": "E6022",
+     "nombre": "Municipio Zamora",
+     "situado_municipal_bs": 711751595,
+     "situado_municipal_usd": 749174,
+     "pagina": 1011
+    },
+    {
+     "codigo": "E6023",
+     "nombre": "Municipio Sucre",
+     "situado_municipal_bs": 436583363,
+     "situado_municipal_usd": 459538,
+     "pagina": 1011
+    },
+    {
+     "codigo": "E6024",
+     "nombre": "Municipio Tocópero",
+     "situado_municipal_bs": 405944463,
+     "situado_municipal_usd": 427288,
+     "pagina": 1011
+    },
+    {
+     "codigo": "E6025",
+     "nombre": "Municipio Urumaco",
+     "situado_municipal_bs": 456017062,
+     "situado_municipal_usd": 479994,
+     "pagina": 1011
+    }
+   ]
+  },
+  {
+   "codigo": "E6100",
+   "nombre": "Estado Guárico",
+   "situado_estadal_bs": 68176669610,
+   "situado_estadal_usd": 71761259,
+   "situado_municipal_total_bs": 17388069433,
+   "situado_municipal_total_usd": 18302299,
+   "n_municipios": 15,
+   "pagina": 1006,
+   "municipios": [
+    {
+     "codigo": "E6101",
+     "nombre": "Municipio Camaguán",
+     "situado_municipal_bs": 828493512,
+     "situado_municipal_usd": 872054,
+     "pagina": 1011
+    },
+    {
+     "codigo": "E6102",
+     "nombre": "Municipio Chaguaramas",
+     "situado_municipal_bs": 720051278,
+     "situado_municipal_usd": 757910,
+     "pagina": 1011
+    },
+    {
+     "codigo": "E6103",
+     "nombre": "Municipio El Socorro",
+     "situado_municipal_bs": 753857550,
+     "situado_municipal_usd": 793494,
+     "pagina": 1011
+    },
+    {
+     "codigo": "E6104",
+     "nombre": "Municipio Leonardo Infante",
+     "situado_municipal_bs": 2093901479,
+     "situado_municipal_usd": 2203995,
+     "pagina": 1011
+    },
+    {
+     "codigo": "E6105",
+     "nombre": "Alcaldía del Municipio Juan José Rondón Delgadillo",
+     "situado_municipal_bs": 1003088634,
+     "situado_municipal_usd": 1055829,
+     "pagina": 1011
+    },
+    {
+     "codigo": "E6106",
+     "nombre": "Municipio Julián Mellado",
+     "situado_municipal_bs": 875524363,
+     "situado_municipal_usd": 921558,
+     "pagina": 1011
+    },
+    {
+     "codigo": "E6107",
+     "nombre": "Municipio Francisco de Miranda",
+     "situado_municipal_bs": 2320095808,
+     "situado_municipal_usd": 2442082,
+     "pagina": 1011
+    },
+    {
+     "codigo": "E6108",
+     "nombre": "Municipio José Tadeo Monagas",
+     "situado_municipal_bs": 1437392852,
+     "situado_municipal_usd": 1512968,
+     "pagina": 1011
+    },
+    {
+     "codigo": "E6109",
+     "nombre": "Municipio Ortiz",
+     "situado_municipal_bs": 848473769,
+     "situado_municipal_usd": 893085,
+     "pagina": 1011
+    },
+    {
+     "codigo": "E6110",
+     "nombre": "Municipio José Felix Ribas",
+     "situado_municipal_bs": 984511001,
+     "situado_municipal_usd": 1036275,
+     "pagina": 1011
+    },
+    {
+     "codigo": "E6111",
+     "nombre": "Municipio Juan Germán Roscio Nieves",
+     "situado_municipal_bs": 2057669096,
+     "situado_municipal_usd": 2165857,
+     "pagina": 1011
+    },
+    {
+     "codigo": "E6112",
+     "nombre": "Municipio Santa María de Ipire",
+     "situado_municipal_bs": 737314269,
+     "situado_municipal_usd": 776081,
+     "pagina": 1011
+    },
+    {
+     "codigo": "E6113",
+     "nombre": "Municipio San José de Guaribe",
+     "situado_municipal_bs": 674759322,
+     "situado_municipal_usd": 710237,
+     "pagina": 1011
+    },
+    {
+     "codigo": "E6114",
+     "nombre": "Municipio Pedro Zaraza",
+     "situado_municipal_bs": 1245795932,
+     "situado_municipal_usd": 1311297,
+     "pagina": 1011
+    },
+    {
+     "codigo": "E6115",
+     "nombre": "Municipio San Gerónimo de Guayabal",
+     "situado_municipal_bs": 807140568,
+     "situado_municipal_usd": 849578,
+     "pagina": 1011
+    }
+   ]
+  },
+  {
+   "codigo": "E6200",
+   "nombre": "Estado Lara",
+   "situado_estadal_bs": 113278998584,
+   "situado_estadal_usd": 119234976,
+   "situado_municipal_total_bs": 28526090863,
+   "situado_municipal_total_usd": 30025934,
+   "n_municipios": 9,
+   "pagina": 1006,
+   "municipios": [
+    {
+     "codigo": "E6201",
+     "nombre": "Municipio Andrés Eloy Blanco",
+     "situado_municipal_bs": 1884739634,
+     "situado_municipal_usd": 1983835,
+     "pagina": 1011
+    },
+    {
+     "codigo": "E6202",
+     "nombre": "Municipio Crespo",
+     "situado_municipal_bs": 1908001578,
+     "situado_municipal_usd": 2008320,
+     "pagina": 1011
+    },
+    {
+     "codigo": "E6203",
+     "nombre": "Municipio Iribarren",
+     "situado_municipal_bs": 9577575299,
+     "situado_municipal_usd": 10081145,
+     "pagina": 1011
+    },
+    {
+     "codigo": "E6204",
+     "nombre": "Municipio Jiménez",
+     "situado_municipal_bs": 2323391469,
+     "situado_municipal_usd": 2445551,
+     "pagina": 1011
+    },
+    {
+     "codigo": "E6205",
+     "nombre": "Municipio Morán",
+     "situado_municipal_bs": 2578055542,
+     "situado_municipal_usd": 2713604,
+     "pagina": 1011
+    },
+    {
+     "codigo": "E6206",
+     "nombre": "Municipio Palavecino",
+     "situado_municipal_bs": 2860184421,
+     "situado_municipal_usd": 3010567,
+     "pagina": 1011
+    },
+    {
+     "codigo": "E6207",
+     "nombre": "Municipio Simón Planas",
+     "situado_municipal_bs": 1788919138,
+     "situado_municipal_usd": 1882977,
+     "pagina": 1012
+    },
+    {
+     "codigo": "E6208",
+     "nombre": "Municipio Torres",
+     "situado_municipal_bs": 3428765572,
+     "situado_municipal_usd": 3609043,
+     "pagina": 1012
+    },
+    {
+     "codigo": "E6209",
+     "nombre": "Municipio Urdaneta",
+     "situado_municipal_bs": 2176458210,
+     "situado_municipal_usd": 2290892,
+     "pagina": 1012
+    }
+   ]
+  },
+  {
+   "codigo": "E6300",
+   "nombre": "Estado Mérida",
+   "situado_estadal_bs": 71964330175,
+   "situado_estadal_usd": 75748067,
+   "situado_municipal_total_bs": 18518398984,
+   "situado_municipal_total_usd": 19492058,
+   "n_municipios": 23,
+   "pagina": 1006,
+   "municipios": [
+    {
+     "codigo": "E6301",
+     "nombre": "Municipio Alberto Adriani",
+     "situado_municipal_bs": 1841774670,
+     "situado_municipal_usd": 1938611,
+     "pagina": 1012
+    },
+    {
+     "codigo": "E6302",
+     "nombre": "Municipio Andrés Bello",
+     "situado_municipal_bs": 550648965,
+     "situado_municipal_usd": 579601,
+     "pagina": 1012
+    },
+    {
+     "codigo": "E6303",
+     "nombre": "Municipio Antonio Pinto Salinas",
+     "situado_municipal_bs": 649966146,
+     "situado_municipal_usd": 684140,
+     "pagina": 1012
+    },
+    {
+     "codigo": "E6304",
+     "nombre": "Municipio Aricagua",
+     "situado_municipal_bs": 480637301,
+     "situado_municipal_usd": 505908,
+     "pagina": 1012
+    },
+    {
+     "codigo": "E6305",
+     "nombre": "Municipio Arzobispo Chacón",
+     "situado_municipal_bs": 638821042,
+     "situado_municipal_usd": 672409,
+     "pagina": 1012
+    },
+    {
+     "codigo": "E6306",
+     "nombre": "Municipio Campo Elías",
+     "situado_municipal_bs": 1563125553,
+     "situado_municipal_usd": 1645311,
+     "pagina": 1012
+    },
+    {
+     "codigo": "E6307",
+     "nombre": "Municipio Caracciolo Parra Olmedo",
+     "situado_municipal_bs": 711321895,
+     "situado_municipal_usd": 748722,
+     "pagina": 1012
+    },
+    {
+     "codigo": "E6308",
+     "nombre": "Municipio Cardenal Quintero",
+     "situado_municipal_bs": 499446700,
+     "situado_municipal_usd": 525707,
+     "pagina": 1012
+    },
+    {
+     "codigo": "E6309",
+     "nombre": "Municipio Guaraque",
+     "situado_municipal_bs": 509578234,
+     "situado_municipal_usd": 536371,
+     "pagina": 1012
+    },
+    {
+     "codigo": "E6310",
+     "nombre": "Municipio Julio César Salas",
+     "situado_municipal_bs": 538523102,
+     "situado_municipal_usd": 566838,
+     "pagina": 1012
+    },
+    {
+     "codigo": "E6311",
+     "nombre": "Municipio Justo Briceño",
+     "situado_municipal_bs": 466058538,
+     "situado_municipal_usd": 490563,
+     "pagina": 1012
+    },
+    {
+     "codigo": "E6312",
+     "nombre": "Municipio Libertador",
+     "situado_municipal_bs": 2962447286,
+     "situado_municipal_usd": 3118207,
+     "pagina": 1012
+    },
+    {
+     "codigo": "E6313",
+     "nombre": "Municipio Miranda",
+     "situado_municipal_bs": 639537281,
+     "situado_municipal_usd": 673163,
+     "pagina": 1012
+    },
+    {
+     "codigo": "E6314",
+     "nombre": "Municipio Obispo Ramos de Lora",
+     "situado_municipal_bs": 653596455,
+     "situado_municipal_usd": 687961,
+     "pagina": 1012
+    },
+    {
+     "codigo": "E6315",
+     "nombre": "Municipio Padre Noguera",
+     "situado_municipal_bs": 424406801,
+     "situado_municipal_usd": 446721,
+     "pagina": 1012
+    },
+    {
+     "codigo": "E6316",
+     "nombre": "Municipio Pueblo Llano",
+     "situado_municipal_bs": 492186026,
+     "situado_municipal_usd": 518064,
+     "pagina": 1012
+    },
+    {
+     "codigo": "E6317",
+     "nombre": "Municipio Rangel",
+     "situado_municipal_bs": 615209544,
+     "situado_municipal_usd": 647556,
+     "pagina": 1012
+    },
+    {
+     "codigo": "E6318",
+     "nombre": "Municipio Rivas Dávila",
+     "situado_municipal_bs": 602894619,
+     "situado_municipal_usd": 634594,
+     "pagina": 1012
+    },
+    {
+     "codigo": "E6319",
+     "nombre": "Municipio Santos Marquina",
+     "situado_municipal_bs": 593029350,
+     "situado_municipal_usd": 624210,
+     "pagina": 1012
+    },
+    {
+     "codigo": "E6320",
+     "nombre": "Municipio Sucre",
+     "situado_municipal_bs": 1061222923,
+     "situado_municipal_usd": 1117020,
+     "pagina": 1012
+    },
+    {
+     "codigo": "E6321",
+     "nombre": "Municipio Tovar",
+     "situado_municipal_bs": 773028816,
+     "situado_municipal_usd": 813673,
+     "pagina": 1012
+    },
+    {
+     "codigo": "E6322",
+     "nombre": "Municipio Tulio Febres Cordero",
+     "situado_municipal_bs": 751527043,
+     "situado_municipal_usd": 791041,
+     "pagina": 1012
+    },
+    {
+     "codigo": "E6323",
+     "nombre": "Municipio Zea",
+     "situado_municipal_bs": 499410694,
+     "situado_municipal_usd": 525669,
+     "pagina": 1012
+    }
+   ]
+  },
+  {
+   "codigo": "E6400",
+   "nombre": "Estado Miranda",
+   "situado_estadal_bs": 166426451115,
+   "situado_estadal_usd": 175176813,
+   "situado_municipal_total_bs": 42088075598,
+   "situado_municipal_total_usd": 44300980,
+   "n_municipios": 21,
+   "pagina": 1006,
+   "municipios": [
+    {
+     "codigo": "E6401",
+     "nombre": "Municipio Acevedo",
+     "situado_municipal_bs": 2028002663,
+     "situado_municipal_usd": 2134631,
+     "pagina": 1012
+    },
+    {
+     "codigo": "E6402",
+     "nombre": "Municipio Andrés Bello",
+     "situado_municipal_bs": 1091705465,
+     "situado_municipal_usd": 1149105,
+     "pagina": 1012
+    },
+    {
+     "codigo": "E6403",
+     "nombre": "Municipio Baruta",
+     "situado_municipal_bs": 3307040442,
+     "situado_municipal_usd": 3480918,
+     "pagina": 1012
+    },
+    {
+     "codigo": "E6404",
+     "nombre": "Municipio Brión",
+     "situado_municipal_bs": 1490087987,
+     "situado_municipal_usd": 1568434,
+     "pagina": 1012
+    },
+    {
+     "codigo": "E6405",
+     "nombre": "Municipio Carrizal",
+     "situado_municipal_bs": 1290126537,
+     "situado_municipal_usd": 1357959,
+     "pagina": 1013
+    },
+    {
+     "codigo": "E6406",
+     "nombre": "Municipio Cristóbal Rojas",
+     "situado_municipal_bs": 1865465508,
+     "situado_municipal_usd": 1963548,
+     "pagina": 1013
+    },
+    {
+     "codigo": "E6407",
+     "nombre": "Municipio Buroz",
+     "situado_municipal_bs": 1158506188,
+     "situado_municipal_usd": 1219418,
+     "pagina": 1013
+    },
+    {
+     "codigo": "E6408",
+     "nombre": "Municipio Chacao",
+     "situado_municipal_bs": 1419080014,
+     "situado_municipal_usd": 1493692,
+     "pagina": 1013
+    },
+    {
+     "codigo": "E6409",
+     "nombre": "Municipio Guaicaipuro",
+     "situado_municipal_bs": 2986979072,
+     "situado_municipal_usd": 3144028,
+     "pagina": 1013
+    },
+    {
+     "codigo": "E6410",
+     "nombre": "Municipio El Hatillo",
+     "situado_municipal_bs": 1521432215,
+     "situado_municipal_usd": 1601426,
+     "pagina": 1013
+    },
+    {
+     "codigo": "E6411",
+     "nombre": "Municipio Independencia",
+     "situado_municipal_bs": 2033834589,
+     "situado_municipal_usd": 2140769,
+     "pagina": 1013
+    },
+    {
+     "codigo": "E6412",
+     "nombre": "Municipio Lander",
+     "situado_municipal_bs": 2159831973,
+     "situado_municipal_usd": 2273392,
+     "pagina": 1013
+    },
+    {
+     "codigo": "E6413",
+     "nombre": "Municipio Los Salias",
+     "situado_municipal_bs": 1422297784,
+     "situado_municipal_usd": 1497079,
+     "pagina": 1013
+    },
+    {
+     "codigo": "E6414",
+     "nombre": "Municipio Páez",
+     "situado_municipal_bs": 1438230862,
+     "situado_municipal_usd": 1513850,
+     "pagina": 1013
+    },
+    {
+     "codigo": "E6415",
+     "nombre": "Municipio Paz Castillo",
+     "situado_municipal_bs": 1824967579,
+     "situado_municipal_usd": 1920921,
+     "pagina": 1013
+    },
+    {
+     "codigo": "E6416",
+     "nombre": "Municipio Pedro Gual",
+     "situado_municipal_bs": 1310407914,
+     "situado_municipal_usd": 1379306,
+     "pagina": 1013
+    },
+    {
+     "codigo": "E6417",
+     "nombre": "Municipio Plaza",
+     "situado_municipal_bs": 2520226241,
+     "situado_municipal_usd": 2652735,
+     "pagina": 1013
+    },
+    {
+     "codigo": "E6418",
+     "nombre": "Municipio Simón Bolívar",
+     "situado_municipal_bs": 1260301554,
+     "situado_municipal_usd": 1326566,
+     "pagina": 1013
+    },
+    {
+     "codigo": "E6419",
+     "nombre": "Municipio Sucre",
+     "situado_municipal_bs": 5442955082,
+     "situado_municipal_usd": 5729135,
+     "pagina": 1013
+    },
+    {
+     "codigo": "E6420",
+     "nombre": "Municipio Urdaneta",
+     "situado_municipal_bs": 2078631427,
+     "situado_municipal_usd": 2187922,
+     "pagina": 1013
+    },
+    {
+     "codigo": "E6421",
+     "nombre": "Municipio Zamora",
+     "situado_municipal_bs": 2437964502,
+     "situado_municipal_usd": 2566148,
+     "pagina": 1013
+    }
+   ]
+  },
+  {
+   "codigo": "E6500",
+   "nombre": "Estado Monagas",
+   "situado_estadal_bs": 69245672632,
+   "situado_estadal_usd": 72886468,
+   "situado_municipal_total_bs": 17609466570,
+   "situado_municipal_total_usd": 18535336,
+   "n_municipios": 13,
+   "pagina": 1006,
+   "municipios": [
+    {
+     "codigo": "E6501",
+     "nombre": "Municipio Acosta",
+     "situado_municipal_bs": 807344030,
+     "situado_municipal_usd": 849793,
+     "pagina": 1013
+    },
+    {
+     "codigo": "E6502",
+     "nombre": "Municipio Bolívar",
+     "situado_municipal_bs": 997812452,
+     "situado_municipal_usd": 1050275,
+     "pagina": 1013
+    },
+    {
+     "codigo": "E6503",
+     "nombre": "Municipio Caripe",
+     "situado_municipal_bs": 974417234,
+     "situado_municipal_usd": 1025650,
+     "pagina": 1013
+    },
+    {
+     "codigo": "E6504",
+     "nombre": "Municipio Cedeño",
+     "situado_municipal_bs": 1014922819,
+     "situado_municipal_usd": 1068285,
+     "pagina": 1013
+    },
+    {
+     "codigo": "E6505",
+     "nombre": "Municipio Ezequiel Zamora",
+     "situado_municipal_bs": 1250679842,
+     "situado_municipal_usd": 1316438,
+     "pagina": 1013
+    },
+    {
+     "codigo": "E6506",
+     "nombre": "Municipio Libertador",
+     "situado_municipal_bs": 1110933652,
+     "situado_municipal_usd": 1169344,
+     "pagina": 1013
+    },
+    {
+     "codigo": "E6507",
+     "nombre": "Municipio Maturín",
+     "situado_municipal_bs": 6299567442,
+     "situado_municipal_usd": 6630786,
+     "pagina": 1013
+    },
+    {
+     "codigo": "E6508",
+     "nombre": "Municipio Piar",
+     "situado_municipal_bs": 1098441170,
+     "situado_municipal_usd": 1156195,
+     "pagina": 1013
+    },
+    {
+     "codigo": "E6509",
+     "nombre": "Municipio Punceres",
+     "situado_municipal_bs": 894040329,
+     "situado_municipal_usd": 941047,
+     "pagina": 1013
+    },
+    {
+     "codigo": "E6510",
+     "nombre": "Municipio Sotillo",
+     "situado_municipal_bs": 880876157,
+     "situado_municipal_usd": 927191,
+     "pagina": 1013
+    },
+    {
+     "codigo": "E6511",
+     "nombre": "Municipio Aguasay",
+     "situado_municipal_bs": 810807075,
+     "situado_municipal_usd": 853438,
+     "pagina": 1013
+    },
+    {
+     "codigo": "E6512",
+     "nombre": "Municipio Santa Barbara",
+     "situado_municipal_bs": 724144974,
+     "situado_municipal_usd": 762219,
+     "pagina": 1013
+    },
+    {
+     "codigo": "E6513",
+     "nombre": "Municipio Uracoa",
+     "situado_municipal_bs": 745479394,
+     "situado_municipal_usd": 784675,
+     "pagina": 1013
+    }
+   ]
+  },
+  {
+   "codigo": "E6600",
+   "nombre": "Estado Nueva Esparta",
+   "situado_estadal_bs": 54536199150,
+   "situado_estadal_usd": 57403601,
+   "situado_municipal_total_bs": 13886244599,
+   "situado_municipal_total_usd": 14616355,
+   "n_municipios": 11,
+   "pagina": 1006,
+   "municipios": [
+    {
+     "codigo": "E6601",
+     "nombre": "Municipio Antolín del Campo",
+     "situado_municipal_bs": 1002677251,
+     "situado_municipal_usd": 1055396,
+     "pagina": 1014
+    },
+    {
+     "codigo": "E6602",
+     "nombre": "Municipio Arismendi",
+     "situado_municipal_bs": 1005274761,
+     "situado_municipal_usd": 1058130,
+     "pagina": 1014
+    },
+    {
+     "codigo": "E6603",
+     "nombre": "Municipio Díaz",
+     "situado_municipal_bs": 1631064902,
+     "situado_municipal_usd": 1716823,
+     "pagina": 1014
+    },
+    {
+     "codigo": "E6604",
+     "nombre": "Municipio García",
+     "situado_municipal_bs": 1552415804,
+     "situado_municipal_usd": 1634039,
+     "pagina": 1014
+    },
+    {
+     "codigo": "E6605",
+     "nombre": "Municipio Gómez",
+     "situado_municipal_bs": 1194923792,
+     "situado_municipal_usd": 1257750,
+     "pagina": 1014
+    },
+    {
+     "codigo": "E6606",
+     "nombre": "Municipio Maneiro",
+     "situado_municipal_bs": 1304524892,
+     "situado_municipal_usd": 1373114,
+     "pagina": 1014
+    },
+    {
+     "codigo": "E6607",
+     "nombre": "Municipio Marcano",
+     "situado_municipal_bs": 1103709359,
+     "situado_municipal_usd": 1161740,
+     "pagina": 1014
+    },
+    {
+     "codigo": "E6608",
+     "nombre": "Municipio Mariño",
+     "situado_municipal_bs": 2013474188,
+     "situado_municipal_usd": 2119339,
+     "pagina": 1014
+    },
+    {
+     "codigo": "E6609",
+     "nombre": "Municipio Península de Macanao",
+     "situado_municipal_bs": 1129888534,
+     "situado_municipal_usd": 1189296,
+     "pagina": 1014
+    },
+    {
+     "codigo": "E6610",
+     "nombre": "Municipio Tubores",
+     "situado_municipal_bs": 1207957694,
+     "situado_municipal_usd": 1271470,
+     "pagina": 1014
+    },
+    {
+     "codigo": "E6611",
+     "nombre": "Municipio Villalba",
+     "situado_municipal_bs": 740333422,
+     "situado_municipal_usd": 779259,
+     "pagina": 1014
+    }
+   ]
+  },
+  {
+   "codigo": "E6700",
+   "nombre": "Estado Portuguesa",
+   "situado_estadal_bs": 72020098963,
+   "situado_estadal_usd": 75806768,
+   "situado_municipal_total_bs": 18325999954,
+   "situado_municipal_total_usd": 19289544,
+   "n_municipios": 14,
+   "pagina": 1006,
+   "municipios": [
+    {
+     "codigo": "E6701",
+     "nombre": "Municipio Agua Blanca",
+     "situado_municipal_bs": 819030031,
+     "situado_municipal_usd": 862093,
+     "pagina": 1014
+    },
+    {
+     "codigo": "E6702",
+     "nombre": "Municipio Araure",
+     "situado_municipal_bs": 2324595166,
+     "situado_municipal_usd": 2446818,
+     "pagina": 1014
+    },
+    {
+     "codigo": "E6703",
+     "nombre": "Municipio Esteller",
+     "situado_municipal_bs": 1083157274,
+     "situado_municipal_usd": 1140107,
+     "pagina": 1014
+    },
+    {
+     "codigo": "E6704",
+     "nombre": "Municipio Guanare",
+     "situado_municipal_bs": 2696542884,
+     "situado_municipal_usd": 2838322,
+     "pagina": 1014
+    },
+    {
+     "codigo": "E6705",
+     "nombre": "Municipio Guanarito",
+     "situado_municipal_bs": 1158431246,
+     "situado_municipal_usd": 1219339,
+     "pagina": 1014
+    },
+    {
+     "codigo": "E6706",
+     "nombre": "Municipio Monseñor José Vicente de Unda",
+     "situado_municipal_bs": 849770180,
+     "situado_municipal_usd": 894449,
+     "pagina": 1014
+    },
+    {
+     "codigo": "E6707",
+     "nombre": "Municipio Ospino",
+     "situado_municipal_bs": 1178960318,
+     "situado_municipal_usd": 1240948,
+     "pagina": 1014
+    },
+    {
+     "codigo": "E6708",
+     "nombre": "Municipio Páez",
+     "situado_municipal_bs": 2452160323,
+     "situado_municipal_usd": 2581090,
+     "pagina": 1014
+    },
+    {
+     "codigo": "E6709",
+     "nombre": "Municipio Papelón",
+     "situado_municipal_bs": 895944395,
+     "situado_municipal_usd": 943051,
+     "pagina": 1014
+    },
+    {
+     "codigo": "E6710",
+     "nombre": "Municipio San Genaro de Boconoíto",
+     "situado_municipal_bs": 893296209,
+     "situado_municipal_usd": 940264,
+     "pagina": 1014
+    },
+    {
+     "codigo": "E6711",
+     "nombre": "Municipio San Rafael de Onoto",
+     "situado_municipal_bs": 794381168,
+     "situado_municipal_usd": 836148,
+     "pagina": 1014
+    },
+    {
+     "codigo": "E6712",
+     "nombre": "Municipio Santa Rosalía",
+     "situado_municipal_bs": 835327254,
+     "situado_municipal_usd": 879247,
+     "pagina": 1014
+    },
+    {
+     "codigo": "E6713",
+     "nombre": "Municipio Sucre",
+     "situado_municipal_bs": 1036173516,
+     "situado_municipal_usd": 1090653,
+     "pagina": 1014
+    },
+    {
+     "codigo": "E6714",
+     "nombre": "Municipio Turén",
+     "situado_municipal_bs": 1308229990,
+     "situado_municipal_usd": 1377014,
+     "pagina": 1014
+    }
+   ]
+  },
+  {
+   "codigo": "E6800",
+   "nombre": "Estado Sucre",
+   "situado_estadal_bs": 73546956850,
+   "situado_estadal_usd": 77413905,
+   "situado_municipal_total_bs": 18730641226,
+   "situado_municipal_total_usd": 19715460,
+   "n_municipios": 15,
+   "pagina": 1006,
+   "municipios": [
+    {
+     "codigo": "E6801",
+     "nombre": "Municipio Andrés Eloy Blanco",
+     "situado_municipal_bs": 892812097,
+     "situado_municipal_usd": 939754,
+     "pagina": 1014
+    },
+    {
+     "codigo": "E6802",
+     "nombre": "Municipio Andrés Mata",
+     "situado_municipal_bs": 807887010,
+     "situado_municipal_usd": 850364,
+     "pagina": 1014
+    },
+    {
+     "codigo": "E6803",
+     "nombre": "Municipio Arismendi",
+     "situado_municipal_bs": 1104452855,
+     "situado_municipal_usd": 1162523,
+     "pagina": 1014
+    },
+    {
+     "codigo": "E6804",
+     "nombre": "Municipio Benítez",
+     "situado_municipal_bs": 1095979634,
+     "situado_municipal_usd": 1153604,
+     "pagina": 1014
+    },
+    {
+     "codigo": "E6805",
+     "nombre": "Municipio Bermúdez",
+     "situado_municipal_bs": 1963818779,
+     "situado_municipal_usd": 2067072,
+     "pagina": 1014
+    },
+    {
+     "codigo": "E6806",
+     "nombre": "Municipio Bolívar",
+     "situado_municipal_bs": 811690642,
+     "situado_municipal_usd": 854368,
+     "pagina": 1015
+    },
+    {
+     "codigo": "E6807",
+     "nombre": "Municipio Cajigal",
+     "situado_municipal_bs": 815103085,
+     "situado_municipal_usd": 857960,
+     "pagina": 1015
+    },
+    {
+     "codigo": "E6808",
+     "nombre": "Municipio Cruz Salmerón Acosta",
+     "situado_municipal_bs": 970480404,
+     "situado_municipal_usd": 1021506,
+     "pagina": 1015
+    },
+    {
+     "codigo": "E6809",
+     "nombre": "Municipio Libertador",
+     "situado_municipal_bs": 688620381,
+     "situado_municipal_usd": 724827,
+     "pagina": 1015
+    },
+    {
+     "codigo": "E6810",
+     "nombre": "Municipio Mariño",
+     "situado_municipal_bs": 851361597,
+     "situado_municipal_usd": 896124,
+     "pagina": 1015
+    },
+    {
+     "codigo": "E6811",
+     "nombre": "Municipio Mejía",
+     "situado_municipal_bs": 738335755,
+     "situado_municipal_usd": 777156,
+     "pagina": 1015
+    },
+    {
+     "codigo": "E6812",
+     "nombre": "Municipio Montes",
+     "situado_municipal_bs": 1191219410,
+     "situado_municipal_usd": 1253851,
+     "pagina": 1015
+    },
+    {
+     "codigo": "E6813",
+     "nombre": "Municipio Ribero",
+     "situado_municipal_bs": 1290408408,
+     "situado_municipal_usd": 1358255,
+     "pagina": 1015
+    },
+    {
+     "codigo": "E6814",
+     "nombre": "Municipio Sucre",
+     "situado_municipal_bs": 4475132962,
+     "situado_municipal_usd": 4710426,
+     "pagina": 1015
+    },
+    {
+     "codigo": "E6815",
+     "nombre": "Municipio Valdez",
+     "situado_municipal_bs": 1033338207,
+     "situado_municipal_usd": 1087669,
+     "pagina": 1015
+    }
+   ]
+  },
+  {
+   "codigo": "E6900",
+   "nombre": "Estado Táchira",
+   "situado_estadal_bs": 78843776710,
+   "situado_estadal_usd": 82989221,
+   "situado_municipal_total_bs": 20375821424,
+   "situado_municipal_total_usd": 21447140,
+   "n_municipios": 29,
+   "pagina": 1006,
+   "municipios": [
+    {
+     "codigo": "E6901",
+     "nombre": "Municipio Andrés Bello",
+     "situado_municipal_bs": 505979054,
+     "situado_municipal_usd": 532582,
+     "pagina": 1015
+    },
+    {
+     "codigo": "E6902",
+     "nombre": "Municipio Ayacucho",
+     "situado_municipal_bs": 854369886,
+     "situado_municipal_usd": 899291,
+     "pagina": 1015
+    },
+    {
+     "codigo": "E6903",
+     "nombre": "Municipio Bolívar",
+     "situado_municipal_bs": 853074406,
+     "situado_municipal_usd": 897927,
+     "pagina": 1015
+    },
+    {
+     "codigo": "E6904",
+     "nombre": "Municipio Cárdenas",
+     "situado_municipal_bs": 1433730450,
+     "situado_municipal_usd": 1509113,
+     "pagina": 1015
+    },
+    {
+     "codigo": "E6905",
+     "nombre": "Municipio Córdoba",
+     "situado_municipal_bs": 656067332,
+     "situado_municipal_usd": 690562,
+     "pagina": 1015
+    },
+    {
+     "codigo": "E6906",
+     "nombre": "Municipio Fernández Feo",
+     "situado_municipal_bs": 808437228,
+     "situado_municipal_usd": 850943,
+     "pagina": 1015
+    },
+    {
+     "codigo": "E6907",
+     "nombre": "Municipio García de Hevia",
+     "situado_municipal_bs": 818658159,
+     "situado_municipal_usd": 861702,
+     "pagina": 1015
+    },
+    {
+     "codigo": "E6908",
+     "nombre": "Municipio Guásimos",
+     "situado_municipal_bs": 707940514,
+     "situado_municipal_usd": 745163,
+     "pagina": 1015
+    },
+    {
+     "codigo": "E6909",
+     "nombre": "Municipio Independencia",
+     "situado_municipal_bs": 648430056,
+     "situado_municipal_usd": 682523,
+     "pagina": 1015
+    },
+    {
+     "codigo": "E6910",
+     "nombre": "Municipio Jáuregui",
+     "situado_municipal_bs": 721052147,
+     "situado_municipal_usd": 758964,
+     "pagina": 1015
+    },
+    {
+     "codigo": "E6911",
+     "nombre": "Municipio Junín",
+     "situado_municipal_bs": 1066714145,
+     "situado_municipal_usd": 1122800,
+     "pagina": 1015
+    },
+    {
+     "codigo": "E6912",
+     "nombre": "Municipio Libertad",
+     "situado_municipal_bs": 568935048,
+     "situado_municipal_usd": 598848,
+     "pagina": 1015
+    },
+    {
+     "codigo": "E6913",
+     "nombre": "Municipio Libertador",
+     "situado_municipal_bs": 612552305,
+     "situado_municipal_usd": 644759,
+     "pagina": 1015
+    },
+    {
+     "codigo": "E6914",
+     "nombre": "Municipio Lobatera",
+     "situado_municipal_bs": 455080571,
+     "situado_municipal_usd": 479008,
+     "pagina": 1015
+    },
+    {
+     "codigo": "E6915",
+     "nombre": "Municipio Michelena",
+     "situado_municipal_bs": 497723351,
+     "situado_municipal_usd": 523893,
+     "pagina": 1015
+    },
+    {
+     "codigo": "E6916",
+     "nombre": "Municipio Panamericano",
+     "situado_municipal_bs": 642028970,
+     "situado_municipal_usd": 675786,
+     "pagina": 1015
+    },
+    {
+     "codigo": "E6917",
+     "nombre": "Municipio Pedro María Ureña",
+     "situado_municipal_bs": 781967955,
+     "situado_municipal_usd": 823082,
+     "pagina": 1015
+    },
+    {
+     "codigo": "E6918",
+     "nombre": "Municipio Samuel Darío Maldonado",
+     "situado_municipal_bs": 532218388,
+     "situado_municipal_usd": 560201,
+     "pagina": 1015
+    },
+    {
+     "codigo": "E6919",
+     "nombre": "Municipio San Cristóbal",
+     "situado_municipal_bs": 2559626719,
+     "situado_municipal_usd": 2694207,
+     "pagina": 1015
+    },
+    {
+     "codigo": "E6920",
+     "nombre": "Municipio Seboruco",
+     "situado_municipal_bs": 428373323,
+     "situado_municipal_usd": 450896,
+     "pagina": 1015
+    },
+    {
+     "codigo": "E6921",
+     "nombre": "Municipio Sucre",
+     "situado_municipal_bs": 425913952,
+     "situado_municipal_usd": 448308,
+     "pagina": 1016
+    },
+    {
+     "codigo": "E6922",
+     "nombre": "Municipio Uribante",
+     "situado_municipal_bs": 624982730,
+     "situado_municipal_usd": 657843,
+     "pagina": 1016
+    },
+    {
+     "codigo": "E6923",
+     "nombre": "Municipio José Maria Vargas",
+     "situado_municipal_bs": 432621390,
+     "situado_municipal_usd": 455368,
+     "pagina": 1016
+    },
+    {
+     "codigo": "E6924",
+     "nombre": "Municipio Antonio Rómulo Costa",
+     "situado_municipal_bs": 427797550,
+     "situado_municipal_usd": 450290,
+     "pagina": 1016
+    },
+    {
+     "codigo": "E6925",
+     "nombre": "Municipio Francisco de Miranda",
+     "situado_municipal_bs": 387374099,
+     "situado_municipal_usd": 407741,
+     "pagina": 1016
+    },
+    {
+     "codigo": "E6926",
+     "nombre": "Municipio Rafael Urdaneta",
+     "situado_municipal_bs": 393431761,
+     "situado_municipal_usd": 414118,
+     "pagina": 1016
+    },
+    {
+     "codigo": "E6927",
+     "nombre": "Municipio Simón Rodríguez",
+     "situado_municipal_bs": 355427239,
+     "situado_municipal_usd": 374115,
+     "pagina": 1016
+    },
+    {
+     "codigo": "E6928",
+     "nombre": "Municipio Torbes",
+     "situado_municipal_bs": 762361797,
+     "situado_municipal_usd": 802445,
+     "pagina": 1016
+    },
+    {
+     "codigo": "E6929",
+     "nombre": "Municipio San Judas Tadeo",
+     "situado_municipal_bs": 412950899,
+     "situado_municipal_usd": 434663,
+     "pagina": 1016
+    }
+   ]
+  },
+  {
+   "codigo": "E7000",
+   "nombre": "Estado Trujillo",
+   "situado_estadal_bs": 63606342502,
+   "situado_estadal_usd": 66950634,
+   "situado_municipal_total_bs": 16360121659,
+   "situado_municipal_total_usd": 17220303,
+   "n_municipios": 20,
+   "pagina": 1006,
+   "municipios": [
+    {
+     "codigo": "E7001",
+     "nombre": "Municipio Boconó",
+     "situado_municipal_bs": 1518120344,
+     "situado_municipal_usd": 1597940,
+     "pagina": 1016
+    },
+    {
+     "codigo": "E7002",
+     "nombre": "Municipio Candelaria",
+     "situado_municipal_bs": 743634503,
+     "situado_municipal_usd": 782733,
+     "pagina": 1016
+    },
+    {
+     "codigo": "E7003",
+     "nombre": "Municipio Carache",
+     "situado_municipal_bs": 796542894,
+     "situado_municipal_usd": 838423,
+     "pagina": 1016
+    },
+    {
+     "codigo": "E7004",
+     "nombre": "Municipio Escuque",
+     "situado_municipal_bs": 712287791,
+     "situado_municipal_usd": 749738,
+     "pagina": 1016
+    },
+    {
+     "codigo": "E7005",
+     "nombre": "Municipio Miranda",
+     "situado_municipal_bs": 671950914,
+     "situado_municipal_usd": 707281,
+     "pagina": 1016
+    },
+    {
+     "codigo": "E7006",
+     "nombre": "Municipio Monte Carmelo",
+     "situado_municipal_bs": 565259539,
+     "situado_municipal_usd": 594980,
+     "pagina": 1016
+    },
+    {
+     "codigo": "E7007",
+     "nombre": "Municipio Motatán",
+     "situado_municipal_bs": 621784294,
+     "situado_municipal_usd": 654476,
+     "pagina": 1016
+    },
+    {
+     "codigo": "E7008",
+     "nombre": "Municipio Pampan",
+     "situado_municipal_bs": 961053096,
+     "situado_municipal_usd": 1011583,
+     "pagina": 1016
+    },
+    {
+     "codigo": "E7009",
+     "nombre": "Alcaldía del Municipio Rafael Rangel",
+     "situado_municipal_bs": 650975834,
+     "situado_municipal_usd": 685203,
+     "pagina": 1016
+    },
+    {
+     "codigo": "E7010",
+     "nombre": "Municipio San Rafael de Carvajal",
+     "situado_municipal_bs": 1056120853,
+     "situado_municipal_usd": 1111650,
+     "pagina": 1016
+    },
+    {
+     "codigo": "E7011",
+     "nombre": "Municipio Sucre",
+     "situado_municipal_bs": 755955887,
+     "situado_municipal_usd": 795702,
+     "pagina": 1016
+    },
+    {
+     "codigo": "E7012",
+     "nombre": "Municipio Trujillo",
+     "situado_municipal_bs": 1078553308,
+     "situado_municipal_usd": 1135261,
+     "pagina": 1016
+    },
+    {
+     "codigo": "E7013",
+     "nombre": "Municipio Urdaneta",
+     "situado_municipal_bs": 823687025,
+     "situado_municipal_usd": 866995,
+     "pagina": 1016
+    },
+    {
+     "codigo": "E7014",
+     "nombre": "Municipio Valera",
+     "situado_municipal_bs": 1915881844,
+     "situado_municipal_usd": 2016615,
+     "pagina": 1016
+    },
+    {
+     "codigo": "E7015",
+     "nombre": "Municipio Andrés Bello",
+     "situado_municipal_bs": 588594997,
+     "situado_municipal_usd": 619542,
+     "pagina": 1016
+    },
+    {
+     "codigo": "E7016",
+     "nombre": "Municipio Bolívar",
+     "situado_municipal_bs": 586613009,
+     "situado_municipal_usd": 617456,
+     "pagina": 1016
+    },
+    {
+     "codigo": "E7017",
+     "nombre": "Municipio Juan Vicente Campo Elías",
+     "situado_municipal_bs": 449950335,
+     "situado_municipal_usd": 473608,
+     "pagina": 1016
+    },
+    {
+     "codigo": "E7018",
+     "nombre": "Municipio José Felipe Márquez Cañizalez",
+     "situado_municipal_bs": 503066180,
+     "situado_municipal_usd": 529516,
+     "pagina": 1016
+    },
+    {
+     "codigo": "E7019",
+     "nombre": "Municipio La Ceiba",
+     "situado_municipal_bs": 643095553,
+     "situado_municipal_usd": 676908,
+     "pagina": 1016
+    },
+    {
+     "codigo": "E7020",
+     "nombre": "Municipio Pampanito",
+     "situado_municipal_bs": 716993459,
+     "situado_municipal_usd": 754692,
+     "pagina": 1016
+    }
+   ]
+  },
+  {
+   "codigo": "E7100",
+   "nombre": "Estado Yaracuy",
+   "situado_estadal_bs": 58295671570,
+   "situado_estadal_usd": 61360739,
+   "situado_municipal_total_bs": 14894893107,
+   "situado_municipal_total_usd": 15678036,
+   "n_municipios": 14,
+   "pagina": 1006,
+   "municipios": [
+    {
+     "codigo": "E7101",
+     "nombre": "Municipio Bolívar",
+     "situado_municipal_bs": 973974282,
+     "situado_municipal_usd": 1025184,
+     "pagina": 1016
+    },
+    {
+     "codigo": "E7102",
+     "nombre": "Municipio Bruzual",
+     "situado_municipal_bs": 1360069712,
+     "situado_municipal_usd": 1431579,
+     "pagina": 1017
+    },
+    {
+     "codigo": "E7103",
+     "nombre": "Municipio José Antonio Páez",
+     "situado_municipal_bs": 742531421,
+     "situado_municipal_usd": 781572,
+     "pagina": 1017
+    },
+    {
+     "codigo": "E7104",
+     "nombre": "Municipio Nirgua",
+     "situado_municipal_bs": 1395284800,
+     "situado_municipal_usd": 1468646,
+     "pagina": 1017
+    },
+    {
+     "codigo": "E7105",
+     "nombre": "Municipio Peña",
+     "situado_municipal_bs": 1787894453,
+     "situado_municipal_usd": 1881898,
+     "pagina": 1017
+    },
+    {
+     "codigo": "E7106",
+     "nombre": "Municipio San Felipe",
+     "situado_municipal_bs": 1818094240,
+     "situado_municipal_usd": 1913686,
+     "pagina": 1017
+    },
+    {
+     "codigo": "E7107",
+     "nombre": "Municipio Sucre",
+     "situado_municipal_bs": 745653182,
+     "situado_municipal_usd": 784858,
+     "pagina": 1017
+    },
+    {
+     "codigo": "E7108",
+     "nombre": "Municipio Urachiche",
+     "situado_municipal_bs": 768539541,
+     "situado_municipal_usd": 808948,
+     "pagina": 1017
+    },
+    {
+     "codigo": "E7109",
+     "nombre": "Municipio Arístide Bastidas",
+     "situado_municipal_bs": 748260319,
+     "situado_municipal_usd": 787602,
+     "pagina": 1017
+    },
+    {
+     "codigo": "E7110",
+     "nombre": "Municipio Cocorote",
+     "situado_municipal_bs": 1013688538,
+     "situado_municipal_usd": 1066986,
+     "pagina": 1017
+    },
+    {
+     "codigo": "E7111",
+     "nombre": "Municipio Independencia",
+     "situado_municipal_bs": 1232697172,
+     "situado_municipal_usd": 1297510,
+     "pagina": 1017
+    },
+    {
+     "codigo": "E7112",
+     "nombre": "Municipio La Trinidad",
+     "situado_municipal_bs": 707549739,
+     "situado_municipal_usd": 744751,
+     "pagina": 1017
+    },
+    {
+     "codigo": "E7113",
+     "nombre": "Municipio Manuel Monge",
+     "situado_municipal_bs": 690873760,
+     "situado_municipal_usd": 727198,
+     "pagina": 1017
+    },
+    {
+     "codigo": "E7114",
+     "nombre": "Municipio Veroes",
+     "situado_municipal_bs": 909781948,
+     "situado_municipal_usd": 957616,
+     "pagina": 1017
+    }
+   ]
+  },
+  {
+   "codigo": "E7200",
+   "nombre": "Estado Zulia",
+   "situado_estadal_bs": 215910983726,
+   "situado_estadal_usd": 227263141,
+   "situado_municipal_total_bs": 54459208752,
+   "situado_municipal_total_usd": 57322562,
+   "n_municipios": 21,
+   "pagina": 1006,
+   "municipios": [
+    {
+     "codigo": "E7201",
+     "nombre": "Municipio Almirante Padilla",
+     "situado_municipal_bs": 1277709101,
+     "situado_municipal_usd": 1344888,
+     "pagina": 1017
+    },
+    {
+     "codigo": "E7202",
+     "nombre": "Municipio Baralt",
+     "situado_municipal_bs": 1957741157,
+     "situado_municipal_usd": 2060675,
+     "pagina": 1017
+    },
+    {
+     "codigo": "E7203",
+     "nombre": "Municipio Cabimas",
+     "situado_municipal_bs": 3105435332,
+     "situado_municipal_usd": 3268713,
+     "pagina": 1017
+    },
+    {
+     "codigo": "E7204",
+     "nombre": "Municipio Catatumbo",
+     "situado_municipal_bs": 1754219635,
+     "situado_municipal_usd": 1846453,
+     "pagina": 1017
+    },
+    {
+     "codigo": "E7205",
+     "nombre": "Municipio Colón",
+     "situado_municipal_bs": 2255505037,
+     "situado_municipal_usd": 2374095,
+     "pagina": 1017
+    },
+    {
+     "codigo": "E7206",
+     "nombre": "Municipio Jesús Enrique Lossada",
+     "situado_municipal_bs": 2198631449,
+     "situado_municipal_usd": 2314231,
+     "pagina": 1017
+    },
+    {
+     "codigo": "E7207",
+     "nombre": "Municipio La Cañada de Urdaneta",
+     "situado_municipal_bs": 1882822660,
+     "situado_municipal_usd": 1981818,
+     "pagina": 1017
+    },
+    {
+     "codigo": "E7208",
+     "nombre": "Municipio Lagunillas",
+     "situado_municipal_bs": 2612239523,
+     "situado_municipal_usd": 2749586,
+     "pagina": 1017
+    },
+    {
+     "codigo": "E7209",
+     "nombre": "Municipio Mara",
+     "situado_municipal_bs": 2757177116,
+     "situado_municipal_usd": 2902144,
+     "pagina": 1017
+    },
+    {
+     "codigo": "E7210",
+     "nombre": "Municipio Maracaibo",
+     "situado_municipal_bs": 12257039146,
+     "situado_municipal_usd": 12901489,
+     "pagina": 1017
+    },
+    {
+     "codigo": "E7211",
+     "nombre": "Municipio Miranda",
+     "situado_municipal_bs": 2003493589,
+     "situado_municipal_usd": 2108833,
+     "pagina": 1017
+    },
+    {
+     "codigo": "E7212",
+     "nombre": "Municipio Indígena Bolivariano Guajira",
+     "situado_municipal_bs": 1770306091,
+     "situado_municipal_usd": 1863385,
+     "pagina": 1017
+    },
+    {
+     "codigo": "E7213",
+     "nombre": "Municipio Machiques de Perijá",
+     "situado_municipal_bs": 2558536495,
+     "situado_municipal_usd": 2693059,
+     "pagina": 1017
+    },
+    {
+     "codigo": "E7214",
+     "nombre": "Municipio Rosario de Perijá",
+     "situado_municipal_bs": 2007426442,
+     "situado_municipal_usd": 2112973,
+     "pagina": 1017
+    },
+    {
+     "codigo": "E7215",
+     "nombre": "Municipio Santa Rita",
+     "situado_municipal_bs": 1616676164,
+     "situado_municipal_usd": 1701678,
+     "pagina": 1017
+    },
+    {
+     "codigo": "E7216",
+     "nombre": "Municipio Sucre",
+     "situado_municipal_bs": 1640295286,
+     "situado_municipal_usd": 1726539,
+     "pagina": 1017
+    },
+    {
+     "codigo": "E7217",
+     "nombre": "Municipio Valmore Rodríguez",
+     "situado_municipal_bs": 1617590423,
+     "situado_municipal_usd": 1702640,
+     "pagina": 1017
+    },
+    {
+     "codigo": "E7218",
+     "nombre": "Municipio Francisco Javier Pulgar",
+     "situado_municipal_bs": 1456227570,
+     "situado_municipal_usd": 1532793,
+     "pagina": 1018
+    },
+    {
+     "codigo": "E7219",
+     "nombre": "Municipio Jesús Maria Semprún",
+     "situado_municipal_bs": 1712049308,
+     "situado_municipal_usd": 1802065,
+     "pagina": 1018
+    },
+    {
+     "codigo": "E7220",
+     "nombre": "Municipio San Francisco",
+     "situado_municipal_bs": 4490023551,
+     "situado_municipal_usd": 4726100,
+     "pagina": 1018
+    },
+    {
+     "codigo": "E7221",
+     "nombre": "Municipio Simón Bolívar",
+     "situado_municipal_bs": 1528063677,
+     "situado_municipal_usd": 1608406,
+     "pagina": 1018
+    }
+   ]
+  },
+  {
+   "codigo": "E7300",
+   "nombre": "Estado La Guaira",
+   "situado_estadal_bs": 41026382365,
+   "situado_estadal_usd": 43183466,
+   "situado_municipal_total_bs": 10279522392,
+   "situado_municipal_total_usd": 10819999,
+   "n_municipios": 1,
+   "pagina": 1006,
+   "municipios": [
+    {
+     "codigo": "E7301",
+     "nombre": "Municipio Vargas",
+     "situado_municipal_bs": 10279522392,
+     "situado_municipal_usd": 10819999,
+     "pagina": 1018
+    }
+   ]
+  },
+  {
+   "codigo": "E9900",
+   "nombre": "Estado Guayana Esequiba",
+   "situado_estadal_bs": 30721914139,
+   "situado_estadal_usd": 32337209,
+   "situado_municipal_total_bs": 0,
+   "situado_municipal_total_usd": 0,
+   "n_municipios": 0,
+   "pagina": 1006,
+   "municipios": []
+  }
+ ]
+}
