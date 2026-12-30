@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Presupuesto 2027 de Venezuela | Eclíptica</title>
+  <meta name="description" content="De dónde sale y a dónde va el presupuesto 2027 de Venezuela, según la ley: ingresos, ministerios, órganos y situado.">
+  <meta name="theme-color" content="#1a1751">
+  <meta property="og:title" content="Presupuesto 2027 de Venezuela | Eclíptica">
+  <meta property="og:description" content="De dónde sale y a dónde va el presupuesto 2027 de Venezuela, según la ley: ingresos, ministerios, órganos y situado.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/miniatura.png" type="image/png" sizes="96x96">
+  <link rel="icon" href="assets/miniatura.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;600&family=Space+Grotesk:wght@700&family=Space+Mono&display=swap">
+  <link rel="stylesheet" href="css/estilos.css?v=6">
+  <link rel="stylesheet" href="css/presupuesto.css?v=1">
+</head>
+<body>
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+  <header class="cabecera">
+    <a class="logo" href="./"><img src="assets/logo-ecliptica.svg" alt="Eclíptica" width="184" height="56"></a>
+    <button class="hamburguesa" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+    <nav class="menu" id="menu" aria-label="Principal">
+      <a href="./">Inicio</a>
+      <a href="datos.html" aria-current="page">Datos</a>
+      <a href="como-trabajamos.html">Cómo trabajamos</a>
+      <a href="nosotros.html">Nosotros</a>
+      <a class="boton boton-amarillo" href="https://ig.me/m/dataecliptica">Contacto</a>
+    </nav>
+  </header>
+  <div class="guia" aria-hidden="true"></div>
+
+  <main id="contenido" class="presupuesto">
+    <div class="barra-pagina">
+      <nav class="migas" aria-label="Migas"><ol><li><a href="./">Inicio</a></li><li><a href="datos.html">Datos</a></li><li aria-current="page">Presupuesto 2027</li></ol></nav>
+      <div class="interruptor" role="group" aria-label="Moneda"><button type="button" data-moneda="usd" aria-pressed="true">USD</button><button type="button" data-moneda="bs" aria-pressed="false">Bs</button></div>
+    </div>
+    <noscript><p class="seccion">Activa JavaScript para ver las cifras y los gráficos.</p></noscript>
+
+    <section class="seccion bloque" id="ingresos" aria-labelledby="titulo-ingresos">
+      <div class="total">
+        <h1 class="etiqueta">Presupuesto 2027 de Venezuela</h1>
+        <p class="cifra" id="total"></p>
+        <p class="cifra-nota" id="total-nota"></p>
+      </div>
+      <h2 id="titulo-ingresos">Cuatro de cada diez dólares vienen del petróleo<span class="punto">.</span></h2>
+      <div class="reparto" id="barra-ingresos"></div>
+      <p class="fuente" id="fuente-ingresos"></p>
+    </section>
+
+    <section class="seccion bloque" id="gasto" aria-labelledby="titulo-gasto">
+      <p class="etiqueta">Quién lo gasta</p>
+      <h2 id="titulo-gasto">Los ministerios concentran casi todo el gasto<span class="punto">.</span></h2>
+      <div class="reparto" id="barra-gasto"></div>
+      <p class="fuente" id="fuente-gasto"></p>
+    </section>
+
+    <section class="seccion bloque" id="organos" aria-labelledby="titulo-organos">
+      <p class="etiqueta">Órgano por órgano</p>
+      <h2 id="titulo-organos"></h2>
+      <div class="controles">
+        <div class="agrupar" role="group" aria-label="Agrupar por"><span>Agrupar por:</span><button type="button" data-grupo="organo" aria-pressed="true">órgano</button><button type="button" data-grupo="vicepresidencia" aria-pressed="false">vicepresidencia</button></div>
+        <button class="volver" type="button" hidden>← Todos los órganos</button>
+      </div>
+      <p class="estado" id="estado-organos" aria-live="polite"></p>
+      <div class="mosaico" id="mosaico"></div>
+      <p class="fuente">El agrupamiento por vicepresidencia sale de decretos y Wikipedia, no de la ley. <span id="fuente-organos"></span></p>
+    </section>
+
+    <section class="seccion bloque" id="situado" aria-labelledby="titulo-situado">
+      <div class="situado-texto">
+        <p class="etiqueta">Situado constitucional</p>
+        <h2 id="titulo-situado">Lo que va a estados y municipios<span class="punto">.</span></h2>
+        <dl id="situado-cifras"></dl>
+        <p class="fuente" id="fuente-situado"></p>
+      </div>
+      <figure class="mapa">
+        <p class="chip">Montos por estado en preparación</p>
+        <div id="mapa"></div>
+        <figcaption class="fuente">Mapa: <a href="https://www.naturalearthdata.com/">Natural Earth</a>, dominio público, simplificado. En amarillo, el Esequibo, zona en reclamación. La Isla de Aves no se muestra por la escala.</figcaption>
+      </figure>
+    </section>
+
+    <section class="seccion claro" id="metodo" aria-labelledby="titulo-metodo">
+      <h2 id="titulo-metodo">Método y fuentes</h2>
+      <div class="columnas">
+        <div>
+          <p>Ley de Presupuesto 2027: Distribución General Tomos I y II; Título II Tomo I (recursos). <span id="tasa"></span></p>
+          <p><a class="boton boton-azul" href="data/presupuesto-2027/organos.csv" download="organos.csv">Descargar CSV</a></p>
+        </div>
+        <ul>
+          <li>La ley no trae inflación, tipo de cambio, precio del petróleo ni PIB.</li>
+          <li>Distrito Capital, Territorio Insular Francisco de Miranda y los entes descentralizados van aparte en la ley y no se suman al total.</li>
+          <li>La ley está en bolívares. Los montos en dólares se calculan al dividir por la tasa.</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <a class="logo" href="./"><img src="assets/logo-ecliptica.svg" alt="Eclíptica" width="184" height="56"></a>
+    <nav aria-label="Pie">
+      <ul>
+        <li><a href="./">Inicio</a></li>
+        <li><a href="datos.html">Datos</a></li>
+        <li><a href="como-trabajamos.html">Cómo trabajamos</a></li>
+        <li><a href="nosotros.html">Nosotros</a></li>
+      </ul>
+    </nav>
+    <ul class="contactos">
+      <li><a href="https://www.instagram.com/dataecliptica/">@dataecliptica</a></li>
+      <li><a href="https://dataecliptica.com">dataecliptica.com</a></li>
+    </ul>
+  </footer>
+  <script src="js/sitio.js?v=6" defer></script>
+  <script src="js/presupuesto.js?v=1" defer></script>
+</body>
+</html>

@@ -25,4 +25,19 @@ comprobar('Cuatro tramos de ingresos = total', suma(Object.values(tramos)), tota
 const pct = Object.entries(tramos).map(([n, v]) => [n, Math.round(v / total * 1000)]);
 pct.forEach(([n, v]) => console.log(`      ${n}: ${(v / 10).toFixed(1).replace('.', ',')} %`));
 comprobar('Porcentajes redondeados suman 100 % (en décimas)', suma(pct.map(p => p[1])), 1000);
+// Cifras confirmadas para la sección; si los datos cambian, hay que revisar el texto
+comprobar('Petróleo / impuestos / otros / endeudamiento, en décimas', pct.map(p => p[1]).join(' / '), '410 / 369 / 18 / 203');
+if (Math.round(tramos['Petróleo'] / total * 10) !== 4) { fallos++; console.log('FALLO El titular "Cuatro de cada diez" ya no corresponde'); }
+
+const valor = f => Number(f[col('total_bs')]), min = suma(organos.filter(f => f[col('tipo')] === 'Ministerio').map(valor));
+const gasto = [min, suma(organos.map(valor)) - min, p498].map(v => Math.round(v / total * 1000));
+comprobar('Porcentajes del gasto suman 100 % (en décimas)', suma(gasto), 1000);
+
+const S = JSON.parse(leer('situado.json')), tasa = JSON.parse(leer('tasa.json'));
+comprobar('Situado = 20 % de los ingresos ordinarios', S.estadal_bs + S.municipal_bs, Math.floor(R.ordinarios.bs / 5));
+comprobar('Tasa igual a la de los datos', tasa.bs_por_usd, P.recursos_republica.tipo_de_cambio_referencia.bs_por_usd);
+for (const o of P.organos) {
+  let d; try { d = JSON.parse(leer(o.archivo)); } catch { continue; }
+  comprobar(`Proyectos y acciones de ${o.codigo} = su total`, suma(d.proyectos_y_acciones.map(p => p.monto)), o.total);
+}
 process.exit(fallos ? 1 : 0);
