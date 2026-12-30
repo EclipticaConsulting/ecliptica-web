@@ -67,6 +67,10 @@ html { scroll-padding-top: calc(var(--cabecera) + var(--barra)); }
 .mosaico:not(.lista) .otros { background: rgb(42 235 206 / .75); }
 .mosaico:not(.lista) .resto { background: rgb(242 242 242 / .14); color: var(--gris); }
 .mosaico:not(.lista) .resto:is(:hover, :focus-visible) { color: var(--azul); }
+
+/* Copia de la vista anterior, que se desvanece debajo de la nueva */
+.mosaico.anterior { position: absolute; pointer-events: none; }
+.mosaico:not(.lista) { overflow: hidden; }
 .mosaico button.celda { cursor: pointer; }
 .mosaico:not(.lista) .celda:is(:hover, :focus-visible) { background: var(--amarillo); }
 .mosaico .celda:focus-visible { z-index: 2; outline-offset: -3px; outline-color: var(--azul); }
@@ -135,6 +139,8 @@ html { scroll-padding-top: calc(var(--cabecera) + var(--barra)); }
 #mapa { position: relative; width: 100%; max-height: max(320px, calc(100svh - 400px)); margin-top: 12px; }
 #mapa svg { position: absolute; inset: 0; width: 100%; height: 100%; }
 #mapa path { fill: rgb(26 23 81 / .1); stroke: var(--gris); stroke-width: .75; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
+#mapa svg { transition: opacity 400ms ease, visibility 400ms; }
+#mapa .oculta { opacity: 0; visibility: hidden; pointer-events: none; }
 #mapa .abre { cursor: pointer; }
 #mapa path:hover { stroke: var(--amarillo); stroke-width: 3; }
 #mapa .reclamacion { stroke: var(--azul); stroke-width: 1.5; stroke-dasharray: 5 4; }
@@ -185,6 +191,9 @@ button.fila:focus-visible { outline-offset: -3px; }
   .pestanas button + button { border-left: 1px solid var(--turquesa); }
   .detalle { scroll-margin-top: 16px; }
   #situado { grid-template-columns: minmax(0, 1fr); grid-template-areas: "texto" "mapa" "lista" "fuente"; grid-template-rows: none; }
+  #escala-mitad { grid-area: 3 / 1 / 4 / -1; text-align: center; }
+  .escala { grid-template-columns: auto auto; max-width: none; }
+  #escala-max { text-align: right; }
   #mapa { max-height: none; }
   #situado .agrupar button { min-width: 104px; }
   .situado-lista ol { max-height: none; }

@@ -40,6 +40,12 @@ svg { display: block; }
 .etiqueta { font: 400 .8125rem/1.5 var(--mono); letter-spacing: .08em; text-transform: uppercase; color: var(--turquesa); }
 .punto { color: var(--amarillo); }
 
+/* Texto que se escribe encima del anterior (js/transicion.js) */
+[data-efecto] { position: relative; -webkit-text-fill-color: transparent; }
+[data-efecto]::after { content: attr(data-efecto); content: attr(data-efecto) / ""; position: absolute; inset: 0; padding: inherit; font: inherit; text-align: inherit; -webkit-text-fill-color: currentColor; pointer-events: none; }
+button[data-efecto]::after { display: flex; align-items: center; justify-content: center; padding: 0; }
+[data-efecto].una-linea::after { white-space: nowrap; }
+
 /* Botones y enlaces */
 .boton { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 10px 24px; border: 2px solid transparent; font-weight: 600; text-decoration: none; transition: background-color var(--suave), color var(--suave), border-color var(--suave); }
 .boton-amarillo { background: var(--amarillo); color: var(--azul); }

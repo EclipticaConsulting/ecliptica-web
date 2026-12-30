@@ -76,7 +76,7 @@
       el('span', 'nombre', t.nombre, boton);
       el('b', '', pct(t.valor / total), boton);
       const monto = el('span', 'monto', '', boton);
-      const activar = () => { if (activo !== i) { activo = i; pintar(); } };
+      const activar = () => { if (activo !== i) { activo = i; conTextos(ficha, pintar); } };
       [trozo, boton].forEach(e => { e.addEventListener('pointerenter', activar); e.addEventListener('click', activar); });
       boton.addEventListener('focus', activar);
       return { trozo, boton, monto };
@@ -216,8 +216,64 @@
       if (corta) {
         const mas = el('button', 'boton boton-contorno', `Ver los ${lista.length} órganos`, caja);
         mas.type = 'button';
-        mas.addEventListener('click', () => { todos = true; pintar(); caja.children[PRIMEROS].focus({ preventScroll: true }); });
+        mas.addEventListener('click', () => { transitar('igual', null, () => { todos = true; }); caja.children[PRIMEROS].focus({ preventScroll: true }); });
       }
+    }
+    // Movimiento: `foto` guarda dónde está cada celda y `mover` las lleva desde ahí a su sitio nuevo.
+    // tipo 'abrir': el desglose crece desde el órgano elegido; 'cerrar': todo se encoge hasta su sitio; 'igual': cada celda viaja
+    const CURVA = { duration: 550, easing: 'cubic-bezier(.3, .7, .2, 1)' };
+    const caja2 = (e, o = caja.getBoundingClientRect()) => { const r = e.getBoundingClientRect(); return { x: r.left - o.left, y: r.top - o.top, w: r.width, h: r.height }; };
+    const celdas = () => [...caja.querySelectorAll('.celda')];
+    function foto() {
+      const o = caja.getBoundingClientRect(), datos = celdas().map(c => ({ ...caja2(c, o), codigo: c.dataset.codigo, barra: c.querySelector('.relleno')?.getBoundingClientRect().width }));
+      return { datos, lista: caja.classList.contains('lista'), W: o.width, H: o.height, copia: caja.cloneNode(true) };
+    }
+    function mover(antes, tipo, codigo) {
+      const o = caja.getBoundingClientRect(), W = o.width, H = o.height, nuevas = celdas(), porCodigo = new Map(antes.datos.map(d => [d.codigo, d]));
+      const previa = (c, i) => c.dataset.codigo ? porCodigo.get(c.dataset.codigo) : tipo === 'igual' ? antes.datos[i] : null;
+      if (estrecho.matches) {
+        if (!antes.lista) return;
+        nuevas.forEach((c, i) => {
+          const r = c.getBoundingClientRect();
+          if (r.bottom < 0 || r.top > innerHeight) return;
+          const d = previa(c, i), b = c.querySelector('.relleno'), salto = d && tipo === 'igual' ? Math.max(-300, Math.min(300, d.y - (r.top - o.top))) : 24;
+          c.animate([{ transform: `translateY(${salto}px)`, opacity: d ? 1 : 0 }, { transform: 'none', opacity: 1 }], CURVA);
+          b.animate([{ width: `${d?.barra ?? 0}px` }, { width: `${b.getBoundingClientRect().width}px` }], CURVA);
+        });
+        return;
+      }
+      if (antes.lista) return;
+      const finales = nuevas.map(c => caja2(c, o));
+      let desde = (f, c, i) => previa(c, i);
+      if (tipo === 'abrir') { const a = porCodigo.get(codigo); if (a) desde = f => ({ x: a.x + f.x * a.w / W, y: a.y + f.y * a.h / H, w: f.w * a.w / W, h: f.h * a.h / H }); }
+      if (tipo === 'cerrar') {
+        const a = finales[nuevas.findIndex(c => c.dataset.codigo === codigo)];
+        if (a) { const kx = Math.min(20, W / a.w), ky = Math.min(20, H / a.h), px = a.x / (W - a.w || 1) * W, py = a.y / (H - a.h || 1) * H; desde = f => ({ x: px + (f.x - px) * kx, y: py + (f.y - py) * ky, w: f.w * kx, h: f.h * ky }); }
+      }
+      nuevas.forEach((c, i) => {
+        const f = finales[i], d = desde(f, c, i), px = r => ({ left: `${r.x}px`, top: `${r.y}px`, width: `${r.w}px`, height: `${r.h}px` });
+        c.animate(d ? [px(d), px(f)] : [{ ...px({ x: f.x + f.w / 2, y: f.y + f.h / 2, w: 0, h: 0 }), opacity: 0 }, { ...px(f), opacity: 1 }], CURVA);
+      });
+      caja.querySelectorAll('.grupo, .proximamente').forEach(g => g.animate([{ opacity: 0 }, { opacity: 1 }], CURVA));
+      if (tipo !== 'igual' || !nuevas.length) {
+        const k = antes.copia;
+        k.removeAttribute('id'); k.removeAttribute('role'); k.inert = true;
+        k.querySelectorAll('[id]').forEach(e => e.removeAttribute('id'));
+        k.setAttribute('aria-hidden', 'true');
+        k.classList.add('anterior');
+        k.style.cssText = `left:${caja.offsetLeft}px;top:${caja.offsetTop}px;width:${W}px;height:${H}px`;
+        caja.before(k);
+        k.animate([{ opacity: 1 }, { opacity: 0 }], CURVA).finished.catch(() => {}).then(() => k.remove());
+      }
+    }
+    // Repinta con transición. `preparar` cambia el estado antes de pintar
+    function transitar(tipo, codigo, preparar) {
+      conTextos($('#organos'), () => {
+        const antes = sinMovimiento.matches ? null : foto();
+        preparar();
+        pintar();
+        if (antes) mover(antes, tipo, codigo);
+      });
     }
     function pintar() {
       quitarGlobo();
@@ -303,18 +359,19 @@
         } catch (e) { console.error('No se pudo cargar el desglose', e); aviso = 'No se pudo cargar el desglose. Vuelve a intentarlo.'; }
       }
       if (turno !== pedido) return;
-      zoom = { codigo: i.codigo, total: i.valor, vice: i.viceCompleta, vistas, aviso };
-      vista = 'proyectos';
-      $('#miga-organo').textContent = i.nombre;
-      $('#detalle-nombre').textContent = i.completo;
-      $('#fuente-detalle').textContent = vistas?.cita || cita;
-      pintar();
+      transitar('abrir', i.codigo, () => {
+        zoom = { codigo: i.codigo, total: i.valor, vice: i.viceCompleta, vistas, aviso };
+        vista = 'proyectos';
+        $('#miga-organo').textContent = i.nombre;
+        $('#detalle-nombre').textContent = i.completo;
+        $('#fuente-detalle').textContent = vistas?.cita || cita;
+      });
       volver.focus({ preventScroll: true });
       // Al abrir, el desglose empieza a la vista
       if (detalle.getBoundingClientRect().top < 0 || estrecho.matches) detalle.scrollIntoView({ block: 'start' });
     }
     pestanas.forEach((p, n) => {
-      p.addEventListener('click', () => { vista = p.dataset.vista; pintar(); });
+      p.addEventListener('click', () => { if (vista !== p.dataset.vista) transitar('igual', null, () => { vista = p.dataset.vista; }); });
       p.addEventListener('keydown', e => {
         const paso = { ArrowRight: 1, ArrowLeft: -1 }[e.key];
         if (!paso) return;
@@ -326,15 +383,17 @@
     $('#miga-todo').addEventListener('click', () => cerrar());
     const cerrar = () => {
       const codigo = zoom.codigo;
-      zoom = null; pedido++; pintar();
+      transitar('cerrar', codigo, () => { zoom = null; pedido++; });
       caja.querySelector(`[data-codigo="${codigo}"]`)?.focus({ preventScroll: !estrecho.matches });
     };
     volver.addEventListener('click', cerrar);
     addEventListener('keydown', e => { if (e.key === 'Escape' && zoom && document.activeElement.closest('#organos')) cerrar(); });
     botones.forEach(b => b.addEventListener('click', () => {
-      grupo = b.dataset.grupo;
-      botones.forEach(o => o.setAttribute('aria-pressed', o === b));
-      pintar();
+      if (grupo === b.dataset.grupo) return;
+      transitar('igual', null, () => {
+        grupo = b.dataset.grupo;
+        botones.forEach(o => o.setAttribute('aria-pressed', o === b));
+      });
     }));
     let ancho = caja.clientWidth;
     new ResizeObserver(() => { if (caja.clientWidth !== ancho) { ancho = caja.clientWidth; pintar(); } }).observe(caja);
@@ -462,7 +521,8 @@
         const li = el('li'), abre = x.municipios?.length, f = el(abre ? 'button' : 'div', 'fila', null, li);
         if (abre) { f.type = 'button'; f.title = 'Ver sus municipios'; f.addEventListener('click', () => { cambiar('municipal', x); $('#situado-ruta .volver').focus({ preventScroll: true }); }); }
         el('span', 'orden', i + 1, f);
-        const n = el('span', 'quien', x.nombre, f);
+        const n = el('span', 'quien', null, f);
+        el('span', '', x.nombre, n);
         if (municipal && !zoom) el('small', '', porCodigo.get(x.estado).nombre, n);
         el('span', 'monto', `${dinero(x.monto)} · ${pct(x.monto / base)}`, f);
         return li;
@@ -485,22 +545,23 @@
           if (mio === turno) nota.textContent = 'No se pudo cargar el mapa de municipios. Vuelve a intentarlo.';
           return;
         }
-        mapas.municipal.toggleAttribute('hidden', modo !== 'municipal');
+        mapas.municipal.classList.toggle('oculta', modo !== 'municipal');
+        mapas.municipal.getBoundingClientRect(); // fija el punto de partida del fundido
         if (mio !== turno) return;
         nota.textContent = '';
       }
       if (estado && !zoom) origen = modo;
       modo = m; zoom = estado; completa = false; tocada = null;
-      Object.entries(mapas).forEach(([k, svg]) => svg.toggleAttribute('hidden', k !== m));
+      Object.entries(mapas).forEach(([k, svg]) => svg.classList.toggle('oculta', k !== m));
       if (m === 'municipal') encuadrar(mapas.municipal);
-      pintar();
+      conTextos($('#situado'), pintar);
     }
     const volver = () => { const m = origen; cambiar(m).then(() => document.querySelector(`[data-situado="${m}"]`).focus({ preventScroll: true })); };
 
     opciones.forEach(b => b.addEventListener('click', () => cambiar(b.dataset.situado)));
     $('#situado-ruta .volver').addEventListener('click', volver);
     $('#miga-pais').addEventListener('click', volver);
-    $('#situado-mas').addEventListener('click', () => { completa = !completa; pintar(); });
+    $('#situado-mas').addEventListener('click', () => { completa = !completa; conTextos($('#situado-lista'), pintar); });
     addEventListener('keydown', e => { if (e.key === 'Escape' && zoom && document.activeElement.closest('#situado')) volver(); });
     document.addEventListener('pointerdown', ev => { if (!caja.contains(ev.target)) quitarGlobo(); });
     alCambiar.push(pintar);
@@ -565,7 +626,7 @@
     document.querySelectorAll('.interruptor button').forEach((b, _, todos) => b.addEventListener('click', () => {
       moneda = b.dataset.moneda;
       todos.forEach(o => o.setAttribute('aria-pressed', o === b));
-      refrescar();
+      conTextos($('#contenido'), refrescar);
     }));
     refrescar();
     dispatchEvent(new Event('resize')); // la línea guía recalcula la altura de la página

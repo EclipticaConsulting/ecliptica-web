@@ -11,6 +11,9 @@
 
   function mostrar(i) {
     if (i === activa) return;
+    if (activa < 0) cambiar(i); else conTextos(escena, () => cambiar(i));
+  }
+  function cambiar(i) {
     activa = i;
     pila.style.setProperty('--i', i);
     fichas.forEach((f, k) => { f.classList.toggle('activa', k === i); f.inert = k !== i; });

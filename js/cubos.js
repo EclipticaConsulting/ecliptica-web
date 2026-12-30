@@ -1,5 +1,5 @@
 // Portada del Inicio: cubos sueltos que forman una figura distinta en cada armado (js/figuras.js, en orden y en bucle).
-// Con puntero: lo siguen; en la mitad derecha se arma la figura y en la izquierda se desarma.
+// Con puntero: lo siguen; pasados los dos quintos del ancho se arma la figura y antes se desarma.
 // En móvil o pantalla táctil: ciclo automático de 3 s sueltos, 1 s de armado, 3 s armado y 1 s de desarmado.
 (() => {
   const portada = document.querySelector('.portada'), lienzo = portada.querySelector('.cubos'), ctx = lienzo.getContext('2d');
@@ -9,7 +9,7 @@
   const COLORES = [['#2aebce', .5], ['#f2f2f2', .36], ['#ffd21f', .14]]; // color y proporción de cubos
   const AZUL = [26, 23, 81];
   const SUELTO = 3, ARMAR = 1, ARMADO = 3, DESARMAR = 1; // segundos del ciclo automático
-  const MITAD = .5, HOLGURA = .015; // punto del ancho donde el puntero arma o desarma, con margen para que no dude justo en el borde
+  const UMBRAL = 2 / 5, HOLGURA = .015; // punto del ancho donde el puntero arma o desarma, con margen para que no dude justo en el borde
   const GIROS = 180, POR_FILA = 30, LADO = 64; // posiciones de giro por color (cada medio grado), por fila de la hoja, y tamaño de cada una
   const REPOSO = 52;             // fotograma de los cubos ya colocados en la figura
 
@@ -210,7 +210,7 @@
     puntero.dentro = e.clientY >= c.top && e.clientY <= c.bottom && !e.target.closest?.('.cabecera');
     if (!puntero.dentro) return;
     puntero.x = e.clientX - c.left; puntero.y = e.clientY - c.top;
-    if (Math.abs(puntero.x / ancho - MITAD) > HOLGURA) meta = puntero.x / ancho > MITAD ? 1 : 0;
+    if (Math.abs(puntero.x / ancho - UMBRAL) > HOLGURA) meta = puntero.x / ancho > UMBRAL ? 1 : 0;
   }, { passive: true });
   document.documentElement.addEventListener('pointerleave', () => { puntero.dentro = false; });
 
