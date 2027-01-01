@@ -1,0 +1,89 @@
+/* Presupuesto 2027 de Argentina: se carga después de presupuesto.css y solo trae lo que esa página no tiene */
+:root { --barra: 76px; }
+
+/* Migas, interruptor y, debajo, la tasa con su fuente */
+.barra-pagina { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-content: center; gap: 4px 12px; }
+.barra-pagina .tasa { grid-column: 1 / -1; justify-self: end; font-size: .75rem; line-height: 1.3; color: var(--gris-suave); }
+.migas a[href="/argentina"] { color: var(--gris-suave); }
+
+/* Estado de la ley */
+.franja { display: flex; align-items: flex-start; gap: 10px 18px; padding-top: 14px; padding-bottom: 14px; border-bottom: 1px solid var(--gris-linea); font-size: .9375rem; line-height: 1.5; }
+.franja .chip { flex: none; }
+.franja p { max-width: 75em; }
+
+.total .otra { margin-top: 10px; font: 700 clamp(1.25rem, 2.4vw, 2rem)/1.2 var(--titulares); color: var(--turquesa); }
+.total .fuente { margin-top: 22px; }
+
+/* Desgloses largos en dos columnas, con el alto del mayor para que la página no salte */
+@media (min-width: 820px) {
+  #barra-grupos .desglose, #barra-recursos .desglose { min-height: 250px; }
+  :is(#barra-grupos, #barra-recursos) .desglose dl { columns: 2; column-gap: 48px; }
+  :is(#barra-grupos, #barra-recursos) .desglose dl div { break-inside: avoid; }
+}
+#barra-recursos .tramos { height: clamp(48px, 9vh, 90px); }
+.deuda { padding: 14px 18px; border: 1px solid var(--gris-linea); border-left: 3px solid var(--gris); font-size: .9375rem; }
+
+/* Mosaico: el tercer color, para deuda y obligaciones y para la seguridad social */
+.mosaico:not(.lista) .amarilla { background: var(--amarillo); }
+/* Aquí el amarillo ya significa algo: la celda señalada conserva su color y lleva un borde */
+.mosaico:not(.lista) .celda:is(:hover, :focus-visible) { background: var(--turquesa); box-shadow: inset 0 0 0 4px var(--azul), inset 0 0 0 6px var(--gris); }
+.mosaico:not(.lista) .no-ministerio:is(:hover, :focus-visible) { background: var(--gris); box-shadow: inset 0 0 0 4px var(--azul); }
+.mosaico:not(.lista) .amarilla:is(:hover, :focus-visible) { background: var(--amarillo); }
+.lista .amarilla .relleno { background: var(--amarillo); }
+
+/* Bandas */
+#bandas .bajada { font-size: 1.0625rem; }
+.controles { display: flex; flex-wrap: wrap; gap: 10px; }
+.controles .volver { min-height: 44px; }
+.controles [aria-pressed="true"] { background: var(--amarillo); border-color: var(--amarillo); color: var(--azul); }
+.lienzo svg { width: 100%; overflow: visible; }
+.lienzo text { fill: var(--gris); font: 400 13px var(--texto); }
+.lienzo .suave { fill: var(--gris-suave); }
+.lienzo .monto { font-weight: 600; }
+.lienzo .suma { font: 700 20px var(--titulares); }
+.lienzo .alza { fill: var(--amarillo); font: 700 15px var(--titulares); }
+.banda { cursor: pointer; outline: none; transition: opacity 250ms ease; }
+.banda:focus-visible .borde { stroke: var(--gris); stroke-width: 2.5; stroke-opacity: 1; }
+.atenuado .banda:not(.activa) { opacity: .12; }
+.corriente { fill: none; stroke: var(--azul); stroke-opacity: .5; stroke-linecap: round; stroke-dasharray: 5 11; animation: corriente 1.6s linear infinite; pointer-events: none; }
+@keyframes corriente { to { stroke-dashoffset: -32; } }
+.remate { max-width: 46em; font: 700 clamp(1.0625rem, 1.6vw, 1.375rem)/1.35 var(--titulares); letter-spacing: -.01em; }
+
+/* Mapa de provincias */
+#situado .escala { margin-top: 0; }
+#mapa { max-height: max(420px, calc(100svh - 300px)); }
+#mapa path, #mapa circle { transition: opacity var(--suave); }
+#mapa path { stroke: var(--gris); stroke-width: 1; }
+#mapa .reclamacion { stroke: var(--azul); stroke-width: .75; stroke-dasharray: 3 2; }
+#mapa .guia-caba { stroke: var(--azul); stroke-width: 1; vector-effect: non-scaling-stroke; }
+#mapa circle { stroke: var(--azul); stroke-width: 1; vector-effect: non-scaling-stroke; }
+#mapa .rotulo-caba { fill: var(--azul); font: 400 44px var(--mono); }
+#mapa .marcada, #mapa circle.marcada { stroke: var(--amarillo); stroke-width: 3; stroke-dasharray: none; }
+.aparte-gasto { margin-top: 18px; }
+#situado .situado-lista ol { max-height: max(200px, calc(100svh - 610px)); }
+
+/* Supuestos */
+.tarjetas { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin: 12px 0; }
+.tarjetas > div { display: flex; flex-direction: column; gap: 14px; padding: clamp(16px, 2vw, 28px); border: 1px solid var(--gris-linea); }
+.tarjetas dd { margin: 0; }
+.tarjetas .cifra { font-size: clamp(1.5rem, 2.9vw, 2.75rem); }
+.tarjetas .que { margin-top: auto; font-size: .9375rem; color: var(--gris-suave); }
+
+#metodo .columnas p + p { margin-top: 16px; }
+.cierre h2 { max-width: 15em; font-size: clamp(1.9rem, 4.4vw, 3.75rem); }
+
+@media (max-width: 1100px) { .tarjetas { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 819px) {
+  :root { --barra: 78px; }
+  .barra-pagina .migas ol { flex-wrap: wrap; }
+  .barra-pagina .migas li:first-child { display: list-item; } /* aquí caben las cuatro migas, en dos renglones */
+  .barra-pagina .migas li:nth-child(2)::before { display: inline; }
+  .barra-pagina .tasa { font-size: .6875rem; }
+  .franja { flex-direction: column; }
+  :is(#barra-grupos, #barra-recursos) .desglose { min-height: 0; }
+  #mapa { max-height: none; }
+  #situado .situado-lista ol { max-height: none; }
+  #situado .fila .monto { max-width: none; }
+  #barra-grupos .leyenda button:last-child { grid-column: 1 / -1; }
+  .tarjetas { gap: 10px; }
+}

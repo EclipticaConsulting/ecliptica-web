@@ -1,0 +1,354 @@
+{
+ "orden": 11,
+ "id": "ministerio-de-salud",
+ "nombre": "Ministerio de Salud",
+ "grupo": "ejecutivo",
+ "total": 10726832,
+ "total_usd_millones": 6580.9,
+ "porcentaje_del_total": 0.053076,
+ "por_caracter_institucional": {
+  "administracion_central": 9877493,
+  "organismos_descentralizados": 849339,
+  "instituciones_seguridad_social": 0
+ },
+ "economico": {
+  "remuneraciones": 712476,
+  "otros_gastos_de_consumo": 1508593,
+  "gastos_de_consumo": 2221069,
+  "rentas_de_la_propiedad": 4519,
+  "prestaciones_seguridad_social": 5111046,
+  "otros_gastos_corrientes": 159,
+  "transferencias_corrientes": 3360442,
+  "total_corrientes": 10697235,
+  "inversion_real_directa": 22290,
+  "transferencias_de_capital": 7307,
+  "inversion_financiera": 0,
+  "total_capital": 29597,
+  "total": 10726832
+ },
+ "fuentes_de_financiamiento": {
+  "tesoro_nacional": 4162880,
+  "recursos_propios": 265610,
+  "recursos_con_afectacion_especifica": 7636,
+  "transferencias_internas": 6274080,
+  "credito_interno": 0,
+  "subtotal_internas": 10710205,
+  "transferencias_externas": 323,
+  "credito_externo": 16304,
+  "subtotal_externas": 16627,
+  "total": 10726832
+ },
+ "finalidad_funcion": {
+  "SERVICIOS SOCIALES": {
+   "monto": 10726831,
+   "nivel": "finalidad"
+  },
+  "Salud": {
+   "monto": 4448577,
+   "nivel": "funcion"
+  },
+  "Promoción y Asistencia Social": {
+   "monto": 99164,
+   "nivel": "funcion"
+  },
+  "Seguridad Social": {
+   "monto": 6105809,
+   "nivel": "funcion"
+  },
+  "Ciencia, Tecnología E Innovación": {
+   "monto": 73281,
+   "nivel": "funcion"
+  },
+  "DEUDA PUBLICA": {
+   "monto": 1,
+   "nivel": "finalidad"
+  },
+  "Servicio de la Deuda Pública (Intereses y": {
+   "monto": 1,
+   "nivel": "funcion"
+  }
+ },
+ "unidades": [
+  {
+   "nombre": "Ministerio de Salud",
+   "caracter": "AC",
+   "gasto": 9877493,
+   "gastos_figurativos": 583407,
+   "total_con_figurativos": 10460900,
+   "por_finalidad": {
+    "administracion_gubernamental": 0,
+    "servicios_de_defensa_y_seguridad": 0,
+    "servicios_sociales": 9877493,
+    "servicios_economicos": 0,
+    "deuda_publica": 0
+   },
+   "economico": {
+    "remuneraciones": 244685,
+    "otros_gastos_de_consumo": 1247904,
+    "gastos_de_consumo": 1492589,
+    "rentas_de_la_propiedad": 1767,
+    "prestaciones_seguridad_social": 5111046,
+    "otros_gastos_corrientes": 6,
+    "transferencias_corrientes": 3254338,
+    "total_corrientes": 9859747,
+    "inversion_real_directa": 11072,
+    "transferencias_de_capital": 6674,
+    "inversion_financiera": 0,
+    "total_capital": 17746,
+    "total": 9877493
+   },
+   "fuentes": {
+    "tesoro_nacional": 4162880,
+    "recursos_con_afectacion_especifica": 7636,
+    "transferencias_internas": 6274080,
+    "credito_interno": 0,
+    "subtotal_internas": 10444596,
+    "transferencias_externas": 0,
+    "credito_externo": 16304,
+    "subtotal_externas": 16304,
+    "total": 10460900
+   },
+   "pagina_pdf": 209,
+   "porcentaje_de_la_jurisdiccion": 0.920821,
+   "porcentaje_del_total": 0.048874,
+   "gasto_usd_millones": 6059.8
+  },
+  {
+   "nombre": "Administración Nacional de Establecimientos de Salud",
+   "caracter": "OD",
+   "gasto": 479331,
+   "gastos_figurativos": 0,
+   "total_con_figurativos": 479331,
+   "por_finalidad": {
+    "administracion_gubernamental": 0,
+    "servicios_de_defensa_y_seguridad": 0,
+    "servicios_sociales": 479331,
+    "servicios_economicos": 0,
+    "deuda_publica": 0
+   },
+   "economico": {
+    "remuneraciones": 312192,
+    "otros_gastos_de_consumo": 162113,
+    "gastos_de_consumo": 474305,
+    "rentas_de_la_propiedad": 27,
+    "prestaciones_seguridad_social": 0,
+    "otros_gastos_corrientes": 100,
+    "transferencias_corrientes": 25,
+    "total_corrientes": 474457,
+    "inversion_real_directa": 4874,
+    "transferencias_de_capital": 0,
+    "inversion_financiera": 0,
+    "total_capital": 4874,
+    "total": 479331
+   },
+   "fuentes": {
+    "tesoro_nacional": 464965,
+    "recursos_propios": 14366,
+    "recursos_con_afectacion_especifica": 0,
+    "transferencias_internas": 0,
+    "credito_interno": 0,
+    "subtotal_internas": 479331,
+    "transferencias_externas": 0,
+    "credito_externo": 0,
+    "subtotal_externas": 0,
+    "total": 479331
+   },
+   "pagina_pdf": 223,
+   "porcentaje_de_la_jurisdiccion": 0.044685,
+   "porcentaje_del_total": 0.002372,
+   "gasto_usd_millones": 294.1
+  },
+  {
+   "nombre": "Superintendencia de Servicios de Salud",
+   "caracter": "OD",
+   "gasto": 158797,
+   "gastos_figurativos": 0,
+   "total_con_figurativos": 158797,
+   "por_finalidad": {
+    "administracion_gubernamental": 0,
+    "servicios_de_defensa_y_seguridad": 0,
+    "servicios_sociales": 158797,
+    "servicios_economicos": 0,
+    "deuda_publica": 0
+   },
+   "economico": {
+    "remuneraciones": 54119,
+    "otros_gastos_de_consumo": 24225,
+    "gastos_de_consumo": 78344,
+    "rentas_de_la_propiedad": 2723,
+    "prestaciones_seguridad_social": 0,
+    "otros_gastos_corrientes": 1,
+    "transferencias_corrientes": 77575,
+    "total_corrientes": 158643,
+    "inversion_real_directa": 154,
+    "transferencias_de_capital": 0,
+    "inversion_financiera": 0,
+    "total_capital": 154,
+    "total": 158797
+   },
+   "fuentes": {
+    "tesoro_nacional": 0,
+    "recursos_propios": 158797,
+    "recursos_con_afectacion_especifica": 0,
+    "transferencias_internas": 0,
+    "credito_interno": 0,
+    "subtotal_internas": 158797,
+    "transferencias_externas": 0,
+    "credito_externo": 0,
+    "subtotal_externas": 0,
+    "total": 158797
+   },
+   "pagina_pdf": 223,
+   "porcentaje_de_la_jurisdiccion": 0.014804,
+   "porcentaje_del_total": 0.000786,
+   "gasto_usd_millones": 97.4
+  },
+  {
+   "nombre": "Administración Nacional de Medicamentos, Alimentos y Tecnología Médica",
+   "caracter": "OD",
+   "gasto": 76483,
+   "gastos_figurativos": 0,
+   "total_con_figurativos": 76483,
+   "por_finalidad": {
+    "administracion_gubernamental": 0,
+    "servicios_de_defensa_y_seguridad": 0,
+    "servicios_sociales": 76483,
+    "servicios_economicos": 0,
+    "deuda_publica": 0
+   },
+   "economico": {
+    "remuneraciones": 45488,
+    "otros_gastos_de_consumo": 28452,
+    "gastos_de_consumo": 73941,
+    "rentas_de_la_propiedad": 1,
+    "prestaciones_seguridad_social": 0,
+    "otros_gastos_corrientes": 20,
+    "transferencias_corrientes": 1868,
+    "total_corrientes": 75829,
+    "inversion_real_directa": 654,
+    "transferencias_de_capital": 0,
+    "inversion_financiera": 0,
+    "total_capital": 654,
+    "total": 76483
+   },
+   "fuentes": {
+    "tesoro_nacional": 0,
+    "recursos_propios": 76483,
+    "recursos_con_afectacion_especifica": 0,
+    "transferencias_internas": 0,
+    "credito_interno": 0,
+    "subtotal_internas": 76483,
+    "transferencias_externas": 0,
+    "credito_externo": 0,
+    "subtotal_externas": 0,
+    "total": 76483
+   },
+   "pagina_pdf": 223,
+   "porcentaje_de_la_jurisdiccion": 0.00713,
+   "porcentaje_del_total": 0.000378,
+   "gasto_usd_millones": 46.9
+  },
+  {
+   "nombre": "Administración Nacional de Laboratorios e Institutos de Salud \"Dr. Carlos Malbrán\"",
+   "caracter": "OD",
+   "gasto": 73282,
+   "gastos_figurativos": 0,
+   "total_con_figurativos": 73282,
+   "por_finalidad": {
+    "administracion_gubernamental": 0,
+    "servicios_de_defensa_y_seguridad": 0,
+    "servicios_sociales": 73281,
+    "servicios_economicos": 0,
+    "deuda_publica": 1
+   },
+   "economico": {
+    "remuneraciones": 42382,
+    "otros_gastos_de_consumo": 26354,
+    "gastos_de_consumo": 68736,
+    "rentas_de_la_propiedad": 1,
+    "prestaciones_seguridad_social": 0,
+    "otros_gastos_corrientes": 32,
+    "transferencias_corrientes": 0,
+    "total_corrientes": 68768,
+    "inversion_real_directa": 4514,
+    "transferencias_de_capital": 0,
+    "inversion_financiera": 0,
+    "total_capital": 4514,
+    "total": 73282
+   },
+   "fuentes": {
+    "tesoro_nacional": 71937,
+    "recursos_propios": 1022,
+    "recursos_con_afectacion_especifica": 0,
+    "transferencias_internas": 0,
+    "credito_interno": 0,
+    "subtotal_internas": 72959,
+    "transferencias_externas": 323,
+    "credito_externo": 0,
+    "subtotal_externas": 323,
+    "total": 73282
+   },
+   "pagina_pdf": 223,
+   "porcentaje_de_la_jurisdiccion": 0.006832,
+   "porcentaje_del_total": 0.000363,
+   "gasto_usd_millones": 45.0
+  },
+  {
+   "nombre": "Instituto Nacional Central Único Coordinador de Ablación e Implante",
+   "caracter": "OD",
+   "gasto": 61445,
+   "gastos_figurativos": 0,
+   "total_con_figurativos": 61445,
+   "por_finalidad": {
+    "administracion_gubernamental": 0,
+    "servicios_de_defensa_y_seguridad": 0,
+    "servicios_sociales": 61445,
+    "servicios_economicos": 0,
+    "deuda_publica": 0
+   },
+   "economico": {
+    "remuneraciones": 13609,
+    "otros_gastos_de_consumo": 19545,
+    "gastos_de_consumo": 33154,
+    "rentas_de_la_propiedad": 0,
+    "prestaciones_seguridad_social": 0,
+    "otros_gastos_corrientes": 0,
+    "transferencias_corrientes": 26636,
+    "total_corrientes": 59790,
+    "inversion_real_directa": 1022,
+    "transferencias_de_capital": 633,
+    "inversion_financiera": 0,
+    "total_capital": 1655,
+    "total": 61445
+   },
+   "fuentes": {
+    "tesoro_nacional": 46504,
+    "recursos_propios": 14941,
+    "recursos_con_afectacion_especifica": 0,
+    "transferencias_internas": 0,
+    "credito_interno": 0,
+    "subtotal_internas": 61445,
+    "transferencias_externas": 0,
+    "credito_externo": 0,
+    "subtotal_externas": 0,
+    "total": 61445
+   },
+   "pagina_pdf": 223,
+   "porcentaje_de_la_jurisdiccion": 0.005728,
+   "porcentaje_del_total": 0.000304,
+   "gasto_usd_millones": 37.7
+  }
+ ],
+ "verificacion": {
+  "suma_unidades": 10726831,
+  "diferencia": -1,
+  "cuadra": true,
+  "economico_total": 10726832,
+  "fuentes_total": 10726832,
+  "nota": "Montos en millones de pesos como los trae el proyecto; diferencias de 1 o 2 millones son redondeo de las planillas."
+ },
+ "fuente": {
+  "documento": "proyecto_de_ley_de_presupuesto_2027.pdf (Drive de Luis, carpeta Argentina)",
+  "planillas": "Capítulo I, Planillas 3, 4, 5 y 6 anexas al art. 1 (pp. 166-169 del PDF); unidades: Título II, Planilla 1 (pp. 208-209 del PDF); económico Planilla 2 (pp. 210-211); fuente Planilla 3 (pp. 212-213); Título III, Planilla 1A (pp. 222-224 del PDF); económico 2A (pp. 225-227); fuente 3A (pp. 228-230)"
+ }
+}

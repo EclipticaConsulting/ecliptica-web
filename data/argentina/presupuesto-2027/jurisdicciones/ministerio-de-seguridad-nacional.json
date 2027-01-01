@@ -1,0 +1,453 @@
+{
+ "orden": 8,
+ "id": "ministerio-de-seguridad-nacional",
+ "nombre": "Ministerio de Seguridad Nacional",
+ "grupo": "ejecutivo",
+ "total": 10104496,
+ "total_usd_millones": 6199.1,
+ "porcentaje_del_total": 0.049997,
+ "por_caracter_institucional": {
+  "administracion_central": 5926466,
+  "organismos_descentralizados": 235526,
+  "instituciones_seguridad_social": 3942504
+ },
+ "economico": {
+  "remuneraciones": 5394624,
+  "otros_gastos_de_consumo": 532678,
+  "gastos_de_consumo": 5927302,
+  "rentas_de_la_propiedad": 819,
+  "prestaciones_seguridad_social": 3925131,
+  "otros_gastos_corrientes": 984,
+  "transferencias_corrientes": 153694,
+  "total_corrientes": 10007930,
+  "inversion_real_directa": 96566,
+  "transferencias_de_capital": 0,
+  "inversion_financiera": 0,
+  "total_capital": 96566,
+  "total": 10104496
+ },
+ "fuentes_de_financiamiento": {
+  "tesoro_nacional": 5711458,
+  "recursos_propios": 1615043,
+  "recursos_con_afectacion_especifica": 306962,
+  "transferencias_internas": 2467275,
+  "credito_interno": 0,
+  "subtotal_internas": 10100738,
+  "transferencias_externas": 0,
+  "credito_externo": 3758,
+  "subtotal_externas": 3758,
+  "total": 10104496
+ },
+ "finalidad_funcion": {
+  "ADMINISTRACIÓN GUBERNAMENTAL": {
+   "monto": 235526,
+   "nivel": "finalidad"
+  },
+  "Relaciones Interiores": {
+   "monto": 235526,
+   "nivel": "funcion"
+  },
+  "SERVICIOS DE DEFENSA Y SEGURIDAD": {
+   "monto": 5267145,
+   "nivel": "finalidad"
+  },
+  "Seguridad Interior": {
+   "monto": 4320573,
+   "nivel": "funcion"
+  },
+  "Sistema Penal": {
+   "monto": 798878,
+   "nivel": "funcion"
+  },
+  "Inteligencia": {
+   "monto": 147694,
+   "nivel": "funcion"
+  },
+  "SERVICIOS SOCIALES": {
+   "monto": 4601825,
+   "nivel": "finalidad"
+  },
+  "Salud": {
+   "monto": 239360,
+   "nivel": "funcion"
+  },
+  "Seguridad Social": {
+   "monto": 3942504,
+   "nivel": "funcion"
+  },
+  "Educación y Cultura": {
+   "monto": 419961,
+   "nivel": "funcion"
+  }
+ },
+ "unidades": [
+  {
+   "nombre": "Caja de Retiros, Jubilaciones y Pensiones de la Policía Federal Argentina",
+   "caracter": "ISS",
+   "gasto": 3942504,
+   "gastos_figurativos": 0,
+   "total_con_figurativos": 3942504,
+   "por_finalidad": {
+    "administracion_gubernamental": 0,
+    "servicios_de_defensa_y_seguridad": 0,
+    "servicios_sociales": 3942504,
+    "servicios_economicos": 0,
+    "deuda_publica": 0
+   },
+   "economico": {
+    "remuneraciones": 11544,
+    "otros_gastos_de_consumo": 4477,
+    "gastos_de_consumo": 16021,
+    "rentas_de_la_propiedad": 799,
+    "prestaciones_seguridad_social": 3925131,
+    "otros_gastos_corrientes": 0,
+    "transferencias_corrientes": 0,
+    "total_corrientes": 3941951,
+    "inversion_real_directa": 553,
+    "transferencias_de_capital": 0,
+    "inversion_financiera": 0,
+    "total_capital": 553,
+    "total": 3942504
+   },
+   "fuentes": {
+    "tesoro_nacional": 0,
+    "recursos_propios": 1475282,
+    "recursos_con_afectacion_especifica": 0,
+    "transferencias_internas": 2467222,
+    "credito_interno": 0,
+    "subtotal_internas": 3942504,
+    "transferencias_externas": 0,
+    "credito_externo": 0,
+    "subtotal_externas": 0,
+    "total": 3942504
+   },
+   "pagina_pdf": 241,
+   "nota": "La planilla de gasto solo trae la fila de la jurisdicción; el nombre del organismo sale de la planilla de cargos del art. 6 (pp. 185-190 del PDF), donde es el único de su tipo en esta jurisdicción.",
+   "porcentaje_de_la_jurisdiccion": 0.390173,
+   "porcentaje_del_total": 0.019508,
+   "gasto_usd_millones": 2418.7
+  },
+  {
+   "nombre": "Gendarmería Nacional",
+   "caracter": "AC",
+   "gasto": 2006575,
+   "gastos_figurativos": 0,
+   "total_con_figurativos": 2006575,
+   "por_finalidad": {
+    "administracion_gubernamental": 0,
+    "servicios_de_defensa_y_seguridad": 1691062,
+    "servicios_sociales": 315513,
+    "servicios_economicos": 0,
+    "deuda_publica": 0
+   },
+   "economico": {
+    "remuneraciones": 1954689,
+    "otros_gastos_de_consumo": 47156,
+    "gastos_de_consumo": 2001845,
+    "rentas_de_la_propiedad": 19,
+    "prestaciones_seguridad_social": 0,
+    "otros_gastos_corrientes": 20,
+    "transferencias_corrientes": 16,
+    "total_corrientes": 2001900,
+    "inversion_real_directa": 4675,
+    "transferencias_de_capital": 0,
+    "inversion_financiera": 0,
+    "total_capital": 4675,
+    "total": 2006575
+   },
+   "fuentes": {
+    "tesoro_nacional": 1984400,
+    "recursos_con_afectacion_especifica": 22175,
+    "transferencias_internas": 0,
+    "credito_interno": 0,
+    "subtotal_internas": 2006575,
+    "transferencias_externas": 0,
+    "credito_externo": 0,
+    "subtotal_externas": 0,
+    "total": 2006575
+   },
+   "pagina_pdf": 208,
+   "porcentaje_de_la_jurisdiccion": 0.198582,
+   "porcentaje_del_total": 0.009929,
+   "gasto_usd_millones": 1231.0
+  },
+  {
+   "nombre": "Policía Federal Argentina",
+   "caracter": "AC",
+   "gasto": 1352141,
+   "gastos_figurativos": 0,
+   "total_con_figurativos": 1352141,
+   "por_finalidad": {
+    "administracion_gubernamental": 0,
+    "servicios_de_defensa_y_seguridad": 1206003,
+    "servicios_sociales": 146137,
+    "servicios_economicos": 0,
+    "deuda_publica": 0
+   },
+   "economico": {
+    "remuneraciones": 1315298,
+    "otros_gastos_de_consumo": 30838,
+    "gastos_de_consumo": 1346136,
+    "rentas_de_la_propiedad": 0,
+    "prestaciones_seguridad_social": 0,
+    "otros_gastos_corrientes": 147,
+    "transferencias_corrientes": 3243,
+    "total_corrientes": 1349526,
+    "inversion_real_directa": 2615,
+    "transferencias_de_capital": 0,
+    "inversion_financiera": 0,
+    "total_capital": 2615,
+    "total": 1352141
+   },
+   "fuentes": {
+    "tesoro_nacional": 1316001,
+    "recursos_con_afectacion_especifica": 36087,
+    "transferencias_internas": 53,
+    "credito_interno": 0,
+    "subtotal_internas": 1352141,
+    "transferencias_externas": 0,
+    "credito_externo": 0,
+    "subtotal_externas": 0,
+    "total": 1352141
+   },
+   "pagina_pdf": 208,
+   "porcentaje_de_la_jurisdiccion": 0.133816,
+   "porcentaje_del_total": 0.00669,
+   "gasto_usd_millones": 829.5
+  },
+  {
+   "nombre": "Prefectura Naval Argentina",
+   "caracter": "AC",
+   "gasto": 1037879,
+   "gastos_figurativos": 0,
+   "total_con_figurativos": 1037879,
+   "por_finalidad": {
+    "administracion_gubernamental": 0,
+    "servicios_de_defensa_y_seguridad": 884641,
+    "servicios_sociales": 153238,
+    "servicios_economicos": 0,
+    "deuda_publica": 0
+   },
+   "economico": {
+    "remuneraciones": 978324,
+    "otros_gastos_de_consumo": 51254,
+    "gastos_de_consumo": 1029578,
+    "rentas_de_la_propiedad": 0,
+    "prestaciones_seguridad_social": 0,
+    "otros_gastos_corrientes": 100,
+    "transferencias_corrientes": 0,
+    "total_corrientes": 1029678,
+    "inversion_real_directa": 8201,
+    "transferencias_de_capital": 0,
+    "inversion_financiera": 0,
+    "total_capital": 8201,
+    "total": 1037879
+   },
+   "fuentes": {
+    "tesoro_nacional": 986741,
+    "recursos_con_afectacion_especifica": 51138,
+    "transferencias_internas": 0,
+    "credito_interno": 0,
+    "subtotal_internas": 1037879,
+    "transferencias_externas": 0,
+    "credito_externo": 0,
+    "subtotal_externas": 0,
+    "total": 1037879
+   },
+   "pagina_pdf": 208,
+   "porcentaje_de_la_jurisdiccion": 0.102715,
+   "porcentaje_del_total": 0.005135,
+   "gasto_usd_millones": 636.7
+  },
+  {
+   "nombre": "Servicio Penitenciario Federal",
+   "caracter": "AC",
+   "gasto": 777104,
+   "gastos_figurativos": 0,
+   "total_con_figurativos": 777104,
+   "por_finalidad": {
+    "administracion_gubernamental": 0,
+    "servicios_de_defensa_y_seguridad": 746032,
+    "servicios_sociales": 31071,
+    "servicios_economicos": 0,
+    "deuda_publica": 0
+   },
+   "economico": {
+    "remuneraciones": 627903,
+    "otros_gastos_de_consumo": 145744,
+    "gastos_de_consumo": 773647,
+    "rentas_de_la_propiedad": 0,
+    "prestaciones_seguridad_social": 0,
+    "otros_gastos_corrientes": 604,
+    "transferencias_corrientes": 402,
+    "total_corrientes": 774653,
+    "inversion_real_directa": 2451,
+    "transferencias_de_capital": 0,
+    "inversion_financiera": 0,
+    "total_capital": 2451,
+    "total": 777104
+   },
+   "fuentes": {
+    "tesoro_nacional": 775446,
+    "recursos_con_afectacion_especifica": 1658,
+    "transferencias_internas": 0,
+    "credito_interno": 0,
+    "subtotal_internas": 777104,
+    "transferencias_externas": 0,
+    "credito_externo": 0,
+    "subtotal_externas": 0,
+    "total": 777104
+   },
+   "pagina_pdf": 208,
+   "porcentaje_de_la_jurisdiccion": 0.076907,
+   "porcentaje_del_total": 0.003845,
+   "gasto_usd_millones": 476.8
+  },
+  {
+   "nombre": "Ministerio de Seguridad Nacional",
+   "caracter": "AC",
+   "gasto": 473692,
+   "gastos_figurativos": 92007,
+   "total_con_figurativos": 565699,
+   "por_finalidad": {
+    "administracion_gubernamental": 0,
+    "servicios_de_defensa_y_seguridad": 471774,
+    "servicios_sociales": 1919,
+    "servicios_economicos": 0,
+    "deuda_publica": 0
+   },
+   "economico": {
+    "remuneraciones": 70552,
+    "otros_gastos_de_consumo": 197937,
+    "gastos_de_consumo": 268489,
+    "rentas_de_la_propiedad": 0,
+    "prestaciones_seguridad_social": 0,
+    "otros_gastos_corrientes": 113,
+    "transferencias_corrientes": 149690,
+    "total_corrientes": 418293,
+    "inversion_real_directa": 55400,
+    "transferencias_de_capital": 0,
+    "inversion_financiera": 0,
+    "total_capital": 55400,
+    "total": 473693
+   },
+   "fuentes": {
+    "tesoro_nacional": 377341,
+    "recursos_con_afectacion_especifica": 188358,
+    "transferencias_internas": 0,
+    "credito_interno": 0,
+    "subtotal_internas": 565699,
+    "transferencias_externas": 0,
+    "credito_externo": 0,
+    "subtotal_externas": 0,
+    "total": 565699
+   },
+   "pagina_pdf": 208,
+   "porcentaje_de_la_jurisdiccion": 0.046879,
+   "porcentaje_del_total": 0.002344,
+   "gasto_usd_millones": 290.6
+  },
+  {
+   "nombre": "Policía de Seguridad Aeroportuaria",
+   "caracter": "AC",
+   "gasto": 279076,
+   "gastos_figurativos": 0,
+   "total_con_figurativos": 279076,
+   "por_finalidad": {
+    "administracion_gubernamental": 0,
+    "servicios_de_defensa_y_seguridad": 267633,
+    "servicios_sociales": 11443,
+    "servicios_economicos": 0,
+    "deuda_publica": 0
+   },
+   "economico": {
+    "remuneraciones": 265677,
+    "otros_gastos_de_consumo": 12560,
+    "gastos_de_consumo": 278237,
+    "rentas_de_la_propiedad": 0,
+    "prestaciones_seguridad_social": 0,
+    "otros_gastos_corrientes": 0,
+    "transferencias_corrientes": 0,
+    "total_corrientes": 278237,
+    "inversion_real_directa": 839,
+    "transferencias_de_capital": 0,
+    "inversion_financiera": 0,
+    "total_capital": 839,
+    "total": 279076
+   },
+   "fuentes": {
+    "tesoro_nacional": 271530,
+    "recursos_con_afectacion_especifica": 7546,
+    "transferencias_internas": 0,
+    "credito_interno": 0,
+    "subtotal_internas": 279076,
+    "transferencias_externas": 0,
+    "credito_externo": 0,
+    "subtotal_externas": 0,
+    "total": 279076
+   },
+   "pagina_pdf": 208,
+   "porcentaje_de_la_jurisdiccion": 0.027619,
+   "porcentaje_del_total": 0.001381,
+   "gasto_usd_millones": 171.2
+  },
+  {
+   "nombre": "Dirección Nacional de Migraciones",
+   "caracter": "OD",
+   "gasto": 235526,
+   "gastos_figurativos": 0,
+   "total_con_figurativos": 235526,
+   "por_finalidad": {
+    "administracion_gubernamental": 235526,
+    "servicios_de_defensa_y_seguridad": 0,
+    "servicios_sociales": 0,
+    "servicios_economicos": 0,
+    "deuda_publica": 0
+   },
+   "economico": {
+    "remuneraciones": 170639,
+    "otros_gastos_de_consumo": 42712,
+    "gastos_de_consumo": 213350,
+    "rentas_de_la_propiedad": 0,
+    "prestaciones_seguridad_social": 0,
+    "otros_gastos_corrientes": 0,
+    "transferencias_corrientes": 343,
+    "total_corrientes": 213694,
+    "inversion_real_directa": 21832,
+    "transferencias_de_capital": 0,
+    "inversion_financiera": 0,
+    "total_capital": 21832,
+    "total": 235526
+   },
+   "fuentes": {
+    "tesoro_nacional": 92007,
+    "recursos_propios": 139761,
+    "recursos_con_afectacion_especifica": 0,
+    "transferencias_internas": 0,
+    "credito_interno": 0,
+    "subtotal_internas": 231768,
+    "transferencias_externas": 0,
+    "credito_externo": 3758,
+    "subtotal_externas": 3758,
+    "total": 235526
+   },
+   "pagina_pdf": 222,
+   "nota": "La planilla de gasto solo trae la fila de la jurisdicción; el nombre del organismo sale de la planilla de cargos del art. 6 (pp. 185-190 del PDF), donde es el único de su tipo en esta jurisdicción.",
+   "porcentaje_de_la_jurisdiccion": 0.023309,
+   "porcentaje_del_total": 0.001165,
+   "gasto_usd_millones": 144.5
+  }
+ ],
+ "verificacion": {
+  "suma_unidades": 10104497,
+  "diferencia": 1,
+  "cuadra": true,
+  "economico_total": 10104496,
+  "fuentes_total": 10104496,
+  "nota": "Montos en millones de pesos como los trae el proyecto; diferencias de 1 o 2 millones son redondeo de las planillas."
+ },
+ "fuente": {
+  "documento": "proyecto_de_ley_de_presupuesto_2027.pdf (Drive de Luis, carpeta Argentina)",
+  "planillas": "Capítulo I, Planillas 3, 4, 5 y 6 anexas al art. 1 (pp. 166-169 del PDF); unidades: Título II, Planilla 1 (pp. 208-209 del PDF); económico Planilla 2 (pp. 210-211); fuente Planilla 3 (pp. 212-213); Título III, Planilla 1B (p. 241 del PDF); económico 2B (p. 242); fuente 3B (p. 243); Título III, Planilla 1A (pp. 222-224 del PDF); económico 2A (pp. 225-227); fuente 3A (pp. 228-230)"
+ }
+}

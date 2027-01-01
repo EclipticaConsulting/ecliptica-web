@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Presupuesto 2027 de Argentina | Eclíptica</title>
+  <meta name="description" content="De dónde sale y a dónde va el Presupuesto 2027 de Argentina: jurisdicciones, comparación con 2026, provincias y recursos.">
+  <meta name="theme-color" content="#1a1751">
+  <meta property="og:title" content="Presupuesto 2027 de Argentina | Eclíptica">
+  <meta property="og:description" content="De dónde sale y a dónde va el Presupuesto 2027 de Argentina: jurisdicciones, comparación con 2026, provincias y recursos.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="/assets/miniatura.png" type="image/png" sizes="96x96">
+  <link rel="icon" href="/assets/miniatura.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;600&family=Space+Grotesk:wght@700&family=Space+Mono&display=swap">
+  <link rel="stylesheet" href="/css/estilos.css?v=12">
+  <link rel="stylesheet" href="/css/presupuesto.css?v=7">
+  <link rel="stylesheet" href="/css/presupuesto-argentina.css?v=1">
+</head>
+<body>
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+  <header class="cabecera">
+    <a class="logo" href="/"><img src="/assets/logo-ecliptica.svg" alt="Eclíptica" width="184" height="56"></a>
+    <button class="hamburguesa" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+    <nav class="menu" id="menu" aria-label="Principal">
+      <a href="/">Inicio</a>
+      <a href="/datos" aria-current="page">Datos</a>
+      <a href="/como-trabajamos">Cómo trabajamos</a>
+      <a href="/nosotros">Nosotros</a>
+      <a class="boton boton-amarillo" href="https://ig.me/m/dataecliptica">Contacto</a>
+    </nav>
+  </header>
+  <div class="guia" aria-hidden="true"></div>
+
+  <main id="contenido" class="presupuesto">
+    <div class="barra-pagina">
+      <nav class="migas" aria-label="Migas"><ol><li><a href="/">Inicio</a></li><li><a href="/datos">Datos</a></li><li><a href="/argentina">Argentina</a></li><li aria-current="page">Presupuesto 2027</li></ol></nav>
+      <div class="interruptor" role="group" aria-label="Moneda"><button type="button" data-moneda="usd" aria-pressed="true">USD</button><button type="button" data-moneda="ars" aria-pressed="false" aria-label="Pesos">$</button></div>
+      <p class="tasa" id="tasa"></p>
+    </div>
+    <div class="seccion franja" id="franja" role="note" hidden><span class="chip" id="franja-chip"></span><p id="franja-texto"></p></div>
+    <noscript><p class="seccion">Activa JavaScript para ver las cifras y los gráficos.</p></noscript>
+
+    <section class="seccion total" aria-labelledby="titulo-total">
+      <h1 class="etiqueta" id="titulo-total">Presupuesto 2027 de Argentina</h1>
+      <p class="cifra" id="total"></p>
+      <p class="cifra-nota otra" id="total-otra"></p>
+      <p class="cifra-nota" id="total-nota"></p>
+      <p class="fuente" id="fuente-total"></p>
+    </section>
+
+    <section class="seccion bloque" id="grupos" aria-labelledby="titulo-grupos">
+      <p class="etiqueta">Quién ejecuta el gasto</p>
+      <h2 id="titulo-grupos"></h2>
+      <div class="reparto" id="barra-grupos"></div>
+      <p class="fuente" id="criterio"></p>
+    </section>
+
+    <section class="seccion bloque" id="organos" aria-labelledby="titulo-organos">
+      <div class="cabecera-organos" id="cabecera-organos">
+        <p class="etiqueta">Gasto por jurisdicción</p>
+        <h2 id="titulo-organos"></h2>
+        <div class="agrupar" role="group" aria-label="Agrupar por"><span>Agrupar por:</span><button type="button" data-grupo="jurisdiccion" aria-pressed="true">jurisdicción</button><button type="button" data-grupo="grupo" aria-pressed="false">grupo</button></div>
+      </div>
+      <div class="detalle" id="detalle" hidden>
+        <div class="ruta">
+          <nav aria-label="Ruta del desglose"><button type="button" id="miga-todo">Administración Nacional</button> <span aria-hidden="true">/</span> <span id="miga-organo" aria-current="true"></span></nav>
+          <button class="volver" type="button">← Volver</button>
+        </div>
+        <h3 id="detalle-nombre"></h3>
+        <p id="detalle-datos"></p>
+      </div>
+      <p class="estado" id="estado-organos" aria-live="polite"></p>
+      <div class="mosaico" id="mosaico"></div>
+      <p class="fuente" id="fuente-detalle" hidden></p>
+      <p class="fuente" id="fuente-mosaico"></p>
+    </section>
+
+    <section class="seccion bloque" id="bandas" aria-labelledby="titulo-bandas">
+      <p class="etiqueta">Gasto por jurisdicción, 2026 y 2027 · pesos corrientes</p>
+      <h2 id="titulo-bandas"></h2>
+      <p class="bajada">Cada banda es una jurisdicción y su grosor es lo que gasta. Une el puesto de 2026 con el de 2027.</p>
+      <div class="controles"><button class="volver" type="button" id="sin-mayor" aria-pressed="false">Ver sin Capital Humano</button><button class="volver" type="button" id="repetir">Repetir animación</button></div>
+      <div class="lienzo" id="lienzo"></div>
+      <p class="remate" id="frase-inflacion"></p>
+      <p class="fuente" id="fuente-bandas"></p>
+    </section>
+
+    <section class="seccion bloque" id="situado" aria-labelledby="titulo-provincias">
+      <div class="situado-texto">
+        <p class="etiqueta">Transferencias automáticas a provincias</p>
+        <h2 id="titulo-provincias">Lo que va a las provincias<span class="punto">.</span></h2>
+        <dl id="situado-cifras" aria-live="polite"></dl>
+        <p class="aparte-gasto" id="que-es"></p>
+      </div>
+      <figure class="mapa">
+        <p class="escala"><i aria-hidden="true"></i><span id="escala-min"></span><span id="escala-mitad"></span><span id="escala-max"></span></p>
+        <div id="mapa"></div>
+        <figcaption class="fuente" id="fuente-mapa"></figcaption>
+      </figure>
+      <div class="situado-lista" id="situado-lista">
+        <h3>De mayor a menor</h3>
+        <ol id="situado-filas"></ol>
+      </div>
+      <p class="fuente" id="fuente-situado"></p>
+    </section>
+
+    <section class="seccion bloque" id="recursos" aria-labelledby="titulo-recursos">
+      <p class="etiqueta">De dónde sale el dinero</p>
+      <h2 id="titulo-recursos"></h2>
+      <div class="reparto" id="barra-recursos"></div>
+      <p class="deuda" id="deuda"></p>
+      <p class="fuente" id="fuente-recursos"></p>
+    </section>
+
+    <section class="seccion bloque" id="supuestos" aria-labelledby="titulo-supuestos">
+      <p class="etiqueta">Supuestos macroeconómicos</p>
+      <h2 id="titulo-supuestos">Las variables sobre las que se calcula el presupuesto<span class="punto">.</span></h2>
+      <dl class="tarjetas" id="tarjetas"></dl>
+      <p class="fuente" id="fuente-supuestos"></p>
+    </section>
+
+    <section class="seccion claro" id="metodo" aria-labelledby="titulo-metodo">
+      <h2 id="titulo-metodo">Método y fuentes</h2>
+      <div class="columnas">
+        <div>
+          <p id="metodo-documento"></p>
+          <p id="metodo-criterio"></p>
+          <p><a class="boton boton-azul" href="/data/argentina/presupuesto-2027/jurisdicciones.csv" download="jurisdicciones.csv">Descargar CSV</a></p>
+        </div>
+        <ul id="metodo-notas"></ul>
+      </div>
+    </section>
+
+    <section class="seccion amarillo cierre" aria-labelledby="titulo-cierre">
+      <h2 id="titulo-cierre">Tú traes la pregunta. Nosotros construimos la respuesta.</h2>
+      <a class="boton boton-azul" href="https://ig.me/m/dataecliptica">Contacto</a>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <a class="logo" href="/"><img src="/assets/logo-ecliptica.svg" alt="Eclíptica" width="184" height="56"></a>
+    <nav aria-label="Pie">
+      <ul>
+        <li><a href="/">Inicio</a></li>
+        <li><a href="/datos">Datos</a></li>
+        <li><a href="/como-trabajamos">Cómo trabajamos</a></li>
+        <li><a href="/nosotros">Nosotros</a></li>
+      </ul>
+    </nav>
+    <ul class="contactos">
+      <li><a href="https://www.instagram.com/dataecliptica/">@dataecliptica</a></li>
+      <li><a href="https://dataecliptica.com">dataecliptica.com</a></li>
+    </ul>
+  </footer>
+  <script src="/js/sitio.js?v=6" defer></script>
+  <script src="/js/mapa.js?v=2" defer></script>
+  <script src="/js/transicion.js?v=1" defer></script>
+  <script src="/js/piezas-presupuesto.js?v=1" defer></script>
+  <script src="/js/bandas.js?v=1" defer></script>
+  <script src="/js/presupuesto-argentina.js?v=1" defer></script>
+</body>
+</html>

@@ -1,0 +1,247 @@
+{
+ "orden": 7,
+ "id": "ministerio-de-justicia",
+ "nombre": "Ministerio de Justicia",
+ "grupo": "ejecutivo",
+ "total": 380938,
+ "total_usd_millones": 233.7,
+ "porcentaje_del_total": 0.001885,
+ "por_caracter_institucional": {
+  "administracion_central": 355511,
+  "organismos_descentralizados": 25427,
+  "instituciones_seguridad_social": 0
+ },
+ "economico": {
+  "remuneraciones": 155614,
+  "otros_gastos_de_consumo": 193957,
+  "gastos_de_consumo": 349571,
+  "rentas_de_la_propiedad": 250,
+  "prestaciones_seguridad_social": 0,
+  "otros_gastos_corrientes": 411,
+  "transferencias_corrientes": 13909,
+  "total_corrientes": 364141,
+  "inversion_real_directa": 16797,
+  "transferencias_de_capital": 0,
+  "inversion_financiera": 0,
+  "total_capital": 16797,
+  "total": 380938
+ },
+ "fuentes_de_financiamiento": {
+  "tesoro_nacional": 0,
+  "recursos_propios": 1190,
+  "recursos_con_afectacion_especifica": 366412,
+  "transferencias_internas": 0,
+  "credito_interno": 0,
+  "subtotal_internas": 367602,
+  "transferencias_externas": 0,
+  "credito_externo": 13336,
+  "subtotal_externas": 13336,
+  "total": 380938
+ },
+ "finalidad_funcion": {
+  "ADMINISTRACIÓN GUBERNAMENTAL": {
+   "monto": 380938,
+   "nivel": "finalidad"
+  },
+  "Judicial": {
+   "monto": 377237,
+   "nivel": "funcion"
+  },
+  "Dirección Superior Ejecutiva": {
+   "monto": 3701,
+   "nivel": "funcion"
+  }
+ },
+ "unidades": [
+  {
+   "nombre": "Ministerio de Justicia",
+   "caracter": "AC",
+   "gasto": 336705,
+   "gastos_figurativos": 43043,
+   "total_con_figurativos": 379748,
+   "por_finalidad": {
+    "administracion_gubernamental": 336705,
+    "servicios_de_defensa_y_seguridad": 0,
+    "servicios_sociales": 0,
+    "servicios_economicos": 0,
+    "deuda_publica": 0
+   },
+   "economico": {
+    "remuneraciones": 124907,
+    "otros_gastos_de_consumo": 183624,
+    "gastos_de_consumo": 308531,
+    "rentas_de_la_propiedad": 248,
+    "prestaciones_seguridad_social": 0,
+    "otros_gastos_corrientes": 209,
+    "transferencias_corrientes": 13868,
+    "total_corrientes": 322856,
+    "inversion_real_directa": 13849,
+    "transferencias_de_capital": 0,
+    "inversion_financiera": 0,
+    "total_capital": 13849,
+    "total": 336705
+   },
+   "fuentes": {
+    "tesoro_nacional": 0,
+    "recursos_con_afectacion_especifica": 366412,
+    "transferencias_internas": 0,
+    "credito_interno": 0,
+    "subtotal_internas": 366412,
+    "transferencias_externas": 0,
+    "credito_externo": 13336,
+    "subtotal_externas": 13336,
+    "total": 379748
+   },
+   "pagina_pdf": 208,
+   "porcentaje_de_la_jurisdiccion": 0.883884,
+   "porcentaje_del_total": 0.001666,
+   "gasto_usd_millones": 206.6
+  },
+  {
+   "nombre": "Unidad de Información Financiera",
+   "caracter": "OD",
+   "gasto": 21258,
+   "gastos_figurativos": 0,
+   "total_con_figurativos": 21258,
+   "por_finalidad": {
+    "administracion_gubernamental": 21258,
+    "servicios_de_defensa_y_seguridad": 0,
+    "servicios_sociales": 0,
+    "servicios_economicos": 0,
+    "deuda_publica": 0
+   },
+   "economico": {
+    "remuneraciones": 14067,
+    "otros_gastos_de_consumo": 5114,
+    "gastos_de_consumo": 19181,
+    "rentas_de_la_propiedad": 0,
+    "prestaciones_seguridad_social": 0,
+    "otros_gastos_corrientes": 0,
+    "transferencias_corrientes": 41,
+    "total_corrientes": 19222,
+    "inversion_real_directa": 2036,
+    "transferencias_de_capital": 0,
+    "inversion_financiera": 0,
+    "total_capital": 2036,
+    "total": 21258
+   },
+   "fuentes": {
+    "tesoro_nacional": 0,
+    "recursos_propios": 1190,
+    "recursos_con_afectacion_especifica": 20068,
+    "transferencias_internas": 0,
+    "credito_interno": 0,
+    "subtotal_internas": 21258,
+    "transferencias_externas": 0,
+    "credito_externo": 0,
+    "subtotal_externas": 0,
+    "total": 21258
+   },
+   "pagina_pdf": 222,
+   "porcentaje_de_la_jurisdiccion": 0.055804,
+   "porcentaje_del_total": 0.000105,
+   "gasto_usd_millones": 13.0
+  },
+  {
+   "nombre": "Procuración del Tesoro de la Nación",
+   "caracter": "AC",
+   "gasto": 18806,
+   "gastos_figurativos": 0,
+   "total_con_figurativos": 18806,
+   "por_finalidad": {
+    "administracion_gubernamental": 18806,
+    "servicios_de_defensa_y_seguridad": 0,
+    "servicios_sociales": 0,
+    "servicios_economicos": 0,
+    "deuda_publica": 0
+   },
+   "economico": {
+    "remuneraciones": 12967,
+    "otros_gastos_de_consumo": 4803,
+    "gastos_de_consumo": 17771,
+    "rentas_de_la_propiedad": 1,
+    "prestaciones_seguridad_social": 0,
+    "otros_gastos_corrientes": 203,
+    "transferencias_corrientes": 0,
+    "total_corrientes": 17975,
+    "inversion_real_directa": 831,
+    "transferencias_de_capital": 0,
+    "inversion_financiera": 0,
+    "total_capital": 831,
+    "total": 18806
+   },
+   "fuentes": {
+    "tesoro_nacional": 0,
+    "recursos_con_afectacion_especifica": 18806,
+    "transferencias_internas": 0,
+    "credito_interno": 0,
+    "subtotal_internas": 18806,
+    "transferencias_externas": 0,
+    "credito_externo": 0,
+    "subtotal_externas": 0,
+    "total": 18806
+   },
+   "pagina_pdf": 208,
+   "porcentaje_de_la_jurisdiccion": 0.049368,
+   "porcentaje_del_total": 9.3e-05,
+   "gasto_usd_millones": 11.5
+  },
+  {
+   "nombre": "Centro Internacional para la Promoción de los Derechos Humanos",
+   "caracter": "OD",
+   "gasto": 4169,
+   "gastos_figurativos": 0,
+   "total_con_figurativos": 4169,
+   "por_finalidad": {
+    "administracion_gubernamental": 4169,
+    "servicios_de_defensa_y_seguridad": 0,
+    "servicios_sociales": 0,
+    "servicios_economicos": 0,
+    "deuda_publica": 0
+   },
+   "economico": {
+    "remuneraciones": 3673,
+    "otros_gastos_de_consumo": 415,
+    "gastos_de_consumo": 4088,
+    "rentas_de_la_propiedad": 0,
+    "prestaciones_seguridad_social": 0,
+    "otros_gastos_corrientes": 0,
+    "transferencias_corrientes": 0,
+    "total_corrientes": 4088,
+    "inversion_real_directa": 81,
+    "transferencias_de_capital": 0,
+    "inversion_financiera": 0,
+    "total_capital": 81,
+    "total": 4169
+   },
+   "fuentes": {
+    "tesoro_nacional": 0,
+    "recursos_propios": 0,
+    "recursos_con_afectacion_especifica": 4169,
+    "transferencias_internas": 0,
+    "credito_interno": 0,
+    "subtotal_internas": 4169,
+    "transferencias_externas": 0,
+    "credito_externo": 0,
+    "subtotal_externas": 0,
+    "total": 4169
+   },
+   "pagina_pdf": 222,
+   "porcentaje_de_la_jurisdiccion": 0.010944,
+   "porcentaje_del_total": 2.1e-05,
+   "gasto_usd_millones": 2.6
+  }
+ ],
+ "verificacion": {
+  "suma_unidades": 380938,
+  "diferencia": 0,
+  "cuadra": true,
+  "economico_total": 380938,
+  "fuentes_total": 380938,
+  "nota": "Montos en millones de pesos como los trae el proyecto; diferencias de 1 o 2 millones son redondeo de las planillas."
+ },
+ "fuente": {
+  "documento": "proyecto_de_ley_de_presupuesto_2027.pdf (Drive de Luis, carpeta Argentina)",
+  "planillas": "Capítulo I, Planillas 3, 4, 5 y 6 anexas al art. 1 (pp. 166-169 del PDF); unidades: Título II, Planilla 1 (pp. 208-209 del PDF); económico Planilla 2 (pp. 210-211); fuente Planilla 3 (pp. 212-213); Título III, Planilla 1A (pp. 222-224 del PDF); económico 2A (pp. 225-227); fuente 3A (pp. 228-230)"
+ }
+}

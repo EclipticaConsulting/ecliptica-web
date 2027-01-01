@@ -1,0 +1,533 @@
+{
+ "orden": 12,
+ "id": "ministerio-de-capital-humano",
+ "nombre": "Ministerio de Capital Humano",
+ "grupo": "ejecutivo",
+ "total": 119870970,
+ "total_usd_millones": 73540.5,
+ "porcentaje_del_total": 0.593123,
+ "por_caracter_institucional": {
+  "administracion_central": 13796971,
+  "organismos_descentralizados": 103669,
+  "instituciones_seguridad_social": 105970330
+ },
+ "economico": {
+  "remuneraciones": 1286884,
+  "otros_gastos_de_consumo": 504101,
+  "gastos_de_consumo": 1790985,
+  "rentas_de_la_propiedad": 26337,
+  "prestaciones_seguridad_social": 82544690,
+  "otros_gastos_corrientes": 1065,
+  "transferencias_corrientes": 35454333,
+  "total_corrientes": 119817409,
+  "inversion_real_directa": 22363,
+  "transferencias_de_capital": 30315,
+  "inversion_financiera": 883,
+  "total_capital": 53561,
+  "total": 119870970
+ },
+ "fuentes_de_financiamiento": {
+  "tesoro_nacional": 34953092,
+  "recursos_propios": 84846708,
+  "recursos_con_afectacion_especifica": 13697,
+  "transferencias_internas": 15000,
+  "credito_interno": 0,
+  "subtotal_internas": 119828497,
+  "transferencias_externas": 8,
+  "credito_externo": 42465,
+  "subtotal_externas": 42473,
+  "total": 119870970
+ },
+ "finalidad_funcion": {
+  "SERVICIOS SOCIALES": {
+   "monto": 119870970,
+   "nivel": "finalidad"
+  },
+  "Salud": {
+   "monto": 3602011,
+   "nivel": "funcion"
+  },
+  "Promoción y Asistencia Social": {
+   "monto": 3767312,
+   "nivel": "funcion"
+  },
+  "Seguridad Social": {
+   "monto": 102551461,
+   "nivel": "funcion"
+  },
+  "Educación y Cultura": {
+   "monto": 9195021,
+   "nivel": "funcion"
+  },
+  "Ciencia, Tecnología E Innovación": {
+   "monto": 26540,
+   "nivel": "funcion"
+  },
+  "Trabajo": {
+   "monto": 728624,
+   "nivel": "funcion"
+  }
+ },
+ "unidades": [
+  {
+   "nombre": "Administración Nacional de la Seguridad Social (ANSES)",
+   "caracter": "ISS",
+   "gasto": 105970330,
+   "gastos_figurativos": 10431992,
+   "total_con_figurativos": 116402322,
+   "por_finalidad": {
+    "administracion_gubernamental": 0,
+    "servicios_de_defensa_y_seguridad": 0,
+    "servicios_sociales": 105970330,
+    "servicios_economicos": 0,
+    "deuda_publica": 0
+   },
+   "economico": {
+    "remuneraciones": 875437,
+    "otros_gastos_de_consumo": 178850,
+    "gastos_de_consumo": 1054287,
+    "rentas_de_la_propiedad": 23901,
+    "prestaciones_seguridad_social": 82544690,
+    "otros_gastos_corrientes": 0,
+    "transferencias_corrientes": 22328426,
+    "total_corrientes": 105951304,
+    "inversion_real_directa": 19026,
+    "transferencias_de_capital": 0,
+    "inversion_financiera": 0,
+    "total_capital": 19026,
+    "total": 105970330
+   },
+   "fuentes": {
+    "tesoro_nacional": 21168044,
+    "recursos_propios": 95234278,
+    "recursos_con_afectacion_especifica": 0,
+    "transferencias_internas": 0,
+    "credito_interno": 0,
+    "subtotal_internas": 116402322,
+    "transferencias_externas": 0,
+    "credito_externo": 0,
+    "subtotal_externas": 0,
+    "total": 116402322
+   },
+   "pagina_pdf": 241,
+   "nota": "La planilla de gasto solo trae la fila de la jurisdicción; el nombre del organismo sale de la planilla de cargos del art. 6 (pp. 185-190 del PDF), donde es el único de su tipo en esta jurisdicción.",
+   "porcentaje_de_la_jurisdiccion": 0.884037,
+   "porcentaje_del_total": 0.524342,
+   "gasto_usd_millones": 65012.5
+  },
+  {
+   "nombre": "Secretaría de Educación",
+   "caracter": "AC",
+   "gasto": 9345116,
+   "gastos_figurativos": 19704,
+   "total_con_figurativos": 9364820,
+   "por_finalidad": {
+    "administracion_gubernamental": 0,
+    "servicios_de_defensa_y_seguridad": 0,
+    "servicios_sociales": 9345116,
+    "servicios_economicos": 0,
+    "deuda_publica": 0
+   },
+   "economico": {
+    "remuneraciones": 61804,
+    "otros_gastos_de_consumo": 220702,
+    "gastos_de_consumo": 282506,
+    "rentas_de_la_propiedad": 0,
+    "prestaciones_seguridad_social": 0,
+    "otros_gastos_corrientes": 266,
+    "transferencias_corrientes": 9031858,
+    "total_corrientes": 9314631,
+    "inversion_real_directa": 1085,
+    "transferencias_de_capital": 29400,
+    "inversion_financiera": 0,
+    "total_capital": 30485,
+    "total": 9345116
+   },
+   "fuentes": {
+    "tesoro_nacional": 9339839,
+    "recursos_con_afectacion_especifica": 2301,
+    "transferencias_internas": 0,
+    "credito_interno": 0,
+    "subtotal_internas": 9342140,
+    "transferencias_externas": 8,
+    "credito_externo": 22672,
+    "subtotal_externas": 22680,
+    "total": 9364820
+   },
+   "pagina_pdf": 209,
+   "porcentaje_de_la_jurisdiccion": 0.07796,
+   "porcentaje_del_total": 0.04624,
+   "gasto_usd_millones": 5733.2
+  },
+  {
+   "nombre": "Secretaría Nacional de Niñez, Adolescencia y Familia",
+   "caracter": "AC",
+   "gasto": 3700410,
+   "gastos_figurativos": 0,
+   "total_con_figurativos": 3700410,
+   "por_finalidad": {
+    "administracion_gubernamental": 0,
+    "servicios_de_defensa_y_seguridad": 0,
+    "servicios_sociales": 3700410,
+    "servicios_economicos": 0,
+    "deuda_publica": 0
+   },
+   "economico": {
+    "remuneraciones": 126926,
+    "otros_gastos_de_consumo": 48592,
+    "gastos_de_consumo": 175518,
+    "rentas_de_la_propiedad": 500,
+    "prestaciones_seguridad_social": 0,
+    "otros_gastos_corrientes": 40,
+    "transferencias_corrientes": 3524191,
+    "total_corrientes": 3700249,
+    "inversion_real_directa": 161,
+    "transferencias_de_capital": 0,
+    "inversion_financiera": 0,
+    "total_capital": 161,
+    "total": 3700410
+   },
+   "fuentes": {
+    "tesoro_nacional": 3700314,
+    "recursos_con_afectacion_especifica": 0,
+    "transferencias_internas": 0,
+    "credito_interno": 0,
+    "subtotal_internas": 3700314,
+    "transferencias_externas": 0,
+    "credito_externo": 96,
+    "subtotal_externas": 96,
+    "total": 3700410
+   },
+   "pagina_pdf": 209,
+   "porcentaje_de_la_jurisdiccion": 0.03087,
+   "porcentaje_del_total": 0.01831,
+   "gasto_usd_millones": 2270.2
+  },
+  {
+   "nombre": "Secretaría de Trabajo, Empleo y Seguridad Social",
+   "caracter": "AC",
+   "gasto": 709249,
+   "gastos_figurativos": 21168044,
+   "total_con_figurativos": 21877293,
+   "por_finalidad": {
+    "administracion_gubernamental": 0,
+    "servicios_de_defensa_y_seguridad": 0,
+    "servicios_sociales": 709250,
+    "servicios_economicos": 0,
+    "deuda_publica": 0
+   },
+   "economico": {
+    "remuneraciones": 124471,
+    "otros_gastos_de_consumo": 30106,
+    "gastos_de_consumo": 154577,
+    "rentas_de_la_propiedad": 630,
+    "prestaciones_seguridad_social": 0,
+    "otros_gastos_corrientes": 756,
+    "transferencias_corrientes": 552714,
+    "total_corrientes": 708677,
+    "inversion_real_directa": 573,
+    "transferencias_de_capital": 0,
+    "inversion_financiera": 0,
+    "total_capital": 573,
+    "total": 709250
+   },
+   "fuentes": {
+    "tesoro_nacional": 21849495,
+    "recursos_con_afectacion_especifica": 11396,
+    "transferencias_internas": 15000,
+    "credito_interno": 0,
+    "subtotal_internas": 21875891,
+    "transferencias_externas": 0,
+    "credito_externo": 1402,
+    "subtotal_externas": 1402,
+    "total": 21877293
+   },
+   "pagina_pdf": 209,
+   "porcentaje_de_la_jurisdiccion": 0.005917,
+   "porcentaje_del_total": 0.003509,
+   "gasto_usd_millones": 435.1
+  },
+  {
+   "nombre": "Ministerio de Capital Humano",
+   "caracter": "AC",
+   "gasto": 42196,
+   "gastos_figurativos": 39542,
+   "total_con_figurativos": 81738,
+   "por_finalidad": {
+    "administracion_gubernamental": 0,
+    "servicios_de_defensa_y_seguridad": 0,
+    "servicios_sociales": 42196,
+    "servicios_economicos": 0,
+    "deuda_publica": 0
+   },
+   "economico": {
+    "remuneraciones": 22727,
+    "otros_gastos_de_consumo": 6455,
+    "gastos_de_consumo": 29182,
+    "rentas_de_la_propiedad": 476,
+    "prestaciones_seguridad_social": 0,
+    "otros_gastos_corrientes": 2,
+    "transferencias_corrientes": 12385,
+    "total_corrientes": 42045,
+    "inversion_real_directa": 151,
+    "transferencias_de_capital": 0,
+    "inversion_financiera": 0,
+    "total_capital": 151,
+    "total": 42196
+   },
+   "fuentes": {
+    "tesoro_nacional": 63444,
+    "recursos_con_afectacion_especifica": 0,
+    "transferencias_internas": 0,
+    "credito_interno": 0,
+    "subtotal_internas": 63444,
+    "transferencias_externas": 0,
+    "credito_externo": 18294,
+    "subtotal_externas": 18294,
+    "total": 81738
+   },
+   "pagina_pdf": 209,
+   "porcentaje_de_la_jurisdiccion": 0.000352,
+   "porcentaje_del_total": 0.000209,
+   "gasto_usd_millones": 25.9
+  },
+  {
+   "nombre": "Biblioteca Nacional",
+   "caracter": "OD",
+   "gasto": 39687,
+   "gastos_figurativos": 0,
+   "total_con_figurativos": 39687,
+   "por_finalidad": {
+    "administracion_gubernamental": 0,
+    "servicios_de_defensa_y_seguridad": 0,
+    "servicios_sociales": 39687,
+    "servicios_economicos": 0,
+    "deuda_publica": 0
+   },
+   "economico": {
+    "remuneraciones": 27097,
+    "otros_gastos_de_consumo": 11692,
+    "gastos_de_consumo": 38789,
+    "rentas_de_la_propiedad": 0,
+    "prestaciones_seguridad_social": 0,
+    "otros_gastos_corrientes": 0,
+    "transferencias_corrientes": 8,
+    "total_corrientes": 38797,
+    "inversion_real_directa": 890,
+    "transferencias_de_capital": 0,
+    "inversion_financiera": 0,
+    "total_capital": 890,
+    "total": 39687
+   },
+   "fuentes": {
+    "tesoro_nacional": 39542,
+    "recursos_propios": 145,
+    "recursos_con_afectacion_especifica": 0,
+    "transferencias_internas": 0,
+    "credito_interno": 0,
+    "subtotal_internas": 39687,
+    "transferencias_externas": 0,
+    "credito_externo": 0,
+    "subtotal_externas": 0,
+    "total": 39687
+   },
+   "pagina_pdf": 224,
+   "porcentaje_de_la_jurisdiccion": 0.000331,
+   "porcentaje_del_total": 0.000196,
+   "gasto_usd_millones": 24.3
+  },
+  {
+   "nombre": "Instituto Nacional de Asociativismo y Economía Social",
+   "caracter": "OD",
+   "gasto": 24706,
+   "gastos_figurativos": 0,
+   "total_con_figurativos": 24706,
+   "por_finalidad": {
+    "administracion_gubernamental": 0,
+    "servicios_de_defensa_y_seguridad": 0,
+    "servicios_sociales": 24706,
+    "servicios_economicos": 0,
+    "deuda_publica": 0
+   },
+   "economico": {
+    "remuneraciones": 15137,
+    "otros_gastos_de_consumo": 3058,
+    "gastos_de_consumo": 18195,
+    "rentas_de_la_propiedad": 0,
+    "prestaciones_seguridad_social": 0,
+    "otros_gastos_corrientes": 0,
+    "transferencias_corrientes": 4713,
+    "total_corrientes": 22908,
+    "inversion_real_directa": 0,
+    "transferencias_de_capital": 915,
+    "inversion_financiera": 883,
+    "total_capital": 1798,
+    "total": 24706
+   },
+   "fuentes": {
+    "tesoro_nacional": 0,
+    "recursos_propios": 24706,
+    "recursos_con_afectacion_especifica": 0,
+    "transferencias_internas": 0,
+    "credito_interno": 0,
+    "subtotal_internas": 24706,
+    "transferencias_externas": 0,
+    "credito_externo": 0,
+    "subtotal_externas": 0,
+    "total": 24706
+   },
+   "pagina_pdf": 224,
+   "porcentaje_de_la_jurisdiccion": 0.000206,
+   "porcentaje_del_total": 0.000122,
+   "gasto_usd_millones": 15.2
+  },
+  {
+   "nombre": "Superintendencia de Riesgos del Trabajo",
+   "caracter": "OD",
+   "gasto": 19375,
+   "gastos_figurativos": 0,
+   "total_con_figurativos": 19375,
+   "por_finalidad": {
+    "administracion_gubernamental": 0,
+    "servicios_de_defensa_y_seguridad": 0,
+    "servicios_sociales": 19375,
+    "servicios_economicos": 0,
+    "deuda_publica": 0
+   },
+   "economico": {
+    "remuneraciones": 16260,
+    "otros_gastos_de_consumo": 1866,
+    "gastos_de_consumo": 18126,
+    "rentas_de_la_propiedad": 830,
+    "prestaciones_seguridad_social": 0,
+    "otros_gastos_corrientes": 0,
+    "transferencias_corrientes": 38,
+    "total_corrientes": 18995,
+    "inversion_real_directa": 380,
+    "transferencias_de_capital": 0,
+    "inversion_financiera": 0,
+    "total_capital": 380,
+    "total": 19375
+   },
+   "fuentes": {
+    "tesoro_nacional": 0,
+    "recursos_propios": 19375,
+    "recursos_con_afectacion_especifica": 0,
+    "transferencias_internas": 0,
+    "credito_interno": 0,
+    "subtotal_internas": 19375,
+    "transferencias_externas": 0,
+    "credito_externo": 0,
+    "subtotal_externas": 0,
+    "total": 19375
+   },
+   "pagina_pdf": 224,
+   "porcentaje_de_la_jurisdiccion": 0.000162,
+   "porcentaje_del_total": 9.6e-05,
+   "gasto_usd_millones": 11.9
+  },
+  {
+   "nombre": "Fundación Miguel Lillo",
+   "caracter": "OD",
+   "gasto": 12274,
+   "gastos_figurativos": 0,
+   "total_con_figurativos": 12274,
+   "por_finalidad": {
+    "administracion_gubernamental": 0,
+    "servicios_de_defensa_y_seguridad": 0,
+    "servicios_sociales": 12274,
+    "servicios_economicos": 0,
+    "deuda_publica": 0
+   },
+   "economico": {
+    "remuneraciones": 11511,
+    "otros_gastos_de_consumo": 696,
+    "gastos_de_consumo": 12207,
+    "rentas_de_la_propiedad": 0,
+    "prestaciones_seguridad_social": 0,
+    "otros_gastos_corrientes": 0,
+    "transferencias_corrientes": 0,
+    "total_corrientes": 12207,
+    "inversion_real_directa": 67,
+    "transferencias_de_capital": 0,
+    "inversion_financiera": 0,
+    "total_capital": 67,
+    "total": 12274
+   },
+   "fuentes": {
+    "tesoro_nacional": 12178,
+    "recursos_propios": 96,
+    "recursos_con_afectacion_especifica": 0,
+    "transferencias_internas": 0,
+    "credito_interno": 0,
+    "subtotal_internas": 12274,
+    "transferencias_externas": 0,
+    "credito_externo": 0,
+    "subtotal_externas": 0,
+    "total": 12274
+   },
+   "pagina_pdf": 224,
+   "nota": "La Planilla 1A escribe 'Lillio'; la planilla del art. 6 escribe 'Lillo'.",
+   "porcentaje_de_la_jurisdiccion": 0.000102,
+   "porcentaje_del_total": 6.1e-05,
+   "gasto_usd_millones": 7.5
+  },
+  {
+   "nombre": "Comisión Nacional de Evaluación y Acreditación Universitaria",
+   "caracter": "OD",
+   "gasto": 7626,
+   "gastos_figurativos": 0,
+   "total_con_figurativos": 7626,
+   "por_finalidad": {
+    "administracion_gubernamental": 0,
+    "servicios_de_defensa_y_seguridad": 0,
+    "servicios_sociales": 7626,
+    "servicios_economicos": 0,
+    "deuda_publica": 0
+   },
+   "economico": {
+    "remuneraciones": 5513,
+    "otros_gastos_de_consumo": 2083,
+    "gastos_de_consumo": 7596,
+    "rentas_de_la_propiedad": 0,
+    "prestaciones_seguridad_social": 0,
+    "otros_gastos_corrientes": 0,
+    "transferencias_corrientes": 0,
+    "total_corrientes": 7596,
+    "inversion_real_directa": 30,
+    "transferencias_de_capital": 0,
+    "inversion_financiera": 0,
+    "total_capital": 30,
+    "total": 7626
+   },
+   "fuentes": {
+    "tesoro_nacional": 7526,
+    "recursos_propios": 100,
+    "recursos_con_afectacion_especifica": 0,
+    "transferencias_internas": 0,
+    "credito_interno": 0,
+    "subtotal_internas": 7626,
+    "transferencias_externas": 0,
+    "credito_externo": 0,
+    "subtotal_externas": 0,
+    "total": 7626
+   },
+   "pagina_pdf": 224,
+   "porcentaje_de_la_jurisdiccion": 6.4e-05,
+   "porcentaje_del_total": 3.8e-05,
+   "gasto_usd_millones": 4.7
+  }
+ ],
+ "verificacion": {
+  "suma_unidades": 119870969,
+  "diferencia": -1,
+  "cuadra": true,
+  "economico_total": 119870970,
+  "fuentes_total": 119870970,
+  "nota": "Montos en millones de pesos como los trae el proyecto; diferencias de 1 o 2 millones son redondeo de las planillas."
+ },
+ "fuente": {
+  "documento": "proyecto_de_ley_de_presupuesto_2027.pdf (Drive de Luis, carpeta Argentina)",
+  "planillas": "Capítulo I, Planillas 3, 4, 5 y 6 anexas al art. 1 (pp. 166-169 del PDF); unidades: Título II, Planilla 1 (pp. 208-209 del PDF); económico Planilla 2 (pp. 210-211); fuente Planilla 3 (pp. 212-213); Título III, Planilla 1B (p. 241 del PDF); económico 2B (p. 242); fuente 3B (p. 243); Título III, Planilla 1A (pp. 222-224 del PDF); económico 2A (pp. 225-227); fuente 3A (pp. 228-230)"
+ }
+}

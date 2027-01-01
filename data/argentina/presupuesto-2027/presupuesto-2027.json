@@ -1,0 +1,356 @@
+{
+ "titulo": "Presupuesto General de la Administración Nacional 2027 de Argentina (proyecto de ley)",
+ "documento": "Proyecto de Ley de Presupuesto 2027 enviado por el Ejecutivo el 15-09-2026 (Mensaje + articulado + planillas anexas, 251 páginas). Archivo proyecto_de_ley_de_presupuesto_2027.pdf en el Drive de Luis, carpeta Argentina.",
+ "unidad": "millones de pesos (las planillas redondean al millón)",
+ "tipo_de_cambio_referencia": {
+  "valor": 1630.0,
+  "unidad": "pesos por dólar",
+  "tipo": "dólar mayorista, cierre del 30-12-2026 (última rueda del año)",
+  "fuente": "MinutoUno y Urgente24 (prensa, nivel C), 30-12-2026",
+  "fecha_consulta": "2026-12-31",
+  "nota": "Se pidió la referencia de la Comunicación A 3500 del BCRA del día. El sitio bcra.gob.ar no se pudo abrir desde este entorno, así que se usa el cierre mayorista publicado en prensa. La A 3500 es un promedio de la rueda y puede diferir en centavos. Cambiar este valor recalcula todos los montos en dólares; los pesos no cambian. El proyecto supone $1.847,6 a diciembre de 2027 (p. 34 del PDF)."
+ },
+ "total": 202101433,
+ "total_exacto_pesos": 202101432500166,
+ "total_usd_millones": 123988.6,
+ "gastos_corrientes": 198333154,
+ "gastos_de_capital": 3768279,
+ "recursos": 202348174,
+ "resultado_financiero": 246741,
+ "resultado_financiero_exacto_pesos": 246741007660,
+ "n_jurisdicciones": 15,
+ "n_unidades": 93,
+ "conciliacion": {
+  "suma_jurisdicciones": 202101432,
+  "total_planilla": 202101433,
+  "diferencia": -1,
+  "nota": "La diferencia de 1 millón es redondeo de la planilla."
+ },
+ "por_caracter_institucional": {
+  "administracion_central": 83864344,
+  "organismos_descentralizados": 5498604,
+  "instituciones_seguridad_social": 112738484
+ },
+ "por_finalidad": {
+  "administracion_gubernamental": 9922750,
+  "servicios_de_defensa_y_seguridad": 9533386,
+  "servicios_sociales": 150913492,
+  "servicios_economicos": 13122628,
+  "deuda_publica": 18609176
+ },
+ "grupos": [
+  {
+   "id": "poderes",
+   "nombre": "Poderes Legislativo y Judicial y Ministerio Público",
+   "jurisdicciones": [
+    "poder-legislativo-nacional",
+    "poder-judicial-de-la-nacion",
+    "ministerio-publico"
+   ],
+   "total": 5545065,
+   "porcentaje": 0.0274,
+   "total_usd_millones": 3401.9
+  },
+  {
+   "id": "ejecutivo",
+   "nombre": "Poder Ejecutivo: Presidencia, Jefatura de Gabinete y 8 ministerios",
+   "jurisdicciones": [
+    "presidencia-de-la-nacion",
+    "jefatura-de-gabinete-de-ministros",
+    "ministerio-de-relaciones-exteriores-comercio-internacional-y-culto",
+    "ministerio-de-justicia",
+    "ministerio-de-seguridad-nacional",
+    "ministerio-de-defensa",
+    "ministerio-de-economia",
+    "ministerio-de-salud",
+    "ministerio-de-capital-humano",
+    "ministerio-de-desregulacion-y-transformacion-del-estado"
+   ],
+   "total": 163137002,
+   "porcentaje": 0.8072,
+   "total_usd_millones": 100084.1
+  },
+  {
+   "id": "obligaciones",
+   "nombre": "Deuda y Obligaciones a cargo del Tesoro",
+   "jurisdicciones": [
+    "servicio-de-la-deuda-publica",
+    "obligaciones-a-cargo-del-tesoro"
+   ],
+   "total": 33419365,
+   "porcentaje": 0.1654,
+   "total_usd_millones": 20502.7
+  }
+ ],
+ "criterio_grupos": "La ley no agrupa jurisdicciones. El agrupamiento es nuestro, siguiendo la Constitución: los poderes Legislativo y Judicial y el Ministerio Público (órgano extrapoder) por un lado; la Presidencia, la Jefatura de Gabinete y los 8 ministerios del Ejecutivo por otro; y aparte el Servicio de la Deuda Pública y las Obligaciones a cargo del Tesoro, que no son organismos sino créditos que administra Hacienda. Cumple el papel de las vicepresidencias sectoriales en la sección de Venezuela.",
+ "supuestos_macro": {
+  "fuente": "Mensaje, Supuestos macroeconómicos 2027-2029 (pp. 33-34 del PDF)",
+  "pib_real_var_pct": {
+   "2025": 4.5,
+   "2026": 3.0,
+   "2027": 4.0,
+   "2028": 4.0,
+   "2029": 4.0
+  },
+  "ipc_dic_dic_pct": {
+   "2025": 31.5,
+   "2026": 29.0,
+   "2027": 18.0,
+   "2028": 10.0,
+   "2029": 6.0
+  },
+  "tipo_de_cambio_nominal_dic": {
+   "2025": 1447.8,
+   "2026": 1600.0,
+   "2027": 1847.6,
+   "2028": 1989.4,
+   "2029": 2063.4
+  },
+  "exportaciones_musd": {
+   "2025": 105493,
+   "2026": 124801,
+   "2027": 133984
+  },
+  "importaciones_musd": {
+   "2025": 101734,
+   "2026": 107850,
+   "2027": 118424
+  },
+  "saldo_comercial_musd": {
+   "2025": 3758,
+   "2026": 16951,
+   "2027": 15560
+  },
+  "consumo_privado_var_pct_2027": 3.4,
+  "inversion_var_pct_2027": 9.2,
+  "nota": "El proyecto no da el PIB nominal en pesos; solo cocientes sobre el PIB."
+ },
+ "jurisdicciones": [
+  {
+   "orden": 12,
+   "id": "ministerio-de-capital-humano",
+   "nombre": "Ministerio de Capital Humano",
+   "grupo": "ejecutivo",
+   "total": 119870970,
+   "porcentaje": 0.593123,
+   "unidades": 10,
+   "vigente_2026_mensaje": 96886257.7,
+   "proyecto_2027_mensaje": 119870969.8,
+   "variacion_pct_mensaje": 23.7,
+   "total_usd_millones": 73540.5,
+   "archivo": "jurisdicciones/ministerio-de-capital-humano.json"
+  },
+  {
+   "orden": 14,
+   "id": "servicio-de-la-deuda-publica",
+   "nombre": "Servicio de la Deuda Pública",
+   "grupo": "obligaciones",
+   "total": 18606417,
+   "porcentaje": 0.092065,
+   "unidades": 1,
+   "vigente_2026_mensaje": 13260777.4,
+   "proyecto_2027_mensaje": 15223184.6,
+   "variacion_pct_mensaje": 14.8,
+   "total_usd_millones": 11415.0,
+   "archivo": "jurisdicciones/servicio-de-la-deuda-publica.json"
+  },
+  {
+   "orden": 15,
+   "id": "obligaciones-a-cargo-del-tesoro",
+   "nombre": "Obligaciones a Cargo del Tesoro",
+   "grupo": "obligaciones",
+   "total": 14812948,
+   "porcentaje": 0.073295,
+   "unidades": 1,
+   "vigente_2026_mensaje": 5640183.0,
+   "proyecto_2027_mensaje": 14812948.5,
+   "variacion_pct_mensaje": 162.6,
+   "total_usd_millones": 9087.7,
+   "archivo": "jurisdicciones/obligaciones-a-cargo-del-tesoro.json"
+  },
+  {
+   "orden": 11,
+   "id": "ministerio-de-salud",
+   "nombre": "Ministerio de Salud",
+   "grupo": "ejecutivo",
+   "total": 10726832,
+   "porcentaje": 0.053076,
+   "unidades": 6,
+   "vigente_2026_mensaje": 9220258.5,
+   "proyecto_2027_mensaje": 10726832.4,
+   "variacion_pct_mensaje": 16.3,
+   "total_usd_millones": 6580.9,
+   "archivo": "jurisdicciones/ministerio-de-salud.json"
+  },
+  {
+   "orden": 8,
+   "id": "ministerio-de-seguridad-nacional",
+   "nombre": "Ministerio de Seguridad Nacional",
+   "grupo": "ejecutivo",
+   "total": 10104496,
+   "porcentaje": 0.049997,
+   "unidades": 8,
+   "vigente_2026_mensaje": 8774611.5,
+   "proyecto_2027_mensaje": 10104495.8,
+   "variacion_pct_mensaje": 15.2,
+   "total_usd_millones": 6199.1,
+   "archivo": "jurisdicciones/ministerio-de-seguridad-nacional.json"
+  },
+  {
+   "orden": 10,
+   "id": "ministerio-de-economia",
+   "nombre": "Ministerio de Economía",
+   "grupo": "ejecutivo",
+   "total": 9539187,
+   "porcentaje": 0.0472,
+   "unidades": 25,
+   "vigente_2026_mensaje": 9863174.3,
+   "proyecto_2027_mensaje": 9539187.4,
+   "variacion_pct_mensaje": -3.3,
+   "total_usd_millones": 5852.3,
+   "archivo": "jurisdicciones/ministerio-de-economia.json"
+  },
+  {
+   "orden": 9,
+   "id": "ministerio-de-defensa",
+   "nombre": "Ministerio de Defensa",
+   "grupo": "ejecutivo",
+   "total": 8066429,
+   "porcentaje": 0.039913,
+   "unidades": 8,
+   "vigente_2026_mensaje": 6722566.5,
+   "proyecto_2027_mensaje": 8066428.9,
+   "variacion_pct_mensaje": 20.0,
+   "total_usd_millones": 4948.7,
+   "archivo": "jurisdicciones/ministerio-de-defensa.json"
+  },
+  {
+   "orden": 2,
+   "id": "poder-judicial-de-la-nacion",
+   "nombre": "Poder Judicial de la Nación",
+   "grupo": "poderes",
+   "total": 3017277,
+   "porcentaje": 0.01493,
+   "unidades": 1,
+   "vigente_2026_mensaje": 2479810.1,
+   "proyecto_2027_mensaje": 3017276.6,
+   "variacion_pct_mensaje": 21.7,
+   "total_usd_millones": 1851.1,
+   "archivo": "jurisdicciones/poder-judicial-de-la-nacion.json"
+  },
+  {
+   "orden": 5,
+   "id": "jefatura-de-gabinete-de-ministros",
+   "nombre": "Jefatura de Gabinete de Ministros",
+   "grupo": "ejecutivo",
+   "total": 2873383,
+   "porcentaje": 0.014218,
+   "unidades": 14,
+   "vigente_2026_mensaje": 2066464.2,
+   "proyecto_2027_mensaje": 2873382.8,
+   "variacion_pct_mensaje": 39.0,
+   "total_usd_millones": 1762.8,
+   "archivo": "jurisdicciones/jefatura-de-gabinete-de-ministros.json"
+  },
+  {
+   "orden": 3,
+   "id": "ministerio-publico",
+   "nombre": "Ministerio Público",
+   "grupo": "poderes",
+   "total": 1400742,
+   "porcentaje": 0.006931,
+   "unidades": 1,
+   "vigente_2026_mensaje": 1145073.3,
+   "proyecto_2027_mensaje": 1400742.1,
+   "variacion_pct_mensaje": 22.3,
+   "total_usd_millones": 859.4,
+   "archivo": "jurisdicciones/ministerio-publico.json"
+  },
+  {
+   "orden": 1,
+   "id": "poder-legislativo-nacional",
+   "nombre": "Poder Legislativo Nacional",
+   "grupo": "poderes",
+   "total": 1127046,
+   "porcentaje": 0.005577,
+   "unidades": 2,
+   "vigente_2026_mensaje": 936979.7,
+   "proyecto_2027_mensaje": 1127046.4,
+   "variacion_pct_mensaje": 20.3,
+   "total_usd_millones": 691.4,
+   "archivo": "jurisdicciones/poder-legislativo-nacional.json"
+  },
+  {
+   "orden": 6,
+   "id": "ministerio-de-relaciones-exteriores-comercio-internacional-y-culto",
+   "nombre": "Ministerio de Relaciones Exteriores, Comercio Internacional y Culto",
+   "grupo": "ejecutivo",
+   "total": 901782,
+   "porcentaje": 0.004462,
+   "unidades": 1,
+   "vigente_2026_mensaje": 774719.0,
+   "proyecto_2027_mensaje": 901782.1,
+   "variacion_pct_mensaje": 16.4,
+   "total_usd_millones": 553.2,
+   "archivo": "jurisdicciones/ministerio-de-relaciones-exteriores-comercio-internacional-y-culto.json"
+  },
+  {
+   "orden": 4,
+   "id": "presidencia-de-la-nacion",
+   "nombre": "Presidencia de la Nación",
+   "grupo": "ejecutivo",
+   "total": 633232,
+   "porcentaje": 0.003133,
+   "unidades": 10,
+   "vigente_2026_mensaje": 553767.7,
+   "proyecto_2027_mensaje": 633231.7,
+   "variacion_pct_mensaje": 14.3,
+   "total_usd_millones": 388.5,
+   "archivo": "jurisdicciones/presidencia-de-la-nacion.json"
+  },
+  {
+   "orden": 7,
+   "id": "ministerio-de-justicia",
+   "nombre": "Ministerio de Justicia",
+   "grupo": "ejecutivo",
+   "total": 380938,
+   "porcentaje": 0.001885,
+   "unidades": 4,
+   "vigente_2026_mensaje": 328303.5,
+   "proyecto_2027_mensaje": 380938.0,
+   "variacion_pct_mensaje": 16.0,
+   "total_usd_millones": 233.7,
+   "archivo": "jurisdicciones/ministerio-de-justicia.json"
+  },
+  {
+   "orden": 13,
+   "id": "ministerio-de-desregulacion-y-transformacion-del-estado",
+   "nombre": "Ministerio de Desregulación y Transformación del Estado",
+   "grupo": "ejecutivo",
+   "total": 39753,
+   "porcentaje": 0.000197,
+   "unidades": 1,
+   "vigente_2026_mensaje": 27485.9,
+   "proyecto_2027_mensaje": 39752.6,
+   "variacion_pct_mensaje": 44.6,
+   "total_usd_millones": 24.4,
+   "archivo": "jurisdicciones/ministerio-de-desregulacion-y-transformacion-del-estado.json"
+  }
+ ],
+ "archivos": {
+  "indice": "presupuesto-2027.json",
+  "jurisdicciones": "jurisdicciones/<id>.json",
+  "recursos": "recursos-2027.json",
+  "provincias": "provincias-2027.json",
+  "comparacion": "comparacion-2026-2027.json",
+  "csv": [
+   "jurisdicciones.csv",
+   "unidades.csv",
+   "finalidad_funcion.csv",
+   "recursos.csv",
+   "provincias-2027.csv",
+   "comparacion-2026-2027.csv"
+  ]
+ },
+ "diferencias_con_la_ley_sancionada": "Ver README: el Congreso sancionó el presupuesto el 22-12-2026; al 31-12-2026 la ley no estaba publicada en el Boletín Oficial con cambios (universidades a $9,3 billones, unos $2,6 billones más de créditos según La Nación). Las planillas de la ley sancionada no estaban disponibles: estos datos son del proyecto."
+}

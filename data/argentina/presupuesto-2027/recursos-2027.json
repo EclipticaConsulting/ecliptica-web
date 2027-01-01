@@ -1,0 +1,994 @@
+{
+ "titulo": "Recursos de la Administración Nacional 2027 (proyecto de ley)",
+ "unidad": "millones de pesos",
+ "tipo_de_cambio_referencia": {
+  "valor": 1630.0,
+  "unidad": "pesos por dólar",
+  "tipo": "dólar mayorista, cierre del 30-12-2026 (última rueda del año)",
+  "fuente": "MinutoUno y Urgente24 (prensa, nivel C), 30-12-2026",
+  "fecha_consulta": "2026-12-31",
+  "nota": "Se pidió la referencia de la Comunicación A 3500 del BCRA del día. El sitio bcra.gob.ar no se pudo abrir desde este entorno, así que se usa el cierre mayorista publicado en prensa. La A 3500 es un promedio de la rueda y puede diferir en centavos. Cambiar este valor recalcula todos los montos en dólares; los pesos no cambian. El proyecto supone $1.847,6 a diciembre de 2027 (p. 34 del PDF)."
+ },
+ "total": 202348174,
+ "total_exacto_pesos": 202348173507826,
+ "total_usd_millones": 124140.0,
+ "resumen": {
+  "corrientes": {
+   "monto": 201833529,
+   "porcentaje": 0.9975,
+   "usd": 123824.3
+  },
+  "capital": {
+   "nota": "incluye $872 M de recuperación de préstamos",
+   "monto": 514644,
+   "porcentaje": 0.0025,
+   "usd": 315.7
+  },
+  "tributarios_impuestos": {
+   "monto": 122592339,
+   "porcentaje": 0.6058,
+   "usd": 75210.0
+  },
+  "aportes_y_contribuciones_seguridad_social": {
+   "monto": 62336428,
+   "porcentaje": 0.3081,
+   "usd": 38243.2
+  },
+  "rentas_de_la_propiedad": {
+   "monto": 12074408,
+   "porcentaje": 0.0597,
+   "usd": 7407.6,
+   "nota": "Incluye $3.383.233 M de intereses que cobra el FGS de ANSES por títulos del Tesoro; el Mensaje los resta y muestra $8.691.175,3 M."
+  },
+  "resto": {
+   "monto": 5344999,
+   "nota": "no impositivos, ventas, transferencias corrientes y recursos de capital"
+  }
+ },
+ "recursos": [
+  {
+   "nivel": 1,
+   "concepto": "Ingresos corrientes",
+   "administracion_central_tesoro": 81238768,
+   "administracion_central_otras_fuentes": 7545347,
+   "administracion_central": 88784115,
+   "organismos_descentralizados": 3662499,
+   "instituciones_seguridad_social": 109386915,
+   "total": 201833529,
+   "total_usd_millones": 123824.3,
+   "porcentaje_del_total": 0.997457
+  },
+  {
+   "nivel": 2,
+   "concepto": "Ingresos impositivos",
+   "administracion_central_tesoro": 78984094,
+   "administracion_central_otras_fuentes": 5753074,
+   "administracion_central": 84737168,
+   "organismos_descentralizados": 965396,
+   "instituciones_seguridad_social": 36889774,
+   "total": 122592339,
+   "total_usd_millones": 75210.0,
+   "porcentaje_del_total": 0.605849
+  },
+  {
+   "nivel": 3,
+   "concepto": "Impuestos directos",
+   "administracion_central_tesoro": 23077455,
+   "administracion_central_otras_fuentes": 41045,
+   "administracion_central": 23118501,
+   "organismos_descentralizados": 118440,
+   "instituciones_seguridad_social": 0,
+   "total": 23236941,
+   "total_usd_millones": 14255.8,
+   "porcentaje_del_total": 0.114836
+  },
+  {
+   "nivel": 3,
+   "concepto": "Impuestos indirectos",
+   "administracion_central_tesoro": 55906639,
+   "administracion_central_otras_fuentes": 5712029,
+   "administracion_central": 61618668,
+   "organismos_descentralizados": 846956,
+   "instituciones_seguridad_social": 36889774,
+   "total": 99355398,
+   "total_usd_millones": 60954.2,
+   "porcentaje_del_total": 0.491012
+  },
+  {
+   "nivel": 2,
+   "concepto": "Aportes y contribuciones a la seguridad social",
+   "administracion_central_tesoro": 0,
+   "administracion_central_otras_fuentes": 6586,
+   "administracion_central": 6586,
+   "organismos_descentralizados": 154079,
+   "instituciones_seguridad_social": 62175763,
+   "total": 62336428,
+   "total_usd_millones": 38243.2,
+   "porcentaje_del_total": 0.308065
+  },
+  {
+   "nivel": 3,
+   "concepto": "Aportes y contribuciones a la seguridad social",
+   "administracion_central_tesoro": 0,
+   "administracion_central_otras_fuentes": 6586,
+   "administracion_central": 6586,
+   "organismos_descentralizados": 154079,
+   "instituciones_seguridad_social": 62175763,
+   "total": 62336428,
+   "total_usd_millones": 38243.2,
+   "porcentaje_del_total": 0.308065
+  },
+  {
+   "nivel": 2,
+   "concepto": "Ingresos no impositivos",
+   "administracion_central_tesoro": 366677,
+   "administracion_central_otras_fuentes": 1535347,
+   "administracion_central": 1902024,
+   "organismos_descentralizados": 2324074,
+   "instituciones_seguridad_social": 116160,
+   "total": 4342258,
+   "total_usd_millones": 2664.0,
+   "porcentaje_del_total": 0.021459
+  },
+  {
+   "nivel": 3,
+   "concepto": "Tasas",
+   "administracion_central_tesoro": 21345,
+   "administracion_central_otras_fuentes": 654796,
+   "administracion_central": 676141,
+   "organismos_descentralizados": 1670617,
+   "instituciones_seguridad_social": 0,
+   "total": 2346758,
+   "total_usd_millones": 1439.7,
+   "porcentaje_del_total": 0.011598
+  },
+  {
+   "nivel": 3,
+   "concepto": "Derechos",
+   "administracion_central_tesoro": 2449,
+   "administracion_central_otras_fuentes": 107416,
+   "administracion_central": 109865,
+   "organismos_descentralizados": 453694,
+   "instituciones_seguridad_social": 0,
+   "total": 563559,
+   "total_usd_millones": 345.7,
+   "porcentaje_del_total": 0.002785
+  },
+  {
+   "nivel": 3,
+   "concepto": "Otros ingresos no impositivos",
+   "administracion_central_tesoro": 342883,
+   "administracion_central_otras_fuentes": 773135,
+   "administracion_central": 1116018,
+   "organismos_descentralizados": 199764,
+   "instituciones_seguridad_social": 116160,
+   "total": 1431941,
+   "total_usd_millones": 878.5,
+   "porcentaje_del_total": 0.007077
+  },
+  {
+   "nivel": 2,
+   "concepto": "Ventas de bienes y serv. de las administraciones públicas",
+   "administracion_central_tesoro": 2,
+   "administracion_central_otras_fuentes": 226910,
+   "administracion_central": 226912,
+   "organismos_descentralizados": 195560,
+   "instituciones_seguridad_social": 0,
+   "total": 422472,
+   "total_usd_millones": 259.2,
+   "porcentaje_del_total": 0.002088
+  },
+  {
+   "nivel": 3,
+   "concepto": "Ventas de bienes y serv. de las administraciones públicas",
+   "administracion_central_tesoro": 2,
+   "administracion_central_otras_fuentes": 226910,
+   "administracion_central": 226912,
+   "organismos_descentralizados": 195560,
+   "instituciones_seguridad_social": 0,
+   "total": 422472,
+   "total_usd_millones": 259.2,
+   "porcentaje_del_total": 0.002088
+  },
+  {
+   "nivel": 2,
+   "concepto": "Rentas de la propiedad",
+   "administracion_central_tesoro": 1830629,
+   "administracion_central_otras_fuentes": 16257,
+   "administracion_central": 1846887,
+   "organismos_descentralizados": 22303,
+   "instituciones_seguridad_social": 10205219,
+   "total": 12074408,
+   "total_usd_millones": 7407.6,
+   "porcentaje_del_total": 0.059671
+  },
+  {
+   "nivel": 3,
+   "concepto": "Intereses",
+   "administracion_central_tesoro": 1820629,
+   "administracion_central_otras_fuentes": 16257,
+   "administracion_central": 1836887,
+   "organismos_descentralizados": 18702,
+   "instituciones_seguridad_social": 10205219,
+   "total": 12060807,
+   "total_usd_millones": 7399.3,
+   "porcentaje_del_total": 0.059604
+  },
+  {
+   "nivel": 3,
+   "concepto": "Utilidades",
+   "administracion_central_tesoro": 10000,
+   "administracion_central_otras_fuentes": 0,
+   "administracion_central": 10000,
+   "organismos_descentralizados": 3601,
+   "instituciones_seguridad_social": 0,
+   "total": 13601,
+   "total_usd_millones": 8.3,
+   "porcentaje_del_total": 6.7e-05
+  },
+  {
+   "nivel": 2,
+   "concepto": "Transferencias corrientes",
+   "administracion_central_tesoro": 57366,
+   "administracion_central_otras_fuentes": 7171,
+   "administracion_central": 64537,
+   "organismos_descentralizados": 1087,
+   "instituciones_seguridad_social": 0,
+   "total": 65624,
+   "total_usd_millones": 40.3,
+   "porcentaje_del_total": 0.000324
+  },
+  {
+   "nivel": 3,
+   "concepto": "Del sector público",
+   "administracion_central_tesoro": 40302,
+   "administracion_central_otras_fuentes": 53,
+   "administracion_central": 40355,
+   "organismos_descentralizados": 0,
+   "instituciones_seguridad_social": 0,
+   "total": 40355,
+   "total_usd_millones": 24.8,
+   "porcentaje_del_total": 0.000199
+  },
+  {
+   "nivel": 3,
+   "concepto": "Del sector externo",
+   "administracion_central_tesoro": 17064,
+   "administracion_central_otras_fuentes": 7118,
+   "administracion_central": 24182,
+   "organismos_descentralizados": 1087,
+   "instituciones_seguridad_social": 0,
+   "total": 25269,
+   "total_usd_millones": 15.5,
+   "porcentaje_del_total": 0.000125
+  },
+  {
+   "nivel": 1,
+   "concepto": "Recursos de capital",
+   "administracion_central_tesoro": 0,
+   "administracion_central_otras_fuentes": 9791,
+   "administracion_central": 9791,
+   "organismos_descentralizados": 504854,
+   "instituciones_seguridad_social": 0,
+   "total": 514644,
+   "total_usd_millones": 315.7,
+   "porcentaje_del_total": 0.002543
+  },
+  {
+   "nivel": 2,
+   "concepto": "Recursos propios de capital",
+   "administracion_central_tesoro": 0,
+   "administracion_central_otras_fuentes": 141,
+   "administracion_central": 141,
+   "organismos_descentralizados": 90,
+   "instituciones_seguridad_social": 0,
+   "total": 231,
+   "total_usd_millones": 0.1,
+   "porcentaje_del_total": 1e-06
+  },
+  {
+   "nivel": 3,
+   "concepto": "Venta de activos",
+   "administracion_central_tesoro": 0,
+   "administracion_central_otras_fuentes": 141,
+   "administracion_central": 141,
+   "organismos_descentralizados": 90,
+   "instituciones_seguridad_social": 0,
+   "total": 231,
+   "total_usd_millones": 0.1,
+   "porcentaje_del_total": 1e-06
+  },
+  {
+   "nivel": 2,
+   "concepto": "Transferencias de capital",
+   "administracion_central_tesoro": 0,
+   "administracion_central_otras_fuentes": 9650,
+   "administracion_central": 9650,
+   "organismos_descentralizados": 503892,
+   "instituciones_seguridad_social": 0,
+   "total": 513542,
+   "total_usd_millones": 315.1,
+   "porcentaje_del_total": 0.002538
+  },
+  {
+   "nivel": 3,
+   "concepto": "Del sector público",
+   "administracion_central_tesoro": 0,
+   "administracion_central_otras_fuentes": 0,
+   "administracion_central": 0,
+   "organismos_descentralizados": 503882,
+   "instituciones_seguridad_social": 0,
+   "total": 503882,
+   "total_usd_millones": 309.1,
+   "porcentaje_del_total": 0.00249
+  },
+  {
+   "nivel": 3,
+   "concepto": "Del sector externo",
+   "administracion_central_tesoro": 0,
+   "administracion_central_otras_fuentes": 9650,
+   "administracion_central": 9650,
+   "organismos_descentralizados": 10,
+   "instituciones_seguridad_social": 0,
+   "total": 9660,
+   "total_usd_millones": 5.9,
+   "porcentaje_del_total": 4.8e-05
+  },
+  {
+   "nivel": 2,
+   "concepto": "Disminución de la inversión financiera",
+   "administracion_central_tesoro": 0,
+   "administracion_central_otras_fuentes": 0,
+   "administracion_central": 0,
+   "organismos_descentralizados": 872,
+   "instituciones_seguridad_social": 0,
+   "total": 872,
+   "total_usd_millones": 0.5,
+   "porcentaje_del_total": 4e-06
+  },
+  {
+   "nivel": 3,
+   "concepto": "Recuperación de préstamos de corto plazo",
+   "administracion_central_tesoro": 0,
+   "administracion_central_otras_fuentes": 0,
+   "administracion_central": 0,
+   "organismos_descentralizados": 755,
+   "instituciones_seguridad_social": 0,
+   "total": 755,
+   "total_usd_millones": 0.5,
+   "porcentaje_del_total": 4e-06
+  },
+  {
+   "nivel": 3,
+   "concepto": "Recuperación de préstamos de largo plazo",
+   "administracion_central_tesoro": 0,
+   "administracion_central_otras_fuentes": 0,
+   "administracion_central": 0,
+   "organismos_descentralizados": 117,
+   "instituciones_seguridad_social": 0,
+   "total": 117,
+   "total_usd_millones": 0.1,
+   "porcentaje_del_total": 1e-06
+  },
+  {
+   "nivel": 1,
+   "concepto": "TOTAL",
+   "administracion_central_tesoro": 81238768,
+   "administracion_central_otras_fuentes": 7555137,
+   "administracion_central": 88793906,
+   "organismos_descentralizados": 4167353,
+   "instituciones_seguridad_social": 109386915,
+   "total": 202348174,
+   "total_usd_millones": 124140.0,
+   "porcentaje_del_total": 1.0
+  }
+ ],
+ "impuestos_de_la_administracion_nacional": {
+  "fuente": "Mensaje, cuadro de ingresos impositivos (p. 85 del PDF), en millones de pesos con un decimal; parte que le queda a la Administración Nacional después de la coparticipación",
+  "filas": [
+   {
+    "impuesto": "Ganancias",
+    "estimado_2026": 18243468.6,
+    "presupuesto_2027": 23603816.6,
+    "variacion_pct": 29.4
+   },
+   {
+    "impuesto": "Bienes Personales",
+    "estimado_2026": 1032381.8,
+    "presupuesto_2027": 1109817.8,
+    "variacion_pct": 7.5
+   },
+   {
+    "impuesto": "IVA Neto de Reintegros",
+    "estimado_2026": 35416993.7,
+    "presupuesto_2027": 45415657.9,
+    "variacion_pct": 28.2
+   },
+   {
+    "impuesto": "Impuestos Internos",
+    "estimado_2026": 1461528.7,
+    "presupuesto_2027": 1789973.7,
+    "variacion_pct": 22.5
+   },
+   {
+    "impuesto": "Derechos de Importación",
+    "estimado_2026": 5738445.1,
+    "presupuesto_2027": 7986648.2,
+    "variacion_pct": 39.2
+   },
+   {
+    "impuesto": "Derechos de Exportación",
+    "estimado_2026": 8374779.9,
+    "presupuesto_2027": 11833086.7,
+    "variacion_pct": 41.3
+   },
+   {
+    "impuesto": "Tasa de Estadística",
+    "estimado_2026": 1252976.9,
+    "presupuesto_2027": 1745297.1,
+    "variacion_pct": 39.3
+   },
+   {
+    "impuesto": "Combustibles y Dióxido de Carbono",
+    "estimado_2026": 2653609.2,
+    "presupuesto_2027": 4337583.4,
+    "variacion_pct": 63.5
+   },
+   {
+    "impuesto": "Monotributo Impositivo",
+    "estimado_2026": 935415.1,
+    "presupuesto_2027": 1238059.3,
+    "variacion_pct": 32.4
+   },
+   {
+    "impuesto": "Créditos y Débitos en Ctas. Banc. y otras Op.",
+    "estimado_2026": 17620408.2,
+    "presupuesto_2027": 22167657.0,
+    "variacion_pct": 25.8
+   },
+   {
+    "impuesto": "Otros Impuestos",
+    "estimado_2026": 1128111.8,
+    "presupuesto_2027": 1364740.9,
+    "variacion_pct": 21.0
+   }
+  ],
+  "nota": "El cuadro de la p. 41 del PDF trae la recaudación nacional total (antes de repartir con provincias): $307.428.532,9 M en 2027, 21,7 % del PIB."
+ },
+ "cuenta_ahorro_inversion_financiamiento": {
+  "fuente": "Planilla 11 anexa al art. 4 (p. 174 del PDF)",
+  "filas": [
+   {
+    "concepto": "I) Ingresos Corrientes",
+    "administracion_central": 88784115,
+    "organismos_descentralizados": 3662499,
+    "instituciones_seguridad_social": 109386915,
+    "total": 201833529
+   },
+   {
+    "concepto": "Ingresos impositivos",
+    "administracion_central": 84737168,
+    "organismos_descentralizados": 965396,
+    "instituciones_seguridad_social": 36889774,
+    "total": 122592339
+   },
+   {
+    "concepto": "Aportes y contribuciones a la seguridad social",
+    "administracion_central": 6586,
+    "organismos_descentralizados": 154079,
+    "instituciones_seguridad_social": 62175763,
+    "total": 62336428
+   },
+   {
+    "concepto": "Ingresos no impositivos",
+    "administracion_central": 1902024,
+    "organismos_descentralizados": 2324074,
+    "instituciones_seguridad_social": 116160,
+    "total": 4342258
+   },
+   {
+    "concepto": "Ventas de bienes y serv. de las administraciones",
+    "administracion_central": 226912,
+    "organismos_descentralizados": 195560,
+    "instituciones_seguridad_social": 0,
+    "total": 422472
+   },
+   {
+    "concepto": "Rentas de la propiedad",
+    "administracion_central": 1846887,
+    "organismos_descentralizados": 22303,
+    "instituciones_seguridad_social": 10205219,
+    "total": 12074408
+   },
+   {
+    "concepto": "Transferencias corrientes",
+    "administracion_central": 64537,
+    "organismos_descentralizados": 1087,
+    "instituciones_seguridad_social": 0,
+    "total": 65624
+   },
+   {
+    "concepto": "II) Gastos Corrientes",
+    "administracion_central": 81113967,
+    "organismos_descentralizados": 4500281,
+    "instituciones_seguridad_social": 112718905,
+    "total": 198333154
+   },
+   {
+    "concepto": "Gastos de consumo",
+    "administracion_central": 22982318,
+    "organismos_descentralizados": 4295833,
+    "instituciones_seguridad_social": 1076279,
+    "total": 28354431
+   },
+   {
+    "concepto": "Intereses y otras rentas de la propiedad",
+    "administracion_central": 18513628,
+    "organismos_descentralizados": 12012,
+    "instituciones_seguridad_social": 24700,
+    "total": 18550340
+   },
+   {
+    "concepto": "Intereses en Moneda Nacional",
+    "administracion_central": 1686809,
+    "organismos_descentralizados": 1,
+    "instituciones_seguridad_social": 0,
+    "total": 1686811
+   },
+   {
+    "concepto": "Intereses en Moneda Extranjera",
+    "administracion_central": 16806717,
+    "organismos_descentralizados": 2758,
+    "instituciones_seguridad_social": 0,
+    "total": 16809475
+   },
+   {
+    "concepto": "Otros",
+    "administracion_central": 20101,
+    "organismos_descentralizados": 9253,
+    "instituciones_seguridad_social": 24700,
+    "total": 54055
+   },
+   {
+    "concepto": "Prestaciones de la seguridad social",
+    "administracion_central": 8786404,
+    "organismos_descentralizados": 0,
+    "instituciones_seguridad_social": 89289500,
+    "total": 98075904
+   },
+   {
+    "concepto": "Impuestos directos",
+    "administracion_central": 3769,
+    "organismos_descentralizados": 1035,
+    "instituciones_seguridad_social": 0,
+    "total": 4804
+   },
+   {
+    "concepto": "Transferencias corrientes",
+    "administracion_central": 30827848,
+    "organismos_descentralizados": 191401,
+    "instituciones_seguridad_social": 22328426,
+    "total": 53347675
+   },
+   {
+    "concepto": "III) Result.Econom.:Ahorro/Desahorro (I - II)",
+    "administracion_central": 7670148,
+    "organismos_descentralizados": -837782,
+    "instituciones_seguridad_social": -3331990,
+    "total": 3500375
+   },
+   {
+    "concepto": "IV) Recursos de Capital",
+    "administracion_central": 9791,
+    "organismos_descentralizados": 504854,
+    "instituciones_seguridad_social": 0,
+    "total": 514644
+   },
+   {
+    "concepto": "Recursos propios de capital",
+    "administracion_central": 141,
+    "organismos_descentralizados": 90,
+    "instituciones_seguridad_social": 0,
+    "total": 231
+   },
+   {
+    "concepto": "Transferencias de capital",
+    "administracion_central": 9650,
+    "organismos_descentralizados": 503892,
+    "instituciones_seguridad_social": 0,
+    "total": 513542
+   },
+   {
+    "concepto": "Disminución de la inversión financiera",
+    "administracion_central": 0,
+    "organismos_descentralizados": 872,
+    "instituciones_seguridad_social": 0,
+    "total": 872
+   },
+   {
+    "concepto": "V) Gastos de Capital",
+    "administracion_central": 2750377,
+    "organismos_descentralizados": 998323,
+    "instituciones_seguridad_social": 19579,
+    "total": 3768279
+   },
+   {
+    "concepto": "Inversión real directa",
+    "administracion_central": 933446,
+    "organismos_descentralizados": 957840,
+    "instituciones_seguridad_social": 19579,
+    "total": 1910864
+   },
+   {
+    "concepto": "Transferencias de capital",
+    "administracion_central": 1460455,
+    "organismos_descentralizados": 35742,
+    "instituciones_seguridad_social": 0,
+    "total": 1496198
+   },
+   {
+    "concepto": "Inversión financiera",
+    "administracion_central": 356476,
+    "organismos_descentralizados": 4741,
+    "instituciones_seguridad_social": 0,
+    "total": 361217
+   },
+   {
+    "concepto": "VI) Recursos Totales (I + IV)",
+    "administracion_central": 88793906,
+    "organismos_descentralizados": 4167353,
+    "instituciones_seguridad_social": 109386915,
+    "total": 202348174
+   },
+   {
+    "concepto": "VII) Gastos Totales (II + V)",
+    "administracion_central": 83864344,
+    "organismos_descentralizados": 5498604,
+    "instituciones_seguridad_social": 112738484,
+    "total": 202101433
+   },
+   {
+    "concepto": "VIII) Result.Financ. antes Contrib. (VI - VII)",
+    "administracion_central": 4929561,
+    "organismos_descentralizados": -1331252,
+    "instituciones_seguridad_social": -3351568,
+    "total": 246741
+   },
+   {
+    "concepto": "IX) Contribuciones Figurativas",
+    "administracion_central": 6705599,
+    "organismos_descentralizados": 3056532,
+    "instituciones_seguridad_social": 25310956,
+    "total": 35073087
+   },
+   {
+    "concepto": "X) Gastos Figurativos",
+    "administracion_central": 24328743,
+    "organismos_descentralizados": 312351,
+    "instituciones_seguridad_social": 10431992,
+    "total": 35073087
+   },
+   {
+    "concepto": "XI) Resultado Financiero (VIII + IX - X)",
+    "administracion_central": -12693584,
+    "organismos_descentralizados": 1412929,
+    "instituciones_seguridad_social": 11527396,
+    "total": 246741
+   },
+   {
+    "concepto": "XII) Fuentes Financieras",
+    "administracion_central": 325192824,
+    "organismos_descentralizados": 115877,
+    "instituciones_seguridad_social": 475766,
+    "total": 325784467
+   },
+   {
+    "concepto": "Disminución de la inversión financiera",
+    "administracion_central": 1226666,
+    "organismos_descentralizados": 0,
+    "instituciones_seguridad_social": 0,
+    "total": 1226666
+   },
+   {
+    "concepto": "Endeudamiento público e incremento de otros",
+    "administracion_central": 323966157,
+    "organismos_descentralizados": 84405,
+    "instituciones_seguridad_social": 0,
+    "total": 324050562
+   },
+   {
+    "concepto": "Contribuciones figurativas para aplicaciones",
+    "administracion_central": 0,
+    "organismos_descentralizados": 31473,
+    "instituciones_seguridad_social": 475766,
+    "total": 507239
+   },
+   {
+    "concepto": "XIII) Aplicaciones Financieras",
+    "administracion_central": 312499240,
+    "organismos_descentralizados": 1528806,
+    "instituciones_seguridad_social": 12003162,
+    "total": 326031208
+   },
+   {
+    "concepto": "Inversión financiera",
+    "administracion_central": 6977116,
+    "organismos_descentralizados": 1515705,
+    "instituciones_seguridad_social": 10166218,
+    "total": 18659040
+   },
+   {
+    "concepto": "Amortización de la deuda y disminución de otros",
+    "administracion_central": 305014885,
+    "organismos_descentralizados": 13101,
+    "instituciones_seguridad_social": 1836943,
+    "total": 306864929
+   },
+   {
+    "concepto": "Gastos figurativos para aplicaciones financieras",
+    "administracion_central": 507239,
+    "organismos_descentralizados": 0,
+    "instituciones_seguridad_social": 0,
+    "total": 507239
+   }
+  ]
+ },
+ "fuentes_y_aplicaciones_detalle": {
+  "fuente": "Mensaje, Fuentes y Aplicaciones Financieras (p. 90 del PDF), millones de pesos con un decimal",
+  "filas": [
+   {
+    "concepto": "A. RESULTADO FINANCIERO (C-B)",
+    "monto": 246741.0
+   },
+   {
+    "concepto": "B. FUENTES FINANCIERAS",
+    "monto": 325277228.3
+   },
+   {
+    "concepto": "1- ENDEUDAMIENTO PUBLICO E INCREMENTO DE PASIVOS",
+    "monto": 324050562.1
+   },
+   {
+    "concepto": "Colocación de deuda",
+    "monto": 313921953.4
+   },
+   {
+    "concepto": "BONCER",
+    "monto": 109939941.7
+   },
+   {
+    "concepto": "BONCAP",
+    "monto": 73379221.8
+   },
+   {
+    "concepto": "LECAP",
+    "monto": 62427574.2
+   },
+   {
+    "concepto": "BONAR",
+    "monto": 19090753.1
+   },
+   {
+    "concepto": "LECER",
+    "monto": 12789294.2
+   },
+   {
+    "concepto": "LELINK",
+    "monto": 11998564.9
+   },
+   {
+    "concepto": "BONAD",
+    "monto": 8423385.9
+   },
+   {
+    "concepto": "BOCON",
+    "monto": 100000.0
+   },
+   {
+    "concepto": "Otros títulos públicos",
+    "monto": 15773217.7
+   },
+   {
+    "concepto": "Obtención de Préstamos",
+    "monto": 9443608.7
+   },
+   {
+    "concepto": "Fondo Monetario Internacional (FMI)",
+    "monto": 2892217.4
+   },
+   {
+    "concepto": "Banco Interamericano de Desarrollo (BID)",
+    "monto": 2817712.6
+   },
+   {
+    "concepto": "Banco Mundial (BIRF)",
+    "monto": 931996.8
+   },
+   {
+    "concepto": "FONPLATA",
+    "monto": 262709.4
+   },
+   {
+    "concepto": "Corporación Andina de Fomento (CAF)",
+    "monto": 71823.2
+   },
+   {
+    "concepto": "Banco Centroamericano de Integración Económica",
+    "monto": 28141.2
+   },
+   {
+    "concepto": "Otros Convenios Bilaterales",
+    "monto": 59244.2
+   },
+   {
+    "concepto": "Letras Intransferibles al Fondo de Garantía de Sustentabilidad (FGS)",
+    "monto": 1839745.7
+   },
+   {
+    "concepto": "Letras intransferibles al Banco de Inversión y Comercio Exterior - (BICE)",
+    "monto": 128539.9
+   },
+   {
+    "concepto": "Obtención de otros préstamos",
+    "monto": 411478.4
+   },
+   {
+    "concepto": "Incremento de otros documentos a pagar a corto plazo",
+    "monto": 685000.0
+   },
+   {
+    "concepto": "2- DISMINUCION DE LA INVERSION FINANCIERA",
+    "monto": 1226666.2
+   },
+   {
+    "concepto": "C. APLICACIONES FINANCIERAS",
+    "monto": 325523969.3
+   },
+   {
+    "concepto": "3- AMORTIZACIÓN DE DEUDAS Y DISMINUCIÓN DE OTROS PASIVOS",
+    "monto": 306864929.3
+   },
+   {
+    "concepto": "Títulos y Letras Públicas",
+    "monto": 285257697.8
+   },
+   {
+    "concepto": "BONCER",
+    "monto": 107478574.9
+   },
+   {
+    "concepto": "LECAP",
+    "monto": 62417400.8
+   },
+   {
+    "concepto": "BONTE",
+    "monto": 56787028.9
+   },
+   {
+    "concepto": "BONCAP",
+    "monto": 16064793.4
+   },
+   {
+    "concepto": "LECER",
+    "monto": 12789294.2
+   },
+   {
+    "concepto": "LELINK",
+    "monto": 11998564.9
+   },
+   {
+    "concepto": "BONAR",
+    "monto": 8567561.6
+   },
+   {
+    "concepto": "Global",
+    "monto": 6067263.9
+   },
+   {
+    "concepto": "BONAD (DLK)",
+    "monto": 2248986.9
+   },
+   {
+    "concepto": "Discount",
+    "monto": 396433.7
+   },
+   {
+    "concepto": "BOCON",
+    "monto": 29691.5
+   },
+   {
+    "concepto": "Amortización de otros títulos de deuda",
+    "monto": 412103.2
+   },
+   {
+    "concepto": "Préstamos",
+    "monto": 14652444.2
+   },
+   {
+    "concepto": "Fondo Monetario Internacional (FMI)",
+    "monto": 7721426.1
+   },
+   {
+    "concepto": "Banco Interamericano de Desarrollo (BID)",
+    "monto": 2021200.6
+   },
+   {
+    "concepto": "Banco Mundial (BIRF)",
+    "monto": 725988.0
+   },
+   {
+    "concepto": "Corporación Andina de Fomento (CAF)",
+    "monto": 699243.5
+   },
+   {
+    "concepto": "Club de París",
+    "monto": 477623.7
+   },
+   {
+    "concepto": "Amortización de otros préstamos del Sector Externo",
+    "monto": 920073.0
+   },
+   {
+    "concepto": "Amortización de otros Préstamos",
+    "monto": 2086889.3
+   },
+   {
+    "concepto": "Devolución de anticipos del Banco Central de la República Argentina",
+    "monto": 4091100.4
+   },
+   {
+    "concepto": "Amortización de la deuda consolidada",
+    "monto": 2033088.9
+   },
+   {
+    "concepto": "Disminución de otras cuentas a pagar",
+    "monto": 830598.0
+   },
+   {
+    "concepto": "4- INVERSIÓN FINANCIERA",
+    "monto": 18659040.0
+   },
+   {
+    "concepto": "Incremento de inversiones financieras temporarias",
+    "monto": 6411499.9
+   },
+   {
+    "concepto": "Adquisición de títulos y valores del FGS",
+    "monto": 3753718.6
+   },
+   {
+    "concepto": "Incremento de caja y bancos",
+    "monto": 3704449.4
+   },
+   {
+    "concepto": "Adelantos a proveedores y contratistas",
+    "monto": 1336083.6
+   },
+   {
+    "concepto": "Otras Inversiones financieras",
+    "monto": 3453288.6
+   }
+  ]
+ },
+ "endeudamiento": {
+  "endeudamiento_publico_e_incremento_de_pasivos": 324050562,
+  "amortizacion_de_deuda_y_disminucion_de_pasivos": 306864929,
+  "endeudamiento_neto": 17185633,
+  "nota": "Planillas 12 y 13 anexas al art. 4 (pp. 175-177 del PDF). El grueso es refinanciación de títulos que vencen; el endeudamiento neto es la diferencia."
+ },
+ "cuadre": {
+  "recursos": 202348174,
+  "fuentes_financieras": 325277228,
+  "total_entradas": 527625402,
+  "gastos": 202101433,
+  "aplicaciones_financieras": 325523969,
+  "total_salidas": 527625402,
+  "diferencia": 0,
+  "nota": "En Argentina el endeudamiento no es un recurso: va como fuente financiera (art. 4). Recursos + fuentes financieras = gastos + aplicaciones financieras (amortización de deuda e inversión financiera)."
+ },
+ "verificacion": {
+  "suma_nivel_1": 202348173,
+  "total": 202348174,
+  "cuadra": true
+ }
+}
