@@ -1,0 +1,117 @@
+{
+ "orden": 13,
+ "id": "ministerio-de-desregulacion-y-transformacion-del-estado",
+ "nombre": "Ministerio de Desregulación y Transformación del Estado",
+ "grupo": "ejecutivo",
+ "total": 39753,
+ "total_usd_millones": 24.4,
+ "porcentaje_del_total": 0.000197,
+ "por_caracter_institucional": {
+  "administracion_central": 39753,
+  "organismos_descentralizados": 0,
+  "instituciones_seguridad_social": 0
+ },
+ "economico": {
+  "remuneraciones": 27286,
+  "otros_gastos_de_consumo": 4264,
+  "gastos_de_consumo": 31551,
+  "rentas_de_la_propiedad": 5335,
+  "prestaciones_seguridad_social": 0,
+  "otros_gastos_corrientes": 0,
+  "transferencias_corrientes": 2828,
+  "total_corrientes": 39714,
+  "inversion_real_directa": 39,
+  "transferencias_de_capital": 0,
+  "inversion_financiera": 0,
+  "total_capital": 39,
+  "total": 39753
+ },
+ "fuentes_de_financiamiento": {
+  "tesoro_nacional": 36925,
+  "recursos_propios": 0,
+  "recursos_con_afectacion_especifica": 2828,
+  "transferencias_internas": 0,
+  "credito_interno": 0,
+  "subtotal_internas": 39753,
+  "transferencias_externas": 0,
+  "credito_externo": 0,
+  "subtotal_externas": 0,
+  "total": 39753
+ },
+ "finalidad_funcion": {
+  "ADMINISTRACIÓN GUBERNAMENTAL": {
+   "monto": 36925,
+   "nivel": "finalidad"
+  },
+  "Dirección Superior Ejecutiva": {
+   "monto": 36925,
+   "nivel": "funcion"
+  },
+  "SERVICIOS SOCIALES": {
+   "monto": 2828,
+   "nivel": "finalidad"
+  },
+  "Educación y Cultura": {
+   "monto": 2828,
+   "nivel": "funcion"
+  }
+ },
+ "unidades": [
+  {
+   "nombre": "Ministerio de Desregulación y Transformación del Estado",
+   "caracter": "AC",
+   "gasto": 39753,
+   "gastos_figurativos": 0,
+   "total_con_figurativos": 39753,
+   "por_finalidad": {
+    "administracion_gubernamental": 36925,
+    "servicios_de_defensa_y_seguridad": 0,
+    "servicios_sociales": 2828,
+    "servicios_economicos": 0,
+    "deuda_publica": 0
+   },
+   "economico": {
+    "remuneraciones": 27286,
+    "otros_gastos_de_consumo": 4264,
+    "gastos_de_consumo": 31551,
+    "rentas_de_la_propiedad": 5335,
+    "prestaciones_seguridad_social": 0,
+    "otros_gastos_corrientes": 0,
+    "transferencias_corrientes": 2828,
+    "total_corrientes": 39714,
+    "inversion_real_directa": 39,
+    "transferencias_de_capital": 0,
+    "inversion_financiera": 0,
+    "total_capital": 39,
+    "total": 39753
+   },
+   "fuentes": {
+    "tesoro_nacional": 36925,
+    "recursos_con_afectacion_especifica": 2828,
+    "transferencias_internas": 0,
+    "credito_interno": 0,
+    "subtotal_internas": 39753,
+    "transferencias_externas": 0,
+    "credito_externo": 0,
+    "subtotal_externas": 0,
+    "total": 39753
+   },
+   "pagina_pdf": 209,
+   "porcentaje_de_la_jurisdiccion": 1.0,
+   "porcentaje_del_total": 0.000197,
+   "gasto_usd_millones": 24.4
+  }
+ ],
+ "verificacion": {
+  "suma_unidades": 39753,
+  "diferencia": 0,
+  "cuadra": true,
+  "economico_total": 39753,
+  "fuentes_total": 39753,
+  "nota": "Montos en millones de pesos como los trae el proyecto; diferencias de 1 o 2 millones son redondeo de las planillas."
+ },
+ "fuente": {
+  "documento": "proyecto_de_ley_de_presupuesto_2027.pdf (Drive de Luis, carpeta Argentina)",
+  "planillas": "Capítulo I, Planillas 3, 4, 5 y 6 anexas al art. 1 (pp. 166-169 del PDF); unidades: Título II, Planilla 1 (pp. 208-209 del PDF); económico Planilla 2 (pp. 210-211); fuente Planilla 3 (pp. 212-213)"
+ }
+}

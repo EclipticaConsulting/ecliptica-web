@@ -1,0 +1,110 @@
+{
+ "orden": 14,
+ "id": "servicio-de-la-deuda-publica",
+ "nombre": "Servicio de la Deuda Pública",
+ "grupo": "obligaciones",
+ "total": 18606417,
+ "total_usd_millones": 11415.0,
+ "porcentaje_del_total": 0.092065,
+ "por_caracter_institucional": {
+  "administracion_central": 18606417,
+  "organismos_descentralizados": 0,
+  "instituciones_seguridad_social": 0
+ },
+ "economico": {
+  "remuneraciones": 0,
+  "otros_gastos_de_consumo": 112891,
+  "gastos_de_consumo": 112891,
+  "rentas_de_la_propiedad": 18493526,
+  "prestaciones_seguridad_social": 0,
+  "otros_gastos_corrientes": 0,
+  "transferencias_corrientes": 0,
+  "total_corrientes": 18606417,
+  "inversion_real_directa": 0,
+  "transferencias_de_capital": 0,
+  "inversion_financiera": 0,
+  "total_capital": 0,
+  "total": 18606417
+ },
+ "fuentes_de_financiamiento": {
+  "tesoro_nacional": 155134,
+  "recursos_propios": 0,
+  "recursos_con_afectacion_especifica": 0,
+  "transferencias_internas": 0,
+  "credito_interno": 16994490,
+  "subtotal_internas": 17149624,
+  "transferencias_externas": 0,
+  "credito_externo": 1456793,
+  "subtotal_externas": 1456793,
+  "total": 18606417
+ },
+ "finalidad_funcion": {
+  "DEUDA PUBLICA": {
+   "monto": 18606417,
+   "nivel": "finalidad"
+  },
+  "Servicio de la Deuda Pública (Intereses y": {
+   "monto": 18606417,
+   "nivel": "funcion"
+  }
+ },
+ "unidades": [
+  {
+   "nombre": "Servicio de la Deuda Pública",
+   "caracter": "AC",
+   "gasto": 18606417,
+   "gastos_figurativos": 0,
+   "total_con_figurativos": 18606417,
+   "por_finalidad": {
+    "administracion_gubernamental": 0,
+    "servicios_de_defensa_y_seguridad": 0,
+    "servicios_sociales": 0,
+    "servicios_economicos": 0,
+    "deuda_publica": 18606417
+   },
+   "economico": {
+    "remuneraciones": 0,
+    "otros_gastos_de_consumo": 112891,
+    "gastos_de_consumo": 112891,
+    "rentas_de_la_propiedad": 18493526,
+    "prestaciones_seguridad_social": 0,
+    "otros_gastos_corrientes": 0,
+    "transferencias_corrientes": 0,
+    "total_corrientes": 18606417,
+    "inversion_real_directa": 0,
+    "transferencias_de_capital": 0,
+    "inversion_financiera": 0,
+    "total_capital": 0,
+    "total": 18606417
+   },
+   "fuentes": {
+    "tesoro_nacional": 155134,
+    "recursos_con_afectacion_especifica": 0,
+    "transferencias_internas": 0,
+    "credito_interno": 16994490,
+    "subtotal_internas": 17149624,
+    "transferencias_externas": 0,
+    "credito_externo": 1456793,
+    "subtotal_externas": 1456793,
+    "total": 18606417
+   },
+   "pagina_pdf": 209,
+   "porcentaje_de_la_jurisdiccion": 1.0,
+   "porcentaje_del_total": 0.092065,
+   "gasto_usd_millones": 11415.0
+  }
+ ],
+ "verificacion": {
+  "suma_unidades": 18606417,
+  "diferencia": 0,
+  "cuadra": true,
+  "economico_total": 18606417,
+  "fuentes_total": 18606417,
+  "nota": "Montos en millones de pesos como los trae el proyecto; diferencias de 1 o 2 millones son redondeo de las planillas."
+ },
+ "fuente": {
+  "documento": "proyecto_de_ley_de_presupuesto_2027.pdf (Drive de Luis, carpeta Argentina)",
+  "planillas": "Capítulo I, Planillas 3, 4, 5 y 6 anexas al art. 1 (pp. 166-169 del PDF); unidades: Título II, Planilla 1 (pp. 208-209 del PDF); económico Planilla 2 (pp. 210-211); fuente Planilla 3 (pp. 212-213)"
+ },
+ "nota": "Intereses de la deuda (finalidad Deuda Pública). La amortización del capital no es gasto: va en aplicaciones financieras (ver recursos-2027.json, financiamiento). Incluye $3.383.233 millones de intereses que el Tesoro paga a organismos de la propia Administración Nacional (sobre todo el FGS de ANSES); el cuadro del Mensaje (p. 93) los excluye y por eso muestra $15.223.184,6 millones."
+}

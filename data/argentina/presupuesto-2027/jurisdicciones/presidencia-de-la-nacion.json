@@ -1,0 +1,542 @@
+{
+ "orden": 4,
+ "id": "presidencia-de-la-nacion",
+ "nombre": "Presidencia de la Nación",
+ "grupo": "ejecutivo",
+ "total": 633232,
+ "total_usd_millones": 388.5,
+ "porcentaje_del_total": 0.003133,
+ "por_caracter_institucional": {
+  "administracion_central": 533395,
+  "organismos_descentralizados": 99837,
+  "instituciones_seguridad_social": 0
+ },
+ "economico": {
+  "remuneraciones": 338345,
+  "otros_gastos_de_consumo": 226295,
+  "gastos_de_consumo": 564640,
+  "rentas_de_la_propiedad": 370,
+  "prestaciones_seguridad_social": 0,
+  "otros_gastos_corrientes": 618,
+  "transferencias_corrientes": 37650,
+  "total_corrientes": 603278,
+  "inversion_real_directa": 27539,
+  "transferencias_de_capital": 610,
+  "inversion_financiera": 1805,
+  "total_capital": 29954,
+  "total": 633232
+ },
+ "fuentes_de_financiamiento": {
+  "tesoro_nacional": 581688,
+  "recursos_propios": 42325,
+  "recursos_con_afectacion_especifica": 8445,
+  "transferencias_internas": 0,
+  "credito_interno": 0,
+  "subtotal_internas": 632458,
+  "transferencias_externas": 774,
+  "credito_externo": 0,
+  "subtotal_externas": 774,
+  "total": 633232
+ },
+ "finalidad_funcion": {
+  "ADMINISTRACIÓN GUBERNAMENTAL": {
+   "monto": 143613,
+   "nivel": "finalidad"
+  },
+  "Dirección Superior Ejecutiva": {
+   "monto": 108426,
+   "nivel": "funcion"
+  },
+  "Control de la Gestión Pública": {
+   "monto": 35187,
+   "nivel": "funcion"
+  },
+  "SERVICIOS DE DEFENSA Y SEGURIDAD": {
+   "monto": 181472,
+   "nivel": "finalidad"
+  },
+  "Inteligencia": {
+   "monto": 181472,
+   "nivel": "funcion"
+  },
+  "SERVICIOS SOCIALES": {
+   "monto": 252900,
+   "nivel": "finalidad"
+  },
+  "Educación y Cultura": {
+   "monto": 252900,
+   "nivel": "funcion"
+  },
+  "SERVICIOS ECONOMICOS": {
+   "monto": 55246,
+   "nivel": "finalidad"
+  },
+  "Energía, Combustibles y Minería": {
+   "monto": 30829,
+   "nivel": "funcion"
+  },
+  "Comunicaciones": {
+   "monto": 24418,
+   "nivel": "funcion"
+  }
+ },
+ "unidades": [
+  {
+   "nombre": "Secretaria de Cultura",
+   "caracter": "AC",
+   "gasto": 219079,
+   "gastos_figurativos": 15814,
+   "total_con_figurativos": 234893,
+   "por_finalidad": {
+    "administracion_gubernamental": 0,
+    "servicios_de_defensa_y_seguridad": 0,
+    "servicios_sociales": 219079,
+    "servicios_economicos": 0,
+    "deuda_publica": 0
+   },
+   "economico": {
+    "remuneraciones": 107862,
+    "otros_gastos_de_consumo": 102001,
+    "gastos_de_consumo": 209863,
+    "rentas_de_la_propiedad": 23,
+    "prestaciones_seguridad_social": 0,
+    "otros_gastos_corrientes": 0,
+    "transferencias_corrientes": 7691,
+    "total_corrientes": 217577,
+    "inversion_real_directa": 902,
+    "transferencias_de_capital": 600,
+    "inversion_financiera": 0,
+    "total_capital": 1502,
+    "total": 219079
+   },
+   "fuentes": {
+    "tesoro_nacional": 226448,
+    "recursos_con_afectacion_especifica": 8445,
+    "transferencias_internas": 0,
+    "credito_interno": 0,
+    "subtotal_internas": 234893,
+    "transferencias_externas": 0,
+    "credito_externo": 0,
+    "subtotal_externas": 0,
+    "total": 234893
+   },
+   "pagina_pdf": 208,
+   "porcentaje_de_la_jurisdiccion": 0.34597,
+   "porcentaje_del_total": 0.001084,
+   "gasto_usd_millones": 134.4
+  },
+  {
+   "nombre": "Secretaría de Inteligencia de Estado",
+   "caracter": "AC",
+   "gasto": 181472,
+   "gastos_figurativos": 0,
+   "total_con_figurativos": 181472,
+   "por_finalidad": {
+    "administracion_gubernamental": 0,
+    "servicios_de_defensa_y_seguridad": 181472,
+    "servicios_sociales": 0,
+    "servicios_economicos": 0,
+    "deuda_publica": 0
+   },
+   "economico": {
+    "remuneraciones": 101124,
+    "otros_gastos_de_consumo": 60538,
+    "gastos_de_consumo": 161662,
+    "rentas_de_la_propiedad": 0,
+    "prestaciones_seguridad_social": 0,
+    "otros_gastos_corrientes": 613,
+    "transferencias_corrientes": 0,
+    "total_corrientes": 162275,
+    "inversion_real_directa": 19197,
+    "transferencias_de_capital": 0,
+    "inversion_financiera": 0,
+    "total_capital": 19197,
+    "total": 181472
+   },
+   "fuentes": {
+    "tesoro_nacional": 181472,
+    "recursos_con_afectacion_especifica": 0,
+    "transferencias_internas": 0,
+    "credito_interno": 0,
+    "subtotal_internas": 181472,
+    "transferencias_externas": 0,
+    "credito_externo": 0,
+    "subtotal_externas": 0,
+    "total": 181472
+   },
+   "pagina_pdf": 208,
+   "porcentaje_de_la_jurisdiccion": 0.286581,
+   "porcentaje_del_total": 0.000898,
+   "gasto_usd_millones": 111.3
+  },
+  {
+   "nombre": "Secretaría General de la Presidencia de la Nación",
+   "caracter": "AC",
+   "gasto": 90386,
+   "gastos_figurativos": 40923,
+   "total_con_figurativos": 131309,
+   "por_finalidad": {
+    "administracion_gubernamental": 90386,
+    "servicios_de_defensa_y_seguridad": 0,
+    "servicios_sociales": 0,
+    "servicios_economicos": 0,
+    "deuda_publica": 0
+   },
+   "economico": {
+    "remuneraciones": 38499,
+    "otros_gastos_de_consumo": 24255,
+    "gastos_de_consumo": 62754,
+    "rentas_de_la_propiedad": 0,
+    "prestaciones_seguridad_social": 0,
+    "otros_gastos_corrientes": 0,
+    "transferencias_corrientes": 22546,
+    "total_corrientes": 85300,
+    "inversion_real_directa": 5086,
+    "transferencias_de_capital": 0,
+    "inversion_financiera": 0,
+    "total_capital": 5086,
+    "total": 90386
+   },
+   "fuentes": {
+    "tesoro_nacional": 131309,
+    "recursos_con_afectacion_especifica": 0,
+    "transferencias_internas": 0,
+    "credito_interno": 0,
+    "subtotal_internas": 131309,
+    "transferencias_externas": 0,
+    "credito_externo": 0,
+    "subtotal_externas": 0,
+    "total": 131309
+   },
+   "pagina_pdf": 208,
+   "porcentaje_de_la_jurisdiccion": 0.142738,
+   "porcentaje_del_total": 0.000447,
+   "gasto_usd_millones": 55.5
+  },
+  {
+   "nombre": "Sindicatura General de la Nación",
+   "caracter": "OD",
+   "gasto": 35187,
+   "gastos_figurativos": 0,
+   "total_con_figurativos": 35187,
+   "por_finalidad": {
+    "administracion_gubernamental": 35187,
+    "servicios_de_defensa_y_seguridad": 0,
+    "servicios_sociales": 0,
+    "servicios_economicos": 0,
+    "deuda_publica": 0
+   },
+   "economico": {
+    "remuneraciones": 31438,
+    "otros_gastos_de_consumo": 2514,
+    "gastos_de_consumo": 33952,
+    "rentas_de_la_propiedad": 347,
+    "prestaciones_seguridad_social": 0,
+    "otros_gastos_corrientes": 0,
+    "transferencias_corrientes": 0,
+    "total_corrientes": 34299,
+    "inversion_real_directa": 888,
+    "transferencias_de_capital": 0,
+    "inversion_financiera": 0,
+    "total_capital": 888,
+    "total": 35187
+   },
+   "fuentes": {
+    "tesoro_nacional": 29491,
+    "recursos_propios": 5696,
+    "recursos_con_afectacion_especifica": 0,
+    "transferencias_internas": 0,
+    "credito_interno": 0,
+    "subtotal_internas": 35187,
+    "transferencias_externas": 0,
+    "credito_externo": 0,
+    "subtotal_externas": 0,
+    "total": 35187
+   },
+   "pagina_pdf": 222,
+   "porcentaje_de_la_jurisdiccion": 0.055567,
+   "porcentaje_del_total": 0.000174,
+   "gasto_usd_millones": 21.6
+  },
+  {
+   "nombre": "Autoridad Regulatoria Nuclear",
+   "caracter": "OD",
+   "gasto": 30829,
+   "gastos_figurativos": 445,
+   "total_con_figurativos": 31274,
+   "por_finalidad": {
+    "administracion_gubernamental": 0,
+    "servicios_de_defensa_y_seguridad": 0,
+    "servicios_sociales": 0,
+    "servicios_economicos": 30829,
+    "deuda_publica": 0
+   },
+   "economico": {
+    "remuneraciones": 17529,
+    "otros_gastos_de_consumo": 8681,
+    "gastos_de_consumo": 26210,
+    "rentas_de_la_propiedad": 0,
+    "prestaciones_seguridad_social": 0,
+    "otros_gastos_corrientes": 0,
+    "transferencias_corrientes": 3990,
+    "total_corrientes": 30200,
+    "inversion_real_directa": 629,
+    "transferencias_de_capital": 0,
+    "inversion_financiera": 0,
+    "total_capital": 629,
+    "total": 30829
+   },
+   "fuentes": {
+    "tesoro_nacional": 11433,
+    "recursos_propios": 19067,
+    "recursos_con_afectacion_especifica": 0,
+    "transferencias_internas": 0,
+    "credito_interno": 0,
+    "subtotal_internas": 30500,
+    "transferencias_externas": 774,
+    "credito_externo": 0,
+    "subtotal_externas": 774,
+    "total": 31274
+   },
+   "pagina_pdf": 222,
+   "porcentaje_de_la_jurisdiccion": 0.048685,
+   "porcentaje_del_total": 0.000153,
+   "gasto_usd_millones": 18.9
+  },
+  {
+   "nombre": "Secretaría de Comunicación y Medios",
+   "caracter": "AC",
+   "gasto": 24418,
+   "gastos_figurativos": 0,
+   "total_con_figurativos": 24418,
+   "por_finalidad": {
+    "administracion_gubernamental": 0,
+    "servicios_de_defensa_y_seguridad": 0,
+    "servicios_sociales": 0,
+    "servicios_economicos": 24418,
+    "deuda_publica": 0
+   },
+   "economico": {
+    "remuneraciones": 6228,
+    "otros_gastos_de_consumo": 18063,
+    "gastos_de_consumo": 24292,
+    "rentas_de_la_propiedad": 0,
+    "prestaciones_seguridad_social": 0,
+    "otros_gastos_corrientes": 0,
+    "transferencias_corrientes": 0,
+    "total_corrientes": 24292,
+    "inversion_real_directa": 126,
+    "transferencias_de_capital": 0,
+    "inversion_financiera": 0,
+    "total_capital": 126,
+    "total": 24418
+   },
+   "fuentes": {
+    "tesoro_nacional": 24418,
+    "recursos_con_afectacion_especifica": 0,
+    "transferencias_internas": 0,
+    "credito_interno": 0,
+    "subtotal_internas": 24418,
+    "transferencias_externas": 0,
+    "credito_externo": 0,
+    "subtotal_externas": 0,
+    "total": 24418
+   },
+   "pagina_pdf": 208,
+   "porcentaje_de_la_jurisdiccion": 0.038561,
+   "porcentaje_del_total": 0.000121,
+   "gasto_usd_millones": 15.0
+  },
+  {
+   "nombre": "Teatro Nacional Cervantes",
+   "caracter": "OD",
+   "gasto": 18359,
+   "gastos_figurativos": 0,
+   "total_con_figurativos": 18359,
+   "por_finalidad": {
+    "administracion_gubernamental": 0,
+    "servicios_de_defensa_y_seguridad": 0,
+    "servicios_sociales": 18359,
+    "servicios_economicos": 0,
+    "deuda_publica": 0
+   },
+   "economico": {
+    "remuneraciones": 11811,
+    "otros_gastos_de_consumo": 6129,
+    "gastos_de_consumo": 17940,
+    "rentas_de_la_propiedad": 0,
+    "prestaciones_seguridad_social": 0,
+    "otros_gastos_corrientes": 0,
+    "transferencias_corrientes": 0,
+    "total_corrientes": 17940,
+    "inversion_real_directa": 419,
+    "transferencias_de_capital": 0,
+    "inversion_financiera": 0,
+    "total_capital": 419,
+    "total": 18359
+   },
+   "fuentes": {
+    "tesoro_nacional": 15814,
+    "recursos_propios": 2545,
+    "recursos_con_afectacion_especifica": 0,
+    "transferencias_internas": 0,
+    "credito_interno": 0,
+    "subtotal_internas": 18359,
+    "transferencias_externas": 0,
+    "credito_externo": 0,
+    "subtotal_externas": 0,
+    "total": 18359
+   },
+   "pagina_pdf": 222,
+   "porcentaje_de_la_jurisdiccion": 0.028993,
+   "porcentaje_del_total": 9.1e-05,
+   "gasto_usd_millones": 11.3
+  },
+  {
+   "nombre": "Secretaría Legal y Técnica",
+   "caracter": "AC",
+   "gasto": 18040,
+   "gastos_figurativos": 0,
+   "total_con_figurativos": 18040,
+   "por_finalidad": {
+    "administracion_gubernamental": 18040,
+    "servicios_de_defensa_y_seguridad": 0,
+    "servicios_sociales": 0,
+    "servicios_economicos": 0,
+    "deuda_publica": 0
+   },
+   "economico": {
+    "remuneraciones": 16428,
+    "otros_gastos_de_consumo": 1582,
+    "gastos_de_consumo": 18010,
+    "rentas_de_la_propiedad": 0,
+    "prestaciones_seguridad_social": 0,
+    "otros_gastos_corrientes": 0,
+    "transferencias_corrientes": 0,
+    "total_corrientes": 18010,
+    "inversion_real_directa": 30,
+    "transferencias_de_capital": 0,
+    "inversion_financiera": 0,
+    "total_capital": 30,
+    "total": 18040
+   },
+   "fuentes": {
+    "tesoro_nacional": 18040,
+    "recursos_con_afectacion_especifica": 0,
+    "transferencias_internas": 0,
+    "credito_interno": 0,
+    "subtotal_internas": 18040,
+    "transferencias_externas": 0,
+    "credito_externo": 0,
+    "subtotal_externas": 0,
+    "total": 18040
+   },
+   "pagina_pdf": 208,
+   "porcentaje_de_la_jurisdiccion": 0.028489,
+   "porcentaje_del_total": 8.9e-05,
+   "gasto_usd_millones": 11.1
+  },
+  {
+   "nombre": "Instituto Nacional del Teatro",
+   "caracter": "OD",
+   "gasto": 9249,
+   "gastos_figurativos": 0,
+   "total_con_figurativos": 9249,
+   "por_finalidad": {
+    "administracion_gubernamental": 0,
+    "servicios_de_defensa_y_seguridad": 0,
+    "servicios_sociales": 9249,
+    "servicios_economicos": 0,
+    "deuda_publica": 0
+   },
+   "economico": {
+    "remuneraciones": 5023,
+    "otros_gastos_de_consumo": 1346,
+    "gastos_de_consumo": 6369,
+    "rentas_de_la_propiedad": 0,
+    "prestaciones_seguridad_social": 0,
+    "otros_gastos_corrientes": 0,
+    "transferencias_corrientes": 2746,
+    "total_corrientes": 9115,
+    "inversion_real_directa": 134,
+    "transferencias_de_capital": 0,
+    "inversion_financiera": 0,
+    "total_capital": 134,
+    "total": 9249
+   },
+   "fuentes": {
+    "tesoro_nacional": 0,
+    "recursos_propios": 9249,
+    "recursos_con_afectacion_especifica": 0,
+    "transferencias_internas": 0,
+    "credito_interno": 0,
+    "subtotal_internas": 9249,
+    "transferencias_externas": 0,
+    "credito_externo": 0,
+    "subtotal_externas": 0,
+    "total": 9249
+   },
+   "pagina_pdf": 222,
+   "porcentaje_de_la_jurisdiccion": 0.014606,
+   "porcentaje_del_total": 4.6e-05,
+   "gasto_usd_millones": 5.7
+  },
+  {
+   "nombre": "Fondo Nacional de las Artes",
+   "caracter": "OD",
+   "gasto": 6213,
+   "gastos_figurativos": 0,
+   "total_con_figurativos": 6213,
+   "por_finalidad": {
+    "administracion_gubernamental": 0,
+    "servicios_de_defensa_y_seguridad": 0,
+    "servicios_sociales": 6213,
+    "servicios_economicos": 0,
+    "deuda_publica": 0
+   },
+   "economico": {
+    "remuneraciones": 2403,
+    "otros_gastos_de_consumo": 1186,
+    "gastos_de_consumo": 3589,
+    "rentas_de_la_propiedad": 0,
+    "prestaciones_seguridad_social": 0,
+    "otros_gastos_corrientes": 5,
+    "transferencias_corrientes": 677,
+    "total_corrientes": 4271,
+    "inversion_real_directa": 127,
+    "transferencias_de_capital": 10,
+    "inversion_financiera": 1805,
+    "total_capital": 1942,
+    "total": 6213
+   },
+   "fuentes": {
+    "tesoro_nacional": 0,
+    "recursos_propios": 6213,
+    "recursos_con_afectacion_especifica": 0,
+    "transferencias_internas": 0,
+    "credito_interno": 0,
+    "subtotal_internas": 6213,
+    "transferencias_externas": 0,
+    "credito_externo": 0,
+    "subtotal_externas": 0,
+    "total": 6213
+   },
+   "pagina_pdf": 222,
+   "porcentaje_de_la_jurisdiccion": 0.009812,
+   "porcentaje_del_total": 3.1e-05,
+   "gasto_usd_millones": 3.8
+  }
+ ],
+ "verificacion": {
+  "suma_unidades": 633232,
+  "diferencia": 0,
+  "cuadra": true,
+  "economico_total": 633232,
+  "fuentes_total": 633232,
+  "nota": "Montos en millones de pesos como los trae el proyecto; diferencias de 1 o 2 millones son redondeo de las planillas."
+ },
+ "fuente": {
+  "documento": "proyecto_de_ley_de_presupuesto_2027.pdf (Drive de Luis, carpeta Argentina)",
+  "planillas": "Capítulo I, Planillas 3, 4, 5 y 6 anexas al art. 1 (pp. 166-169 del PDF); unidades: Título II, Planilla 1 (pp. 208-209 del PDF); económico Planilla 2 (pp. 210-211); fuente Planilla 3 (pp. 212-213); Título III, Planilla 1A (pp. 222-224 del PDF); económico 2A (pp. 225-227); fuente 3A (pp. 228-230)"
+ }
+}

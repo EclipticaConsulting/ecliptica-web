@@ -1,0 +1,16 @@
+orden,id,jurisdiccion,grupo,total_millones_pesos,total_millones_usd,porcentaje_del_total,administracion_central,organismos_descentralizados,instituciones_seguridad_social,n_unidades,cuadra
+1,poder-legislativo-nacional,Poder Legislativo Nacional,poderes,1127046,691.4,0.005577,995184,131862,0,2,True
+2,poder-judicial-de-la-nacion,Poder Judicial de la Nación,poderes,3017277,1851.1,0.01493,3017277,0,0,1,True
+3,ministerio-publico,Ministerio Público,poderes,1400742,859.4,0.006931,1400742,0,0,1,True
+4,presidencia-de-la-nacion,Presidencia de la Nación,ejecutivo,633232,388.5,0.003133,533395,99837,0,10,True
+5,jefatura-de-gabinete-de-ministros,Jefatura de Gabinete de Ministros,ejecutivo,2873383,1762.8,0.014218,1309212,1564171,0,14,True
+6,ministerio-de-relaciones-exteriores-comercio-internacional-y-culto,"Ministerio de Relaciones Exteriores, Comercio Internacional y Culto",ejecutivo,901782,553.2,0.004462,901782,0,0,1,True
+7,ministerio-de-justicia,Ministerio de Justicia,ejecutivo,380938,233.7,0.001885,355511,25427,0,4,True
+8,ministerio-de-seguridad-nacional,Ministerio de Seguridad Nacional,ejecutivo,10104496,6199.1,0.049997,5926466,235526,3942504,8,True
+9,ministerio-de-defensa,Ministerio de Defensa,ejecutivo,8066429,4948.7,0.039913,5192416,48363,2825650,8,True
+10,ministerio-de-economia,Ministerio de Economía,ejecutivo,9539187,5852.3,0.0472,7098776,2440411,0,25,True
+11,ministerio-de-salud,Ministerio de Salud,ejecutivo,10726832,6580.9,0.053076,9877493,849339,0,6,True
+12,ministerio-de-capital-humano,Ministerio de Capital Humano,ejecutivo,119870970,73540.5,0.593123,13796971,103669,105970330,10,True
+13,ministerio-de-desregulacion-y-transformacion-del-estado,Ministerio de Desregulación y Transformación del Estado,ejecutivo,39753,24.4,0.000197,39753,0,0,1,True
+14,servicio-de-la-deuda-publica,Servicio de la Deuda Pública,obligaciones,18606417,11415.0,0.092065,18606417,0,0,1,True
+15,obligaciones-a-cargo-del-tesoro,Obligaciones a Cargo del Tesoro,obligaciones,14812948,9087.7,0.073295,14812948,0,0,1,True

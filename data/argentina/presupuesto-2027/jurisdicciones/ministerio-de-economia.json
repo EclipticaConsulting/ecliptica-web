@@ -1,0 +1,1271 @@
+{
+ "orden": 10,
+ "id": "ministerio-de-economia",
+ "nombre": "Ministerio de Economía",
+ "grupo": "ejecutivo",
+ "total": 9539187,
+ "total_usd_millones": 5852.3,
+ "porcentaje_del_total": 0.0472,
+ "por_caracter_institucional": {
+  "administracion_central": 7098776,
+  "organismos_descentralizados": 2440411,
+  "instituciones_seguridad_social": 0
+ },
+ "economico": {
+  "remuneraciones": 1729809,
+  "otros_gastos_de_consumo": 594019,
+  "gastos_de_consumo": 2323828,
+  "rentas_de_la_propiedad": 14440,
+  "prestaciones_seguridad_social": 0,
+  "otros_gastos_corrientes": 762,
+  "transferencias_corrientes": 5647854,
+  "total_corrientes": 7986883,
+  "inversion_real_directa": 1192323,
+  "transferencias_de_capital": 359981,
+  "inversion_financiera": 0,
+  "total_capital": 1552304,
+  "total": 9539187
+ },
+ "fuentes_de_financiamiento": {
+  "tesoro_nacional": 7216041,
+  "recursos_propios": 913604,
+  "recursos_con_afectacion_especifica": 323586,
+  "transferencias_internas": 504327,
+  "credito_interno": 0,
+  "subtotal_internas": 8957558,
+  "transferencias_externas": 8633,
+  "credito_externo": 572997,
+  "subtotal_externas": 581629,
+  "total": 9539187
+ },
+ "finalidad_funcion": {
+  "ADMINISTRACIÓN GUBERNAMENTAL": {
+   "monto": 922247,
+   "nivel": "finalidad"
+  },
+  "Dirección Superior Ejecutiva": {
+   "monto": 212341,
+   "nivel": "funcion"
+  },
+  "Relaciones Interiores": {
+   "monto": 493191,
+   "nivel": "funcion"
+  },
+  "Administración Fiscal": {
+   "monto": 157658,
+   "nivel": "funcion"
+  },
+  "Información y Estadística Básicas": {
+   "monto": 59057,
+   "nivel": "funcion"
+  },
+  "SERVICIOS DE DEFENSA Y SEGURIDAD": {
+   "monto": 45783,
+   "nivel": "finalidad"
+  },
+  "Sistema Penal": {
+   "monto": 45783,
+   "nivel": "funcion"
+  },
+  "SERVICIOS SOCIALES": {
+   "monto": 932502,
+   "nivel": "finalidad"
+  },
+  "Salud": {
+   "monto": 4200,
+   "nivel": "funcion"
+  },
+  "Educación y Cultura": {
+   "monto": 5500,
+   "nivel": "funcion"
+  },
+  "Ciencia, Tecnología E Innovación": {
+   "monto": 728681,
+   "nivel": "funcion"
+  },
+  "Vivienda y Urbanismo": {
+   "monto": 22983,
+   "nivel": "funcion"
+  },
+  "Agua Potable y Alcantarillado": {
+   "monto": 171138,
+   "nivel": "funcion"
+  },
+  "SERVICIOS ECONOMICOS": {
+   "monto": 7635898,
+   "nivel": "finalidad"
+  },
+  "Energía, Combustibles y Minería": {
+   "monto": 4630424,
+   "nivel": "funcion"
+  },
+  "Transporte": {
+   "monto": 2244498,
+   "nivel": "funcion"
+  },
+  "Ecología y Desarrollo Sostenible": {
+   "monto": 8601,
+   "nivel": "funcion"
+  },
+  "Agricultura, Ganadería y Pesca": {
+   "monto": 472394,
+   "nivel": "funcion"
+  },
+  "Industria": {
+   "monto": 129873,
+   "nivel": "funcion"
+  },
+  "Comercio, Turismo y Otros Servicios": {
+   "monto": 70842,
+   "nivel": "funcion"
+  },
+  "Seguros y Finanzas": {
+   "monto": 79266,
+   "nivel": "funcion"
+  },
+  "DEUDA PUBLICA": {
+   "monto": 2758,
+   "nivel": "finalidad"
+  },
+  "Servicio de la Deuda Pública (Intereses y": {
+   "monto": 2758,
+   "nivel": "funcion"
+  }
+ },
+ "unidades": [
+  {
+   "nombre": "Economía y Energía",
+   "caracter": "AC",
+   "gasto": 5278147,
+   "gastos_figurativos": 339198,
+   "total_con_figurativos": 5617345,
+   "por_finalidad": {
+    "administracion_gubernamental": 847493,
+    "servicios_de_defensa_y_seguridad": 0,
+    "servicios_sociales": 0,
+    "servicios_economicos": 4430654,
+    "deuda_publica": 0
+   },
+   "economico": {
+    "remuneraciones": 172742,
+    "otros_gastos_de_consumo": 185001,
+    "gastos_de_consumo": 357742,
+    "rentas_de_la_propiedad": 4855,
+    "prestaciones_seguridad_social": 0,
+    "otros_gastos_corrientes": 0,
+    "transferencias_corrientes": 4791274,
+    "total_corrientes": 5153872,
+    "inversion_real_directa": 40899,
+    "transferencias_de_capital": 83376,
+    "inversion_financiera": 0,
+    "total_capital": 124274,
+    "total": 5278146
+   },
+   "fuentes": {
+    "tesoro_nacional": 5226135,
+    "recursos_con_afectacion_especifica": 276993,
+    "transferencias_internas": 0,
+    "credito_interno": 0,
+    "subtotal_internas": 5503128,
+    "transferencias_externas": 0,
+    "credito_externo": 114217,
+    "subtotal_externas": 114217,
+    "total": 5617345
+   },
+   "pagina_pdf": 209,
+   "porcentaje_de_la_jurisdiccion": 0.553312,
+   "porcentaje_del_total": 0.026116,
+   "gasto_usd_millones": 3238.1
+  },
+  {
+   "nombre": "Infraestructura",
+   "caracter": "AC",
+   "gasto": 1533550,
+   "gastos_figurativos": 416524,
+   "total_con_figurativos": 1950074,
+   "por_finalidad": {
+    "administracion_gubernamental": 48829,
+    "servicios_de_defensa_y_seguridad": 45783,
+    "servicios_sociales": 213208,
+    "servicios_economicos": 1225731,
+    "deuda_publica": 0
+   },
+   "economico": {
+    "remuneraciones": 76073,
+    "otros_gastos_de_consumo": 23457,
+    "gastos_de_consumo": 99529,
+    "rentas_de_la_propiedad": 2510,
+    "prestaciones_seguridad_social": 0,
+    "otros_gastos_corrientes": 0,
+    "transferencias_corrientes": 766841,
+    "total_corrientes": 868880,
+    "inversion_real_directa": 419933,
+    "transferencias_de_capital": 244738,
+    "inversion_financiera": 0,
+    "total_capital": 664670,
+    "total": 1533551
+   },
+   "fuentes": {
+    "tesoro_nacional": 1557994,
+    "recursos_con_afectacion_especifica": 0,
+    "transferencias_internas": 0,
+    "credito_interno": 0,
+    "subtotal_internas": 1557994,
+    "transferencias_externas": 8633,
+    "credito_externo": 383448,
+    "subtotal_externas": 392080,
+    "total": 1950074
+   },
+   "pagina_pdf": 209,
+   "porcentaje_de_la_jurisdiccion": 0.160763,
+   "porcentaje_del_total": 0.007588,
+   "gasto_usd_millones": 940.8
+  },
+  {
+   "nombre": "Dirección Nacional de Vialidad",
+   "caracter": "OD",
+   "gasto": 886745,
+   "gastos_figurativos": 0,
+   "total_con_figurativos": 886745,
+   "por_finalidad": {
+    "administracion_gubernamental": 0,
+    "servicios_de_defensa_y_seguridad": 0,
+    "servicios_sociales": 0,
+    "servicios_economicos": 886745,
+    "deuda_publica": 0
+   },
+   "economico": {
+    "remuneraciones": 226330,
+    "otros_gastos_de_consumo": 26245,
+    "gastos_de_consumo": 252575,
+    "rentas_de_la_propiedad": 0,
+    "prestaciones_seguridad_social": 0,
+    "otros_gastos_corrientes": 18,
+    "transferencias_corrientes": 300,
+    "total_corrientes": 252892,
+    "inversion_real_directa": 602270,
+    "transferencias_de_capital": 31583,
+    "inversion_financiera": 0,
+    "total_capital": 633853,
+    "total": 886745
+   },
+   "fuentes": {
+    "tesoro_nacional": 323989,
+    "recursos_propios": 5049,
+    "recursos_con_afectacion_especifica": 0,
+    "transferencias_internas": 503882,
+    "credito_interno": 0,
+    "subtotal_internas": 832920,
+    "transferencias_externas": 0,
+    "credito_externo": 53825,
+    "subtotal_externas": 53825,
+    "total": 886745
+   },
+   "pagina_pdf": 223,
+   "porcentaje_de_la_jurisdiccion": 0.092958,
+   "porcentaje_del_total": 0.004388,
+   "gasto_usd_millones": 544.0
+  },
+  {
+   "nombre": "Instituto Nacional de Tecnología Agropecuaria",
+   "caracter": "OD",
+   "gasto": 315538,
+   "gastos_figurativos": 0,
+   "total_con_figurativos": 315538,
+   "por_finalidad": {
+    "administracion_gubernamental": 0,
+    "servicios_de_defensa_y_seguridad": 0,
+    "servicios_sociales": 315538,
+    "servicios_economicos": 0,
+    "deuda_publica": 0
+   },
+   "economico": {
+    "remuneraciones": 274142,
+    "otros_gastos_de_consumo": 28045,
+    "gastos_de_consumo": 302186,
+    "rentas_de_la_propiedad": 1960,
+    "prestaciones_seguridad_social": 0,
+    "otros_gastos_corrientes": 39,
+    "transferencias_corrientes": 7166,
+    "total_corrientes": 311352,
+    "inversion_real_directa": 4186,
+    "transferencias_de_capital": 0,
+    "inversion_financiera": 0,
+    "total_capital": 4186,
+    "total": 315538
+   },
+   "fuentes": {
+    "tesoro_nacional": 0,
+    "recursos_propios": 315538,
+    "recursos_con_afectacion_especifica": 0,
+    "transferencias_internas": 0,
+    "credito_interno": 0,
+    "subtotal_internas": 315538,
+    "transferencias_externas": 0,
+    "credito_externo": 0,
+    "subtotal_externas": 0,
+    "total": 315538
+   },
+   "pagina_pdf": 223,
+   "porcentaje_de_la_jurisdiccion": 0.033078,
+   "porcentaje_del_total": 0.001561,
+   "gasto_usd_millones": 193.6
+  },
+  {
+   "nombre": "Comisión Nacional de Energía Atómica (CNEA)",
+   "caracter": "OD",
+   "gasto": 298526,
+   "gastos_figurativos": 0,
+   "total_con_figurativos": 298526,
+   "por_finalidad": {
+    "administracion_gubernamental": 0,
+    "servicios_de_defensa_y_seguridad": 0,
+    "servicios_sociales": 298526,
+    "servicios_economicos": 0,
+    "deuda_publica": 0
+   },
+   "economico": {
+    "remuneraciones": 129451,
+    "otros_gastos_de_consumo": 71331,
+    "gastos_de_consumo": 200783,
+    "rentas_de_la_propiedad": 0,
+    "prestaciones_seguridad_social": 0,
+    "otros_gastos_corrientes": 179,
+    "transferencias_corrientes": 3805,
+    "total_corrientes": 204767,
+    "inversion_real_directa": 93475,
+    "transferencias_de_capital": 284,
+    "inversion_financiera": 0,
+    "total_capital": 93759,
+    "total": 298526
+   },
+   "fuentes": {
+    "tesoro_nacional": 293875,
+    "recursos_propios": 4206,
+    "recursos_con_afectacion_especifica": 0,
+    "transferencias_internas": 445,
+    "credito_interno": 0,
+    "subtotal_internas": 298526,
+    "transferencias_externas": 0,
+    "credito_externo": 0,
+    "subtotal_externas": 0,
+    "total": 298526
+   },
+   "pagina_pdf": 223,
+   "porcentaje_de_la_jurisdiccion": 0.031295,
+   "porcentaje_del_total": 0.001477,
+   "gasto_usd_millones": 183.1
+  },
+  {
+   "nombre": "Servicio Nacional de Sanidad y Calidad Agroalimentaria",
+   "caracter": "OD",
+   "gasto": 288666,
+   "gastos_figurativos": 0,
+   "total_con_figurativos": 288666,
+   "por_finalidad": {
+    "administracion_gubernamental": 0,
+    "servicios_de_defensa_y_seguridad": 0,
+    "servicios_sociales": 0,
+    "servicios_economicos": 286053,
+    "deuda_publica": 2613
+   },
+   "economico": {
+    "remuneraciones": 215784,
+    "otros_gastos_de_consumo": 67797,
+    "gastos_de_consumo": 283581,
+    "rentas_de_la_propiedad": 2613,
+    "prestaciones_seguridad_social": 0,
+    "otros_gastos_corrientes": 483,
+    "transferencias_corrientes": 1,
+    "total_corrientes": 286677,
+    "inversion_real_directa": 1988,
+    "transferencias_de_capital": 0,
+    "inversion_financiera": 0,
+    "total_capital": 1988,
+    "total": 288666
+   },
+   "fuentes": {
+    "tesoro_nacional": 83942,
+    "recursos_propios": 204724,
+    "recursos_con_afectacion_especifica": 0,
+    "transferencias_internas": 0,
+    "credito_interno": 0,
+    "subtotal_internas": 288666,
+    "transferencias_externas": 0,
+    "credito_externo": 0,
+    "subtotal_externas": 0,
+    "total": 288666
+   },
+   "pagina_pdf": 223,
+   "porcentaje_de_la_jurisdiccion": 0.030261,
+   "porcentaje_del_total": 0.001428,
+   "gasto_usd_millones": 177.1
+  },
+  {
+   "nombre": "Producción",
+   "caracter": "AC",
+   "gasto": 287080,
+   "gastos_figurativos": 218132,
+   "total_con_figurativos": 505212,
+   "por_finalidad": {
+    "administracion_gubernamental": 0,
+    "servicios_de_defensa_y_seguridad": 0,
+    "servicios_sociales": 0,
+    "servicios_economicos": 287079,
+    "deuda_publica": 0
+   },
+   "economico": {
+    "remuneraciones": 137029,
+    "otros_gastos_de_consumo": 84291,
+    "gastos_de_consumo": 221321,
+    "rentas_de_la_propiedad": 113,
+    "prestaciones_seguridad_social": 0,
+    "otros_gastos_corrientes": 27,
+    "transferencias_corrientes": 63524,
+    "total_corrientes": 284985,
+    "inversion_real_directa": 2094,
+    "transferencias_de_capital": 0,
+    "inversion_financiera": 0,
+    "total_capital": 2094,
+    "total": 287079
+   },
+   "fuentes": {
+    "tesoro_nacional": 431912,
+    "recursos_con_afectacion_especifica": 51793,
+    "transferencias_internas": 0,
+    "credito_interno": 0,
+    "subtotal_internas": 483705,
+    "transferencias_externas": 0,
+    "credito_externo": 21507,
+    "subtotal_externas": 21507,
+    "total": 505212
+   },
+   "pagina_pdf": 209,
+   "porcentaje_de_la_jurisdiccion": 0.030095,
+   "porcentaje_del_total": 0.00142,
+   "gasto_usd_millones": 176.1
+  },
+  {
+   "nombre": "Ente Nacional Regulador del Gas y la Electricidad",
+   "caracter": "OD",
+   "gasto": 113670,
+   "gastos_figurativos": 0,
+   "total_con_figurativos": 113670,
+   "por_finalidad": {
+    "administracion_gubernamental": 0,
+    "servicios_de_defensa_y_seguridad": 0,
+    "servicios_sociales": 0,
+    "servicios_economicos": 113670,
+    "deuda_publica": 0
+   },
+   "economico": {
+    "remuneraciones": 96524,
+    "otros_gastos_de_consumo": 11226,
+    "gastos_de_consumo": 107750,
+    "rentas_de_la_propiedad": 0,
+    "prestaciones_seguridad_social": 0,
+    "otros_gastos_corrientes": 0,
+    "transferencias_corrientes": 348,
+    "total_corrientes": 108098,
+    "inversion_real_directa": 5572,
+    "transferencias_de_capital": 0,
+    "inversion_financiera": 0,
+    "total_capital": 5572,
+    "total": 113670
+   },
+   "fuentes": {
+    "tesoro_nacional": 1403,
+    "recursos_propios": 107532,
+    "recursos_con_afectacion_especifica": 0,
+    "transferencias_internas": 0,
+    "credito_interno": 0,
+    "subtotal_internas": 108935,
+    "transferencias_externas": 0,
+    "credito_externo": 4735,
+    "subtotal_externas": 4735,
+    "total": 113670
+   },
+   "pagina_pdf": 223,
+   "porcentaje_de_la_jurisdiccion": 0.011916,
+   "porcentaje_del_total": 0.000562,
+   "gasto_usd_millones": 69.7
+  },
+  {
+   "nombre": "Administración Nacional de Aviación Civil",
+   "caracter": "OD",
+   "gasto": 87894,
+   "gastos_figurativos": 0,
+   "total_con_figurativos": 87894,
+   "por_finalidad": {
+    "administracion_gubernamental": 0,
+    "servicios_de_defensa_y_seguridad": 0,
+    "servicios_sociales": 0,
+    "servicios_economicos": 87894,
+    "deuda_publica": 0
+   },
+   "economico": {
+    "remuneraciones": 66128,
+    "otros_gastos_de_consumo": 14502,
+    "gastos_de_consumo": 80630,
+    "rentas_de_la_propiedad": 0,
+    "prestaciones_seguridad_social": 0,
+    "otros_gastos_corrientes": 0,
+    "transferencias_corrientes": 594,
+    "total_corrientes": 81224,
+    "inversion_real_directa": 6670,
+    "transferencias_de_capital": 0,
+    "inversion_financiera": 0,
+    "total_capital": 6670,
+    "total": 87894
+   },
+   "fuentes": {
+    "tesoro_nacional": 0,
+    "recursos_propios": 87894,
+    "recursos_con_afectacion_especifica": 0,
+    "transferencias_internas": 0,
+    "credito_interno": 0,
+    "subtotal_internas": 87894,
+    "transferencias_externas": 0,
+    "credito_externo": 0,
+    "subtotal_externas": 0,
+    "total": 87894
+   },
+   "pagina_pdf": 223,
+   "porcentaje_de_la_jurisdiccion": 0.009214,
+   "porcentaje_del_total": 0.000435,
+   "gasto_usd_millones": 53.9
+  },
+  {
+   "nombre": "Instituto Nacional de Tecnología Industrial",
+   "caracter": "OD",
+   "gasto": 86358,
+   "gastos_figurativos": 0,
+   "total_con_figurativos": 86358,
+   "por_finalidad": {
+    "administracion_gubernamental": 0,
+    "servicios_de_defensa_y_seguridad": 0,
+    "servicios_sociales": 86358,
+    "servicios_economicos": 0,
+    "deuda_publica": 0
+   },
+   "economico": {
+    "remuneraciones": 71533,
+    "otros_gastos_de_consumo": 1346,
+    "gastos_de_consumo": 72879,
+    "rentas_de_la_propiedad": 0,
+    "prestaciones_seguridad_social": 0,
+    "otros_gastos_corrientes": 0,
+    "transferencias_corrientes": 13479,
+    "total_corrientes": 86358,
+    "inversion_real_directa": 0,
+    "transferencias_de_capital": 0,
+    "inversion_financiera": 0,
+    "total_capital": 0,
+    "total": 86358
+   },
+   "fuentes": {
+    "tesoro_nacional": 86358,
+    "recursos_propios": 0,
+    "recursos_con_afectacion_especifica": 0,
+    "transferencias_internas": 0,
+    "credito_interno": 0,
+    "subtotal_internas": 86358,
+    "transferencias_externas": 0,
+    "credito_externo": 0,
+    "subtotal_externas": 0,
+    "total": 86358
+   },
+   "pagina_pdf": 223,
+   "porcentaje_de_la_jurisdiccion": 0.009053,
+   "porcentaje_del_total": 0.000427,
+   "gasto_usd_millones": 53.0
+  },
+  {
+   "nombre": "Comisión Nacional de Regulación del Transporte",
+   "caracter": "OD",
+   "gasto": 59470,
+   "gastos_figurativos": 0,
+   "total_con_figurativos": 59470,
+   "por_finalidad": {
+    "administracion_gubernamental": 0,
+    "servicios_de_defensa_y_seguridad": 0,
+    "servicios_sociales": 0,
+    "servicios_economicos": 59470,
+    "deuda_publica": 0
+   },
+   "economico": {
+    "remuneraciones": 48725,
+    "otros_gastos_de_consumo": 9157,
+    "gastos_de_consumo": 57882,
+    "rentas_de_la_propiedad": 296,
+    "prestaciones_seguridad_social": 0,
+    "otros_gastos_corrientes": 0,
+    "transferencias_corrientes": 0,
+    "total_corrientes": 58178,
+    "inversion_real_directa": 1292,
+    "transferencias_de_capital": 0,
+    "inversion_financiera": 0,
+    "total_capital": 1292,
+    "total": 59470
+   },
+   "fuentes": {
+    "tesoro_nacional": 40007,
+    "recursos_propios": 19463,
+    "recursos_con_afectacion_especifica": 0,
+    "transferencias_internas": 0,
+    "credito_interno": 0,
+    "subtotal_internas": 59470,
+    "transferencias_externas": 0,
+    "credito_externo": 0,
+    "subtotal_externas": 0,
+    "total": 59470
+   },
+   "pagina_pdf": 223,
+   "porcentaje_de_la_jurisdiccion": 0.006234,
+   "porcentaje_del_total": 0.000294,
+   "gasto_usd_millones": 36.5
+  },
+  {
+   "nombre": "Superintendencia de Seguros de la Nación",
+   "caracter": "OD",
+   "gasto": 46117,
+   "gastos_figurativos": 0,
+   "total_con_figurativos": 46117,
+   "por_finalidad": {
+    "administracion_gubernamental": 0,
+    "servicios_de_defensa_y_seguridad": 0,
+    "servicios_sociales": 0,
+    "servicios_economicos": 46117,
+    "deuda_publica": 0
+   },
+   "economico": {
+    "remuneraciones": 41249,
+    "otros_gastos_de_consumo": 2631,
+    "gastos_de_consumo": 43879,
+    "rentas_de_la_propiedad": 1137,
+    "prestaciones_seguridad_social": 0,
+    "otros_gastos_corrientes": 0,
+    "transferencias_corrientes": 130,
+    "total_corrientes": 45147,
+    "inversion_real_directa": 970,
+    "transferencias_de_capital": 0,
+    "inversion_financiera": 0,
+    "total_capital": 970,
+    "total": 46117
+   },
+   "fuentes": {
+    "tesoro_nacional": 0,
+    "recursos_propios": 46117,
+    "recursos_con_afectacion_especifica": 0,
+    "transferencias_internas": 0,
+    "credito_interno": 0,
+    "subtotal_internas": 46117,
+    "transferencias_externas": 0,
+    "credito_externo": 0,
+    "subtotal_externas": 0,
+    "total": 46117
+   },
+   "pagina_pdf": 223,
+   "porcentaje_de_la_jurisdiccion": 0.004834,
+   "porcentaje_del_total": 0.000228,
+   "gasto_usd_millones": 28.3
+  },
+  {
+   "nombre": "Comisión Nacional de Valores",
+   "caracter": "OD",
+   "gasto": 33149,
+   "gastos_figurativos": 0,
+   "total_con_figurativos": 33149,
+   "por_finalidad": {
+    "administracion_gubernamental": 0,
+    "servicios_de_defensa_y_seguridad": 0,
+    "servicios_sociales": 0,
+    "servicios_economicos": 33149,
+    "deuda_publica": 0
+   },
+   "economico": {
+    "remuneraciones": 20337,
+    "otros_gastos_de_consumo": 9260,
+    "gastos_de_consumo": 29597,
+    "rentas_de_la_propiedad": 400,
+    "prestaciones_seguridad_social": 0,
+    "otros_gastos_corrientes": 0,
+    "transferencias_corrientes": 56,
+    "total_corrientes": 30053,
+    "inversion_real_directa": 3096,
+    "transferencias_de_capital": 0,
+    "inversion_financiera": 0,
+    "total_capital": 3096,
+    "total": 33149
+   },
+   "fuentes": {
+    "tesoro_nacional": 0,
+    "recursos_propios": 33149,
+    "recursos_con_afectacion_especifica": 0,
+    "transferencias_internas": 0,
+    "credito_interno": 0,
+    "subtotal_internas": 33149,
+    "transferencias_externas": 0,
+    "credito_externo": 0,
+    "subtotal_externas": 0,
+    "total": 33149
+   },
+   "pagina_pdf": 223,
+   "porcentaje_de_la_jurisdiccion": 0.003475,
+   "porcentaje_del_total": 0.000164,
+   "gasto_usd_millones": 20.3
+  },
+  {
+   "nombre": "Instituto Nacional de Investigación y Desarrollo Pesquero",
+   "caracter": "OD",
+   "gasto": 29226,
+   "gastos_figurativos": 0,
+   "total_con_figurativos": 29226,
+   "por_finalidad": {
+    "administracion_gubernamental": 0,
+    "servicios_de_defensa_y_seguridad": 0,
+    "servicios_sociales": 0,
+    "servicios_economicos": 29226,
+    "deuda_publica": 0
+   },
+   "economico": {
+    "remuneraciones": 18635,
+    "otros_gastos_de_consumo": 10269,
+    "gastos_de_consumo": 28904,
+    "rentas_de_la_propiedad": 0,
+    "prestaciones_seguridad_social": 0,
+    "otros_gastos_corrientes": 0,
+    "transferencias_corrientes": 8,
+    "total_corrientes": 28912,
+    "inversion_real_directa": 314,
+    "transferencias_de_capital": 0,
+    "inversion_financiera": 0,
+    "total_capital": 314,
+    "total": 29226
+   },
+   "fuentes": {
+    "tesoro_nacional": 24024,
+    "recursos_propios": 2,
+    "recursos_con_afectacion_especifica": 5200,
+    "transferencias_internas": 0,
+    "credito_interno": 0,
+    "subtotal_internas": 29226,
+    "transferencias_externas": 0,
+    "credito_externo": 0,
+    "subtotal_externas": 0,
+    "total": 29226
+   },
+   "pagina_pdf": 223,
+   "porcentaje_de_la_jurisdiccion": 0.003064,
+   "porcentaje_del_total": 0.000145,
+   "gasto_usd_millones": 17.9
+  },
+  {
+   "nombre": "Agencia Nacional de Seguridad Vial",
+   "caracter": "OD",
+   "gasto": 29025,
+   "gastos_figurativos": 0,
+   "total_con_figurativos": 29025,
+   "por_finalidad": {
+    "administracion_gubernamental": 0,
+    "servicios_de_defensa_y_seguridad": 0,
+    "servicios_sociales": 0,
+    "servicios_economicos": 29025,
+    "deuda_publica": 0
+   },
+   "economico": {
+    "remuneraciones": 21803,
+    "otros_gastos_de_consumo": 4162,
+    "gastos_de_consumo": 25965,
+    "rentas_de_la_propiedad": 45,
+    "prestaciones_seguridad_social": 0,
+    "otros_gastos_corrientes": 0,
+    "transferencias_corrientes": 0,
+    "total_corrientes": 26010,
+    "inversion_real_directa": 3015,
+    "transferencias_de_capital": 0,
+    "inversion_financiera": 0,
+    "total_capital": 3015,
+    "total": 29025
+   },
+   "fuentes": {
+    "tesoro_nacional": 0,
+    "recursos_propios": 29025,
+    "recursos_con_afectacion_especifica": 0,
+    "transferencias_internas": 0,
+    "credito_interno": 0,
+    "subtotal_internas": 29025,
+    "transferencias_externas": 0,
+    "credito_externo": 0,
+    "subtotal_externas": 0,
+    "total": 29025
+   },
+   "pagina_pdf": 223,
+   "porcentaje_de_la_jurisdiccion": 0.003043,
+   "porcentaje_del_total": 0.000144,
+   "gasto_usd_millones": 17.8
+  },
+  {
+   "nombre": "Instituto Nacional de Semillas",
+   "caracter": "OD",
+   "gasto": 27250,
+   "gastos_figurativos": 0,
+   "total_con_figurativos": 27250,
+   "por_finalidad": {
+    "administracion_gubernamental": 0,
+    "servicios_de_defensa_y_seguridad": 0,
+    "servicios_sociales": 0,
+    "servicios_economicos": 27250,
+    "deuda_publica": 0
+   },
+   "economico": {
+    "remuneraciones": 9468,
+    "otros_gastos_de_consumo": 17238,
+    "gastos_de_consumo": 26706,
+    "rentas_de_la_propiedad": 0,
+    "prestaciones_seguridad_social": 0,
+    "otros_gastos_corrientes": 0,
+    "transferencias_corrientes": 94,
+    "total_corrientes": 26800,
+    "inversion_real_directa": 450,
+    "transferencias_de_capital": 0,
+    "inversion_financiera": 0,
+    "total_capital": 450,
+    "total": 27250
+   },
+   "fuentes": {
+    "tesoro_nacional": 0,
+    "recursos_propios": 27250,
+    "recursos_con_afectacion_especifica": 0,
+    "transferencias_internas": 0,
+    "credito_interno": 0,
+    "subtotal_internas": 27250,
+    "transferencias_externas": 0,
+    "credito_externo": 0,
+    "subtotal_externas": 0,
+    "total": 27250
+   },
+   "pagina_pdf": 223,
+   "porcentaje_de_la_jurisdiccion": 0.002857,
+   "porcentaje_del_total": 0.000135,
+   "gasto_usd_millones": 16.7
+  },
+  {
+   "nombre": "Instituto Nacional de la Propiedad Industrial",
+   "caracter": "OD",
+   "gasto": 23252,
+   "gastos_figurativos": 0,
+   "total_con_figurativos": 23252,
+   "por_finalidad": {
+    "administracion_gubernamental": 0,
+    "servicios_de_defensa_y_seguridad": 0,
+    "servicios_sociales": 0,
+    "servicios_economicos": 23252,
+    "deuda_publica": 0
+   },
+   "economico": {
+    "remuneraciones": 15429,
+    "otros_gastos_de_consumo": 7229,
+    "gastos_de_consumo": 22658,
+    "rentas_de_la_propiedad": 57,
+    "prestaciones_seguridad_social": 0,
+    "otros_gastos_corrientes": 3,
+    "transferencias_corrientes": 206,
+    "total_corrientes": 22925,
+    "inversion_real_directa": 327,
+    "transferencias_de_capital": 0,
+    "inversion_financiera": 0,
+    "total_capital": 327,
+    "total": 23252
+   },
+   "fuentes": {
+    "tesoro_nacional": 0,
+    "recursos_propios": 23252,
+    "recursos_con_afectacion_especifica": 0,
+    "transferencias_internas": 0,
+    "credito_interno": 0,
+    "subtotal_internas": 23252,
+    "transferencias_externas": 0,
+    "credito_externo": 0,
+    "subtotal_externas": 0,
+    "total": 23252
+   },
+   "pagina_pdf": 223,
+   "porcentaje_de_la_jurisdiccion": 0.002438,
+   "porcentaje_del_total": 0.000115,
+   "gasto_usd_millones": 14.3
+  },
+  {
+   "nombre": "Agencia Nacional de Puertos y Navegación",
+   "caracter": "OD",
+   "gasto": 21052,
+   "gastos_figurativos": 0,
+   "total_con_figurativos": 21052,
+   "por_finalidad": {
+    "administracion_gubernamental": 0,
+    "servicios_de_defensa_y_seguridad": 0,
+    "servicios_sociales": 0,
+    "servicios_economicos": 21052,
+    "deuda_publica": 0
+   },
+   "economico": {
+    "remuneraciones": 3552,
+    "otros_gastos_de_consumo": 13226,
+    "gastos_de_consumo": 16778,
+    "rentas_de_la_propiedad": 0,
+    "prestaciones_seguridad_social": 0,
+    "otros_gastos_corrientes": 0,
+    "transferencias_corrientes": 0,
+    "total_corrientes": 16778,
+    "inversion_real_directa": 4274,
+    "transferencias_de_capital": 0,
+    "inversion_financiera": 0,
+    "total_capital": 4274,
+    "total": 21052
+   },
+   "fuentes": {
+    "tesoro_nacional": 21052,
+    "recursos_propios": 0,
+    "recursos_con_afectacion_especifica": 0,
+    "transferencias_internas": 0,
+    "credito_interno": 0,
+    "subtotal_internas": 21052,
+    "transferencias_externas": 0,
+    "credito_externo": 0,
+    "subtotal_externas": 0,
+    "total": 21052
+   },
+   "pagina_pdf": 223,
+   "porcentaje_de_la_jurisdiccion": 0.002207,
+   "porcentaje_del_total": 0.000104,
+   "gasto_usd_millones": 12.9
+  },
+  {
+   "nombre": "Tribunal Fiscal de la Nación",
+   "caracter": "OD",
+   "gasto": 21048,
+   "gastos_figurativos": 0,
+   "total_con_figurativos": 21048,
+   "por_finalidad": {
+    "administracion_gubernamental": 21048,
+    "servicios_de_defensa_y_seguridad": 0,
+    "servicios_sociales": 0,
+    "servicios_economicos": 0,
+    "deuda_publica": 0
+   },
+   "economico": {
+    "remuneraciones": 20769,
+    "otros_gastos_de_consumo": 158,
+    "gastos_de_consumo": 20927,
+    "rentas_de_la_propiedad": 0,
+    "prestaciones_seguridad_social": 0,
+    "otros_gastos_corrientes": 0,
+    "transferencias_corrientes": 1,
+    "total_corrientes": 20928,
+    "inversion_real_directa": 120,
+    "transferencias_de_capital": 0,
+    "inversion_financiera": 0,
+    "total_capital": 120,
+    "total": 21048
+   },
+   "fuentes": {
+    "tesoro_nacional": 21048,
+    "recursos_propios": 0,
+    "recursos_con_afectacion_especifica": 0,
+    "transferencias_internas": 0,
+    "credito_interno": 0,
+    "subtotal_internas": 21048,
+    "transferencias_externas": 0,
+    "credito_externo": 0,
+    "subtotal_externas": 0,
+    "total": 21048
+   },
+   "pagina_pdf": 223,
+   "porcentaje_de_la_jurisdiccion": 0.002206,
+   "porcentaje_del_total": 0.000104,
+   "gasto_usd_millones": 12.9
+  },
+  {
+   "nombre": "Instituto Nacional de Vitivinicultura",
+   "caracter": "OD",
+   "gasto": 20394,
+   "gastos_figurativos": 0,
+   "total_con_figurativos": 20394,
+   "por_finalidad": {
+    "administracion_gubernamental": 0,
+    "servicios_de_defensa_y_seguridad": 0,
+    "servicios_sociales": 0,
+    "servicios_economicos": 20249,
+    "deuda_publica": 145
+   },
+   "economico": {
+    "remuneraciones": 18194,
+    "otros_gastos_de_consumo": 1913,
+    "gastos_de_consumo": 20107,
+    "rentas_de_la_propiedad": 227,
+    "prestaciones_seguridad_social": 0,
+    "otros_gastos_corrientes": 0,
+    "transferencias_corrientes": 0,
+    "total_corrientes": 20334,
+    "inversion_real_directa": 60,
+    "transferencias_de_capital": 0,
+    "inversion_financiera": 0,
+    "total_capital": 60,
+    "total": 20394
+   },
+   "fuentes": {
+    "tesoro_nacional": 13409,
+    "recursos_propios": 6985,
+    "recursos_con_afectacion_especifica": 0,
+    "transferencias_internas": 0,
+    "credito_interno": 0,
+    "subtotal_internas": 20394,
+    "transferencias_externas": 0,
+    "credito_externo": 0,
+    "subtotal_externas": 0,
+    "total": 20394
+   },
+   "pagina_pdf": 223,
+   "porcentaje_de_la_jurisdiccion": 0.002138,
+   "porcentaje_del_total": 0.000101,
+   "gasto_usd_millones": 12.5
+  },
+  {
+   "nombre": "Servicio Geológico Minero Argentino",
+   "caracter": "OD",
+   "gasto": 19054,
+   "gastos_figurativos": 0,
+   "total_con_figurativos": 19054,
+   "por_finalidad": {
+    "administracion_gubernamental": 0,
+    "servicios_de_defensa_y_seguridad": 0,
+    "servicios_sociales": 18872,
+    "servicios_economicos": 182,
+    "deuda_publica": 0
+   },
+   "economico": {
+    "remuneraciones": 15358,
+    "otros_gastos_de_consumo": 2588,
+    "gastos_de_consumo": 17946,
+    "rentas_de_la_propiedad": 0,
+    "prestaciones_seguridad_social": 0,
+    "otros_gastos_corrientes": 1,
+    "transferencias_corrientes": 10,
+    "total_corrientes": 17958,
+    "inversion_real_directa": 1096,
+    "transferencias_de_capital": 0,
+    "inversion_financiera": 0,
+    "total_capital": 1096,
+    "total": 19054
+   },
+   "fuentes": {
+    "tesoro_nacional": 17651,
+    "recursos_propios": 916,
+    "recursos_con_afectacion_especifica": 487,
+    "transferencias_internas": 0,
+    "credito_interno": 0,
+    "subtotal_internas": 19054,
+    "transferencias_externas": 0,
+    "credito_externo": 0,
+    "subtotal_externas": 0,
+    "total": 19054
+   },
+   "pagina_pdf": 223,
+   "porcentaje_de_la_jurisdiccion": 0.001997,
+   "porcentaje_del_total": 9.4e-05,
+   "gasto_usd_millones": 11.7
+  },
+  {
+   "nombre": "Junta de Seguridad en el Transporte",
+   "caracter": "OD",
+   "gasto": 13314,
+   "gastos_figurativos": 0,
+   "total_con_figurativos": 13314,
+   "por_finalidad": {
+    "administracion_gubernamental": 0,
+    "servicios_de_defensa_y_seguridad": 0,
+    "servicios_sociales": 0,
+    "servicios_economicos": 13314,
+    "deuda_publica": 0
+   },
+   "economico": {
+    "remuneraciones": 10848,
+    "otros_gastos_de_consumo": 2055,
+    "gastos_de_consumo": 12903,
+    "rentas_de_la_propiedad": 216,
+    "prestaciones_seguridad_social": 0,
+    "otros_gastos_corrientes": 9,
+    "transferencias_corrientes": 16,
+    "total_corrientes": 13145,
+    "inversion_real_directa": 169,
+    "transferencias_de_capital": 0,
+    "inversion_financiera": 0,
+    "total_capital": 169,
+    "total": 13314
+   },
+   "fuentes": {
+    "tesoro_nacional": 13278,
+    "recursos_propios": 36,
+    "recursos_con_afectacion_especifica": 0,
+    "transferencias_internas": 0,
+    "credito_interno": 0,
+    "subtotal_internas": 13314,
+    "transferencias_externas": 0,
+    "credito_externo": 0,
+    "subtotal_externas": 0,
+    "total": 13314
+   },
+   "pagina_pdf": 223,
+   "porcentaje_de_la_jurisdiccion": 0.001396,
+   "porcentaje_del_total": 6.6e-05,
+   "gasto_usd_millones": 8.2
+  },
+  {
+   "nombre": "Organismo Regulador del Sistema Nacional de Aeropuertos",
+   "caracter": "OD",
+   "gasto": 12011,
+   "gastos_figurativos": 0,
+   "total_con_figurativos": 12011,
+   "por_finalidad": {
+    "administracion_gubernamental": 0,
+    "servicios_de_defensa_y_seguridad": 0,
+    "servicios_sociales": 0,
+    "servicios_economicos": 12011,
+    "deuda_publica": 0
+   },
+   "economico": {
+    "remuneraciones": 11579,
+    "otros_gastos_de_consumo": 410,
+    "gastos_de_consumo": 11990,
+    "rentas_de_la_propiedad": 9,
+    "prestaciones_seguridad_social": 0,
+    "otros_gastos_corrientes": 0,
+    "transferencias_corrientes": 0,
+    "total_corrientes": 11999,
+    "inversion_real_directa": 12,
+    "transferencias_de_capital": 0,
+    "inversion_financiera": 0,
+    "total_capital": 12,
+    "total": 12011
+   },
+   "fuentes": {
+    "tesoro_nacional": 12011,
+    "recursos_propios": 0,
+    "recursos_con_afectacion_especifica": 0,
+    "transferencias_internas": 0,
+    "credito_interno": 0,
+    "subtotal_internas": 12011,
+    "transferencias_externas": 0,
+    "credito_externo": 0,
+    "subtotal_externas": 0,
+    "total": 12011
+   },
+   "pagina_pdf": 223,
+   "porcentaje_de_la_jurisdiccion": 0.001259,
+   "porcentaje_del_total": 5.9e-05,
+   "gasto_usd_millones": 7.4
+  },
+  {
+   "nombre": "Tribunal de Tasaciones de la Nación",
+   "caracter": "OD",
+   "gasto": 4878,
+   "gastos_figurativos": 0,
+   "total_con_figurativos": 4878,
+   "por_finalidad": {
+    "administracion_gubernamental": 4878,
+    "servicios_de_defensa_y_seguridad": 0,
+    "servicios_sociales": 0,
+    "servicios_economicos": 0,
+    "deuda_publica": 0
+   },
+   "economico": {
+    "remuneraciones": 4730,
+    "otros_gastos_de_consumo": 131,
+    "gastos_de_consumo": 4861,
+    "rentas_de_la_propiedad": 0,
+    "prestaciones_seguridad_social": 0,
+    "otros_gastos_corrientes": 0,
+    "transferencias_corrientes": 0,
+    "total_corrientes": 4861,
+    "inversion_real_directa": 17,
+    "transferencias_de_capital": 0,
+    "inversion_financiera": 0,
+    "total_capital": 17,
+    "total": 4878
+   },
+   "fuentes": {
+    "tesoro_nacional": 4538,
+    "recursos_propios": 340,
+    "recursos_con_afectacion_especifica": 0,
+    "transferencias_internas": 0,
+    "credito_interno": 0,
+    "subtotal_internas": 4878,
+    "transferencias_externas": 0,
+    "credito_externo": 0,
+    "subtotal_externas": 0,
+    "total": 4878
+   },
+   "pagina_pdf": 223,
+   "porcentaje_de_la_jurisdiccion": 0.000511,
+   "porcentaje_del_total": 2.4e-05,
+   "gasto_usd_millones": 3.0
+  },
+  {
+   "nombre": "Organismo Regulador de Seguridad de Presas",
+   "caracter": "OD",
+   "gasto": 3776,
+   "gastos_figurativos": 0,
+   "total_con_figurativos": 3776,
+   "por_finalidad": {
+    "administracion_gubernamental": 0,
+    "servicios_de_defensa_y_seguridad": 0,
+    "servicios_sociales": 0,
+    "servicios_economicos": 3776,
+    "deuda_publica": 0
+   },
+   "economico": {
+    "remuneraciones": 3398,
+    "otros_gastos_de_consumo": 352,
+    "gastos_de_consumo": 3750,
+    "rentas_de_la_propiedad": 0,
+    "prestaciones_seguridad_social": 0,
+    "otros_gastos_corrientes": 2,
+    "transferencias_corrientes": 0,
+    "total_corrientes": 3752,
+    "inversion_real_directa": 24,
+    "transferencias_de_capital": 0,
+    "inversion_financiera": 0,
+    "total_capital": 24,
+    "total": 3776
+   },
+   "fuentes": {
+    "tesoro_nacional": 1649,
+    "recursos_propios": 2127,
+    "recursos_con_afectacion_especifica": 0,
+    "transferencias_internas": 0,
+    "credito_interno": 0,
+    "subtotal_internas": 3776,
+    "transferencias_externas": 0,
+    "credito_externo": 0,
+    "subtotal_externas": 0,
+    "total": 3776
+   },
+   "pagina_pdf": 223,
+   "porcentaje_de_la_jurisdiccion": 0.000396,
+   "porcentaje_del_total": 1.9e-05,
+   "gasto_usd_millones": 2.3
+  }
+ ],
+ "verificacion": {
+  "suma_unidades": 9539190,
+  "diferencia": 3,
+  "cuadra": true,
+  "economico_total": 9539187,
+  "fuentes_total": 9539187,
+  "nota": "Montos en millones de pesos como los trae el proyecto; diferencias de 1 o 2 millones son redondeo de las planillas."
+ },
+ "fuente": {
+  "documento": "proyecto_de_ley_de_presupuesto_2027.pdf (Drive de Luis, carpeta Argentina)",
+  "planillas": "Capítulo I, Planillas 3, 4, 5 y 6 anexas al art. 1 (pp. 166-169 del PDF); unidades: Título II, Planilla 1 (pp. 208-209 del PDF); económico Planilla 2 (pp. 210-211); fuente Planilla 3 (pp. 212-213); Título III, Planilla 1A (pp. 222-224 del PDF); económico 2A (pp. 225-227); fuente 3A (pp. 228-230)"
+ }
+}

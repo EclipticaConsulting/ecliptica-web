@@ -1,0 +1,175 @@
+{
+ "orden": 1,
+ "id": "poder-legislativo-nacional",
+ "nombre": "Poder Legislativo Nacional",
+ "grupo": "poderes",
+ "total": 1127046,
+ "total_usd_millones": 691.4,
+ "porcentaje_del_total": 0.005577,
+ "por_caracter_institucional": {
+  "administracion_central": 995184,
+  "organismos_descentralizados": 131862,
+  "instituciones_seguridad_social": 0
+ },
+ "economico": {
+  "remuneraciones": 943958,
+  "otros_gastos_de_consumo": 173450,
+  "gastos_de_consumo": 1117409,
+  "rentas_de_la_propiedad": 61,
+  "prestaciones_seguridad_social": 0,
+  "otros_gastos_corrientes": 43,
+  "transferencias_corrientes": 1513,
+  "total_corrientes": 1119026,
+  "inversion_real_directa": 8020,
+  "transferencias_de_capital": 0,
+  "inversion_financiera": 0,
+  "total_capital": 8020,
+  "total": 1127046
+ },
+ "fuentes_de_financiamiento": {
+  "tesoro_nacional": 1121252,
+  "recursos_propios": 2011,
+  "recursos_con_afectacion_especifica": 3783,
+  "transferencias_internas": 0,
+  "credito_interno": 0,
+  "subtotal_internas": 1127046,
+  "transferencias_externas": 0,
+  "credito_externo": 0,
+  "subtotal_externas": 0,
+  "total": 1127046
+ },
+ "finalidad_funcion": {
+  "ADMINISTRACIÓN GUBERNAMENTAL": {
+   "monto": 884122,
+   "nivel": "finalidad"
+  },
+  "Legislativa": {
+   "monto": 725889,
+   "nivel": "funcion"
+  },
+  "Judicial": {
+   "monto": 26371,
+   "nivel": "funcion"
+  },
+  "Control de la Gestión Pública": {
+   "monto": 131862,
+   "nivel": "funcion"
+  },
+  "SERVICIOS SOCIALES": {
+   "monto": 242924,
+   "nivel": "finalidad"
+  },
+  "Salud": {
+   "monto": 157546,
+   "nivel": "funcion"
+  },
+  "Educación y Cultura": {
+   "monto": 85379,
+   "nivel": "funcion"
+  }
+ },
+ "unidades": [
+  {
+   "nombre": "Poder Legislativo Nacional",
+   "caracter": "AC",
+   "gasto": 995184,
+   "gastos_figurativos": 0,
+   "total_con_figurativos": 995184,
+   "por_finalidad": {
+    "administracion_gubernamental": 752260,
+    "servicios_de_defensa_y_seguridad": 0,
+    "servicios_sociales": 242924,
+    "servicios_economicos": 0,
+    "deuda_publica": 0
+   },
+   "economico": {
+    "remuneraciones": 817429,
+    "otros_gastos_de_consumo": 168731,
+    "gastos_de_consumo": 986161,
+    "rentas_de_la_propiedad": 61,
+    "prestaciones_seguridad_social": 0,
+    "otros_gastos_corrientes": 43,
+    "transferencias_corrientes": 1507,
+    "total_corrientes": 987772,
+    "inversion_real_directa": 7412,
+    "transferencias_de_capital": 0,
+    "inversion_financiera": 0,
+    "total_capital": 7412,
+    "total": 995184
+   },
+   "fuentes": {
+    "tesoro_nacional": 991401,
+    "recursos_con_afectacion_especifica": 3783,
+    "transferencias_internas": 0,
+    "credito_interno": 0,
+    "subtotal_internas": 995184,
+    "transferencias_externas": 0,
+    "credito_externo": 0,
+    "subtotal_externas": 0,
+    "total": 995184
+   },
+   "pagina_pdf": 208,
+   "porcentaje_de_la_jurisdiccion": 0.883002,
+   "porcentaje_del_total": 0.004924,
+   "gasto_usd_millones": 610.5
+  },
+  {
+   "nombre": "Auditoría General de la Nación",
+   "caracter": "OD",
+   "gasto": 131862,
+   "gastos_figurativos": 0,
+   "total_con_figurativos": 131862,
+   "por_finalidad": {
+    "administracion_gubernamental": 131862,
+    "servicios_de_defensa_y_seguridad": 0,
+    "servicios_sociales": 0,
+    "servicios_economicos": 0,
+    "deuda_publica": 0
+   },
+   "economico": {
+    "remuneraciones": 126529,
+    "otros_gastos_de_consumo": 4719,
+    "gastos_de_consumo": 131248,
+    "rentas_de_la_propiedad": 0,
+    "prestaciones_seguridad_social": 0,
+    "otros_gastos_corrientes": 0,
+    "transferencias_corrientes": 6,
+    "total_corrientes": 131254,
+    "inversion_real_directa": 608,
+    "transferencias_de_capital": 0,
+    "inversion_financiera": 0,
+    "total_capital": 608,
+    "total": 131862
+   },
+   "fuentes": {
+    "tesoro_nacional": 129851,
+    "recursos_propios": 2011,
+    "recursos_con_afectacion_especifica": 0,
+    "transferencias_internas": 0,
+    "credito_interno": 0,
+    "subtotal_internas": 131862,
+    "transferencias_externas": 0,
+    "credito_externo": 0,
+    "subtotal_externas": 0,
+    "total": 131862
+   },
+   "pagina_pdf": 222,
+   "nota": "La planilla de gasto solo trae la fila de la jurisdicción; el nombre del organismo sale de la planilla de cargos del art. 6 (pp. 185-190 del PDF), donde es el único de su tipo en esta jurisdicción.",
+   "porcentaje_de_la_jurisdiccion": 0.116998,
+   "porcentaje_del_total": 0.000652,
+   "gasto_usd_millones": 80.9
+  }
+ ],
+ "verificacion": {
+  "suma_unidades": 1127046,
+  "diferencia": 0,
+  "cuadra": true,
+  "economico_total": 1127046,
+  "fuentes_total": 1127046,
+  "nota": "Montos en millones de pesos como los trae el proyecto; diferencias de 1 o 2 millones son redondeo de las planillas."
+ },
+ "fuente": {
+  "documento": "proyecto_de_ley_de_presupuesto_2027.pdf (Drive de Luis, carpeta Argentina)",
+  "planillas": "Capítulo I, Planillas 3, 4, 5 y 6 anexas al art. 1 (pp. 166-169 del PDF); unidades: Título II, Planilla 1 (pp. 208-209 del PDF); económico Planilla 2 (pp. 210-211); fuente Planilla 3 (pp. 212-213); Título III, Planilla 1A (pp. 222-224 del PDF); económico 2A (pp. 225-227); fuente 3A (pp. 228-230)"
+ }
+}

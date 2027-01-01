@@ -1,0 +1,202 @@
+{
+ "orden": 15,
+ "id": "obligaciones-a-cargo-del-tesoro",
+ "nombre": "Obligaciones a Cargo del Tesoro",
+ "grupo": "obligaciones",
+ "total": 14812948,
+ "total_usd_millones": 9087.7,
+ "porcentaje_del_total": 0.073295,
+ "por_caracter_institucional": {
+  "administracion_central": 14812948,
+  "organismos_descentralizados": 0,
+  "instituciones_seguridad_social": 0
+ },
+ "economico": {
+  "remuneraciones": 1445000,
+  "otros_gastos_de_consumo": 322021,
+  "gastos_de_consumo": 1767021,
+  "rentas_de_la_propiedad": 0,
+  "prestaciones_seguridad_social": 3660978,
+  "otros_gastos_corrientes": 0,
+  "transferencias_corrientes": 7967909,
+  "total_corrientes": 13395907,
+  "inversion_real_directa": 50,
+  "transferencias_de_capital": 1060515,
+  "inversion_financiera": 356476,
+  "total_capital": 1417041,
+  "total": 14812948
+ },
+ "fuentes_de_financiamiento": {
+  "tesoro_nacional": 14812948,
+  "recursos_propios": 0,
+  "recursos_con_afectacion_especifica": 0,
+  "transferencias_internas": 0,
+  "credito_interno": 0,
+  "subtotal_internas": 14812948,
+  "transferencias_externas": 0,
+  "credito_externo": 0,
+  "subtotal_externas": 0,
+  "total": 14812948
+ },
+ "finalidad_funcion": {
+  "ADMINISTRACIÓN GUBERNAMENTAL": {
+   "monto": 803689,
+   "nivel": "finalidad"
+  },
+  "Judicial": {
+   "monto": 66285,
+   "nivel": "funcion"
+  },
+  "Dirección Superior Ejecutiva": {
+   "monto": 30000,
+   "nivel": "funcion"
+  },
+  "Relaciones Exteriores": {
+   "monto": 386526,
+   "nivel": "funcion"
+  },
+  "Relaciones Interiores": {
+   "monto": 320438,
+   "nivel": "funcion"
+  },
+  "Administración Fiscal": {
+   "monto": 441,
+   "nivel": "funcion"
+  },
+  "SERVICIOS DE DEFENSA Y SEGURIDAD": {
+   "monto": 227500,
+   "nivel": "finalidad"
+  },
+  "Defensa": {
+   "monto": 62500,
+   "nivel": "funcion"
+  },
+  "Seguridad Interior": {
+   "monto": 165000,
+   "nivel": "funcion"
+  },
+  "SERVICIOS SOCIALES": {
+   "monto": 8733973,
+   "nivel": "finalidad"
+  },
+  "Salud": {
+   "monto": 3835846,
+   "nivel": "funcion"
+  },
+  "Promoción y Asistencia Social": {
+   "monto": 221806,
+   "nivel": "funcion"
+  },
+  "Seguridad Social": {
+   "monto": 3660978,
+   "nivel": "funcion"
+  },
+  "Educación y Cultura": {
+   "monto": 414159,
+   "nivel": "funcion"
+  },
+  "Ciencia, Tecnología E Innovación": {
+   "monto": 412683,
+   "nivel": "funcion"
+  },
+  "Trabajo": {
+   "monto": 140000,
+   "nivel": "funcion"
+  },
+  "Vivienda y Urbanismo": {
+   "monto": 3500,
+   "nivel": "funcion"
+  },
+  "Agua Potable y Alcantarillado": {
+   "monto": 45000,
+   "nivel": "funcion"
+  },
+  "SERVICIOS ECONOMICOS": {
+   "monto": 5047787,
+   "nivel": "finalidad"
+  },
+  "Energía, Combustibles y Minería": {
+   "monto": 2305202,
+   "nivel": "funcion"
+  },
+  "Comunicaciones": {
+   "monto": 99050,
+   "nivel": "funcion"
+  },
+  "Transporte": {
+   "monto": 2393013,
+   "nivel": "funcion"
+  },
+  "Ecología y Desarrollo Sostenible": {
+   "monto": 65236,
+   "nivel": "funcion"
+  },
+  "Industria": {
+   "monto": 76310,
+   "nivel": "funcion"
+  },
+  "Seguros y Finanzas": {
+   "monto": 108975,
+   "nivel": "funcion"
+  }
+ },
+ "unidades": [
+  {
+   "nombre": "Obligaciones a Cargo del Tesoro",
+   "caracter": "AC",
+   "gasto": 14812949,
+   "gastos_figurativos": 129851,
+   "total_con_figurativos": 14942800,
+   "por_finalidad": {
+    "administracion_gubernamental": 803689,
+    "servicios_de_defensa_y_seguridad": 227500,
+    "servicios_sociales": 8733973,
+    "servicios_economicos": 5047787,
+    "deuda_publica": 0
+   },
+   "economico": {
+    "remuneraciones": 1445000,
+    "otros_gastos_de_consumo": 322021,
+    "gastos_de_consumo": 1767021,
+    "rentas_de_la_propiedad": 0,
+    "prestaciones_seguridad_social": 3660978,
+    "otros_gastos_corrientes": 0,
+    "transferencias_corrientes": 7967909,
+    "total_corrientes": 13395907,
+    "inversion_real_directa": 50,
+    "transferencias_de_capital": 1060515,
+    "inversion_financiera": 356476,
+    "total_capital": 1417041,
+    "total": 14812948
+   },
+   "fuentes": {
+    "tesoro_nacional": 14942800,
+    "recursos_con_afectacion_especifica": 0,
+    "transferencias_internas": 0,
+    "credito_interno": 0,
+    "subtotal_internas": 14942800,
+    "transferencias_externas": 0,
+    "credito_externo": 0,
+    "subtotal_externas": 0,
+    "total": 14942800
+   },
+   "pagina_pdf": 209,
+   "porcentaje_de_la_jurisdiccion": 1.0,
+   "porcentaje_del_total": 0.073295,
+   "gasto_usd_millones": 9087.7
+  }
+ ],
+ "verificacion": {
+  "suma_unidades": 14812949,
+  "diferencia": 1,
+  "cuadra": true,
+  "economico_total": 14812948,
+  "fuentes_total": 14812948,
+  "nota": "Montos en millones de pesos como los trae el proyecto; diferencias de 1 o 2 millones son redondeo de las planillas."
+ },
+ "fuente": {
+  "documento": "proyecto_de_ley_de_presupuesto_2027.pdf (Drive de Luis, carpeta Argentina)",
+  "planillas": "Capítulo I, Planillas 3, 4, 5 y 6 anexas al art. 1 (pp. 166-169 del PDF); unidades: Título II, Planilla 1 (pp. 208-209 del PDF); económico Planilla 2 (pp. 210-211); fuente Planilla 3 (pp. 212-213)"
+ },
+ "nota": "Jurisdicción 91 (así la nombra el articulado del proyecto, p. 151 del PDF). No es un organismo: créditos que administra la Secretaría de Hacienda para transferencias, aportes a empresas públicas, cajas previsionales provinciales y otros gastos que no se asignan a un ministerio."
+}

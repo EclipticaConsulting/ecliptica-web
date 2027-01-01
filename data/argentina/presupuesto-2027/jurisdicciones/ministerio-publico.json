@@ -1,0 +1,109 @@
+{
+ "orden": 3,
+ "id": "ministerio-publico",
+ "nombre": "Ministerio Público",
+ "grupo": "poderes",
+ "total": 1400742,
+ "total_usd_millones": 859.4,
+ "porcentaje_del_total": 0.006931,
+ "por_caracter_institucional": {
+  "administracion_central": 1400742,
+  "organismos_descentralizados": 0,
+  "instituciones_seguridad_social": 0
+ },
+ "economico": {
+  "remuneraciones": 1344042,
+  "otros_gastos_de_consumo": 28677,
+  "gastos_de_consumo": 1372719,
+  "rentas_de_la_propiedad": 654,
+  "prestaciones_seguridad_social": 0,
+  "otros_gastos_corrientes": 155,
+  "transferencias_corrientes": 40,
+  "total_corrientes": 1373568,
+  "inversion_real_directa": 27174,
+  "transferencias_de_capital": 0,
+  "inversion_financiera": 0,
+  "total_capital": 27174,
+  "total": 1400742
+ },
+ "fuentes_de_financiamiento": {
+  "tesoro_nacional": 1391484,
+  "recursos_propios": 0,
+  "recursos_con_afectacion_especifica": 9258,
+  "transferencias_internas": 0,
+  "credito_interno": 0,
+  "subtotal_internas": 1400742,
+  "transferencias_externas": 0,
+  "credito_externo": 0,
+  "subtotal_externas": 0,
+  "total": 1400742
+ },
+ "finalidad_funcion": {
+  "ADMINISTRACIÓN GUBERNAMENTAL": {
+   "monto": 1400742,
+   "nivel": "finalidad"
+  },
+  "Judicial": {
+   "monto": 1400742,
+   "nivel": "funcion"
+  }
+ },
+ "unidades": [
+  {
+   "nombre": "Ministerio Público",
+   "caracter": "AC",
+   "gasto": 1400742,
+   "gastos_figurativos": 0,
+   "total_con_figurativos": 1400742,
+   "por_finalidad": {
+    "administracion_gubernamental": 1400742,
+    "servicios_de_defensa_y_seguridad": 0,
+    "servicios_sociales": 0,
+    "servicios_economicos": 0,
+    "deuda_publica": 0
+   },
+   "economico": {
+    "remuneraciones": 1344042,
+    "otros_gastos_de_consumo": 28677,
+    "gastos_de_consumo": 1372719,
+    "rentas_de_la_propiedad": 654,
+    "prestaciones_seguridad_social": 0,
+    "otros_gastos_corrientes": 155,
+    "transferencias_corrientes": 40,
+    "total_corrientes": 1373568,
+    "inversion_real_directa": 27174,
+    "transferencias_de_capital": 0,
+    "inversion_financiera": 0,
+    "total_capital": 27174,
+    "total": 1400742
+   },
+   "fuentes": {
+    "tesoro_nacional": 1391484,
+    "recursos_con_afectacion_especifica": 9258,
+    "transferencias_internas": 0,
+    "credito_interno": 0,
+    "subtotal_internas": 1400742,
+    "transferencias_externas": 0,
+    "credito_externo": 0,
+    "subtotal_externas": 0,
+    "total": 1400742
+   },
+   "pagina_pdf": 208,
+   "porcentaje_de_la_jurisdiccion": 1.0,
+   "porcentaje_del_total": 0.006931,
+   "gasto_usd_millones": 859.4
+  }
+ ],
+ "verificacion": {
+  "suma_unidades": 1400742,
+  "diferencia": 0,
+  "cuadra": true,
+  "economico_total": 1400742,
+  "fuentes_total": 1400742,
+  "nota": "Montos en millones de pesos como los trae el proyecto; diferencias de 1 o 2 millones son redondeo de las planillas."
+ },
+ "fuente": {
+  "documento": "proyecto_de_ley_de_presupuesto_2027.pdf (Drive de Luis, carpeta Argentina)",
+  "planillas": "Capítulo I, Planillas 3, 4, 5 y 6 anexas al art. 1 (pp. 166-169 del PDF); unidades: Título II, Planilla 1 (pp. 208-209 del PDF); económico Planilla 2 (pp. 210-211); fuente Planilla 3 (pp. 212-213)"
+ }
+}

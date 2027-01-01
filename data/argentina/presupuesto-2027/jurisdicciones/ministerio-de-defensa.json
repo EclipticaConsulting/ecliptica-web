@@ -1,0 +1,453 @@
+{
+ "orden": 9,
+ "id": "ministerio-de-defensa",
+ "nombre": "Ministerio de Defensa",
+ "grupo": "ejecutivo",
+ "total": 8066429,
+ "total_usd_millones": 4948.7,
+ "porcentaje_del_total": 0.039913,
+ "por_caracter_institucional": {
+  "administracion_central": 5192416,
+  "organismos_descentralizados": 48363,
+  "instituciones_seguridad_social": 2825650
+ },
+ "economico": {
+  "remuneraciones": 4282469,
+  "otros_gastos_de_consumo": 733693,
+  "gastos_de_consumo": 5016162,
+  "rentas_de_la_propiedad": 428,
+  "prestaciones_seguridad_social": 2819679,
+  "otros_gastos_corrientes": 154,
+  "transferencias_corrientes": 63487,
+  "total_corrientes": 7899911,
+  "inversion_real_directa": 166518,
+  "transferencias_de_capital": 0,
+  "inversion_financiera": 0,
+  "total_capital": 166518,
+  "total": 8066429
+ },
+ "fuentes_de_financiamiento": {
+  "tesoro_nacional": 5007175,
+  "recursos_propios": 1156329,
+  "recursos_con_afectacion_especifica": 189566,
+  "transferencias_internas": 1675690,
+  "credito_interno": 0,
+  "subtotal_internas": 8028760,
+  "transferencias_externas": 53,
+  "credito_externo": 37616,
+  "subtotal_externas": 37669,
+  "total": 8066429
+ },
+ "finalidad_funcion": {
+  "SERVICIOS DE DEFENSA Y SEGURIDAD": {
+   "monto": 3811487,
+   "nivel": "finalidad"
+  },
+  "Defensa": {
+   "monto": 3716091,
+   "nivel": "funcion"
+  },
+  "Inteligencia": {
+   "monto": 95396,
+   "nivel": "funcion"
+  },
+  "SERVICIOS SOCIALES": {
+   "monto": 4226867,
+   "nivel": "finalidad"
+  },
+  "Salud": {
+   "monto": 526713,
+   "nivel": "funcion"
+  },
+  "Seguridad Social": {
+   "monto": 2825650,
+   "nivel": "funcion"
+  },
+  "Educación y Cultura": {
+   "monto": 770290,
+   "nivel": "funcion"
+  },
+  "Ciencia, Tecnología E Innovación": {
+   "monto": 104214,
+   "nivel": "funcion"
+  },
+  "SERVICIOS ECONOMICOS": {
+   "monto": 28075,
+   "nivel": "finalidad"
+  },
+  "Transporte": {
+   "monto": 28075,
+   "nivel": "funcion"
+  }
+ },
+ "unidades": [
+  {
+   "nombre": "Instituto de Ayuda Financiera para Pago de Retiros y Pensiones Militares",
+   "caracter": "ISS",
+   "gasto": 2825650,
+   "gastos_figurativos": 0,
+   "total_con_figurativos": 2825650,
+   "por_finalidad": {
+    "administracion_gubernamental": 0,
+    "servicios_de_defensa_y_seguridad": 0,
+    "servicios_sociales": 2825650,
+    "servicios_economicos": 0,
+    "deuda_publica": 0
+   },
+   "economico": {
+    "remuneraciones": 5430,
+    "otros_gastos_de_consumo": 541,
+    "gastos_de_consumo": 5971,
+    "rentas_de_la_propiedad": 0,
+    "prestaciones_seguridad_social": 2819679,
+    "otros_gastos_corrientes": 0,
+    "transferencias_corrientes": 0,
+    "total_corrientes": 2825650,
+    "inversion_real_directa": 0,
+    "transferencias_de_capital": 0,
+    "inversion_financiera": 0,
+    "total_capital": 0,
+    "total": 2825650
+   },
+   "fuentes": {
+    "tesoro_nacional": 0,
+    "recursos_propios": 1149960,
+    "recursos_con_afectacion_especifica": 0,
+    "transferencias_internas": 1675690,
+    "credito_interno": 0,
+    "subtotal_internas": 2825650,
+    "transferencias_externas": 0,
+    "credito_externo": 0,
+    "subtotal_externas": 0,
+    "total": 2825650
+   },
+   "pagina_pdf": 241,
+   "nota": "La planilla de gasto solo trae la fila de la jurisdicción; el nombre del organismo sale de la planilla de cargos del art. 6 (pp. 185-190 del PDF), donde es el único de su tipo en esta jurisdicción.",
+   "porcentaje_de_la_jurisdiccion": 0.350298,
+   "porcentaje_del_total": 0.013981,
+   "gasto_usd_millones": 1733.5
+  },
+  {
+   "nombre": "Estado Mayor General del Ejército Argentino",
+   "caracter": "AC",
+   "gasto": 2570288,
+   "gastos_figurativos": 0,
+   "total_con_figurativos": 2570288,
+   "por_finalidad": {
+    "administracion_gubernamental": 0,
+    "servicios_de_defensa_y_seguridad": 1930288,
+    "servicios_sociales": 640000,
+    "servicios_economicos": 0,
+    "deuda_publica": 0
+   },
+   "economico": {
+    "remuneraciones": 2247199,
+    "otros_gastos_de_consumo": 284358,
+    "gastos_de_consumo": 2531557,
+    "rentas_de_la_propiedad": 28,
+    "prestaciones_seguridad_social": 0,
+    "otros_gastos_corrientes": 134,
+    "transferencias_corrientes": 168,
+    "total_corrientes": 2531888,
+    "inversion_real_directa": 38400,
+    "transferencias_de_capital": 0,
+    "inversion_financiera": 0,
+    "total_capital": 38400,
+    "total": 2570288
+   },
+   "fuentes": {
+    "tesoro_nacional": 2472249,
+    "recursos_con_afectacion_especifica": 98039,
+    "transferencias_internas": 0,
+    "credito_interno": 0,
+    "subtotal_internas": 2570288,
+    "transferencias_externas": 0,
+    "credito_externo": 0,
+    "subtotal_externas": 0,
+    "total": 2570288
+   },
+   "pagina_pdf": 208,
+   "porcentaje_de_la_jurisdiccion": 0.31864,
+   "porcentaje_del_total": 0.012718,
+   "gasto_usd_millones": 1576.9
+  },
+  {
+   "nombre": "Estado Mayor General de la Armada Argentina",
+   "caracter": "AC",
+   "gasto": 1305942,
+   "gastos_figurativos": 0,
+   "total_con_figurativos": 1305942,
+   "por_finalidad": {
+    "administracion_gubernamental": 0,
+    "servicios_de_defensa_y_seguridad": 983501,
+    "servicios_sociales": 322440,
+    "servicios_economicos": 0,
+    "deuda_publica": 0
+   },
+   "economico": {
+    "remuneraciones": 1107565,
+    "otros_gastos_de_consumo": 155810,
+    "gastos_de_consumo": 1263375,
+    "rentas_de_la_propiedad": 0,
+    "prestaciones_seguridad_social": 0,
+    "otros_gastos_corrientes": 16,
+    "transferencias_corrientes": 76,
+    "total_corrientes": 1263467,
+    "inversion_real_directa": 42474,
+    "transferencias_de_capital": 0,
+    "inversion_financiera": 0,
+    "total_capital": 42474,
+    "total": 1305942
+   },
+   "fuentes": {
+    "tesoro_nacional": 1219389,
+    "recursos_con_afectacion_especifica": 48936,
+    "transferencias_internas": 0,
+    "credito_interno": 0,
+    "subtotal_internas": 1268326,
+    "transferencias_externas": 0,
+    "credito_externo": 37616,
+    "subtotal_externas": 37616,
+    "total": 1305942
+   },
+   "pagina_pdf": 208,
+   "porcentaje_de_la_jurisdiccion": 0.161898,
+   "porcentaje_del_total": 0.006462,
+   "gasto_usd_millones": 801.2
+  },
+  {
+   "nombre": "Estado Mayor General de la Fuerza Aérea Argentina",
+   "caracter": "AC",
+   "gasto": 1042155,
+   "gastos_figurativos": 0,
+   "total_con_figurativos": 1042155,
+   "por_finalidad": {
+    "administracion_gubernamental": 0,
+    "servicios_de_defensa_y_seguridad": 732450,
+    "servicios_sociales": 281630,
+    "servicios_economicos": 28075,
+    "deuda_publica": 0
+   },
+   "economico": {
+    "remuneraciones": 827124,
+    "otros_gastos_de_consumo": 145883,
+    "gastos_de_consumo": 973007,
+    "rentas_de_la_propiedad": 1,
+    "prestaciones_seguridad_social": 0,
+    "otros_gastos_corrientes": 1,
+    "transferencias_corrientes": 0,
+    "total_corrientes": 973008,
+    "inversion_real_directa": 69147,
+    "transferencias_de_capital": 0,
+    "inversion_financiera": 0,
+    "total_capital": 69147,
+    "total": 1042155
+   },
+   "fuentes": {
+    "tesoro_nacional": 1000681,
+    "recursos_con_afectacion_especifica": 41474,
+    "transferencias_internas": 0,
+    "credito_interno": 0,
+    "subtotal_internas": 1042155,
+    "transferencias_externas": 0,
+    "credito_externo": 0,
+    "subtotal_externas": 0,
+    "total": 1042155
+   },
+   "pagina_pdf": 208,
+   "porcentaje_de_la_jurisdiccion": 0.129197,
+   "porcentaje_del_total": 0.005157,
+   "gasto_usd_millones": 639.4
+  },
+  {
+   "nombre": "Ministerio de Defensa",
+   "caracter": "AC",
+   "gasto": 210745,
+   "gastos_figurativos": 41994,
+   "total_con_figurativos": 252739,
+   "por_finalidad": {
+    "administracion_gubernamental": 0,
+    "servicios_de_defensa_y_seguridad": 106340,
+    "servicios_sociales": 104406,
+    "servicios_economicos": 0,
+    "deuda_publica": 0
+   },
+   "economico": {
+    "remuneraciones": 46905,
+    "otros_gastos_de_consumo": 92901,
+    "gastos_de_consumo": 139806,
+    "rentas_de_la_propiedad": 392,
+    "prestaciones_seguridad_social": 0,
+    "otros_gastos_corrientes": 0,
+    "transferencias_corrientes": 63027,
+    "total_corrientes": 203224,
+    "inversion_real_directa": 7521,
+    "transferencias_de_capital": 0,
+    "inversion_financiera": 0,
+    "total_capital": 7521,
+    "total": 210745
+   },
+   "fuentes": {
+    "tesoro_nacional": 252435,
+    "recursos_con_afectacion_especifica": 304,
+    "transferencias_internas": 0,
+    "credito_interno": 0,
+    "subtotal_internas": 252739,
+    "transferencias_externas": 0,
+    "credito_externo": 0,
+    "subtotal_externas": 0,
+    "total": 252739
+   },
+   "pagina_pdf": 208,
+   "porcentaje_de_la_jurisdiccion": 0.026126,
+   "porcentaje_del_total": 0.001043,
+   "gasto_usd_millones": 129.3
+  },
+  {
+   "nombre": "Estado Mayor Conjunto de las Fuerzas Armadas (EMCO)",
+   "caracter": "AC",
+   "gasto": 63287,
+   "gastos_figurativos": 0,
+   "total_con_figurativos": 63287,
+   "por_finalidad": {
+    "administracion_gubernamental": 0,
+    "servicios_de_defensa_y_seguridad": 58907,
+    "servicios_sociales": 4379,
+    "servicios_economicos": 0,
+    "deuda_publica": 0
+   },
+   "economico": {
+    "remuneraciones": 12408,
+    "otros_gastos_de_consumo": 44287,
+    "gastos_de_consumo": 56695,
+    "rentas_de_la_propiedad": 8,
+    "prestaciones_seguridad_social": 0,
+    "otros_gastos_corrientes": 2,
+    "transferencias_corrientes": 37,
+    "total_corrientes": 56743,
+    "inversion_real_directa": 6544,
+    "transferencias_de_capital": 0,
+    "inversion_financiera": 0,
+    "total_capital": 6544,
+    "total": 63287
+   },
+   "fuentes": {
+    "tesoro_nacional": 62422,
+    "recursos_con_afectacion_especifica": 812,
+    "transferencias_internas": 0,
+    "credito_interno": 0,
+    "subtotal_internas": 63234,
+    "transferencias_externas": 53,
+    "credito_externo": 0,
+    "subtotal_externas": 53,
+    "total": 63287
+   },
+   "pagina_pdf": 208,
+   "porcentaje_de_la_jurisdiccion": 0.007846,
+   "porcentaje_del_total": 0.000313,
+   "gasto_usd_millones": 38.8
+  },
+  {
+   "nombre": "Servicio Meteorológico Nacional",
+   "caracter": "OD",
+   "gasto": 37668,
+   "gastos_figurativos": 0,
+   "total_con_figurativos": 37668,
+   "por_finalidad": {
+    "administracion_gubernamental": 0,
+    "servicios_de_defensa_y_seguridad": 0,
+    "servicios_sociales": 37668,
+    "servicios_economicos": 0,
+    "deuda_publica": 0
+   },
+   "economico": {
+    "remuneraciones": 27516,
+    "otros_gastos_de_consumo": 7955,
+    "gastos_de_consumo": 35471,
+    "rentas_de_la_propiedad": 0,
+    "prestaciones_seguridad_social": 0,
+    "otros_gastos_corrientes": 0,
+    "transferencias_corrientes": 0,
+    "total_corrientes": 35471,
+    "inversion_real_directa": 2197,
+    "transferencias_de_capital": 0,
+    "inversion_financiera": 0,
+    "total_capital": 2197,
+    "total": 37668
+   },
+   "fuentes": {
+    "tesoro_nacional": 32268,
+    "recursos_propios": 5400,
+    "recursos_con_afectacion_especifica": 0,
+    "transferencias_internas": 0,
+    "credito_interno": 0,
+    "subtotal_internas": 37668,
+    "transferencias_externas": 0,
+    "credito_externo": 0,
+    "subtotal_externas": 0,
+    "total": 37668
+   },
+   "pagina_pdf": 222,
+   "porcentaje_de_la_jurisdiccion": 0.00467,
+   "porcentaje_del_total": 0.000186,
+   "gasto_usd_millones": 23.1
+  },
+  {
+   "nombre": "Instituto Geográfico Nacional",
+   "caracter": "OD",
+   "gasto": 10694,
+   "gastos_figurativos": 0,
+   "total_con_figurativos": 10694,
+   "por_finalidad": {
+    "administracion_gubernamental": 0,
+    "servicios_de_defensa_y_seguridad": 0,
+    "servicios_sociales": 10694,
+    "servicios_economicos": 0,
+    "deuda_publica": 0
+   },
+   "economico": {
+    "remuneraciones": 8322,
+    "otros_gastos_de_consumo": 1958,
+    "gastos_de_consumo": 10280,
+    "rentas_de_la_propiedad": 0,
+    "prestaciones_seguridad_social": 0,
+    "otros_gastos_corrientes": 0,
+    "transferencias_corrientes": 179,
+    "total_corrientes": 10459,
+    "inversion_real_directa": 235,
+    "transferencias_de_capital": 0,
+    "inversion_financiera": 0,
+    "total_capital": 235,
+    "total": 10694
+   },
+   "fuentes": {
+    "tesoro_nacional": 9725,
+    "recursos_propios": 969,
+    "recursos_con_afectacion_especifica": 0,
+    "transferencias_internas": 0,
+    "credito_interno": 0,
+    "subtotal_internas": 10694,
+    "transferencias_externas": 0,
+    "credito_externo": 0,
+    "subtotal_externas": 0,
+    "total": 10694
+   },
+   "pagina_pdf": 222,
+   "porcentaje_de_la_jurisdiccion": 0.001326,
+   "porcentaje_del_total": 5.3e-05,
+   "gasto_usd_millones": 6.6
+  }
+ ],
+ "verificacion": {
+  "suma_unidades": 8066429,
+  "diferencia": 0,
+  "cuadra": true,
+  "economico_total": 8066429,
+  "fuentes_total": 8066429,
+  "nota": "Montos en millones de pesos como los trae el proyecto; diferencias de 1 o 2 millones son redondeo de las planillas."
+ },
+ "fuente": {
+  "documento": "proyecto_de_ley_de_presupuesto_2027.pdf (Drive de Luis, carpeta Argentina)",
+  "planillas": "Capítulo I, Planillas 3, 4, 5 y 6 anexas al art. 1 (pp. 166-169 del PDF); unidades: Título II, Planilla 1 (pp. 208-209 del PDF); económico Planilla 2 (pp. 210-211); fuente Planilla 3 (pp. 212-213); Título III, Planilla 1B (p. 241 del PDF); económico 2B (p. 242); fuente 3B (p. 243); Título III, Planilla 1A (pp. 222-224 del PDF); económico 2A (pp. 225-227); fuente 3A (pp. 228-230)"
+ }
+}
