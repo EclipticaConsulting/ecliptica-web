@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>De dónde sale cada dólar del presupuesto 2027 | Eclíptica</title>
+  <meta name="description" content="Un recorrido animado por el presupuesto 2027 de Venezuela: de dónde entra cada dólar, cómo llega a la República y cómo se reparte entre sus órganos.">
+  <meta name="theme-color" content="#1a1751">
+  <meta property="og:title" content="De dónde sale cada dólar del presupuesto 2027 | Eclíptica">
+  <meta property="og:description" content="Un recorrido animado por el presupuesto 2027 de Venezuela: de dónde entra cada dólar, cómo llega a la República y cómo se reparte entre sus órganos.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/miniatura.png" type="image/png" sizes="96x96">
+  <link rel="icon" href="assets/miniatura.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;600&family=Space+Grotesk:wght@300..700&family=Space+Mono&display=swap">
+  <link rel="stylesheet" href="css/recorrido.css?v=1">
+</head>
+<body>
+<div id="recorrido">
+  <div id="escena">
+    <svg id="lienzo" aria-hidden="true"></svg>
+    <h1 id="titulo" aria-label="¿De dónde sale cada dólar del presupuesto 2027?">¿De dónde sale cada dólar del presupuesto 2027?</h1>
+    <div class="rotulo" data-c="1"><span class="tx">Este punto es un dólar.</span></div>
+    <div class="rotulo" data-c="2"><span class="tx">Si el presupuesto fuera de 100 dólares…</span></div>
+    <div class="rotulo" data-c="3"><span class="tx">Si el presupuesto fuera de 100 dólares, así se distribuirían según su origen.</span></div>
+    <div class="rotulo" data-c="4"><span class="tx">Todos caen en el presupuesto de la República.</span></div>
+    <div class="rotulo" data-c="5"><span class="tx">Y se reparten de la siguiente manera.</span><small>Toca un rubro para abrirlo.</small></div>
+    <div class="rotulo" data-c="6"><span class="tx" id="rVista"></span><small id="rVistaDato"></small></div>
+    <div class="aviso2" id="sinDatos"></div>
+    <div id="chips" role="group" aria-label="Controles de la vista"></div>
+    <div class="progreso" aria-hidden="true"></div>
+    <div class="bajar" id="bajar">Baja para seguirlo</div>
+    <a class="completo" id="completo" href="/presupuesto-2027" data-sale="1">Ver el detalle del presupuesto →</a>
+  </div>
+</div>
+
+<section id="metodo">
+  <h2>Fuentes y método</h2>
+  <ul>
+    <li>Ingresos: Ley de Presupuesto 2027, Título II, artículo 43 (Tomo I, pp. 2 a 6). Recursos y egresos suman <span id="mTotal"></span>.</li>
+    <li>Reparto: Distribución General del Presupuesto de Egresos 2027 (Tomo I, p. 20) y la ficha de cada uno de los <span id="mOrg"></span> órganos: partidas, proyectos y acciones centralizadas, y transferencias a receptores con nombre.</li>
+    <li>«Sin receptor con nombre» es la parte del gasto del órgano que la ley no asigna a un ente, estado o municipio con nombre: su gasto propio y las transferencias sin receptor.</li>
+    <li>Dólares: tasa oficial del BCV de <span id="mTasa"></span> Bs por dólar, fecha valor 29-12-2026, solo de referencia: la ley está en bolívares.</li>
+    <li>Cada punto es 1 % de lo que se muestra; los puntos se redondean con el método del mayor resto. «Impuestos» junta los ordinarios no petroleros y los tributarios extraordinarios.</li>
+  </ul>
+</section>
+<div class="globo" id="globo" aria-hidden="true"></div>
+
+<script src="js/recorrido.js?v=1" defer></script>
+</body>
+</html>
