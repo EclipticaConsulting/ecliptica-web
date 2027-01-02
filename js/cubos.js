@@ -1,6 +1,6 @@
 // Portada del Inicio: cubos sueltos que forman una figura distinta en cada armado (js/figuras.js, en orden y en bucle).
 // Con puntero: lo siguen; pasado el primer tercio del ancho se arma la figura y antes se desarma.
-// En móvil o pantalla táctil: ciclo automático (sueltos, armado, armada y desarmado) hasta que se elige una figura.
+// En móvil o pantalla táctil: la figura está siempre armada y cada pocos segundos se transforma en la siguiente, sin soltar los cubos.
 // Debajo va el rótulo que baja al bloque del país. Las pestañas de países (.paises), si las hay, arman la figura de cada uno.
 // Con data-solo en el canvas, solo la animación, sin rótulo ni enlace.
 (() => {
@@ -10,7 +10,7 @@
   const automatico = matchMedia('(max-width: 819px), (hover: none)'), estrecho = matchMedia('(max-width: 819px)');
   const COLORES = [['#2aebce', .5], ['#f2f2f2', .36], ['#ffd21f', .14]]; // color y proporción de cubos
   const AZUL = [26, 23, 81];
-  const SUELTO = 2, ARMAR = 1, ARMADO = 6, ARMADO_GLOBO = 14, DESARMAR = 1, CAMBIAR = .9; // segundos
+  const ARMAR = 1, ARMADO = 5, ARMADO_GLOBO = 14, CAMBIAR = .9; // segundos
   const UMBRAL = 1 / 3, HOLGURA = .015; // punto del ancho donde el puntero arma o desarma, con margen para que no dude justo en el borde
   const GIROS = 180, POR_FILA = 30, LADO = 64; // posiciones de giro por color (cada medio grado), por fila de la hoja, y tamaño de cada una
   const REPOSO = 52;             // fotograma de los cubos ya colocados en la figura
@@ -230,12 +230,6 @@
   }
 
   const duracion = () => figuras[turno].globo ? ARMADO_GLOBO : ARMADO;
-  function ciclo(t) {
-    if (t < SUELTO) return 0;
-    if ((t -= SUELTO) < ARMAR) return t / ARMAR;
-    if ((t -= ARMAR) < duracion()) return 1;
-    return Math.max(0, 1 - (t - duracion()) / DESARMAR);
-  }
 
   // Si el equipo va lento de forma sostenida: menos resolución y menos cubos
   let muestras = 0, suma = 0;
@@ -257,8 +251,9 @@
     mezcla = Math.min(1, mezcla + dt / CAMBIAR);
     if (globo && avance > .9) girado += dt;
     if (automatico.matches && !elegida) {
-      avance = ciclo(tCiclo += Math.min(ms, 200) / 1000);
-      if (tCiclo >= SUELTO + ARMAR + duracion() + DESARMAR) { tCiclo = 0; poner((turno + 1) % figuras.length); }
+      avance = 1;
+      tCiclo += Math.min(ms, 200) / 1000;
+      if (tCiclo >= CAMBIAR + duracion()) { tCiclo = 0; poner((turno + 1) % figuras.length); }
     } else {
       avance += limitar(meta - avance, -dt / ARMAR, dt / ARMAR);
       // Tras un armado, al quedar sueltos otra vez, toca la figura siguiente

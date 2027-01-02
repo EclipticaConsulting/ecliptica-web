@@ -103,11 +103,12 @@ button[data-efecto]::after { display: flex; align-items: center; justify-content
 .ver-estudios.escribiendo::after { content: ""; display: inline-block; width: .5em; height: .9em; margin-left: 3px; vertical-align: -.08em; background: var(--turquesa); }
 
 /* Pestañas de países: fijas bajo la cabecera mientras se recorren los estudios */
-.paises { position: sticky; top: var(--cabecera); z-index: 15; display: flex; height: var(--barra); padding: 0 var(--margen-der) 0 var(--margen); background: var(--azul); border-block: 1px solid var(--gris-linea); }
-.paises a { flex: 1 1 0; display: flex; align-items: center; justify-content: center; padding: 0 8px; border-bottom: 3px solid transparent; font: 400 .9375rem/1.15 var(--mono); text-align: center; text-decoration: none; transition: color var(--suave), border-color var(--suave), background-color var(--suave); }
-.paises a:hover { color: var(--turquesa); }
-.paises a[aria-current] { border-color: var(--amarillo); color: var(--amarillo); }
-.paises a:focus-visible { outline-offset: -4px; }
+.paises { position: sticky; top: var(--cabecera); z-index: 15; display: flex; height: var(--barra); padding: 0 var(--margen-der) 0 var(--margen); background: var(--amarillo); color: var(--azul); }
+.paises a { flex: 1 1 0; display: flex; align-items: center; justify-content: center; padding: 0 8px; font: 400 .9375rem/1.15 var(--mono); text-align: center; text-decoration: none; transition: color var(--suave), background-color var(--suave); }
+@media (hover: hover) { .paises a:hover { background: rgb(26 23 81 / .14); } }
+.paises a[aria-current] { background: var(--azul); color: var(--amarillo); }
+.paises a:focus-visible { outline-color: var(--azul); outline-offset: -5px; }
+.paises a[aria-current]:focus-visible { outline-color: var(--turquesa); }
 
 /* Presentación de un país */
 .pais { overflow-x: clip; display: grid; grid-template-columns: minmax(0, 1fr) auto; align-content: center; align-items: center; gap: clamp(16px, 2.6vh, 28px) 24px; min-height: calc(100svh - var(--cabecera) - var(--barra)); padding-top: 28px; padding-bottom: 28px; }
