@@ -1,5 +1,4 @@
-/* Recorrido animado del Presupuesto 2027 (recorrido-presupuesto-2027.html). El Inicio lo incrusta: nada aquí debe salir de #recorrido,
-   su método y su ficha. `--arriba` es el alto de lo que queda fijo encima (0 en su página). */
+/* Recorrido animado del Presupuesto 2027 (recorrido-presupuesto-2027.html). `--arriba`: alto de lo que quede fijo encima de la escena (0 por ahora). */
 :is(#recorrido,.metodo-recorrido,.globo-recorrido){--azul:#1A1751;--turq:#2AEBCE;--amar:#FFD21F;--papel:#F2F2F2;--gris:#a9a7cf}
 #recorrido *{min-width:0}:is(#recorrido,.metodo-recorrido,.globo-recorrido),:is(#recorrido,.metodo-recorrido,.globo-recorrido) *{box-sizing:border-box}
 .pagina-recorrido{margin:0;background:#1A1751;color:#F2F2F2;font:16px/1.5 "Instrument Sans",system-ui,sans-serif;overflow-x:clip;color-scheme:dark}
@@ -50,6 +49,3 @@
 .metodo-recorrido li{margin-bottom:6px}
 @media(max-width:700px){#lienzo text{font-size:13px}#lienzo .pc{font-size:13px}#recorrido .progreso{display:none}
   #chips{gap:8px 6px}#chips button,#chips .chip-enlace{padding:0 12px}#chips .largo,#chips .sep{display:none}#chips .volver{order:-2}#chips .chip-enlace{order:-1}}
-/* poco alto para la escena: dentro del Inicio, en teléfonos bajos */
-@media(max-width:700px) and (max-height:720px){.incrustado #recorrido .rotulo{top:12px;font-size:20px}.incrustado #recorrido .rotulo small{margin-top:2px;font-size:13px}
-  .incrustado #chips{bottom:8px;gap:4px}.incrustado #chips :is(button,a){min-height:40px;padding:0 9px;font-size:12.5px}.incrustado #recorrido .completo{bottom:10px}}

@@ -1,15 +1,11 @@
-// Inicio: una presentación de estudios por país y, debajo, los bloques a los que baja cada estudio.
-// Ninguna cifra está escrita aquí: todas salen de data/. Los bloques de presupuesto se toman de sus propias páginas (data-de), sin copiar su marcado.
+// Inicio: una muestra de los estudios de cada país. Cada lámina lleva a la página de su estudio.
+// Ninguna cifra está escrita aquí: todas salen de data/.
 (() => {
   const ESPERA = 4000, NBSP = '\u00a0', VE = '/data/presupuesto-2027/', AR = '/data/argentina/presupuesto-2027/';
   const $ = s => document.querySelector(s), num = (n, dec = 0) => n.toLocaleString('de-DE', { minimumFractionDigits: dec, maximumFractionDigits: dec });
   const pct = p => num(p * 100, 1) + NBSP + '%', fecha = f => f.split('-').reverse().join('-');
   const el = (tipo, clase, texto, padre) => { const e = document.createElement(tipo); if (clase) e.className = clase; if (texto != null) e.textContent = texto; padre?.append(e); return e; };
-  const pedidos = new Map(); // cada archivo se pide una vez, aunque lo usen la lámina y el bloque
-  const pedir = ruta => {
-    if (!pedidos.has(ruta)) pedidos.set(ruta, fetch(ruta, { cache: 'no-cache' }).then(r => { if (!r.ok) throw new Error(`${ruta}: HTTP ${r.status}`); return r.json(); }));
-    return pedidos.get(ruta);
-  };
+  const pedir = async ruta => { const r = await fetch(ruta, { cache: 'no-cache' }); if (!r.ok) throw new Error(`${ruta}: HTTP ${r.status}`); return r.json(); };
 
   // Presentación: pasa de lámina cada 4 segundos. Se detiene con el puntero encima, al tocarla, con el foco dentro, fuera de la pantalla o con el botón
   function presentar(pais) {
@@ -62,7 +58,7 @@
     sinMovimiento.addEventListener('change', contar);
     new IntersectionObserver(es => detener('fuera', !es.at(-1).isIntersecting), { threshold: .4 }).observe(caja);
 
-    // Un clic en el estudio baja a su bloque, sin salir del Inicio. Los enlaces a la fuente siguen siendo enlaces,
+    // Un clic en cualquier parte del estudio abre su página. Los enlaces a la fuente siguen siendo enlaces,
     // y en el gráfico de línea un toque muestra el año
     caja.addEventListener('click', e => {
       if (e.target.closest('a') || (e.pointerType === 'touch' && e.target.closest('.grafico'))) return;
@@ -94,18 +90,9 @@
   });
 
   // Venezuela: PIB
-  const pib = $('#venezuela .lamina'), momentos = $('#venezuela-pib');
+  const pib = $('#venezuela .lamina');
   intentar(pib.querySelector('.grafico'), async () => {
-    const d = await pedir('/data/pib-venezuela.json'), { iMax, iMin, iFin } = hitos(d.serie), maximo = d.serie[iMax];
-    fichaLinea(pib, pib, d);
-    const rotulos = new Map([[0, 'Inicio de la serie'], [iMax, 'Máximo'], [iMin, 'Mínimo desde el máximo'], [iFin, 'Último dato']]);
-    [...rotulos].sort((a, b) => a[0] - b[0]).forEach(([i, que]) => {
-      const { anio, valor } = d.serie[i], f = el('div', '', null, momentos.querySelector('dl'));
-      el('dt', 'etiqueta', `${anio} · ${que}`, f);
-      el('dd', 'cifra', cifra(valor), f);
-      el('dd', 'que', i === iMax ? 'El punto más alto de la serie' : `${pct(valor / maximo.valor)} del máximo de ${maximo.anio}`, f);
-    });
-    momentos.querySelector('.fuente').textContent = `${d.unidad}. Fuente: ${d.fuente}.`;
+    fichaLinea(pib, pib, await pedir('/data/pib-venezuela.json'));
   });
 
   // Venezuela: Presupuesto 2027. Cien puntos, uno por cada dólar de cien, con el color de su origen, como en el recorrido
@@ -174,56 +161,4 @@
       fuente: `Fuente: ${V.fuente.split(' (')[0]}. ${geo.fuente}`,
     });
   });
-
-  // Bloques que vienen de otra página: se toma su marcado y se usa su mismo código
-  const pagina = async ruta => { const r = await fetch(ruta, { cache: 'no-cache' }); if (!r.ok) throw new Error(`${ruta}: HTTP ${r.status}`); return new DOMParser().parseFromString(await r.text(), 'text/html'); };
-
-  const huecoRecorrido = $('#venezuela-presupuesto');
-  const recorrido = () => intentar(huecoRecorrido, async () => {
-    const doc = await pagina(huecoRecorrido.dataset.de), h1 = doc.querySelector('h1'), h3 = doc.createElement('h3');
-    [...h1.attributes].forEach(a => h3.setAttribute(a.name, a.value)); // en el Inicio ya hay un h1
-    h3.textContent = h1.textContent;
-    h1.replaceWith(h3);
-    huecoRecorrido.append(doc.querySelector('#recorrido'), doc.querySelector('.metodo-recorrido'));
-    document.body.append(doc.querySelector('#globo'));
-    const guion = el('script');
-    guion.src = doc.querySelector('script[src*="recorrido.js"]').getAttribute('src');
-    document.body.append(guion);
-  });
-
-  async function bloqueSituado(hueco, moneda) {
-    const doc = await pagina(hueco.dataset.de), bloque = doc.querySelector('.situado-bloque'), texto = bloque.querySelector('.situado-texto');
-    bloque.removeAttribute('id');
-    texto.prepend(doc.querySelector('.interruptor'));
-    const boton = el('a', 'boton boton-amarillo', 'Ver el detalle del presupuesto', texto);
-    boton.href = hueco.dataset.de;
-    hueco.append(bloque);
-    return piezasPresupuesto(moneda.dinero, hueco);
-  }
-  const huecoSituado = $('#venezuela-situado');
-  const bloqueVenezuela = () => intentar(huecoSituado, async () => {
-    const moneda = monedaVenezuela(), [D, geo, P, R, tasa] = await Promise.all(['situado-2027.json', 'mapa-venezuela.geojson', 'presupuesto-2027.json', 'recursos-2027.json', 'tasa.json'].map(f => pedir(VE + f)));
-    moneda.tasa = tasa.bs_por_usd;
-    const piezas = await bloqueSituado(huecoSituado, moneda);
-    situado(piezas, { D, geo, total: P.total_presupuesto_republica, ordinarios: R.resumen.ordinarios.bs });
-    piezas.interruptor(m => { moneda.elegida = m; });
-  });
-  const huecoProvincias = $('#argentina-provincias');
-  const bloqueArgentina = () => intentar(huecoProvincias, async () => {
-    const moneda = monedaArgentina(), [V, geo, P, E, tasa] = await Promise.all(['provincias-2027.json', 'mapa-argentina.geojson', 'presupuesto-2027.json', 'estado.json', 'tasa.json'].map(f => pedir(AR + f)));
-    moneda.tasa = tasa.pesos_por_usd;
-    const piezas = await bloqueSituado(huecoProvincias, moneda);
-    provincias(piezas, moneda, { V, gasto: P.total, geo, ley: E.estado === 'ley' });
-    piezas.interruptor(m => { moneda.elegida = m; });
-  });
-
-  // Los bloques cambian el alto de la página: si se llegó con un ancla (/#argentina), se vuelve a ella mientras cargan y nadie la haya movido
-  const bloques = [recorrido(), bloqueVenezuela(), bloqueArgentina()], destino = location.hash.length > 1 && document.getElementById(location.hash.slice(1));
-  if (destino) {
-    const vigia = new ResizeObserver(() => destino.scrollIntoView({ behavior: 'instant' })), soltar = () => vigia.disconnect();
-    vigia.observe($('.por-pais'));
-    ['wheel', 'touchstart', 'keydown', 'pointerdown'].forEach(t => addEventListener(t, soltar, { once: true, passive: true }));
-    Promise.allSettled(bloques).then(() => setTimeout(soltar, 2000));
-  }
-  Promise.allSettled(bloques).then(() => dispatchEvent(new Event('resize'))); // la línea guía recalcula la altura
 })();

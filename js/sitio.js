@@ -26,8 +26,8 @@
   addEventListener('resize', pedir);
   mover();
 
-  // Pestañas de países: se marca la del bloque que se está viendo
-  const pestanas = [...document.querySelectorAll('.paises a')], bloques = pestanas.map(a => document.querySelector(a.hash));
+  // Pestañas de países: llevan a la página del país, y se marca la del bloque que se está viendo
+  const pestanas = [...document.querySelectorAll('.paises a')], bloques = pestanas.map(a => document.getElementById(a.dataset.bloque));
   if (pestanas.length) {
     const marcar = () => {
       const visto = bloques.findLastIndex(b => b.getBoundingClientRect().top < innerHeight * .45);

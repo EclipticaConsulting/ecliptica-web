@@ -1,5 +1,5 @@
 // Situado constitucional de Venezuela: montos en la moneda elegida y mapa por estados y por municipios.
-// Común a presupuesto-2027.html y al Inicio, que toma de esa página el mismo marcado. Usa js/mapa.js, js/transicion.js y js/piezas-presupuesto.js.
+// El mapa es de presupuesto-2027.html; el Inicio solo usa la moneda. Usa js/mapa.js, js/transicion.js y js/piezas-presupuesto.js.
 function monedaVenezuela() {
   const num = (n, dec = 0) => n.toLocaleString('de-DE', { minimumFractionDigits: dec, maximumFractionDigits: dec });
   const m = {

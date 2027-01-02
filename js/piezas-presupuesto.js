@@ -1,5 +1,5 @@
 // Piezas comunes a las páginas de presupuesto (Venezuela y Argentina): formato, ficha flotante, barra apilada, mosaico e interruptor de moneda.
-// Cada página trae sus datos y su `dinero(valor, corto)`, que escribe un monto en la moneda elegida. `raiz` limita la búsqueda a un bloque (lo usa el Inicio).
+// Cada página trae sus datos y su `dinero(valor, corto)`, que escribe un monto en la moneda elegida. `raiz` limita la búsqueda a un bloque.
 function piezasPresupuesto(dinero, raiz = document) {
   const $ = s => raiz.querySelector(s), estrecho = matchMedia('(max-width: 819px)');
   const alCambiar = []; // funciones que reescriben las cifras al cambiar de moneda

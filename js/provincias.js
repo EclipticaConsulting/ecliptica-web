@@ -1,5 +1,5 @@
 // Transferencias automáticas a las provincias argentinas: moneda, comprobación de los datos y mapa.
-// Común a la página del Presupuesto 2027 de Argentina y al Inicio, que toma de ella el mismo marcado. Montos en millones de pesos.
+// Común a la página del Presupuesto 2027 de Argentina y a su lámina del Inicio. Montos en millones de pesos.
 function monedaArgentina() {
   const NBSP = '\u00a0', num = (n, dec = 0) => n.toLocaleString('de-DE', { minimumFractionDigits: dec, maximumFractionDigits: dec });
   const m = {

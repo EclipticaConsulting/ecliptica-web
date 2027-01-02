@@ -1,5 +1,4 @@
 // Recorrido animado del Presupuesto 2027: un punto es un dólar; cada paso de scroll arma una figura.
-// Funciona en su página y dentro del Inicio, que toma de ella el mismo marcado (js/inicio.js).
 // Datos: data/presupuesto-2027/recorrido-2027.json, que genera scripts/generar-recorrido.mjs.
 (async () => {
 let D;

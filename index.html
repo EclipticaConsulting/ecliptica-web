@@ -15,9 +15,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;600&family=Space+Grotesk:wght@700&family=Space+Mono&display=swap">
-  <link rel="stylesheet" href="css/estilos.css?v=14">
-  <link rel="stylesheet" href="css/presupuesto.css?v=9">
-  <link rel="stylesheet" href="css/recorrido.css?v=2">
+  <link rel="stylesheet" href="css/estilos.css?v=15">
 </head>
 <body>
   <a class="saltar" href="#contenido">Saltar al contenido</a>
@@ -48,14 +46,14 @@
 
     <div class="por-pais">
       <nav class="paises" aria-label="Estudios por país o temática">
-        <a href="#venezuela">Venezuela</a>
-        <a href="#argentina">Argentina</a>
-        <a href="#espana">España</a>
-        <a href="#global">Estudios globales</a>
+        <a href="/venezuela" data-bloque="venezuela">Venezuela</a>
+        <a href="/argentina" data-bloque="argentina">Argentina</a>
+        <a href="/espana" data-bloque="espana">España</a>
+        <a href="/global" data-bloque="global">Estudios globales</a>
       </nav>
 
       <section class="seccion pais" id="venezuela" aria-labelledby="titulo-venezuela">
-        <h2 id="titulo-venezuela">Venezuela<span class="punto">.</span></h2>
+        <h2 id="titulo-venezuela"><a href="/venezuela">Venezuela<span class="punto">.</span></a></h2>
         <div class="laminas">
           <article class="lamina" data-procedencia="A">
             <div class="lamina-vista"><div class="grafico"><noscript><p class="aviso">Activa JavaScript para ver el gráfico.</p></noscript></div></div>
@@ -67,7 +65,7 @@
               <p class="cifra-nota"></p>
               <p class="conclusion"></p>
               <p class="fuente"></p>
-              <a class="enlace seguir" href="#venezuela-pib">Ver sus momentos clave ↓</a>
+              <a class="enlace seguir" href="/pib-venezuela">Ver el estudio →</a>
             </div>
           </article>
           <article class="lamina" id="lamina-presupuesto">
@@ -79,7 +77,7 @@
               <p class="cifra-nota"></p>
               <p class="conclusion"></p>
               <p class="fuente"></p>
-              <a class="enlace seguir" href="#venezuela-presupuesto">Ver el recorrido animado ↓</a>
+              <a class="enlace seguir" href="/recorrido-presupuesto-2027">Ver el recorrido animado →</a>
             </div>
           </article>
           <article class="lamina" id="lamina-situado">
@@ -91,23 +89,15 @@
               <p class="cifra-nota"></p>
               <p class="conclusion"></p>
               <p class="fuente"></p>
-              <a class="enlace seguir" href="#venezuela-situado">Ver el mapa completo ↓</a>
+              <a class="enlace seguir" href="/presupuesto-2027">Ver el detalle del presupuesto →</a>
             </div>
           </article>
         </div>
+        <a class="boton boton-contorno" href="/venezuela">Ver todos los estudios de Venezuela →</a>
       </section>
-
-      <section class="seccion momentos" id="venezuela-pib" aria-labelledby="titulo-momentos">
-        <p class="etiqueta">PIB de Venezuela</p>
-        <h3 id="titulo-momentos">Sus momentos clave<span class="punto">.</span></h3>
-        <dl></dl>
-        <p class="fuente"></p>
-      </section>
-      <div class="seccion incrustado incrustado-recorrido" id="venezuela-presupuesto" data-de="/recorrido-presupuesto-2027"></div>
-      <div class="presupuesto incrustado" id="venezuela-situado" data-de="/presupuesto-2027"></div>
 
       <section class="seccion pais" id="argentina" aria-labelledby="titulo-argentina">
-        <h2 id="titulo-argentina">Argentina<span class="punto">.</span></h2>
+        <h2 id="titulo-argentina"><a href="/argentina">Argentina<span class="punto">.</span></a></h2>
         <div class="laminas">
           <article class="lamina" id="lamina-provincias">
             <div class="lamina-vista mapa-inicio mapa-provincias" aria-hidden="true"></div>
@@ -119,31 +109,33 @@
               <p class="conclusion"></p>
               <p class="aviso-datos"></p>
               <p class="fuente"></p>
-              <a class="enlace seguir" href="#argentina-provincias">Ver el mapa completo ↓</a>
+              <a class="enlace seguir" href="/argentina/presupuesto-2027/">Ver el detalle del presupuesto →</a>
             </div>
           </article>
         </div>
+        <a class="boton boton-contorno" href="/argentina">Ver todos los estudios de Argentina →</a>
       </section>
-      <div class="presupuesto incrustado" id="argentina-provincias" data-de="/argentina/presupuesto-2027/"></div>
 
       <section class="seccion pais pais-proximo" id="espana" aria-labelledby="titulo-espana">
-        <h2 id="titulo-espana">España<span class="punto">.</span></h2>
+        <h2 id="titulo-espana"><a href="/espana">España<span class="punto">.</span></a></h2>
         <article class="marco">
           <p class="etiqueta">Elecciones</p>
           <h3>Elecciones en España</h3>
           <p class="que">Publicaremos el estudio cuando sus datos estén verificados.</p>
           <span class="chip">Próximamente</span>
         </article>
+        <a class="boton boton-contorno" href="/espana">Ver la página de España →</a>
       </section>
 
       <section class="seccion pais pais-proximo" id="global" aria-labelledby="titulo-global">
-        <h2 id="titulo-global">Estudios globales<span class="punto">.</span></h2>
+        <h2 id="titulo-global"><a href="/global">Estudios globales<span class="punto">.</span></a></h2>
         <article class="marco">
           <p class="etiqueta">Sociedad</p>
           <h3>Evolución de la pobreza</h3>
           <p class="que">Publicaremos el estudio cuando sus datos estén verificados.</p>
           <span class="chip">Próximamente</span>
         </article>
+        <a class="boton boton-contorno" href="/global">Ver los estudios globales →</a>
       </section>
     </div>
 
@@ -178,16 +170,15 @@
       <li><a href="https://dataecliptica.com">dataecliptica.com</a></li>
     </ul>
   </footer>
-  <script src="js/sitio.js?v=7" defer></script>
-  <script src="js/figuras.js?v=8" defer></script>
-  <script src="js/cubos.js?v=10" defer></script>
+  <script src="js/sitio.js?v=8" defer></script>
+  <script src="js/figuras.js?v=9" defer></script>
+  <script src="js/cubos.js?v=11" defer></script>
   <script src="js/grafico-linea.js?v=7" defer></script>
   <script src="js/mapa.js?v=2" defer></script>
   <script src="js/transicion.js?v=1" defer></script>
-  <script src="js/piezas-presupuesto.js?v=2" defer></script>
-  <script src="js/situado.js?v=1" defer></script>
-  <script src="js/provincias.js?v=1" defer></script>
+  <script src="js/situado.js?v=2" defer></script>
+  <script src="js/provincias.js?v=2" defer></script>
   <script src="js/cien-puntos.js?v=1" defer></script>
-  <script src="js/inicio.js?v=11" defer></script>
+  <script src="js/inicio.js?v=12" defer></script>
 </body>
 </html>

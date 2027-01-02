@@ -1,7 +1,7 @@
 // Portada del Inicio: cubos sueltos que forman una figura distinta en cada armado (js/figuras.js, en orden y en bucle).
 // Con puntero: lo siguen; pasado el primer tercio del ancho se arma la figura y antes se desarma.
 // En móvil o pantalla táctil: la figura está siempre armada y cada pocos segundos se transforma en la siguiente, sin soltar los cubos.
-// Debajo va el rótulo que baja al bloque del país. Las pestañas de países (.paises), si las hay, arman la figura de cada uno.
+// Debajo va el rótulo que lleva a la página del país. Las pestañas de países (.paises), si las hay, arman la figura de cada uno.
 // Con data-solo en el canvas, solo la animación, sin rótulo ni enlace.
 (() => {
   const portada = document.querySelector('.portada'), lienzo = portada.querySelector('.cubos'), ctx = lienzo.getContext('2d');
@@ -10,7 +10,7 @@
   const automatico = matchMedia('(max-width: 819px), (hover: none)'), estrecho = matchMedia('(max-width: 819px)');
   const COLORES = [['#2aebce', .5], ['#f2f2f2', .36], ['#ffd21f', .14]]; // color y proporción de cubos
   const AZUL = [26, 23, 81];
-  const ARMAR = 1, ARMADO = 5, ARMADO_GLOBO = 14, CAMBIAR = .9; // segundos
+  const ARMAR = 1, ARMADO = 3, CAMBIAR = .9; // segundos
   const UMBRAL = 1 / 3, HOLGURA = .015; // punto del ancho donde el puntero arma o desarma, con margen para que no dude justo en el borde
   const GIROS = 180, POR_FILA = 30, LADO = 64; // posiciones de giro por color (cada medio grado), por fila de la hoja, y tamaño de cada una
   const REPOSO = 52;             // fotograma de los cubos ya colocados en la figura
@@ -84,7 +84,7 @@
   function colocar() {
     const f = figuras[turno], n = f.celdas.length;
     celda = ajuste(f);
-    globo = f.globo ? { x: (zona.x0 + zona.x1) / 2, y: (zona.y0 + zona.y1) / 2, r: Math.min(zona.x1 - zona.x0, zona.y1 - zona.y0) / 2 - 6 } : null;
+    globo = f.globo ? { x: (zona.x0 + zona.x1) / 2, y: (zona.y0 + zona.y1) / 2, r: Math.max(1, Math.min(zona.x1 - zona.x0, zona.y1 - zona.y0) / 2 - 6) } : null;
     const mx = (zona.x0 + zona.x1 - celda * f.cols) / 2, my = (zona.y0 + zona.y1 - celda * f.filas) / 2;
     cubos.forEach((c, i) => {
       const s = c.celda = f.celdas[Math.floor(i * n / cubos.length)];
@@ -117,7 +117,7 @@
   if ('solo' in lienzo.dataset) { mapa.remove(); pie.remove(); }
   const elegir = i => { elegida = true; armada = false; meta = 1; poner(i); if (quieto.matches) modo(); };
   document.querySelectorAll('.paises a').forEach(a => {
-    const i = FIGURAS.findIndex(f => f.pagina === a.hash);
+    const i = FIGURAS.findIndex(f => f.pagina === a.getAttribute('href'));
     a.addEventListener('pointerenter', e => { if (e.pointerType === 'mouse') elegir(i); });
     a.addEventListener('focus', () => elegir(i));
   });
@@ -229,8 +229,6 @@
     }
   }
 
-  const duracion = () => figuras[turno].globo ? ARMADO_GLOBO : ARMADO;
-
   // Si el equipo va lento de forma sostenida: menos resolución y menos cubos
   let muestras = 0, suma = 0;
   function vigilar(ms) {
@@ -253,7 +251,7 @@
     if (automatico.matches && !elegida) {
       avance = 1;
       tCiclo += Math.min(ms, 200) / 1000;
-      if (tCiclo >= CAMBIAR + duracion()) { tCiclo = 0; poner((turno + 1) % figuras.length); }
+      if (tCiclo >= CAMBIAR + ARMADO) { tCiclo = 0; poner((turno + 1) % figuras.length); }
     } else {
       avance += limitar(meta - avance, -dt / ARMAR, dt / ARMAR);
       // Tras un armado, al quedar sueltos otra vez, toca la figura siguiente

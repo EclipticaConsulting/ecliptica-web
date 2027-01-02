@@ -1,11 +1,11 @@
-// Figuras que forman los cubos de la portada (js/cubos.js), en orden de aparición. `ver` es el rótulo y `pagina`, el bloque del país en la misma página.
+// Figuras que forman los cubos de la portada (js/cubos.js), en orden de aparición. `ver` es el rótulo y `pagina`, adonde lleva.
 // p papel, t turquesa, a amarillo (zonas en reclamación: el Esequibo y las Malvinas). `gruesa` es la versión con menos cubos, para móvil y equipos lentos.
 // Argentina, España y el globo salen de scripts/generar-figuras.mjs. El globo lleva una cadena por paralelo, de norte a sur, desde el meridiano 180.
 const FIGURAS = [
   {
     nombre: 'Venezuela',
     ver: 'Ver estudios de Venezuela',
-    pagina: '#venezuela',
+    pagina: '/venezuela',
     fina: [
       '.........t..................................',
       '....t....t..................................',
@@ -70,7 +70,7 @@ const FIGURAS = [
   {
     nombre: 'Argentina',
     ver: 'Ver estudios de Argentina',
-    pagina: '#argentina',
+    pagina: '/argentina',
     fina: [
       '............................',
       '..........ttttpt............',
@@ -175,7 +175,7 @@ const FIGURAS = [
   {
     nombre: 'España',
     ver: 'Ver estudios de España',
-    pagina: '#espana',
+    pagina: '/espana',
     fina: [
       '..............................................',
       '.....ptt...t..................................',
@@ -246,7 +246,7 @@ const FIGURAS = [
   {
     nombre: 'Mundo',
     ver: 'Ver estudios globales',
-    pagina: '#global',
+    pagina: '/global',
     globo: true,
     fina: [
       '...',

@@ -117,7 +117,7 @@ button[data-efecto]::after { display: flex; align-items: center; justify-content
 .laminas { display: grid; grid-template-columns: minmax(0, 1fr); }
 .lamina { grid-area: 1 / 1; display: grid; grid-template-columns: minmax(0, 1.9fr) minmax(0, 1fr); gap: clamp(20px, 3vw, 48px); align-items: center; cursor: pointer; visibility: hidden; opacity: 0; transform: translateX(28px); transition: opacity 500ms ease, transform 600ms cubic-bezier(.3, .7, .2, 1), visibility 0s 500ms; }
 .lamina.activa { visibility: visible; opacity: 1; transform: none; transition-delay: 0s; }
-.lamina-vista { position: relative; display: flex; height: clamp(320px, calc(100svh - 300px), 640px); }
+.lamina-vista { position: relative; display: flex; height: clamp(320px, calc(100svh - 370px), 600px); }
 .lamina-vista .grafico { margin: 0; }
 .lamina h3 { margin-top: 10px; font-size: clamp(1.5rem, 2.5vw, 2.25rem); transition: color var(--suave); }
 .lamina:hover h3 { color: var(--turquesa); }
@@ -173,18 +173,10 @@ button[data-efecto]::after { display: flex; align-items: center; justify-content
 .pais-proximo .marco > .etiqueta { margin: 0; font: 400 .8125rem/1.5 var(--mono); letter-spacing: .08em; }
 .pais ~ .pais { border-top: 1px solid var(--gris-linea); }
 
-/* Bloques a los que baja cada estudio */
-.momentos { border-top: 1px solid var(--gris-linea); padding-top: 56px; padding-bottom: 56px; }
-.momentos h3 { margin-top: 10px; font-size: clamp(1.7rem, 3.4vw, 3.1rem); }
-.momentos dl { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 16px; margin: 28px 0 0; }
-.momentos dl > div { display: flex; flex-direction: column; gap: 12px; padding: clamp(16px, 2vw, 28px); border: 1px solid var(--gris-linea); }
-.momentos dd { margin: 0; }
-.momentos .que { margin-top: auto; font-size: .9375rem; color: var(--gris-suave); }
-.incrustado { position: relative; min-height: calc(100svh - var(--cabecera) - var(--barra)); border-top: 1px solid var(--gris-linea); }
-.incrustado-recorrido { --arriba: calc(var(--cabecera) + var(--barra)); min-height: calc(485vh - var(--arriba)); padding: 0 0 0 calc(var(--guia) + 10px); }
-.incrustado .situado-bloque { padding-top: 40px; padding-bottom: 40px; }
-.incrustado .situado-texto > .interruptor { width: fit-content; margin-bottom: 18px; }
-.incrustado .situado-texto > .boton { margin-top: 20px; }
+.pais > h2 a { text-decoration: none; transition: color var(--suave); }
+.pais > h2 a:hover { color: var(--turquesa); }
+.pais > .boton { grid-column: 1 / -1; justify-self: start; }
+.mando [hidden] { display: none; }
 :is(#como-trabajamos, #contacto) { scroll-margin-top: calc(-1 * var(--barra)); }
 
 /* Gráfico */
