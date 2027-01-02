@@ -1,8 +1,9 @@
 // Recorrido animado del Presupuesto 2027: un punto es un dólar; cada paso de scroll arma una figura.
+// Funciona en su página y dentro del Inicio, que toma de ella el mismo marcado (js/inicio.js).
 // Datos: data/presupuesto-2027/recorrido-2027.json, que genera scripts/generar-recorrido.mjs.
 (async () => {
 let D;
-try { D = await (await fetch('data/presupuesto-2027/recorrido-2027.json?v=1')).json(); }
+try { D = await (await fetch('/data/presupuesto-2027/recorrido-2027.json?v=1')).json(); }
 catch (e) { document.getElementById('titulo').insertAdjacentHTML('afterend', '<p class="rotulo on" style="top:auto;bottom:40px">No se pudieron cargar los datos. Recarga la página.</p>'); return; }
 const $ = s => document.querySelector(s);
 const T = D.total_bs, TASA = D.tasa.bs_por_usd, N = 100;
@@ -19,7 +20,7 @@ const suave = t => t < .5 ? 4 * t * t * t : 1 - (-2 * t + 2) ** 3 / 2;
 const frena = t => 1 - (1 - t) ** 4;
 const rebote = t => { const c = 1.7, d = t - 1; return 1 + (c + 1) * d ** 3 + c * d * d; };
 const AMAR = '#FFD21F', TURQ = '#2AEBCE', PAPEL = '#F2F2F2', LILA = '#8f8cd1';
-const COLOR = {impuestos: '#2AEBCE', renta_petrolera: '#ff7a45', excedentes: '#ffb48a', deuda: '#ff5c8a', mineria: '#b8b5ff'};
+const COLOR = COLOR_FUENTES, quieto = matchMedia('(prefers-reduced-motion: reduce)');
 const rgb = h => [1, 3, 5].map(i => parseInt(h.slice(i, i + 2), 16));
 const mezcla = (a, b, t) => { const x = rgb(a), y = rgb(b); return '#' + x.map((v, i) => Math.round(lerp(v, y[i], t)).toString(16).padStart(2, '0')).join(''); };
 const NOMBRE = {'093': 'Economía', '026': 'Interior, Justicia y Paz', '059': 'Electricidad', '010': 'Educación', '097': 'Agua', '054': 'Salud', '063': 'Consejo Federal', '008': 'Defensa'};
@@ -28,12 +29,7 @@ const ENLACE = '/presupuesto-2027';
 const TODOS = Object.fromEntries(D.todos.map(o => [o.codigo, o]));
 const nombreDe = c => NOMBRE[c] || TODOS[c].breve;
 
-function cien(items, total, n = N) {
-  const f = items.map(x => { const v = x.bs / total * n; return {...x, k: Math.floor(v), r: v - Math.floor(v)}; });
-  const falta = n - f.reduce((s, x) => s + x.k, 0);
-  [...f].sort((a, b) => b.r - a.r).slice(0, falta).forEach(x => x.k++);
-  return f;
-}
+const cien = cienPuntos;
 const fuentes = cien(D.fuentes, T).sort((a, b) => b.k - a.k || b.bs - a.bs);
 const TOP = D.organos.map(o => o.codigo);
 const organos = cien([...TOP.map(c => ({id: c, nombre: nombreDe(c), largo: TODOS[c].nombre, bs: TODOS[c].bs, abre: 'organo'})),
@@ -104,12 +100,12 @@ function zona(cap, lleno, pie) {
   return {arriba, abajo: pie.offsetTop - 8};
 }
 // centro y radio vertical más grande (hasta ryMax) con los que grupos y etiquetas caben en la zona
-function encajar(nodos, ryMax, z) {
+function encajar(nodos, ryMax, z, giro = 0) {
   const n = nodos.length;
   for (let ry = ryMax; ; ry -= 3) {
     let min = -1e9, max = 1e9;
     nodos.forEach((o, k) => {
-      const a = -Math.PI / 2 + k * 2 * Math.PI / n, dy = Math.sin(a) * ry, alLado = W >= 1100 && Math.abs(Math.cos(a)) > .1, mas = (renglones(o.nombre).length - 1) * 17;
+      const a = -Math.PI / 2 + (k + giro) * 2 * Math.PI / n, dy = Math.sin(a) * ry, alLado = W >= 1100 && Math.abs(Math.cos(a)) > .1, mas = (renglones(o.nombre).length - 1) * 17;
       const sube = alLado ? Math.max(o.rr, 20) : dy < -20 ? o.rr + 42 + mas : o.rr, baja = alLado ? Math.max(o.rr, 26) : dy < -20 ? o.rr : o.rr + 48 + mas;
       min = Math.max(min, z.arriba + sube - dy); max = Math.min(max, z.abajo - baja - dy);
     });
@@ -159,17 +155,18 @@ function construir() {
 
   // 5: los cinco grupos se arman de una vez, con sus líneas y etiquetas; desde aquí el punto amarillo deja de resaltar
   const rc = Math.min(rx, ry * .9);
-  const posF = fuentes.map((f, k) => { const a = -Math.PI / 2 + (k + .5) * 2 * Math.PI / fuentes.length; return {x: C.x + Math.cos(a) * rc * (movil ? 1 : 1.25), y: C.y + Math.sin(a) * rc}; });
+  const KF = encajar(fuentes.map(f => ({nombre: f.nombre, rr: radioPack(f.k, sp) + 2})), rc, zona(3, '', $('#bajar')), .5);
+  const posF = fuentes.map((f, k) => { const a = -Math.PI / 2 + (k + .5) * 2 * Math.PI / fuentes.length; return {x: C.x + Math.cos(a) * rc * (movil ? 1 : 1.25), y: KF.y + Math.sin(a) * KF.ry}; });
   const L5 = base();
   let dF = '', metasF = [];
   fuentes.forEach((f, k) => {
     const P = posF[k], idx = indices(p => p.fuente === f.id), a2 = girasol(P.x, P.y, idx.length, sp);
     idx.forEach((i, n) => L5[i] = {x: a2[n].x, y: a2[n].y, r: rp, o: 1, c: colF(i)});
     const rr = radioPack(idx.length, sp);
-    dF += linea(P, C) + `<g class="et">${etiqueta(P.x, P.y, C.x, C.y, f.nombre, pct(f.bs / T), rr + 8)}</g>`;
+    dF += linea(P, KF) + `<g class="et">${etiqueta(P.x, P.y, KF.x, KF.y, f.nombre, pct(f.bs / T), rr + 8)}</g>`;
     metasF.push({x: P.x, y: P.y, r: rr + 18, html: `<span>${esc(f.nombre)}</span><b>${usd(f.bs)}</b><em>${bsTxt(f.bs)} · ${pct(f.bs / T)}</em>${esc(f.que)}${f.partes.length > 1 ? '<ul>' + f.partes.map(x => `<li>${esc(x[0])}: ${usd(x[1])}</li>`).join('') + '</ul>' : ''}`});
   });
-  deco.fuentes = dF + `<circle cx="${C.x}" cy="${C.y}" r="4" fill="${TURQ}"/>`;
+  deco.fuentes = dF + `<circle cx="${KF.x}" cy="${KF.y}" r="4" fill="${TURQ}"/>`;
   estado(L5, {fuentes: 1}, 3, {metas: metasF, fase: 'divide'});
 
   // posiciones de los órganos alrededor del centro
@@ -277,7 +274,7 @@ let vista = null, actual = 0, objetivo = 0, anim = null, cola = [], enFinal = nu
 const foto = e => ({L: e.L.map(q => ({...q})), g: {...e.g}, tit: e.tit, resalta: e.resalta || 0});
 const valorCapa = (s, n) => s.g[n] || 0;
 function animar(hacia, dur, alTerminar) {
-  anim = {desde: vista, hacia, t0: performance.now(), dur, fase: hacia.fase, alTerminar};
+  anim = {desde: vista, hacia, t0: performance.now(), dur: quieto.matches ? 1 : dur, fase: hacia.fase, alTerminar};
   mostrarRotulo(hacia.cap); ocultar();
 }
 function siguiente() {
@@ -289,6 +286,7 @@ function siguiente() {
   const dur = faltan > 2 ? 380 : faltan > 1 ? 650 : (E[k].fase === 'divide' ? 1250 : 1050);
   animar(E[k], dur, () => { actual = k; });
 }
+let pedido = 0, enVista = true; // fuera de la pantalla no se dibuja
 function cuadro(ahora) {
   if (anim) {
     const t = clamp((ahora - anim.t0) / anim.dur), A = anim.desde, B = anim.hacia;
@@ -304,10 +302,10 @@ function cuadro(ahora) {
     vista = {L, g, tit: lerp(A.tit, B.tit, t), resalta: lerp(A.resalta || 0, B.resalta || 0, suave(t))};
     if (t >= 1) { const fin = anim.alTerminar; vista = foto(B); enFinal = B.final ? B : null; anim = null; fin?.(); controles(); siguiente(); }
   }
-  flotar = lerp(flotar, enFinal && !anim ? 1 : 0, .05);
+  flotar = lerp(flotar, enFinal && !anim && !quieto.matches ? 1 : 0, .05);
   $('#bajar').classList.toggle('on', !!entrada.listo && actual < E.length - 1 && !pila.length);
   pintar(ahora);
-  requestAnimationFrame(cuadro);
+  pedido = enVista ? requestAnimationFrame(cuadro) : 0;
 }
 
 function pintar(ahora) {
@@ -321,7 +319,7 @@ function pintar(ahora) {
     el.setAttribute('opacity', q.o.toFixed(2)); el.setAttribute('fill', q.c);
   });
   // halo que respira alrededor de nuestro dólar
-  const h = vista.L[HEROE], resp = (1 - Math.cos(ahora / 1400 * Math.PI)) / 2;
+  const h = vista.L[HEROE], resp = quieto.matches ? 0 : (1 - Math.cos(ahora / 1400 * Math.PI)) / 2;
   const hx = h.x + Math.sin(s * puntos[HEROE].w + puntos[HEROE].ph) * 2.6 * flotar, hy = h.y + Math.cos(s * puntos[HEROE].w * .8 + puntos[HEROE].ph * 1.3) * 2.6 * flotar;
   halo.setAttribute('cx', hx.toFixed(1)); halo.setAttribute('cy', hy.toFixed(1));
   halo.setAttribute('r', ((h.r * entrada.punto) + 6 + resp * 9).toFixed(2));
@@ -358,7 +356,7 @@ function mostrarRotulo(c, forzar) {
   rotulos.forEach(r => r.classList.toggle('on', +r.dataset.c === c));
   const r = rotulos.find(x => +x.dataset.c === c); if (!r) return;
   const tx = r.querySelector('.tx'), lleno = tx.dataset.t || (tx.dataset.t = tx.textContent);
-  let n = 0; tx.textContent = '';
+  let n = quieto.matches ? lleno.length : 0; tx.textContent = lleno.slice(0, n);
   tipeo = setInterval(() => { n++; tx.textContent = lleno.slice(0, n); if (n >= lleno.length) clearInterval(tipeo); }, 28);
   marcas.forEach((m, i) => m.classList.toggle('on', i === Math.min(c, 5)));
 }
@@ -416,6 +414,8 @@ function medirLetras() {
   baseLetras = letras.map(l => { const b = l.s.getBoundingClientRect(); return {x: b.left + b.width / 2 - e.left, y: b.top + b.height / 2 - e.top}; });
   letras.forEach((l, i) => l.s.style.transform = guardado[i]);
 }
+// el titular se escribe cuando se ve
+function alVerse(f) { new IntersectionObserver((es, o) => { if (es.some(e => e.isIntersecting)) { o.disconnect(); f(); } }, {threshold: .5}).observe($('#titulo')); }
 const entrada = {punto: 0, resto: 0, escrito: false};
 function animarEntrada() {
   const reducir = matchMedia('(prefers-reduced-motion: reduce)').matches, cursor = $('#cursor'), ms = reducir ? 0 : 42;
@@ -463,8 +463,9 @@ addEventListener('pageshow', () => $('#escena').classList.remove('sale'));
 // scroll: cada tramo es una fase; el reparto en órganos es la última
 const cont = $('#recorrido');
 const paso = () => innerHeight * .55;
-function alto() { cont.style.height = `${(E.length - 1) * paso() + innerHeight}px`; }
-const enCurso = () => clamp(Math.floor((scrollY - cont.offsetTop) / paso() + .8), 0, E.length - 1);
+function alto() { cont.style.height = `${(E.length - 1) * paso() + $('#escena').offsetHeight}px`; }
+const arriba = parseFloat(getComputedStyle($('#escena')).top) || 0; // lo que queda fijo encima de la escena
+const enCurso = () => clamp(Math.floor((arriba - cont.getBoundingClientRect().top) / paso() + .8), 0, E.length - 1);
 function leerScroll() { objetivo = enCurso(); siguiente(); }
 addEventListener('scroll', () => { leerScroll(); ocultar(); }, {passive: true});
 const marcas = (() => { const p = $('.progreso'); p.innerHTML = Array.from({length: 6}, () => '<i></i>').join(''); return [...p.querySelectorAll('i')]; })();
@@ -477,14 +478,15 @@ $('#mTasa').textContent = num(TASA, 4);
 construir(); montar(); alto();
 vista = foto(E[0]);
 medirLetras();
-requestAnimationFrame(cuadro);
+pedido = requestAnimationFrame(cuadro);
+new IntersectionObserver(es => { enVista = es.at(-1).isIntersecting; if (enVista && !pedido) pedido = requestAnimationFrame(cuadro); }).observe(cont);
 // al recargar o volver con Atrás, la página abre en la figura donde estaba
 if (enCurso() > 0) {
   actual = objetivo = enCurso(); vista = foto(E[actual]); enFinal = E[actual].final ? E[actual] : null;
   Object.assign(entrada, {punto: 1, resto: 1, escrito: true, listo: true});
   mostrarRotulo(E[actual].cap); controles();
 }
-(document.fonts ? document.fonts.ready : Promise.resolve()).then(() => { construir(); pintarDeco(); medirLetras(); if (!anim) vista = foto(pila.length ? vistaActual.estados.at(-1) : E[actual]); if (!entrada.escrito) animarEntrada(); });
+(document.fonts ? document.fonts.ready : Promise.resolve()).then(() => { construir(); pintarDeco(); medirLetras(); if (!anim) vista = foto(pila.length ? vistaActual.estados.at(-1) : E[actual]); if (!entrada.escrito) alVerse(animarEntrada); });
 const ro = new ResizeObserver(() => {
   construir(); pintarDeco(); alto(); medirLetras();
   anim = null; cola = [];

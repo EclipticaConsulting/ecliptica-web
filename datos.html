@@ -15,7 +15,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;600&family=Space+Grotesk:wght@700&family=Space+Mono&display=swap">
-  <link rel="stylesheet" href="css/estilos.css?v=12">
+  <link rel="stylesheet" href="css/estilos.css?v=13">
 </head>
 <body>
   <a class="saltar" href="#contenido">Saltar al contenido</a>
@@ -33,17 +33,58 @@
   <div class="guia" aria-hidden="true"></div>
 
   <main id="contenido">
-    <section class="seccion listado">
+    <section class="seccion portada">
+      <canvas class="cubos" aria-hidden="true"></canvas>
       <nav class="migas" aria-label="Migas"><ol><li><a href="./">Inicio</a></li><li aria-current="page">Datos</li></ol></nav>
-      <h1>Datos<span class="punto">.</span></h1>
+      <h1 class="gigante">Datos<span class="punto">.</span></h1>
       <p class="bajada">Elige un país o mira los estudios globales.</p>
+    </section>
+
+    <nav class="paises" aria-label="Estudios por país o temática">
+      <a href="#venezuela">Venezuela</a>
+      <a href="#argentina">Argentina</a>
+      <a href="#espana">España</a>
+      <a href="#global">Estudios globales</a>
+    </nav>
+
+    <section class="seccion grupo-pais" id="venezuela" aria-labelledby="titulo-venezuela">
+      <p class="etiqueta">2 estudios</p>
+      <h2 id="titulo-venezuela">Venezuela<span class="punto">.</span></h2>
+      <p class="bajada">PIB desde 1960 y Presupuesto 2027, con su recorrido animado.</p>
       <ol class="estudios">
-        <li><a href="/venezuela"><p class="etiqueta">3 estudios</p><h2>Venezuela</h2><p>PIB desde 1960, Presupuesto 2027 y su recorrido animado.</p><span class="flecha" aria-hidden="true">→</span></a></li>
-        <li><a href="/argentina"><p class="etiqueta">1 estudio</p><h2>Argentina</h2><p>Presupuesto 2027. Próximamente, inflación y elecciones.</p><span class="flecha" aria-hidden="true">→</span></a></li>
-        <li><a href="/argentina/presupuesto-2027/"><p class="etiqueta">Finanzas públicas</p><h2>Presupuesto 2027 de Argentina</h2><p>Quién ejecuta el gasto, qué cambia frente a 2026 y cuánto va a cada provincia.</p><span class="flecha" aria-hidden="true">→</span></a></li>
-        <li><a href="/espana"><p class="etiqueta">Próximamente</p><h2>España</h2><p>Elecciones.</p><span class="flecha" aria-hidden="true">→</span></a></li>
-        <li><a href="/global"><p class="etiqueta">Próximamente</p><h2>Estudios globales</h2><p>Evolución de la pobreza.</p><span class="flecha" aria-hidden="true">→</span></a></li>
+        <li><a href="/pib-venezuela"><p class="etiqueta">Economía</p><h3>PIB de Venezuela, 1960–2025</h3><p>Cuánto produce la economía venezolana cada año, en dólares constantes de 2015.</p><span class="flecha" aria-hidden="true">→</span></a></li>
+        <li><a href="/recorrido-presupuesto-2027"><p class="etiqueta">Finanzas públicas</p><h3>Presupuesto 2027 de Venezuela</h3><p>Un recorrido animado: de dónde entra cada dólar y cómo se reparte. Al final, el detalle: quién gasta el dinero y cuánto va a estados y municipios, según la ley.</p><span class="flecha" aria-hidden="true">→</span></a></li>
       </ol>
+      <a class="enlace" href="/venezuela">Abrir la página de Venezuela →</a>
+    </section>
+    <section class="seccion grupo-pais" id="argentina" aria-labelledby="titulo-argentina">
+      <p class="etiqueta">1 estudio</p>
+      <h2 id="titulo-argentina">Argentina<span class="punto">.</span></h2>
+      <p class="bajada">Presupuesto 2027. Próximamente, inflación y elecciones.</p>
+      <ol class="estudios">
+        <li><a href="/argentina/presupuesto-2027/"><p class="etiqueta">Finanzas públicas</p><h3>Presupuesto 2027 de Argentina</h3><p>Quién ejecuta el gasto, qué cambia frente a 2026 y cuánto va a cada provincia.</p><span class="flecha" aria-hidden="true">→</span></a></li>
+        <li class="pendiente"><div><p class="etiqueta">Economía</p><h3>Inflación de Argentina</h3><p>Cómo cambian los precios en Argentina.</p><span class="chip">Próximamente</span></div></li>
+        <li class="pendiente"><div><p class="etiqueta">Elecciones</p><h3>Elecciones en Argentina</h3><p>Los resultados electorales de Argentina.</p><span class="chip">Próximamente</span></div></li>
+      </ol>
+      <a class="enlace" href="/argentina">Abrir la página de Argentina →</a>
+    </section>
+    <section class="seccion grupo-pais" id="espana" aria-labelledby="titulo-espana">
+      <p class="etiqueta">Próximamente</p>
+      <h2 id="titulo-espana">España<span class="punto">.</span></h2>
+      <p class="bajada">Elecciones.</p>
+      <ol class="estudios">
+        <li class="pendiente"><div><p class="etiqueta">Elecciones</p><h3>Elecciones en España</h3><p>Los resultados electorales de España.</p><span class="chip">Próximamente</span></div></li>
+      </ol>
+      <a class="enlace" href="/espana">Abrir la página de España →</a>
+    </section>
+    <section class="seccion grupo-pais" id="global" aria-labelledby="titulo-global">
+      <p class="etiqueta">Próximamente</p>
+      <h2 id="titulo-global">Estudios globales<span class="punto">.</span></h2>
+      <p class="bajada">Evolución de la pobreza.</p>
+      <ol class="estudios">
+        <li class="pendiente"><div><p class="etiqueta">Sociedad</p><h3>Evolución de la pobreza</h3><p>Cómo ha cambiado la pobreza en el mundo.</p><span class="chip">Próximamente</span></div></li>
+      </ol>
+      <a class="enlace" href="/global">Abrir la página de estudios globales →</a>
     </section>
   </main>
 
@@ -62,6 +103,8 @@
       <li><a href="https://dataecliptica.com">dataecliptica.com</a></li>
     </ul>
   </footer>
-  <script src="js/sitio.js?v=6" defer></script>
+  <script src="js/sitio.js?v=7" defer></script>
+  <script src="js/figuras.js?v=8" defer></script>
+  <script src="js/cubos.js?v=9" defer></script>
 </body>
 </html>

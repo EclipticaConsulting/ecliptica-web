@@ -15,9 +15,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;600&family=Space+Grotesk:wght@700&family=Space+Mono&display=swap">
-  <link rel="stylesheet" href="/css/estilos.css?v=12">
-  <link rel="stylesheet" href="/css/presupuesto.css?v=8">
-  <link rel="stylesheet" href="/css/presupuesto-argentina.css?v=1">
+  <link rel="stylesheet" href="/css/estilos.css?v=13">
+  <link rel="stylesheet" href="/css/presupuesto.css?v=9">
+  <link rel="stylesheet" href="/css/presupuesto-argentina.css?v=2">
 </head>
 <body>
   <a class="saltar" href="#contenido">Saltar al contenido</a>
@@ -37,7 +37,7 @@
   <main id="contenido" class="presupuesto">
     <div class="barra-pagina">
       <nav class="migas" aria-label="Migas"><ol><li><a href="/">Inicio</a></li><li><a href="/datos">Datos</a></li><li><a href="/argentina">Argentina</a></li><li aria-current="page">Presupuesto 2027</li></ol></nav>
-      <div class="interruptor" role="group" aria-label="Moneda"><button type="button" data-moneda="usd" aria-pressed="true">USD</button><button type="button" data-moneda="ars" aria-pressed="false" aria-label="Pesos">$</button></div>
+      <div class="interruptor" role="group" aria-label="Moneda"><button type="button" data-moneda="ars" aria-pressed="true" aria-label="Pesos">$</button><button type="button" data-moneda="usd" aria-pressed="false">US$</button></div>
       <p class="tasa" id="tasa"></p>
     </div>
     <div class="seccion franja" id="franja" role="note" hidden><span class="chip" id="franja-chip"></span><p id="franja-texto"></p></div>
@@ -88,23 +88,26 @@
       <p class="fuente" id="fuente-bandas"></p>
     </section>
 
-    <section class="seccion bloque" id="situado" aria-labelledby="titulo-provincias">
+    <section class="seccion bloque situado-bloque provincias" id="situado" aria-labelledby="titulo-provincias">
       <div class="situado-texto">
         <p class="etiqueta">Transferencias automáticas a provincias</p>
         <h2 id="titulo-provincias">Lo que va a las provincias<span class="punto">.</span></h2>
-        <dl id="situado-cifras" aria-live="polite"></dl>
-        <p class="aparte-gasto" id="que-es"></p>
+        <dl class="situado-cifras" aria-live="polite"></dl>
+        <p class="aparte-gasto que-es"></p>
       </div>
       <figure class="mapa">
-        <p class="escala"><i aria-hidden="true"></i><span id="escala-min"></span><span id="escala-mitad"></span><span id="escala-max"></span></p>
-        <div id="mapa"></div>
-        <figcaption class="fuente" id="fuente-mapa"></figcaption>
+        <div class="situado-control">
+          <div class="agrupar" role="group" aria-label="Transferencias"><button type="button" data-monto="total_recursos_origen_nacional" aria-pressed="true">Total</button><button type="button" data-monto="coparticipacion_federal" aria-pressed="false">Coparticipación federal</button></div>
+          <p class="escala"><i aria-hidden="true"></i><span class="escala-min"></span><span class="escala-mitad"></span><span class="escala-max"></span></p>
+        </div>
+        <div class="lienzo-mapa"></div>
+        <figcaption class="fuente fuente-mapa"></figcaption>
       </figure>
-      <div class="situado-lista" id="situado-lista">
+      <div class="situado-lista">
         <h3>De mayor a menor</h3>
-        <ol id="situado-filas"></ol>
+        <ol class="situado-filas"></ol>
       </div>
-      <p class="fuente" id="fuente-situado"></p>
+      <p class="fuente fuente-situado"></p>
     </section>
 
     <section class="seccion bloque" id="recursos" aria-labelledby="titulo-recursos">
@@ -155,11 +158,12 @@
       <li><a href="https://dataecliptica.com">dataecliptica.com</a></li>
     </ul>
   </footer>
-  <script src="/js/sitio.js?v=6" defer></script>
+  <script src="/js/sitio.js?v=7" defer></script>
   <script src="/js/mapa.js?v=2" defer></script>
   <script src="/js/transicion.js?v=1" defer></script>
-  <script src="/js/piezas-presupuesto.js?v=1" defer></script>
+  <script src="/js/provincias.js?v=1" defer></script>
+  <script src="/js/piezas-presupuesto.js?v=2" defer></script>
   <script src="/js/bandas.js?v=1" defer></script>
-  <script src="/js/presupuesto-argentina.js?v=1" defer></script>
+  <script src="/js/presupuesto-argentina.js?v=2" defer></script>
 </body>
 </html>

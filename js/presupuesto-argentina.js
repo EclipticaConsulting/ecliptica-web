@@ -1,17 +1,9 @@
 // Presupuesto 2027 de Argentina: todas las cifras se leen o se calculan desde data/argentina/presupuesto-2027/.
 // Los montos de esos archivos van en millones de pesos.
 (() => {
-  const RUTA = '/data/argentina/presupuesto-2027/', NBSP = '\u00a0';
-  const { $, alCambiar, num, pct, suma, el, verGlobo, quitarGlobo, reparto, mosaico, interruptor } = piezasPresupuesto(dinero);
-  let moneda = 'usd', tasa;
-
-  const pesos = (m, corto) => corto && Math.abs(m) >= 1e6 ? `$${num(m / 1e6, 1)}${NBSP}billones` : `$${num(m)}${NBSP}millones`;
-  function dolares(m) {
-    const usd = m / tasa.pesos_por_usd;
-    return `US$${NBSP}` + (usd > 0 && usd < .05 ? num(usd * 1e6) : `${num(usd, usd < 10 ? 1 : 0)}${NBSP}M`);
-  }
-  // `corto`: en pesos, billones (10^12) si llega; si no, el monto en millones, como lo trae la planilla
-  function dinero(m, corto) { return moneda === 'ars' ? pesos(m, corto) : dolares(m); }
+  const RUTA = '/data/argentina/presupuesto-2027/', NBSP = '\u00a0', moneda = monedaArgentina(), { pesos, dolares, dinero } = moneda;
+  const piezas = piezasPresupuesto(dinero), { $, alCambiar, num, pct, suma, el, verGlobo, quitarGlobo, reparto, mosaico, interruptor } = piezas;
+  let tasa;
 
   const fechaLarga = f => new Date(`${f}T12:00:00Z`).toLocaleDateString('es', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
   const fechaCorta = f => f.split('-').reverse().join('-');
@@ -20,8 +12,6 @@
   const breve = s => mayuscula(s.replace(/^Ministerio (de la|del|de) /, ''));
   const deCadaDiez = p => ['Cero', 'Uno', 'Dos', 'Tres', 'Cuatro', 'Cinco', 'Seis', 'Siete', 'Ocho', 'Nueve', 'Diez'][Math.round(p * 10)] + ' de cada diez pesos';
   const titular = (id, texto) => $(id).replaceChildren(texto, el('span', 'punto', '.'));
-  // Las notas de los datos escriben "$3.383.233 M"; aquí M queda para los dólares
-  const enMillones = s => s.replace(/(\$[\d.,]*\d) M\b/g, `$1${NBSP}millones`);
   const enLista = a => a.length < 2 ? a.join('') : `${a.slice(0, -1).join(', ')} y ${a.at(-1)}`;
   const C = { amarillo: 'var(--amarillo)', turquesa: 'var(--turquesa)', medio: 'rgb(242 242 242 / .5)', gris: 'var(--gris)' };
 
@@ -122,73 +112,6 @@
     $('#fuente-bandas').textContent = `Las cifras salen del cuadro «Gastos por jurisdicción» del Mensaje, que no cuenta los intereses que el Tesoro le paga a organismos de la propia Administración Nacional, sobre todo al FGS de ANSES (${pesos(P.total - D.total_2027, true)}). Por eso 2027 suma ${pesos(D.total_2027, true)} y no los ${pesos(P.total, true)} del artículo 1. Este gráfico va siempre en pesos corrientes. Fuente: ${enMillones(D.fuente)}`;
   }
 
-  function provincias(V, gasto, geo) {
-    const clave = 'total_recursos_origen_nacional', lista = [...V.provincias].sort((a, b) => b[clave] - a[clave]), total = V.fila_total[clave];
-    const esc = escalaSituado(lista.map(p => p[clave]), true), caja = $('#mapa'), formas = new Map();
-    const marcar = iso => formas.forEach((cs, k) => cs.forEach(c => c.classList.toggle('marcada', k === iso)));
-    const soltar = () => { quitarGlobo(); marcar(null); };
-    $('#escala-min').parentNode.querySelector('i').style.background = esc.degradado;
-
-    function conectar(c, p, nota) {
-      c.style.fill = esc.color(p[clave]);
-      formas.set(p.codigo_iso, [...(formas.get(p.codigo_iso) || []), c]);
-      const ver = e => { marcar(p.codigo_iso); verGlobo(e, p.provincia, dinero(p[clave], true), `${pct(p.porcentaje_del_total)} del total transferido`, g => {
-        el('span', 'parte', `Coparticipación federal: ${dinero(p.coparticipacion_federal, true)}`, g);
-        if (nota) el('span', 'parte', nota, g);
-      }); };
-      c.addEventListener('pointermove', ver);
-      c.addEventListener('pointerdown', ver);
-      c.addEventListener('pointerleave', e => { if (e.pointerType === 'mouse') soltar(); });
-    }
-    if (geo) {
-      const porIso = new Map(lista.map(p => [p.codigo_iso, p]));
-      const svg = trazarMapa(geo, (c, q) => {
-        const p = porIso.get(q.codigo_iso);
-        if (!p) throw new Error(`El mapa trae ${q.codigo_iso}, que no está en los datos`);
-        conectar(c, p, q.reclamacion ? q.nombre : null);
-      });
-      svg.setAttribute('role', 'img');
-      svg.setAttribute('aria-label', 'Mapa de Argentina con las transferencias automáticas a cada provincia. Los montos están en la lista.');
-      caja.append(svg);
-      const [, , w, h] = svg.getAttribute('viewBox').split(' ').map(Number);
-      caja.style.aspectRatio = `${w} / ${h}`;
-      // La Ciudad de Buenos Aires no se ve a esta escala: un círculo al lado repite su color
-      const caba = formas.get('AR-C')?.[0], p = porIso.get('AR-C');
-      if (caba && p) {
-        const b = caba.getBBox(), x = b.x + b.width / 2, y = b.y + b.height / 2, cx = x + 170, cy = y - 95, r = 42;
-        const pieza = (tipo, a) => { const e = document.createElementNS(svg.namespaceURI, tipo); Object.entries(a).forEach(([k, v]) => e.setAttribute(k, v)); svg.append(e); return e; };
-        pieza('line', { class: 'guia-caba', x1: x, y1: y, x2: cx - r * .87, y2: cy + r * .5 });
-        conectar(pieza('circle', { cx, cy, r }), p);
-        pieza('text', { class: 'rotulo-caba', x: cx, y: cy - r - 16, 'text-anchor': 'middle' }).textContent = 'CABA';
-      }
-      document.addEventListener('pointerdown', e => { if (!caja.contains(e.target) && caja.querySelector('.marcada')) soltar(); });
-      addEventListener('scroll', () => marcar(null), { passive: true });
-      $('#fuente-mapa').replaceChildren(geo.fuente, ' ', Object.assign(el('a', '', 'Ver la fuente'), { href: geo.url_fuente }), `. ${geo.nota} La escala de color es logarítmica, porque la provincia que más recibe se aleja mucho de las demás.`);
-    } else {
-      el('p', 'aviso-mapa', 'No se pudo cargar el mapa', caja);
-      caja.style.minHeight = '240px';
-    }
-
-    alCambiar.push(() => {
-      $('#situado-cifras').replaceChildren(...[['A las 23 provincias y CABA', dinero(total, true)], ['De eso, coparticipación federal', dinero(V.fila_total.coparticipacion_federal, true)]]
-        .map(([n, v]) => { const d = el('div'); el('dt', '', n, d); el('dd', 'cifra', v, d); return d; }));
-      $('#que-es').textContent = `No forman parte del gasto nacional de ${dinero(gasto, true)}: se reparten por ley antes de que el Tesoro reciba esos impuestos.`;
-      $('#escala-min').textContent = dinero(esc.min, true);
-      $('#escala-mitad').textContent = dinero(esc.mitad, true);
-      $('#escala-max').textContent = dinero(esc.max, true);
-      $('#situado-filas').replaceChildren(...lista.map((p, i) => {
-        const li = el('li'), f = el('div', 'fila', null, li);
-        el('span', 'orden', i + 1, f);
-        el('span', 'quien', p.provincia, f);
-        el('span', 'monto', `${dinero(p[clave], true)} · ${pct(p.porcentaje_del_total)}`, f);
-        li.addEventListener('pointerenter', () => marcar(p.codigo_iso));
-        li.addEventListener('pointerleave', () => marcar(null));
-        return li;
-      }));
-    });
-    $('#fuente-situado').textContent = `Fuente: ${enMillones(V.fuente)}`;
-  }
-
   function recursos(R) {
     const r = R.resumen, total = R.total, imp = R.impuestos_de_la_administracion_nacional;
     const fila = (nivel, concepto) => { const f = R.recursos.find(x => x.nivel === nivel && x.concepto === concepto); return f ? [f.concepto, f.total] : null; };
@@ -226,7 +149,8 @@
   async function iniciar() {
     const [P, R, V, D, E, t, geo] = await Promise.all(['presupuesto-2027.json', 'recursos-2027.json', 'provincias-2027.json', 'comparacion-2026-2027.json', 'estado.json', 'tasa.json'].map(pedir)
       .concat(pedir('mapa-argentina.geojson').catch(e => { console.error('No se pudo cargar el mapa', e); return null; })));
-    tasa = t;
+    tasa = t; moneda.tasa = t.pesos_por_usd;
+    const TC = V.tipo_de_cambio_referencia;
     const ley = E.estado === 'ley', total = P.total, documento = P.documento.replace(/\s*Archivo .*$/, ''); // sin la ruta del archivo interno
     franja(E);
     $('#tasa').textContent = `${tasa.fuente}, ${fechaCorta(tasa.fecha)}: $${num(tasa.pesos_por_usd, tasa.pesos_por_usd % 1 ? 2 : 0)} por US$`;
@@ -234,7 +158,7 @@
     alCambiar.push(() => {
       const r = P.resultado_financiero;
       $('#total').textContent = dinero(total, true);
-      $('#total-otra').textContent = moneda === 'usd' ? pesos(total, true) : dolares(total);
+      $('#total-otra').textContent = moneda.elegida === 'usd' ? pesos(total, true) : dolares(total);
       $('#total-nota').textContent = `${P.n_jurisdicciones} jurisdicciones · ${P.n_unidades} unidades de gasto · ${r < 0 ? 'déficit' : 'superávit'} de ${dinero(Math.abs(r), true)}`;
     });
     $('#fuente-total').textContent = `Fuente: ${documento}`;
@@ -251,7 +175,7 @@
 
     jurisdicciones(P);
     bandas(D, P, ley);
-    provincias(V, total, geo);
+    provincias(piezas, moneda, { V, gasto: total, geo, ley });
     recursos(R);
     supuestos(P.supuestos_macro);
 
@@ -264,10 +188,11 @@
       `El Servicio de la Deuda Pública son intereses. La devolución del capital (${pesos(R.endeudamiento.amortizacion_de_deuda_y_disminucion_de_pasivos, true)}) no es gasto: va en las aplicaciones financieras.`,
       'Las Obligaciones a cargo del Tesoro no son un organismo. Son créditos para empresas públicas, cajas previsionales de provincias, energía y transporte, entre otros.',
       'El cuadro de provincias es una imagen en el original: se transcribió a mano y se comprobó que cada fila y cada columna sumen.',
-      'Los montos en dólares se calculan al dividir los pesos por la tasa de esta página y son solo de referencia.',
+      `Los montos en dólares son solo de referencia: se dividen los pesos por $${num(TC.valor, TC.valor % 1 ? 2 : 0)} por US$, ${TC.tipo}. Fuente: ${TC.fuente}.`,
+      'Las transferencias automáticas a provincias no forman parte del gasto de la Administración Nacional y no se suman a su total.',
     ].filter(Boolean).forEach(t => el('li', '', t, $('#metodo-notas')));
 
-    interruptor(m => { moneda = m; });
+    interruptor(m => { moneda.elegida = m; });
   }
   iniciar().catch(e => {
     console.error('No se pudieron cargar los datos', e);

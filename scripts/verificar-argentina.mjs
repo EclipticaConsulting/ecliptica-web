@@ -57,6 +57,7 @@ const filas = leer('jurisdicciones.csv').trim().split(/\r?\n/).slice(1);
 exigir('CSV igual al índice', filas.length === ids.length && P.jurisdicciones.every(j => filas.some(f => f.includes(`,${j.id},`) && f.includes(`,${j.grupo},${j.total},`))));
 exigir('Tasa y estado con los campos esperados', tasa.pesos_por_usd > 0 && !!tasa.fecha && !!tasa.fuente && (estado.estado === 'proyecto' ? !!estado.sancion : estado.estado === 'ley' && !!estado.ley && !!estado.publicacion));
 
+exigir('Tasa igual al tipo_de_cambio_referencia de las provincias', tasa.pesos_por_usd === V.tipo_de_cambio_referencia.valor);
 let mapa; try { mapa = json('mapa-argentina.geojson'); } catch { /* se informa abajo */ }
 exigir('Mapa con las 24 provincias, por codigo_iso', !!mapa && [...new Set(mapa.features.map(f => f.properties.codigo_iso))].sort().join() === V.provincias.map(p => p.codigo_iso).sort().join());
 console.log(fallos ? `\n${fallos} comprobaciones fallaron` : '\nTodo cuadra');

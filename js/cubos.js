@@ -1,7 +1,8 @@
 // Portada del Inicio: cubos sueltos que forman una figura distinta en cada armado (js/figuras.js, en orden y en bucle).
 // Con puntero: lo siguen; pasado el primer tercio del ancho se arma la figura y antes se desarma.
 // En móvil o pantalla táctil: ciclo automático (sueltos, armado, armada y desarmado) hasta que se elige una figura.
-// Debajo va el rótulo que lleva a la página de la figura y un selector para elegirla.
+// Debajo va el rótulo que baja al bloque del país. Las pestañas de países (.paises), si las hay, arman la figura de cada uno.
+// Con data-solo en el canvas, solo la animación, sin rótulo ni enlace.
 (() => {
   const portada = document.querySelector('.portada'), lienzo = portada.querySelector('.cubos'), ctx = lienzo.getContext('2d');
   const contenido = [...portada.children].filter(e => e !== lienzo);
@@ -108,21 +109,20 @@
     colocar(); marcar();
   }
 
-  // Rótulo, selector y zona de clic. Van fuera del texto que se mide
+  // Rótulo y zona de clic. Van fuera del texto que se mide
   const crearNodo = (tipo, clase, padre) => { const e = document.createElement(tipo); e.className = clase; padre.append(e); return e; };
   const mapa = crearNodo('a', 'zona-mapa', portada), pie = crearNodo('div', 'pie-mapa', portada);
-  const ver = crearNodo('a', 'ver-estudios', pie), escrito = crearNodo('span', '', ver), selector = crearNodo('div', 'selector', pie);
+  const ver = crearNodo('a', 'ver-estudios', pie), escrito = crearNodo('span', '', ver);
   mapa.tabIndex = -1; mapa.setAttribute('aria-hidden', 'true'); escrito.setAttribute('aria-hidden', 'true');
-  selector.setAttribute('role', 'group'); selector.setAttribute('aria-label', 'Elegir mapa');
-  const botones = FIGURAS.map((f, i) => {
-    const b = crearNodo('button', '', selector);
-    b.type = 'button'; b.textContent = f.nombre;
-    b.addEventListener('click', () => { elegida = true; armada = false; meta = 1; poner(i); if (quieto.matches) modo(); });
-    return b;
+  if ('solo' in lienzo.dataset) { mapa.remove(); pie.remove(); }
+  const elegir = i => { elegida = true; armada = false; meta = 1; poner(i); if (quieto.matches) modo(); };
+  document.querySelectorAll('.paises a').forEach(a => {
+    const i = FIGURAS.findIndex(f => f.pagina === a.hash);
+    a.addEventListener('pointerenter', e => { if (e.pointerType === 'mouse') elegir(i); });
+    a.addEventListener('focus', () => elegir(i));
   });
   let letras = 0;
   function marcar() {
-    botones.forEach((b, i) => b.setAttribute('aria-pressed', i === turno));
     ver.href = mapa.href = FIGURAS[turno].pagina;
     ver.setAttribute('aria-label', FIGURAS[turno].ver);
     letras = 0;

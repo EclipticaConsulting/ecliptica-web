@@ -1,7 +1,7 @@
 // Piezas comunes a las páginas de presupuesto (Venezuela y Argentina): formato, ficha flotante, barra apilada, mosaico e interruptor de moneda.
-// Cada página trae sus datos y su `dinero(valor, corto)`, que escribe un monto en la moneda elegida.
-function piezasPresupuesto(dinero) {
-  const $ = s => document.querySelector(s), estrecho = matchMedia('(max-width: 819px)');
+// Cada página trae sus datos y su `dinero(valor, corto)`, que escribe un monto en la moneda elegida. `raiz` limita la búsqueda a un bloque (lo usa el Inicio).
+function piezasPresupuesto(dinero, raiz = document) {
+  const $ = s => raiz.querySelector(s), estrecho = matchMedia('(max-width: 819px)');
   const alCambiar = []; // funciones que reescriben las cifras al cambiar de moneda
 
   // Formato: punto de miles y coma decimal
@@ -330,14 +330,14 @@ function piezasPresupuesto(dinero) {
   // Interruptor de moneda: `elegir` recibe el data-moneda del botón
   function interruptor(elegir) {
     const refrescar = () => alCambiar.forEach(f => f());
-    document.querySelectorAll('.interruptor button').forEach((b, _, todos) => b.addEventListener('click', () => {
+    raiz.querySelectorAll('.interruptor button').forEach((b, _, todos) => b.addEventListener('click', () => {
       elegir(b.dataset.moneda);
       todos.forEach(o => o.setAttribute('aria-pressed', o === b));
-      conTextos($('#contenido'), refrescar);
+      conTextos($('#contenido') ?? raiz, refrescar);
     }));
     refrescar();
     dispatchEvent(new Event('resize')); // la línea guía recalcula la altura de la página
   }
 
-  return { $, estrecho, alCambiar, num, pct, suma, el, globo, verGlobo, quitarGlobo, reparto, mosaico, interruptor };
+  return { $, raiz, dinero, estrecho, alCambiar, num, pct, suma, el, globo, verGlobo, quitarGlobo, reparto, mosaico, interruptor };
 }
