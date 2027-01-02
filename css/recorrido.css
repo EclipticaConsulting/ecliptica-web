@@ -2,7 +2,8 @@
 :root{--azul:#1A1751;--turq:#2AEBCE;--amar:#FFD21F;--papel:#F2F2F2;--gris:#a9a7cf}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--azul);color:var(--papel);font:16px/1.5 "Instrument Sans",system-ui,sans-serif;overflow-x:clip;color-scheme:dark}
-#recorrido{position:relative}
+/* alto final desde el inicio (7 pasos de 55vh + la escena), para que el navegador recupere el scroll */
+#recorrido{position:relative;height:485vh}
 #escena{position:sticky;top:0;height:100vh;overflow:hidden}
 #lienzo{position:absolute;inset:0;width:100%;height:100%;display:block;touch-action:pan-y}
 #titulo{position:absolute;left:0;right:0;top:20vh;margin:0 auto;padding:0 16px;text-align:center;font:700 clamp(38px,7vw,88px)/1.04 "Space Grotesk",sans-serif;max-width:14ch;pointer-events:none}
@@ -46,4 +47,5 @@ svg .tenue{fill:var(--gris);font-weight:400}
 #metodo h2{font:700 16px "Space Grotesk",sans-serif;color:var(--papel);margin:0 0 8px}
 #metodo ul{padding-left:18px;max-width:72ch}
 #metodo li{margin-bottom:6px}
-@media(max-width:700px){svg text{font-size:13px}svg .pc{font-size:13px}.progreso{display:none}}
+@media(max-width:700px){svg text{font-size:13px}svg .pc{font-size:13px}.progreso{display:none}
+  #chips{gap:8px 6px}#chips button,#chips .chip-enlace{padding:0 12px}#chips .largo,#chips .sep{display:none}#chips .volver{order:-2}#chips .chip-enlace{order:-1}}

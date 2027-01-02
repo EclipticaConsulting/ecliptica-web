@@ -72,13 +72,49 @@ let W = 0, H = 0, movil = false, C = {x: 0, y: 0}, sp = 10, rp = 4, rx = 0, ry =
 let E = [], deco = {}, posO = {};
 const svg = $('#lienzo');
 
+const medidor = document.createElement('canvas').getContext('2d');
+const ancho = (t, fuente) => { medidor.font = fuente; return medidor.measureText(t).width; };
+function renglones(txt) {
+  if (W >= 1100 || txt.length <= 16) return [txt];
+  const m = txt.length / 2; let corte = -1;
+  for (let i = 0; i < txt.length; i++) if (txt[i] === ' ' && (corte < 0 || Math.abs(i - m) < Math.abs(corte - m))) corte = i;
+  return corte > 0 ? [txt.slice(0, corte), txt.slice(corte + 1)] : [txt];
+}
 function etiqueta(x, y, cx, cy, txt, pc, extra) {
   const lado = W < 1100 ? 0 : x < cx - 20 ? -1 : x > cx + 20 ? 1 : 0, anc = lado < 0 ? 'end' : lado > 0 ? 'start' : 'middle';
-  let lin = [txt];
-  if (W < 1100 && txt.length > 16) { const m = txt.length / 2; let corte = -1; for (let i = 0; i < txt.length; i++) if (txt[i] === ' ' && (corte < 0 || Math.abs(i - m) < Math.abs(corte - m))) corte = i; if (corte > 0) lin = [txt.slice(0, corte), txt.slice(corte + 1)]; }
-  const extraY = (lin.length - 1) * 17;
-  const tx = x + lado * extra, ty = lado ? y - 2 - extraY / 2 : (y < cy - 20 ? y - extra - 24 - extraY : y + extra + 18);
+  const lin = renglones(txt), extraY = (lin.length - 1) * 17;
+  let tx = x + lado * extra;
+  if (movil) {
+    // se abre hacia afuera, lejos del grupo de arriba, sin salirse de la pantalla
+    const medio = Math.max(...lin.map(l => ancho(l, '600 13px "Instrument Sans", sans-serif')), ancho(pc, '13px "Space Mono", monospace')) / 2 + 8;
+    if (Math.abs(x - cx) > 20) tx += Math.sign(x - cx) * 16;
+    tx = clamp(tx, medio, W - medio);
+  }
+  const ty = lado ? y - 2 - extraY / 2 : (y < cy - 20 ? y - extra - 24 - extraY : y + extra + 18);
   return `<text x="${tx.toFixed(1)}" y="${ty.toFixed(1)}" text-anchor="${anc}">${lin.map((l, i) => `<tspan x="${tx.toFixed(1)}" dy="${i ? 17 : 0}">${esc(l)}</tspan>`).join('')}</text><text class="pc" x="${tx.toFixed(1)}" y="${(ty + 19 + extraY).toFixed(1)}" text-anchor="${anc}">${pc}</text>`;
+}
+// espacio libre entre el rótulo de arriba y los botones de abajo
+function zona(cap, lleno, pie) {
+  const rot = $(`.rotulo[data-c="${cap}"]`), tx = rot.querySelector('.tx'), antes = tx.textContent;
+  tx.textContent = lleno || tx.dataset.t || antes;
+  const x0 = $('#escena').getBoundingClientRect().left, r = document.createRange();
+  const der = Math.max(...[tx, rot.querySelector('small')].filter(Boolean).flatMap(e => { r.selectNodeContents(e); return [...r.getClientRects()].map(q => q.right - x0); }));
+  const arriba = der > C.x - 70 ? rot.offsetTop + rot.offsetHeight + 8 : 12;
+  tx.textContent = antes;
+  return {arriba, abajo: pie.offsetTop - 8};
+}
+// centro y radio vertical más grande (hasta ryMax) con los que grupos y etiquetas caben en la zona
+function encajar(nodos, ryMax, z) {
+  const n = nodos.length;
+  for (let ry = ryMax; ; ry -= 3) {
+    let min = -1e9, max = 1e9;
+    nodos.forEach((o, k) => {
+      const a = -Math.PI / 2 + k * 2 * Math.PI / n, dy = Math.sin(a) * ry, alLado = W >= 1100 && Math.abs(Math.cos(a)) > .1, mas = (renglones(o.nombre).length - 1) * 17;
+      const sube = alLado ? Math.max(o.rr, 20) : dy < -20 ? o.rr + 42 + mas : o.rr, baja = alLado ? Math.max(o.rr, 26) : dy < -20 ? o.rr : o.rr + 48 + mas;
+      min = Math.max(min, z.arriba + sube - dy); max = Math.min(max, z.abajo - baja - dy);
+    });
+    if (min <= max || ry <= 70) return {x: C.x, y: min <= max ? clamp(C.y, min, max) : (min + max) / 2, ry};
+  }
 }
 const linea = (a, b) => `<path class="linea" pathLength="1" d="M${a.x.toFixed(1)},${a.y.toFixed(1)} L${b.x.toFixed(1)},${b.y.toFixed(1)}"/>`;
 const colF = i => COLOR[puntos[i].fuente];
@@ -138,12 +174,13 @@ function construir() {
 
   // posiciones de los órganos alrededor del centro
   posO = {};
-  organos.forEach((o, k) => { const a = -Math.PI / 2 + k * 2 * Math.PI / organos.length; posO[o.id] = {x: C.x + Math.cos(a) * rx, y: C.y + Math.sin(a) * ry}; });
+  const K = encajar(organos.map(o => ({nombre: o.nombre, rr: Math.max(radioPack(o.k, sp), 8)})), ry, zona(5, '', $('#completo')));
+  organos.forEach((o, k) => { const a = -Math.PI / 2 + k * 2 * Math.PI / organos.length; posO[o.id] = {x: K.x + Math.cos(a) * rx, y: K.y + Math.sin(a) * K.ry}; });
 
   // 6: los grupos van directo a formar el cubo del presupuesto de la República
   const vc = cuboPuntos(C.x, C.y, cs);
   const lados = vc.slice().sort((a, b) => angulo(a, C) - angulo(b, C));
-  const ordenOrg = organos.slice().sort((a, b) => angulo(posO[a.id], C) - angulo(posO[b.id], C));
+  const ordenOrg = organos.slice().sort((a, b) => angulo(posO[a.id], K) - angulo(posO[b.id], K));
   const L6 = base(); let cur = 0;
   ordenOrg.forEach(o => indices(p => p.organo === o.id).forEach(i => { const v = lados[cur++]; L6[i] = v ? {x: v.x, y: v.y, r: cs * .36, o: 1, c: colF(i)} : {x: C.x, y: C.y, r: 0, o: 0, c: colF(i)}; }));
   const bajo = C.y + 5 * cs + cs * .4;
@@ -157,10 +194,10 @@ function construir() {
     const P = posO[o.id], idx = indices(p => p.organo === o.id), pk = girasol(P.x, P.y, idx.length, sp);
     idx.forEach((i, n) => L7[i] = {x: pk[n].x, y: pk[n].y, r: rp, o: 1, c: colF(i)});
     const rr = Math.max(radioPack(idx.length, sp), 8);
-    dO += linea(C, P) + `<g class="et">${etiqueta(P.x, P.y, C.x, C.y, o.nombre, pct(o.bs / T), rr + 6)}</g>` + (idx.length ? '' : `<circle cx="${P.x}" cy="${P.y}" r="3" fill="none" stroke="${TURQ}"/>`);
+    dO += linea(K, P) + `<g class="et">${etiqueta(P.x, P.y, K.x, K.y, o.nombre, pct(o.bs / T), rr + 6)}</g>` + (idx.length ? '' : `<circle cx="${P.x}" cy="${P.y}" r="3" fill="none" stroke="${TURQ}"/>`);
     metasO.push({x: P.x, y: P.y, r: rr + 22, abre: o.abre ? {tipo: o.abre, id: o.id} : null, html: `<span>${esc(o.largo)}</span><b>${usd(o.bs)}</b><em>${bsTxt(o.bs)} · ${pct(o.bs / T)}</em>${o.abre === 'otros' ? 'Toca para ver los demás órganos' : o.abre ? 'Toca para abrirlo' : 'La ley no las asigna a ningún órgano.'}`});
   });
-  deco.organos = dO + `<circle cx="${C.x}" cy="${C.y}" r="5" fill="${TURQ}"/>`;
+  deco.organos = dO + `<circle cx="${K.x}" cy="${K.y}" r="5" fill="${TURQ}"/>`;
   estado(L7, {organos: 1}, 5, {metas: metasO, flota: 1, final: 1, fase: 'divide'});
   if (pila.length) vistaActual = construirVista(pila.at(-1));
 }
@@ -193,27 +230,30 @@ function itemsDe(v) {
   return {total: o.bs, it: it.sort((a, b) => b.bs - a.bs), titulo: TODOS[v.id].breve, dato, vacio, fuente: `Fuente: Distribución General 2027, ${o.tomo}, p. ${o.pagina}.`};
 }
 function construirVista(v) {
-  const info = itemsDe(v), part = cien(info.it, info.total, N), cs = Math.min(W, H) * (movil ? .026 : .022);
+  const info = itemsDe(v);
+  $('#rVistaDato').textContent = info.dato; pintarChips(v);
+  const part = cien(info.it, info.total, N), cs = Math.min(W, H) * (movil ? .026 : .022);
   const n = part.length, R = movil ? Math.min(W * .37, H * .3) : Math.min(W * .3, H * .28, 300);
-  const posP = part.map((p, k) => { const a = -Math.PI / 2 + k * 2 * Math.PI / n; return {x: C.x + Math.cos(a) * R * (movil ? 1 : 1.3), y: C.y + Math.sin(a) * R}; });
-  const sect = cuboPuntos(C.x, C.y, cs).sort((a, b) => angulo(a, C) - angulo(b, C));
-  const ordenP = part.map((p, k) => k).sort((a, b) => angulo(posP[a], C) - angulo(posP[b], C));
+  const K = encajar(part.map(p => ({nombre: p.nombre, rr: Math.max(radioPack(p.k, sp), 8)})), R, zona(6, info.titulo, chips));
+  const posP = part.map((p, k) => { const a = -Math.PI / 2 + k * 2 * Math.PI / n; return {x: K.x + Math.cos(a) * R * (movil ? 1 : 1.3), y: K.y + Math.sin(a) * K.ry}; });
+  const sect = cuboPuntos(K.x, K.y, cs).sort((a, b) => angulo(a, K) - angulo(b, K));
+  const ordenP = part.map((p, k) => k).sort((a, b) => angulo(posP[a], K) - angulo(posP[b], K));
   const libres = puntos.map((p, i) => i);
   const asig = part.map(p => libres.splice(0, p.k));
   const color = v.tipo === 'otros' ? LILA : TURQ;
-  const Lc = puntos.map(() => ({x: C.x, y: C.y, r: 0, o: 0, c: color})), La = puntos.map(() => ({x: C.x, y: C.y, r: 0, o: 0, c: color}));
+  const Lc = puntos.map(() => ({x: K.x, y: K.y, r: 0, o: 0, c: color})), La = puntos.map(() => ({x: K.x, y: K.y, r: 0, o: 0, c: color}));
   let cur = 0;
-  ordenP.forEach(k => asig[k].forEach(i => { const q = sect[cur++]; Lc[i] = q ? {x: q.x, y: q.y, r: cs * .36, o: 1, c: color} : {x: C.x, y: C.y, r: 0, o: 0, c: color}; }));
+  ordenP.forEach(k => asig[k].forEach(i => { const q = sect[cur++]; Lc[i] = q ? {x: q.x, y: q.y, r: cs * .36, o: 1, c: color} : {x: K.x, y: K.y, r: 0, o: 0, c: color}; }));
   let d = ''; const metas = [];
   part.forEach((p, k) => {
     const P = posP[k], pk = girasol(P.x, P.y, asig[k].length, sp), cc = p.gris ? LILA : color;
     asig[k].forEach((i, m) => La[i] = {x: pk[m].x, y: pk[m].y, r: rp, o: 1, c: cc});
     const rr = Math.max(radioPack(asig[k].length, sp), 8);
-    d += linea(C, P) + `<g class="et">${etiqueta(P.x, P.y, C.x, C.y, p.nombre, pct(p.bs / info.total), rr + 6)}</g>` + (asig[k].length ? '' : `<circle cx="${P.x}" cy="${P.y}" r="3" fill="none" stroke="${cc}"/>`);
+    d += linea(K, P) + `<g class="et">${etiqueta(P.x, P.y, K.x, K.y, p.nombre, pct(p.bs / info.total), rr + 6)}</g>` + (asig[k].length ? '' : `<circle cx="${P.x}" cy="${P.y}" r="3" fill="none" stroke="${cc}"/>`);
     const extra = p.abre ? 'Toca para abrirlo' : p.lista ? '<ul>' + p.lista.slice(0, 8).map(o => `<li>${esc(corta(o.breve, 34))}: ${usd(o.bs)}</li>`).join('') + (p.lista.length > 8 ? `<li>y ${p.lista.length - 8} más</li>` : '') + '</ul>' : '';
     metas.push({x: P.x, y: P.y, r: rr + 20, abre: p.abre || null, html: `<span>${esc(p.largo)}</span><b>${usd(p.bs)}</b><em>${bsTxt(p.bs)} · ${pct(p.bs / info.total)} ${v.tipo === 'otros' ? 'de los otros órganos' : 'del órgano'}</em>${extra}`});
   });
-  deco.vista = d + `<circle cx="${C.x}" cy="${C.y}" r="5" fill="${color}"/>`;
+  deco.vista = d + `<circle cx="${K.x}" cy="${K.y}" r="5" fill="${color}"/>`;
   return {info, estados: [
     {L: Lc, g: {}, cap: 6, tit: 1, metas: [], resalta: 0, fase: 'junta'},
     {L: La, g: {vista: 1}, cap: 6, tit: 1, metas, resalta: 0, flota: 1, final: 1, fase: 'divide'}]};
@@ -325,16 +365,17 @@ function mostrarRotulo(c, forzar) {
 
 // controles: volver y selector de vista
 const chips = $('#chips');
+function pintarChips(v) {
+  const destino = pila.length > 1 ? 'a otros órganos' : 'al presupuesto', clave = v.tipo + (v.id || '') + pila.length;
+  if (chips.dataset.clave === clave) return;
+  chips.dataset.clave = clave;
+  chips.innerHTML = `<button type="button" class="volver" data-a="volver" aria-label="Volver ${destino}">← Volver<span class="largo">&nbsp;${destino}</span></button>` + (v.tipo === 'organo' ? '<span class="sep"></span>' + VISTAS.map(([id, t]) => `<button type="button" data-v="${id}">${t}</button>`).join('') : '') + `<a class="chip-enlace" href="${ENLACE}" data-sale="1">Ver el detalle del presupuesto →</a>`;
+}
 function controles() {
   const v = pila.at(-1), listo = !anim && !cola.length;
   $('#completo').classList.toggle('on', !v && actual === E.length - 1 && listo);
   if (!v) { chips.classList.remove('on'); chips.innerHTML = ''; chips.dataset.clave = ''; $('#sinDatos').classList.remove('on'); return; }
-  const atras = pila.length > 1 ? 'Volver a otros órganos' : 'Volver al presupuesto';
-  const clave = v.tipo + (v.id || '') + pila.length;
-  if (chips.dataset.clave !== clave) {
-    chips.dataset.clave = clave;
-    chips.innerHTML = `<button type="button" class="volver" data-a="volver">← ${atras}</button>` + (v.tipo === 'organo' ? '<span class="sep"></span>' + VISTAS.map(([id, t]) => `<button type="button" data-v="${id}">${t}</button>`).join('') : '') + `<a class="chip-enlace" href="${ENLACE}" data-sale="1">Ver el detalle del presupuesto →</a>`;
-  }
+  pintarChips(v);
   chips.querySelectorAll('[data-v]').forEach(b => b.setAttribute('aria-pressed', b.dataset.v === modoVista));
   chips.classList.add('on');
   const info = vistaActual?.info;
@@ -350,7 +391,6 @@ function mostrar(v, conCubo = true) {
   vistaActual = construirVista(v); pintarDeco();
   const [c, a] = vistaActual.estados;
   $('#rVista').dataset.t = vistaActual.info.titulo;
-  $('#rVistaDato').textContent = vistaActual.info.dato;
   mostrarRotulo(6, true);
   anim = null; cola = [];
   if (vista) vista = {...vista, g: {...vista.g, vista: 0}};
@@ -424,7 +464,8 @@ addEventListener('pageshow', () => $('#escena').classList.remove('sale'));
 const cont = $('#recorrido');
 const paso = () => innerHeight * .55;
 function alto() { cont.style.height = `${(E.length - 1) * paso() + innerHeight}px`; }
-function leerScroll() { objetivo = clamp(Math.floor((scrollY - cont.offsetTop) / paso() + .8), 0, E.length - 1); siguiente(); }
+const enCurso = () => clamp(Math.floor((scrollY - cont.offsetTop) / paso() + .8), 0, E.length - 1);
+function leerScroll() { objetivo = enCurso(); siguiente(); }
 addEventListener('scroll', () => { leerScroll(); ocultar(); }, {passive: true});
 const marcas = (() => { const p = $('.progreso'); p.innerHTML = Array.from({length: 6}, () => '<i></i>').join(''); return [...p.querySelectorAll('i')]; })();
 
@@ -437,13 +478,20 @@ construir(); montar(); alto();
 vista = foto(E[0]);
 medirLetras();
 requestAnimationFrame(cuadro);
-leerScroll();
-(document.fonts ? document.fonts.ready : Promise.resolve()).then(() => { medirLetras(); animarEntrada(); });
+// al recargar o volver con Atrás, la página abre en la figura donde estaba
+if (enCurso() > 0) {
+  actual = objetivo = enCurso(); vista = foto(E[actual]); enFinal = E[actual].final ? E[actual] : null;
+  Object.assign(entrada, {punto: 1, resto: 1, escrito: true, listo: true});
+  mostrarRotulo(E[actual].cap); controles();
+}
+(document.fonts ? document.fonts.ready : Promise.resolve()).then(() => { construir(); pintarDeco(); medirLetras(); if (!anim) vista = foto(pila.length ? vistaActual.estados.at(-1) : E[actual]); if (!entrada.escrito) animarEntrada(); });
 const ro = new ResizeObserver(() => {
   construir(); pintarDeco(); alto(); medirLetras();
   anim = null; cola = [];
   vista = foto(pila.length ? vistaActual.estados.at(-1) : E[actual]); enFinal = pila.length ? vistaActual.estados.at(-1) : E[actual].final ? E[actual] : null;
-  controles();
+  // el cambio de tamaño corta la animación: se retoma desde la figura actual
+  if (!pila.length) mostrarRotulo(E[actual].cap);
+  controles(); siguiente();
 });
 ro.observe(svg);
 })();
