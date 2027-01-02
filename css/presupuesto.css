@@ -18,6 +18,7 @@ html { scroll-padding-top: calc(var(--cabecera) + var(--barra)); }
 .bloque .fuente { margin: 0; }
 .total { padding-top: 36px; padding-bottom: 28px; border-bottom: 1px solid var(--gris-linea); }
 .total .cifra { margin-top: 8px; font-size: clamp(1.75rem, 6.6vw, 5.75rem); }
+.total .boton { margin-top: 20px; }
 
 /* Barra apilada, leyenda y desglose */
 .tramos { display: flex; gap: 2px; height: clamp(64px, 13vh, 120px); }
