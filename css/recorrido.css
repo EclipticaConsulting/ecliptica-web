@@ -2,9 +2,11 @@
 :is(#recorrido,.metodo-recorrido,.globo-recorrido){--azul:#1A1751;--turq:#2AEBCE;--amar:#FFD21F;--papel:#F2F2F2;--gris:#a9a7cf}
 #recorrido *{min-width:0}:is(#recorrido,.metodo-recorrido,.globo-recorrido),:is(#recorrido,.metodo-recorrido,.globo-recorrido) *{box-sizing:border-box}
 .pagina-recorrido{margin:0;background:#1A1751;color:#F2F2F2;font:16px/1.5 "Instrument Sans",system-ui,sans-serif;overflow-x:clip;color-scheme:dark}
-/* alto final desde el inicio (7 pasos de 30vh + 20vh de pausa + la escena), para que el navegador recupere el scroll */
-#recorrido{position:relative;height:calc(330vh - var(--arriba,0px))}
+/* alto final desde el inicio (7 pasos de 38vh + 20vh de pausa + la escena), para que el navegador recupere el scroll */
+#recorrido{position:relative;height:calc(386vh - var(--arriba,0px))}
 #escena{position:sticky;top:var(--arriba,0px);height:calc(100vh - var(--arriba,0px));overflow:hidden}
+/* táctil: las figuras pasan con cada deslizamiento, no con el scroll; svh deja el botón a la vista con la barra del navegador */
+@media(pointer:coarse){#recorrido,#escena{height:100svh}}
 #lienzo{position:absolute;inset:0;width:100%;height:100%;display:block;touch-action:pan-y}
 #titulo{position:absolute;left:0;right:0;top:20vh;margin:0 auto;padding:0 16px;text-align:center;font:700 clamp(38px,7vw,88px)/1.04 "Space Grotesk",sans-serif;max-width:14ch;pointer-events:none}
 #titulo .pal{display:inline-block;white-space:nowrap}

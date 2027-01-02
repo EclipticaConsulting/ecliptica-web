@@ -459,14 +459,40 @@ document.addEventListener('click', e => {
 // al volver con el botón Atrás, la escena vuelve a su lugar
 addEventListener('pageshow', () => $('#escena').classList.remove('sale'));
 
-// scroll: cada tramo es una fase; el reparto en órganos es la última
+// En computadora, cada tramo de scroll es una figura. En pantallas táctiles no hay tramo: cada deslizamiento pasa una sola figura,
+// sin importar la fuerza, y después de la última la página sigue. El reparto en órganos es la última
 const cont = $('#recorrido');
-const paso = () => innerHeight * .3, pausa = () => innerHeight * .2; // pausa: la última figura, que se toca, no se va enseguida
-function alto() { cont.style.height = `${(E.length - 1) * paso() + pausa() + $('#escena').offsetHeight}px`; }
+const tactil = matchMedia('(pointer: coarse)').matches;
+const paso = () => innerHeight * .38, pausa = () => innerHeight * .2; // pausa: la última figura, que se toca, no se va enseguida
+function alto() { if (!tactil) cont.style.height = `${(E.length - 1) * paso() + pausa() + $('#escena').offsetHeight}px`; }
 const arriba = parseFloat(getComputedStyle($('#escena')).top) || 0; // lo que queda fijo encima de la escena
-const enCurso = () => clamp(Math.floor((arriba - cont.getBoundingClientRect().top) / paso() + .8), 0, E.length - 1);
-function leerScroll() { objetivo = enCurso(); siguiente(); }
+const enCurso = () => tactil ? clamp(history.state?.paso || 0, 0, E.length - 1) : clamp(Math.floor((arriba - cont.getBoundingClientRect().top) / paso() + .8), 0, E.length - 1);
+function leerScroll() { if (tactil) return; objetivo = enCurso(); siguiente(); }
 addEventListener('scroll', () => { leerScroll(); ocultar(); }, {passive: true});
+if (tactil) {
+  const ultima = () => E.length - 1;
+  const mover = d => {
+    if (pila.length) return volver(); // dentro de un rubro, retroceder lo cierra
+    objetivo = clamp(objetivo + d, 0, ultima());
+    history.replaceState({...history.state, paso: objetivo}, ''); // al recargar o volver con Atrás, sigue donde estaba
+    ocultar(); siguiente();
+  };
+  const queda = d => scrollY < 3 && (d > 0 ? !pila.length && objetivo < ultima() : pila.length > 0 || objetivo > 0);
+  let toque = null; // dir: sentido del gesto, si lo atiende el recorrido; 0 si lo atiende la página
+  cont.addEventListener('touchstart', e => { toque = e.touches.length === 1 ? {y: e.touches[0].clientY, dir: null, hecho: false} : null; }, {passive: true});
+  cont.addEventListener('touchmove', e => {
+    if (!toque || e.touches.length > 1) return;
+    const dy = toque.y - e.touches[0].clientY;
+    if (toque.dir === null && dy) toque.dir = queda(Math.sign(dy)) ? Math.sign(dy) : 0;
+    if (!toque.dir || !e.cancelable) return;
+    e.preventDefault();
+    if (!toque.hecho && dy * toque.dir > 20) { toque.hecho = true; mover(toque.dir); }
+  }, {passive: false});
+  addEventListener('keydown', e => {
+    const d = {ArrowDown: 1, PageDown: 1, ArrowUp: -1, PageUp: -1}[e.key];
+    if (d && queda(d)) { e.preventDefault(); mover(d); }
+  });
+}
 const marcas = (() => { const p = $('.progreso'); p.innerHTML = Array.from({length: 6}, () => '<i></i>').join(''); return [...p.querySelectorAll('i')]; })();
 
 // textos fijos con cifras
