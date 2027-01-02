@@ -461,8 +461,8 @@ addEventListener('pageshow', () => $('#escena').classList.remove('sale'));
 
 // scroll: cada tramo es una fase; el reparto en órganos es la última
 const cont = $('#recorrido');
-const paso = () => innerHeight * .55;
-function alto() { cont.style.height = `${(E.length - 1) * paso() + $('#escena').offsetHeight}px`; }
+const paso = () => innerHeight * .3, pausa = () => innerHeight * .2; // pausa: la última figura, que se toca, no se va enseguida
+function alto() { cont.style.height = `${(E.length - 1) * paso() + pausa() + $('#escena').offsetHeight}px`; }
 const arriba = parseFloat(getComputedStyle($('#escena')).top) || 0; // lo que queda fijo encima de la escena
 const enCurso = () => clamp(Math.floor((arriba - cont.getBoundingClientRect().top) / paso() + .8), 0, E.length - 1);
 function leerScroll() { objetivo = enCurso(); siguiente(); }
