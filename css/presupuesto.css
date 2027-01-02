@@ -44,7 +44,7 @@ html { scroll-padding-top: calc(var(--cabecera) + var(--barra)); }
 .ruta { display: flex; align-items: center; justify-content: space-between; gap: 16px; font: 400 .8125rem/1.5 var(--mono); }
 .ruta nav > span { color: var(--gris-suave); }
 .ruta nav > [aria-current] { color: var(--gris); }
-:is(#miga-todo, #miga-pais) { padding: 8px 0; background: none; border: 0; font: inherit; color: var(--turquesa); text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+:is(#miga-todo, .miga-pais) { padding: 8px 0; background: none; border: 0; font: inherit; color: var(--turquesa); text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
 .detalle h3 { margin-top: 14px; font-size: clamp(1.4rem, 2.3vw, 2.1rem); line-height: 1.15; }
 #detalle-datos { margin-top: 8px; color: var(--gris-suave); }
 .pestanas { display: flex; margin-top: 16px; }
@@ -91,12 +91,12 @@ html { scroll-padding-top: calc(var(--cabecera) + var(--barra)); }
 .lista .otros .relleno { background: rgb(42 235 206 / .6); }
 .lista .resto .relleno { background: rgb(242 242 242 / .35); }
 .lista .celda:has(+ .acciones) { border-bottom: 0; }
-.acciones { padding-bottom: 9px; border-bottom: 1px solid var(--gris-linea); font-size: .875rem; }
-.acciones summary { width: fit-content; padding: 4px 0 10px; color: var(--turquesa); cursor: pointer; }
-.acciones span { display: block; }
-.acciones .rotulo { margin-top: 8px; font-weight: 600; }
-.acciones ul { margin: 4px 0 0; padding-left: 18px; color: var(--gris-suave); }
-.acciones li + li { margin-top: 6px; }
+details.acciones { padding-bottom: 9px; border-bottom: 1px solid var(--gris-linea); font-size: .875rem; }
+details.acciones summary { width: fit-content; padding: 4px 0 10px; color: var(--turquesa); cursor: pointer; }
+details.acciones span { display: block; }
+details.acciones .rotulo { margin-top: 8px; font-weight: 600; }
+details.acciones ul { margin: 4px 0 0; padding-left: 18px; color: var(--gris-suave); }
+details.acciones li + li { margin-top: 6px; }
 .lista .monto { font: 400 .8125rem/1.4 var(--mono); color: var(--gris-suave); }
 .lista .grupo { margin-top: 20px; color: var(--turquesa); font-size: .8125rem; line-height: 1.4; }
 .lista .boton { width: 100%; margin-top: 16px; background: none; cursor: pointer; }
@@ -113,39 +113,39 @@ html { scroll-padding-top: calc(var(--cabecera) + var(--barra)); }
 .globo-pagina li + li { margin-top: 4px; }
 
 /* Situado: solo el mapa va sobre fondo claro, para que el azul marino de los montos mayores se distinga del fondo */
-#situado { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.35fr); grid-template-areas: "texto mapa" "lista mapa" "fuente mapa"; grid-template-rows: auto 1fr auto; align-content: center; align-items: start; gap: 20px clamp(24px, 5vw, 80px); }
+.situado-bloque { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.35fr); grid-template-areas: "texto mapa" "lista mapa" "fuente mapa"; grid-template-rows: auto 1fr auto; align-content: center; align-items: start; gap: 20px clamp(24px, 5vw, 80px); }
 .situado-texto { grid-area: texto; }
 .mapa { grid-area: mapa; margin: 0; }
 .situado-lista { grid-area: lista; }
-#fuente-situado { grid-area: fuente; }
-#situado h2 { margin-top: 10px; font-size: clamp(1.7rem, 2.7vw, 2.5rem); }
-#situado-cifras { display: flex; flex-wrap: wrap; gap: 12px 32px; margin: 18px 0 0; }
-#situado-cifras dt { font-size: .875rem; }
-#situado-cifras dd { margin: 2px 0 0; font-size: clamp(1.7rem, 2.9vw, 2.6rem); }
-#situado .agrupar button { min-height: 40px; }
-#situado .ruta { margin-top: 10px; }
+.fuente-situado { grid-area: fuente; }
+.situado-bloque h2 { margin-top: 10px; font-size: clamp(1.7rem, 2.7vw, 2.5rem); }
+.situado-cifras { display: flex; flex-wrap: wrap; gap: 12px 32px; margin: 18px 0 0; }
+.situado-cifras dt { font-size: .875rem; }
+.situado-cifras dd { margin: 2px 0 0; font-size: clamp(1.7rem, 2.9vw, 2.6rem); }
+.situado-bloque .agrupar button { min-height: 40px; }
+.situado-bloque .ruta { margin-top: 10px; }
 .escala { display: grid; grid-template-columns: repeat(3, auto); justify-content: space-between; gap: 4px; max-width: 420px; margin-top: 12px; font: 400 .75rem/1.4 var(--mono); }
 .escala i { grid-column: 1 / -1; height: 14px; border: 1px solid var(--gris); }
-#mapa { position: relative; overflow: hidden; width: 100%; max-height: max(320px, calc(100svh - 400px)); margin-top: 12px; background: var(--gris); color: var(--azul); }
-#mapa svg { position: absolute; inset: 16px; overflow: visible; width: calc(100% - 32px); height: calc(100% - 32px); }
-#mapa path { fill: rgb(26 23 81 / .1); stroke: var(--gris); stroke-width: .75; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
-#mapa svg { transition: opacity 400ms ease, visibility 400ms; }
-#mapa .oculta { opacity: 0; visibility: hidden; pointer-events: none; }
-#mapa .abre { cursor: pointer; }
-#mapa path:hover { stroke: var(--amarillo); stroke-width: 3; }
-#mapa .reclamacion { stroke: var(--azul); stroke-width: 1.5; stroke-dasharray: 5 4; }
-#mapa .fuera { opacity: .15; pointer-events: none; }
+.lienzo-mapa { position: relative; overflow: hidden; width: 100%; max-height: max(320px, calc(100svh - 400px)); margin-top: 12px; background: var(--gris); color: var(--azul); }
+.lienzo-mapa svg { position: absolute; inset: 16px; overflow: visible; width: calc(100% - 32px); height: calc(100% - 32px); }
+.lienzo-mapa path { fill: rgb(26 23 81 / .1); stroke: var(--gris); stroke-width: .75; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
+.lienzo-mapa svg { transition: opacity 400ms ease, visibility 400ms; }
+.lienzo-mapa .oculta { opacity: 0; visibility: hidden; pointer-events: none; }
+.lienzo-mapa .abre { cursor: pointer; }
+.lienzo-mapa path:hover { stroke: var(--amarillo); stroke-width: 3; }
+.lienzo-mapa .reclamacion { stroke: var(--azul); stroke-width: 1.5; stroke-dasharray: 5 4; }
+.lienzo-mapa .fuera { opacity: .15; pointer-events: none; }
 .aviso-mapa { position: absolute; inset: 0; display: grid; place-content: center; border: 1px solid var(--azul-linea); font: 700 1.5rem/1.2 var(--titulares); }
 .clave { display: flex; margin-top: 10px; align-items: center; gap: 8px; font-size: .875rem; }
 .clave i { flex: none; width: 24px; height: 14px; border: 1px dashed var(--azul); background: repeating-linear-gradient(135deg, rgb(26 23 81 / .45) 0 2px, transparent 2px 6px) var(--gris); }
-#mapa-nota:empty { display: none; }
+.mapa-nota:empty { display: none; }
 .globo-pagina .accion { margin-top: 6px; font-weight: 700; }
 .situado-lista h3 { font-size: 1.0625rem; }
 .situado-lista ol { max-height: max(220px, calc(100svh - 575px)); margin: 8px 0 10px; overflow-y: auto; border-block: 1px solid var(--gris-linea); }
 .situado-lista li + li { border-top: 1px solid var(--gris-linea); }
 @media (min-width: 1200px) {
-  #situado-control { position: relative; }
-  #situado .ruta { position: absolute; top: 0; right: 0; margin: 0; }
+  .situado-control { position: relative; }
+  .situado-bloque .ruta { position: absolute; top: 0; right: 0; margin: 0; }
 }
 .fila { display: flex; align-items: baseline; gap: 10px; width: 100%; padding: 5px 8px 5px 0; background: none; border: 0; text-align: left; font-size: .9375rem; line-height: 1.4; }
 button.fila { cursor: pointer; }
@@ -157,6 +157,18 @@ button.fila:focus-visible { outline-offset: -3px; }
 .fila small { margin-left: 8px; font-size: .8125rem; color: var(--gris-suave); }
 .fila .monto { flex: none; font: 400 .8125rem/1.4 var(--mono); text-align: right; }
 .mapa figcaption { margin-top: 12px !important; }
+
+/* Mapa de provincias */
+.provincias .lienzo-mapa { max-height: max(420px, calc(100svh - 360px)); }
+.provincias .lienzo-mapa path, .provincias .lienzo-mapa circle { transition: opacity var(--suave); }
+.provincias .lienzo-mapa path { stroke: var(--gris); stroke-width: 1; }
+.provincias .lienzo-mapa .reclamacion { stroke: var(--azul); stroke-width: .75; stroke-dasharray: 3 2; }
+.provincias .lienzo-mapa .guia-caba { stroke: var(--azul); stroke-width: 1; vector-effect: non-scaling-stroke; }
+.provincias .lienzo-mapa circle { stroke: var(--azul); stroke-width: 1; vector-effect: non-scaling-stroke; }
+.provincias .lienzo-mapa .rotulo-caba { fill: var(--azul); font: 400 44px var(--mono); }
+.provincias .lienzo-mapa .marcada, .provincias .lienzo-mapa circle.marcada { stroke: var(--amarillo); stroke-width: 3; stroke-dasharray: none; }
+.provincias .aparte-gasto { margin-top: 18px; }
+.provincias .situado-lista ol { max-height: max(200px, calc(100svh - 610px)); }
 
 #metodo .columnas .boton { margin-top: 20px; }
 #metodo li + li { margin-top: 12px; }
@@ -173,19 +185,22 @@ button.fila:focus-visible { outline-offset: -3px; }
   .agrupar { flex-wrap: wrap; gap: 6px 0; }
   .agrupar span { width: 100%; }
   .presupuesto .agrupar button { height: 44px; }
-  .volver, #miga-todo, #miga-pais { min-height: 44px; }
+  .volver, #miga-todo, .miga-pais { min-height: 44px; }
   .pestanas { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; }
   .pestanas button { min-height: 52px; padding: 4px 8px; font-size: .875rem; }
   .pestanas button + button { border-left: 1px solid var(--turquesa); }
   .detalle { scroll-margin-top: 16px; }
-  #situado { grid-template-columns: minmax(0, 1fr); grid-template-areas: "texto" "mapa" "lista" "fuente"; grid-template-rows: none; }
-  #escala-mitad { grid-area: 3 / 1 / 4 / -1; text-align: center; }
+  .situado-bloque { grid-template-columns: minmax(0, 1fr); grid-template-areas: "texto" "mapa" "lista" "fuente"; grid-template-rows: none; }
+  .escala-mitad { grid-area: 3 / 1 / 4 / -1; text-align: center; }
   .escala { grid-template-columns: auto auto; max-width: none; }
-  #escala-max { text-align: right; }
-  #mapa { max-height: none; }
-  #situado .agrupar button { min-width: 104px; }
+  .escala-max { text-align: right; }
+  .lienzo-mapa { max-height: none; }
+  .situado-bloque .agrupar button { min-width: 104px; }
   .situado-lista ol { max-height: none; }
   .fila small { display: block; margin: 0; }
   .fila { min-height: 44px; align-items: center; }
   .fila .monto { max-width: 11.5em; }
+  .provincias .lienzo-mapa { max-height: none; }
+  .provincias .situado-lista ol { max-height: none; }
+  .provincias .fila .monto { max-width: none; }
 }

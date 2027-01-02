@@ -16,7 +16,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;600&family=Space+Grotesk:wght@700&family=Space+Mono&display=swap">
-  <link rel="stylesheet" href="css/estilos.css?v=12">
+  <link rel="stylesheet" href="css/estilos.css?v=15">
 </head>
 <body>
   <a class="saltar" href="#contenido">Saltar al contenido</a>
@@ -34,10 +34,11 @@
   <div class="guia" aria-hidden="true"></div>
 
   <main id="contenido">
-    <section class="seccion preparacion">
+    <section class="seccion portada">
+      <canvas class="cubos" data-solo aria-hidden="true"></canvas>
       <p class="etiqueta">Página en preparación</p>
-      <h1>Cómo trabajamos<span class="punto">.</span></h1>
-      <a class="boton boton-contorno" href="./">Volver al inicio</a>
+      <h1><span>Cómo</span> <span>trabajamos<span class="punto">.</span></span></h1>
+      <div class="acciones"><a class="boton boton-contorno" href="./">Volver al inicio</a></div>
     </section>
   </main>
 
@@ -56,6 +57,8 @@
       <li><a href="https://dataecliptica.com">dataecliptica.com</a></li>
     </ul>
   </footer>
-  <script src="js/sitio.js?v=6" defer></script>
+  <script src="js/sitio.js?v=8" defer></script>
+  <script src="js/figuras.js?v=9" defer></script>
+  <script src="js/cubos.js?v=11" defer></script>
 </body>
 </html>

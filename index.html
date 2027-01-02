@@ -15,7 +15,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;600&family=Space+Grotesk:wght@700&family=Space+Mono&display=swap">
-  <link rel="stylesheet" href="css/estilos.css?v=12">
+  <link rel="stylesheet" href="css/estilos.css?v=15">
 </head>
 <body>
   <a class="saltar" href="#contenido">Saltar al contenido</a>
@@ -39,81 +39,105 @@
       <h1><span>Tú traes la pregunta.</span> <span>Nosotros construimos</span> <span>la respuesta<span class="punto">.</span></span></h1>
       <p class="bajada">Obtenemos datos, los procesamos, los analizamos y los visualizamos para que decidas con números.</p>
       <div class="acciones">
-        <a class="boton boton-amarillo" href="#piezas">Ver los datos</a>
+        <a class="boton boton-amarillo" href="#venezuela">Ver los datos</a>
         <a class="boton boton-contorno" href="#como-trabajamos">Cómo trabajamos</a>
       </div>
     </section>
 
-    <section class="seccion piezas" id="piezas" aria-labelledby="titulo-piezas">
-      <div class="escena">
-        <h2 class="etiqueta" id="titulo-piezas">Pieza destacada</h2>
-        <div class="contador">
-          <button type="button" data-paso="-1" aria-label="Pieza anterior">←</button>
-          <p><span class="oculto">Pieza </span><b>01</b>/06</p>
-          <button type="button" data-paso="1" aria-label="Pieza siguiente">→</button>
-        </div>
-        <div class="pila">
-          <article class="ficha activa" style="--k:0" data-datos="data/pib-venezuela.json" data-procedencia="A">
-            <h3>PIB de Venezuela</h3>
-            <p class="unidad"></p>
-            <div class="grafico"><noscript><p class="aviso">Activa JavaScript para ver el gráfico.</p></noscript></div>
+    <div class="por-pais">
+      <nav class="paises" aria-label="Estudios por país o temática">
+        <a href="/venezuela" data-bloque="venezuela">Venezuela</a>
+        <a href="/argentina" data-bloque="argentina">Argentina</a>
+        <a href="/espana" data-bloque="espana">España</a>
+        <a href="/global" data-bloque="global">Estudios globales</a>
+      </nav>
+
+      <section class="seccion pais" id="venezuela" aria-labelledby="titulo-venezuela">
+        <h2 id="titulo-venezuela"><a href="/venezuela">Venezuela<span class="punto">.</span></a></h2>
+        <div class="laminas">
+          <article class="lamina" data-procedencia="A">
+            <div class="lamina-vista"><div class="grafico"><noscript><p class="aviso">Activa JavaScript para ver el gráfico.</p></noscript></div></div>
+            <div class="lamina-texto">
+              <p class="etiqueta">Economía</p>
+              <h3>PIB de Venezuela</h3>
+              <p class="unidad"></p>
+              <p class="cifra"></p>
+              <p class="cifra-nota"></p>
+              <p class="conclusion"></p>
+              <p class="fuente"></p>
+              <a class="enlace seguir" href="/pib-venezuela">Ver el estudio →</a>
+            </div>
           </article>
-          <article class="ficha ficha-mapa" style="--k:1">
-            <a class="vista" href="/presupuesto-2027">
+          <article class="lamina" id="lamina-presupuesto">
+            <div class="lamina-vista"></div>
+            <div class="lamina-texto">
+              <p class="etiqueta">Finanzas públicas · Presupuesto 2027</p>
+              <h3>De dónde sale cada dólar del presupuesto 2027</h3>
+              <p class="cifra"></p>
+              <p class="cifra-nota"></p>
+              <p class="conclusion"></p>
+              <p class="fuente"></p>
+              <a class="enlace seguir" href="/recorrido-presupuesto-2027">Ver el recorrido animado →</a>
+            </div>
+          </article>
+          <article class="lamina" id="lamina-situado">
+            <div class="lamina-vista mapa-inicio" aria-hidden="true"></div>
+            <div class="lamina-texto">
               <p class="etiqueta">Situado constitucional 2027</p>
-              <dl class="situado"></dl>
-              <div class="mapa-inicio" aria-hidden="true"></div>
               <h3>Lo que va a estados y municipios</h3>
-              <p class="ir">Ver el presupuesto →</p>
-            </a>
-          </article>
-          <article class="ficha proxima" style="--k:2">
-            <p class="etiqueta">Finanzas públicas</p>
-            <h3>Presupuesto 2027 de Argentina</h3>
-            <p><a class="enlace" href="/argentina/presupuesto-2027/">Ver el presupuesto →</a></p>
-          </article>
-          <article class="ficha proxima" style="--k:3">
-            <p class="etiqueta">Economía</p>
-            <h3>Inflación de Argentina</h3>
-            <p class="chip">Próximamente</p>
-          </article>
-          <article class="ficha proxima" style="--k:4">
-            <p class="etiqueta">Elecciones</p>
-            <h3>Elecciones en España</h3>
-            <p class="chip">Próximamente</p>
-          </article>
-          <article class="ficha proxima" style="--k:5">
-            <p class="etiqueta">Elecciones</p>
-            <h3>Elecciones en Argentina</h3>
-            <p class="chip">Próximamente</p>
+              <p class="cifra"></p>
+              <p class="cifra-nota"></p>
+              <p class="conclusion"></p>
+              <p class="fuente"></p>
+              <a class="enlace seguir" href="/presupuesto-2027">Ver el detalle del presupuesto →</a>
+            </div>
           </article>
         </div>
-        <div class="info">
-          <div>
-            <p class="cifra"></p>
-            <p class="cifra-nota"></p>
-            <p class="conclusion"></p>
-            <p class="fuente"></p>
-            <p class="abrir"><a class="enlace" href="/pib-venezuela">Abrir la pieza completa</a></p>
-          </div>
-          <div hidden><p>De dónde sale el dinero, quién lo gasta y cuánto va a estados y municipios, según la Ley de Presupuesto 2027.</p><p class="fuente"><a href="/presupuesto-2027">Abrir la pieza completa</a></p></div>
-          <div hidden><p>Quién ejecuta el gasto, qué cambia frente a 2026 y cuánto va a cada provincia, según el Presupuesto 2027.</p><p class="fuente"><a href="/argentina/presupuesto-2027/">Abrir la pieza completa</a></p></div>
-          <div hidden><p>Publicaremos esta pieza cuando sus datos estén verificados.</p></div>
-          <div hidden><p>Publicaremos esta pieza cuando sus datos estén verificados.</p></div>
-          <div hidden><p>Publicaremos esta pieza cuando sus datos estén verificados.</p></div>
+        <a class="boton boton-contorno" href="/venezuela">Ver todos los estudios de Venezuela →</a>
+      </section>
+
+      <section class="seccion pais" id="argentina" aria-labelledby="titulo-argentina">
+        <h2 id="titulo-argentina"><a href="/argentina">Argentina<span class="punto">.</span></a></h2>
+        <div class="laminas">
+          <article class="lamina" id="lamina-provincias">
+            <div class="lamina-vista mapa-inicio mapa-provincias" aria-hidden="true"></div>
+            <div class="lamina-texto">
+              <p class="etiqueta">Finanzas públicas · Presupuesto 2027</p>
+              <h3>Lo que va a las provincias</h3>
+              <p class="cifra"></p>
+              <p class="cifra-nota"></p>
+              <p class="conclusion"></p>
+              <p class="aviso-datos"></p>
+              <p class="fuente"></p>
+              <a class="enlace seguir" href="/argentina/presupuesto-2027/">Ver el detalle del presupuesto →</a>
+            </div>
+          </article>
         </div>
-        <nav class="indice" aria-label="Índice de piezas">
-          <ol>
-            <li><button type="button" aria-current="true">PIB de Venezuela<small>Economía</small></button></li>
-            <li><a href="/presupuesto-2027">Presupuesto 2027 de Venezuela<small>Finanzas públicas</small></a></li>
-            <li><a href="/argentina/presupuesto-2027/">Presupuesto 2027 de Argentina<small>Finanzas públicas</small></a></li>
-            <li><button type="button">Inflación de Argentina<small>Economía · próximamente</small></button></li>
-            <li><button type="button">Elecciones en España<small>Elecciones · próximamente</small></button></li>
-            <li><button type="button">Elecciones en Argentina<small>Elecciones · próximamente</small></button></li>
-          </ol>
-        </nav>
-      </div>
-    </section>
+        <a class="boton boton-contorno" href="/argentina">Ver todos los estudios de Argentina →</a>
+      </section>
+
+      <section class="seccion pais pais-proximo" id="espana" aria-labelledby="titulo-espana">
+        <h2 id="titulo-espana"><a href="/espana">España<span class="punto">.</span></a></h2>
+        <article class="marco">
+          <p class="etiqueta">Elecciones</p>
+          <h3>Elecciones en España</h3>
+          <p class="que">Publicaremos el estudio cuando sus datos estén verificados.</p>
+          <span class="chip">Próximamente</span>
+        </article>
+        <a class="boton boton-contorno" href="/espana">Ver la página de España →</a>
+      </section>
+
+      <section class="seccion pais pais-proximo" id="global" aria-labelledby="titulo-global">
+        <h2 id="titulo-global"><a href="/global">Estudios globales<span class="punto">.</span></a></h2>
+        <article class="marco">
+          <p class="etiqueta">Sociedad</p>
+          <h3>Evolución de la pobreza</h3>
+          <p class="que">Publicaremos el estudio cuando sus datos estén verificados.</p>
+          <span class="chip">Próximamente</span>
+        </article>
+        <a class="boton boton-contorno" href="/global">Ver los estudios globales →</a>
+      </section>
+    </div>
 
     <section class="seccion claro" id="como-trabajamos" aria-labelledby="titulo-metodo">
       <h2 id="titulo-metodo">Cada número tiene su fuente.</h2>
@@ -146,12 +170,15 @@
       <li><a href="https://dataecliptica.com">dataecliptica.com</a></li>
     </ul>
   </footer>
-  <script src="js/sitio.js?v=6" defer></script>
-  <script src="js/figuras.js?v=7" defer></script>
-  <script src="js/cubos.js?v=8" defer></script>
+  <script src="js/sitio.js?v=8" defer></script>
+  <script src="js/figuras.js?v=9" defer></script>
+  <script src="js/cubos.js?v=11" defer></script>
   <script src="js/grafico-linea.js?v=7" defer></script>
   <script src="js/mapa.js?v=2" defer></script>
   <script src="js/transicion.js?v=1" defer></script>
-  <script src="js/inicio.js?v=10" defer></script>
+  <script src="js/situado.js?v=2" defer></script>
+  <script src="js/provincias.js?v=2" defer></script>
+  <script src="js/cien-puntos.js?v=1" defer></script>
+  <script src="js/inicio.js?v=12" defer></script>
 </body>
 </html>

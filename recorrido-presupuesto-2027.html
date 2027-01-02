@@ -15,9 +15,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;600&family=Space+Grotesk:wght@300..700&family=Space+Mono&display=swap">
-  <link rel="stylesheet" href="css/recorrido.css?v=1">
+  <link rel="stylesheet" href="css/recorrido.css?v=5">
 </head>
-<body>
+<body class="pagina-recorrido">
 <div id="recorrido">
   <div id="escena">
     <svg id="lienzo" aria-hidden="true"></svg>
@@ -36,7 +36,7 @@
   </div>
 </div>
 
-<section id="metodo">
+<section class="metodo-recorrido">
   <h2>Fuentes y método</h2>
   <ul>
     <li>Ingresos: Ley de Presupuesto 2027, Título II, artículo 43 (Tomo I, pp. 2 a 6). Recursos y egresos suman <span id="mTotal"></span>.</li>
@@ -46,8 +46,9 @@
     <li>Cada punto es 1 % de lo que se muestra; los puntos se redondean con el método del mayor resto. «Impuestos» junta los ordinarios no petroleros y los tributarios extraordinarios.</li>
   </ul>
 </section>
-<div class="globo" id="globo" aria-hidden="true"></div>
+<div class="globo-recorrido" id="globo" aria-hidden="true"></div>
 
-<script src="js/recorrido.js?v=1" defer></script>
+<script src="js/cien-puntos.js?v=1" defer></script>
+<script src="js/recorrido.js?v=5" defer></script>
 </body>
 </html>

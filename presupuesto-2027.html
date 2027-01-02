@@ -15,8 +15,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;600&family=Space+Grotesk:wght@700&family=Space+Mono&display=swap">
-  <link rel="stylesheet" href="css/estilos.css?v=12">
-  <link rel="stylesheet" href="css/presupuesto.css?v=8">
+  <link rel="stylesheet" href="css/estilos.css?v=15">
+  <link rel="stylesheet" href="css/presupuesto.css?v=9">
 </head>
 <body>
   <a class="saltar" href="#contenido">Saltar al contenido</a>
@@ -47,32 +47,32 @@
       <a class="boton boton-contorno" href="/recorrido-presupuesto-2027">Ver el recorrido animado →</a>
     </section>
 
-    <section class="seccion bloque" id="situado" aria-labelledby="titulo-situado">
+    <section class="seccion bloque situado-bloque" id="situado" aria-labelledby="titulo-situado">
       <div class="situado-texto">
         <p class="etiqueta">Situado constitucional</p>
         <h2 id="titulo-situado">Lo que va a estados y municipios<span class="punto">.</span></h2>
-        <dl id="situado-cifras" aria-live="polite"></dl>
+        <dl class="situado-cifras" aria-live="polite"></dl>
       </div>
       <figure class="mapa">
-        <div id="situado-control">
+        <div class="situado-control">
           <div class="agrupar" role="group" aria-label="Situado"><span>Situado:</span><button type="button" data-situado="estadal" aria-pressed="true">Estadal</button><button type="button" data-situado="municipal" aria-pressed="false">Municipal</button></div>
-          <p class="escala"><i aria-hidden="true"></i><span id="escala-min"></span><span id="escala-mitad"></span><span id="escala-max"></span></p>
-          <div class="ruta" id="situado-ruta" hidden>
-            <nav aria-label="Ruta del mapa"><button type="button" id="miga-pais">Venezuela</button> <span aria-hidden="true">/</span> <span id="miga-estado" aria-current="true"></span></nav>
+          <p class="escala"><i aria-hidden="true"></i><span class="escala-min"></span><span class="escala-mitad"></span><span class="escala-max"></span></p>
+          <div class="ruta situado-ruta" hidden>
+            <nav aria-label="Ruta del mapa"><button class="miga-pais" type="button">Venezuela</button> <span aria-hidden="true">/</span> <span class="miga-estado" aria-current="true"></span></nav>
             <button class="volver" type="button">← Volver</button>
           </div>
         </div>
-        <div id="mapa"></div>
-        <p class="clave" id="clave-trama" hidden><i aria-hidden="true"></i>Guayana Esequiba: Sin municipios en la ley</p>
-        <p class="estado" id="mapa-nota" role="status"></p>
-        <figcaption class="fuente" id="fuente-mapa">Estados: <a href="https://www.naturalearthdata.com/">Natural Earth</a>. Con borde de trazos, el Esequibo, zona en reclamación, que la ley incluye como Guayana Esequiba. <span id="fuente-municipal" hidden>Municipios: <a href="https://www.geoboundaries.org/">geoBoundaries</a> y Porto Tapiquén, licencia <a href="https://opendatacommons.org/licenses/odbl/1-0/">ODbL</a>, simplificado; junta Ocumare de la Costa de Oro con Mario Briceño Iragorry.</span></figcaption>
+        <div class="lienzo-mapa"></div>
+        <p class="clave clave-trama" hidden><i aria-hidden="true"></i>Guayana Esequiba: Sin municipios en la ley</p>
+        <p class="estado mapa-nota" role="status"></p>
+        <figcaption class="fuente fuente-mapa">Estados: <a href="https://www.naturalearthdata.com/">Natural Earth</a>. Con borde de trazos, el Esequibo, zona en reclamación, que la ley incluye como Guayana Esequiba. <span class="fuente-municipal" hidden>Municipios: <a href="https://www.geoboundaries.org/">geoBoundaries</a> y Porto Tapiquén, licencia <a href="https://opendatacommons.org/licenses/odbl/1-0/">ODbL</a>, simplificado; junta Ocumare de la Costa de Oro con Mario Briceño Iragorry.</span></figcaption>
       </figure>
-      <div class="situado-lista" id="situado-lista">
+      <div class="situado-lista">
         <h3></h3>
-        <ol id="situado-filas"></ol>
-        <button class="volver" type="button" id="situado-mas"></button>
+        <ol class="situado-filas"></ol>
+        <button class="volver situado-mas" type="button"></button>
       </div>
-      <p class="fuente" id="fuente-situado"></p>
+      <p class="fuente fuente-situado"></p>
     </section>
 
     <section class="seccion bloque" id="ingresos" aria-labelledby="titulo-ingresos">
@@ -145,11 +145,12 @@
       <li><a href="https://dataecliptica.com">dataecliptica.com</a></li>
     </ul>
   </footer>
-  <script src="js/sitio.js?v=6" defer></script>
+  <script src="js/sitio.js?v=8" defer></script>
   <script src="js/nombres.js?v=1" defer></script>
   <script src="js/mapa.js?v=2" defer></script>
   <script src="js/transicion.js?v=1" defer></script>
-  <script src="js/piezas-presupuesto.js?v=1" defer></script>
-  <script src="js/presupuesto.js?v=7" defer></script>
+  <script src="js/situado.js?v=2" defer></script>
+  <script src="js/piezas-presupuesto.js?v=3" defer></script>
+  <script src="js/presupuesto.js?v=8" defer></script>
 </body>
 </html>

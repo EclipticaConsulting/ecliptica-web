@@ -16,7 +16,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;600&family=Space+Grotesk:wght@700&family=Space+Mono&display=swap">
-  <link rel="stylesheet" href="css/estilos.css?v=12">
+  <link rel="stylesheet" href="css/estilos.css?v=15">
 </head>
 <body>
   <a class="saltar" href="#contenido">Saltar al contenido</a>
@@ -34,13 +34,14 @@
   <div class="guia" aria-hidden="true"></div>
 
   <main id="contenido">
-    <section class="seccion claro presentacion">
+    <section class="seccion portada">
+      <canvas class="cubos" data-solo aria-hidden="true"></canvas>
       <p class="etiqueta">Nosotros</p>
       <h1><span>Tú traes la pregunta.</span> <span>Nosotros construimos</span> <span>la respuesta<span class="punto">.</span></span></h1>
-      <p class="aparte">Somos una consultora de soluciones digitales de punta a punta: obtenemos datos, los procesamos, los analizamos y los visualizamos para que quien decide lo haga con números.</p>
+      <p class="bajada">Somos una consultora de soluciones digitales de punta a punta: obtenemos datos, los procesamos, los analizamos y los visualizamos para que quien decide lo haga con números.</p>
     </section>
 
-    <section class="seccion" aria-labelledby="titulo-origen">
+    <section class="seccion con-borde" aria-labelledby="titulo-origen">
       <p class="etiqueta">Origen</p>
       <h2 class="titular" id="titulo-origen">Entre los datos y el terreno.</h2>
       <div class="columnas">
@@ -106,6 +107,8 @@
       <li><a href="https://dataecliptica.com">dataecliptica.com</a></li>
     </ul>
   </footer>
-  <script src="js/sitio.js?v=6" defer></script>
+  <script src="js/sitio.js?v=8" defer></script>
+  <script src="js/figuras.js?v=9" defer></script>
+  <script src="js/cubos.js?v=11" defer></script>
 </body>
 </html>

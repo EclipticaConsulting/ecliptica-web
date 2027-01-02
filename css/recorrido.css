@@ -1,51 +1,53 @@
-/* Recorrido animado del Presupuesto 2027 (recorrido-presupuesto-2027.html) */
-:root{--azul:#1A1751;--turq:#2AEBCE;--amar:#FFD21F;--papel:#F2F2F2;--gris:#a9a7cf}
-*{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--azul);color:var(--papel);font:16px/1.5 "Instrument Sans",system-ui,sans-serif;overflow-x:clip;color-scheme:dark}
-/* alto final desde el inicio (7 pasos de 55vh + la escena), para que el navegador recupere el scroll */
-#recorrido{position:relative;height:485vh}
-#escena{position:sticky;top:0;height:100vh;overflow:hidden}
+/* Recorrido animado del Presupuesto 2027 (recorrido-presupuesto-2027.html). `--arriba`: alto de lo que quede fijo encima de la escena (0 por ahora). */
+:is(#recorrido,.metodo-recorrido,.globo-recorrido){--azul:#1A1751;--turq:#2AEBCE;--amar:#FFD21F;--papel:#F2F2F2;--gris:#a9a7cf}
+#recorrido *{min-width:0}:is(#recorrido,.metodo-recorrido,.globo-recorrido),:is(#recorrido,.metodo-recorrido,.globo-recorrido) *{box-sizing:border-box}
+.pagina-recorrido{margin:0;background:#1A1751;color:#F2F2F2;font:16px/1.5 "Instrument Sans",system-ui,sans-serif;overflow-x:clip;color-scheme:dark}
+/* alto final desde el inicio (7 pasos de 38vh + 20vh de pausa + la escena), para que el navegador recupere el scroll */
+#recorrido{position:relative;height:calc(386vh - var(--arriba,0px))}
+#escena{position:sticky;top:var(--arriba,0px);height:calc(100vh - var(--arriba,0px));overflow:hidden}
+/* táctil: las figuras pasan con cada deslizamiento, no con el scroll; svh deja el botón a la vista con la barra del navegador */
+@media(pointer:coarse){#recorrido,#escena{height:100svh}}
 #lienzo{position:absolute;inset:0;width:100%;height:100%;display:block;touch-action:pan-y}
 #titulo{position:absolute;left:0;right:0;top:20vh;margin:0 auto;padding:0 16px;text-align:center;font:700 clamp(38px,7vw,88px)/1.04 "Space Grotesk",sans-serif;max-width:14ch;pointer-events:none}
 #titulo .pal{display:inline-block;white-space:nowrap}
 #titulo .pal span{display:inline-block;opacity:0;will-change:transform}
 #titulo .cursor{display:inline-block;width:.08em;height:.9em;background:var(--amar);vertical-align:-.08em;margin-left:.04em;animation:parpadeo .8s steps(1) infinite}
 @keyframes parpadeo{50%{opacity:0}}
-.rotulo{position:absolute;left:clamp(16px,4vw,48px);top:clamp(20px,5vh,48px);max-width:min(560px,88vw);font:700 clamp(26px,3.6vw,40px)/1.08 "Space Grotesk",sans-serif;pointer-events:none;opacity:0;transition:opacity .45s ease}
-.rotulo.on{opacity:1}
-.rotulo small{display:block;font:400 15px "Instrument Sans",sans-serif;color:var(--gris);margin-top:8px;opacity:0;transition:opacity .5s ease .4s}
-.rotulo.on small{opacity:1}
-.aviso2{position:absolute;left:50%;top:50%;translate:-50% -50%;max-width:280px;text-align:center;color:var(--gris);font-size:15px;opacity:0;transition:opacity .4s;pointer-events:none}.aviso2.on{opacity:1}
-.rotulo .num{color:var(--amar);font-family:"Space Mono",monospace;font-weight:400}
-svg text{fill:var(--papel);font:600 14px "Instrument Sans",sans-serif}
-svg .pc{font:15px "Space Mono",monospace;fill:var(--turq)}
-svg .tenue{fill:var(--gris);font-weight:400}
-.linea{fill:none;stroke:rgba(42,235,206,.45);stroke-width:1.5}
+#recorrido .rotulo{position:absolute;left:clamp(16px,4vw,48px);top:clamp(20px,5vh,48px);max-width:min(560px,88vw);font:700 clamp(26px,3.6vw,40px)/1.08 "Space Grotesk",sans-serif;pointer-events:none;opacity:0;transition:opacity .45s ease}
+#recorrido .rotulo.on{opacity:1}
+#recorrido .rotulo small{display:block;font:400 15px "Instrument Sans",sans-serif;color:var(--gris);margin-top:8px;opacity:0;transition:opacity .5s ease .4s}
+#recorrido .rotulo.on small{opacity:1}
+#recorrido .aviso2{position:absolute;left:50%;top:50%;translate:-50% -50%;max-width:280px;text-align:center;color:var(--gris);font-size:15px;opacity:0;transition:opacity .4s;pointer-events:none}#recorrido .aviso2.on{opacity:1}
+#recorrido .rotulo .num{color:var(--amar);font-family:"Space Mono",monospace;font-weight:400}
+#lienzo text{fill:var(--papel);font:600 14px "Instrument Sans",sans-serif}
+#lienzo .pc{font:15px "Space Mono",monospace;fill:var(--turq)}
+#lienzo .tenue{fill:var(--gris);font-weight:400}
+#recorrido .linea{fill:none;stroke:rgba(42,235,206,.45);stroke-width:1.5}
 #chips{position:absolute;left:0;right:0;bottom:clamp(14px,4vh,32px);align-items:center;display:flex;flex-wrap:wrap;justify-content:center;gap:8px;padding:0 12px;opacity:0;pointer-events:none;transition:opacity .5s}
 #chips.on{opacity:1;pointer-events:auto}
 #chips button{font:600 14px "Instrument Sans",sans-serif;min-height:44px;padding:0 14px;border-radius:22px;border:1.5px solid var(--turq);background:rgba(26,23,81,.85);color:var(--papel);cursor:pointer}
 #chips button[aria-pressed=true]{background:var(--turq);color:var(--azul)}
 #chips .volver{border-color:var(--amar);color:var(--amar)}#chips .sep{width:1px;height:28px;background:rgba(242,242,242,.25)}#chips button:disabled{opacity:.4;cursor:default}
 #chips button:focus-visible{outline:3px solid var(--amar);outline-offset:2px}
-.progreso{position:absolute;right:14px;top:50%;translate:0 -50%;display:grid;gap:10px}
-.progreso i{width:6px;height:6px;border-radius:50%;background:rgba(242,242,242,.25);transition:background .3s,transform .3s}
-.progreso i.on{background:var(--amar);transform:scale(1.5)}
-.bajar{position:absolute;left:50%;bottom:22px;translate:-50% 0;font-size:13px;color:var(--gris);opacity:0;transition:opacity .6s}
-.bajar.on{opacity:1}
-.completo{position:absolute;left:50%;bottom:22px;translate:-50% 0;font:600 14px "Instrument Sans",sans-serif;color:var(--azul);background:var(--amar);padding:12px 18px;border-radius:24px;text-decoration:none;opacity:0;pointer-events:none;transition:opacity .5s;white-space:nowrap}
-.completo.on{opacity:1;pointer-events:auto}
-.completo:focus-visible,.chip-enlace:focus-visible{outline:3px solid var(--turq);outline-offset:2px}
-.chip-enlace{font:600 14px "Instrument Sans",sans-serif;min-height:44px;display:inline-flex;align-items:center;padding:0 14px;border-radius:22px;background:var(--amar);color:var(--azul);text-decoration:none}
+#recorrido .progreso{position:absolute;right:14px;top:50%;translate:0 -50%;display:grid;gap:10px}
+#recorrido .progreso i{width:6px;height:6px;border-radius:50%;background:rgba(242,242,242,.25);transition:background .3s,transform .3s}
+#recorrido .progreso i.on{background:var(--amar);transform:scale(1.5)}
+#recorrido .bajar{position:absolute;left:50%;bottom:22px;translate:-50% 0;font-size:13px;color:var(--gris);opacity:0;transition:opacity .6s}
+#recorrido .bajar.on{opacity:1}
+#recorrido .completo{position:absolute;left:50%;bottom:22px;translate:-50% 0;font:600 14px "Instrument Sans",sans-serif;color:var(--azul);background:var(--amar);padding:12px 18px;border-radius:24px;text-decoration:none;opacity:0;pointer-events:none;transition:opacity .5s;white-space:nowrap}
+#recorrido .completo.on{opacity:1;pointer-events:auto}
+#recorrido .completo:focus-visible,#recorrido .chip-enlace:focus-visible{outline:3px solid var(--turq);outline-offset:2px}
+#recorrido .chip-enlace{font:600 14px "Instrument Sans",sans-serif;min-height:44px;display:inline-flex;align-items:center;padding:0 14px;border-radius:22px;background:var(--amar);color:var(--azul);text-decoration:none}
 #escena{transition:transform .7s cubic-bezier(.6,0,.2,1),opacity .7s}
 #escena.sale{transform:translateX(-100%);opacity:.3}
-.globo{position:fixed;left:0;top:0;z-index:9;pointer-events:none;background:var(--papel);color:var(--azul);padding:10px 14px;border-radius:6px;font-size:14px;line-height:1.35;max-width:280px;opacity:0;transition:opacity .15s;box-shadow:0 8px 30px rgba(0,0,0,.35)}
-.globo.visible{opacity:1}
-.globo b{display:block;font:700 20px "Space Mono",monospace}
-.globo em{font-style:normal;color:#55537f;display:block}
-.globo ul{margin:6px 0 0;padding-left:16px}
-#metodo{padding:28px clamp(16px,4vw,48px) 40px;max-width:1240px;margin:0 auto;font-size:13px;line-height:1.45;color:var(--gris)}
-#metodo h2{font:700 16px "Space Grotesk",sans-serif;color:var(--papel);margin:0 0 8px}
-#metodo ul{padding-left:18px;max-width:72ch}
-#metodo li{margin-bottom:6px}
-@media(max-width:700px){svg text{font-size:13px}svg .pc{font-size:13px}.progreso{display:none}
+.globo-recorrido{position:fixed;left:0;top:0;z-index:9;pointer-events:none;background:var(--papel);color:var(--azul);padding:10px 14px;border-radius:6px;font-size:14px;line-height:1.35;max-width:280px;opacity:0;transition:opacity .15s;box-shadow:0 8px 30px rgba(0,0,0,.35)}
+.globo-recorrido.visible{opacity:1}
+.globo-recorrido b{display:block;font:700 20px "Space Mono",monospace}
+.globo-recorrido em{font-style:normal;color:#55537f;display:block}
+.globo-recorrido ul{margin:6px 0 0;padding-left:16px}
+.metodo-recorrido{padding:28px clamp(16px,4vw,48px) 40px;max-width:1240px;margin:0 auto;font-size:13px;line-height:1.45;color:var(--gris)}
+.metodo-recorrido h2{font:700 16px "Space Grotesk",sans-serif;color:var(--papel);margin:0 0 8px}
+.metodo-recorrido ul{padding-left:18px;max-width:72ch}
+.metodo-recorrido li{margin-bottom:6px}
+@media(max-width:700px){#lienzo text{font-size:13px}#lienzo .pc{font-size:13px}#recorrido .progreso{display:none}
   #chips{gap:8px 6px}#chips button,#chips .chip-enlace{padding:0 12px}#chips .largo,#chips .sep{display:none}#chips .volver{order:-2}#chips .chip-enlace{order:-1}}
